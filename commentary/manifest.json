@@ -43,6 +43,17 @@
       "updatedAt": "2026-12-15",
       "size": 27200,
       "sha256": "3be889962014722e66ed5460f195ad91189266e6f68e49f1a55e8aff49eec5a4"
+    },
+    {
+      "id": "deuteronomy",
+      "bookNo": 5,
+      "bookName": "신명기",
+      "version": "2026.12.16.1",
+      "path": "05_신명기.xlsx",
+      "count": 115,
+      "updatedAt": "2026-12-16",
+      "size": 39267,
+      "sha256": "d0b6f8e0982b024007e1267c02b02685917b58c9a88f9da64921f7a8bd9f4f64"
     }
   ]
 }
