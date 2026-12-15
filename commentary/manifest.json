@@ -1,0 +1,48 @@
+{
+  "commentary": [
+    {
+      "id": "genesis",
+      "bookNo": 1,
+      "bookName": "창세기",
+      "version": "2026.12.15.1",
+      "path": "01_창세기.xlsx",
+      "count": 299,
+      "updatedAt": "2026-12-15",
+      "size": 113184,
+      "sha256": "824239984130375f36764ed3313ca29b4710a6004530b168d12ed42aa59ba069"
+    },
+    {
+      "id": "exodus",
+      "bookNo": 2,
+      "bookName": "출애굽기",
+      "version": "2026.12.15.1",
+      "path": "02_출애굽기.xlsx",
+      "count": 226,
+      "updatedAt": "2026-12-15",
+      "size": 75340,
+      "sha256": "89fbc342b0971fea9a3f2e6662d84b171cd40ec815cdbb72558d61ae11b85213"
+    },
+    {
+      "id": "leviticus",
+      "bookNo": 3,
+      "bookName": "레위기",
+      "version": "2026.12.15.1",
+      "path": "03_레위기.xlsx",
+      "count": 68,
+      "updatedAt": "2026-12-15",
+      "size": 27481,
+      "sha256": "4466d4dcc63b633701ff737356244078f51cb7acde188ee8ccb085f5a780e1ee"
+    },
+    {
+      "id": "numbers",
+      "bookNo": 4,
+      "bookName": "민수기",
+      "version": "2026.12.15.1",
+      "path": "04_민수기.xlsx",
+      "count": 75,
+      "updatedAt": "2026-12-15",
+      "size": 27200,
+      "sha256": "3be889962014722e66ed5460f195ad91189266e6f68e49f1a55e8aff49eec5a4"
+    }
+  ]
+}
