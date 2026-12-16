@@ -18,11 +18,12 @@
     16,
     17,
     18,
+    19,
     20
   ],
   "app_compatible": false,
   "app_compatibility_note": "실제 앱 계약 미확인; 검증 필요",
-  "text_review_pending": 19,
+  "text_review_pending": 20,
   "prior_omissions": [
     5,
     10,
@@ -31,15 +32,15 @@
   ],
   "sqlite_integrity": "ok",
   "sqlite_foreign_key_errors": 0,
-  "sqlite_items": 29,
+  "sqlite_items": 30,
   "original_png_count": 9,
   "image_sha256_matches": 9,
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 184320,
-      "sha256": "4d54ed73f175dd1795ac17bf80387a2083ba9d38d542e448b4b4feb4c4aafab9",
-      "git_blob_sha": "9eef23c0d1128ca54033a6db37c5ab82d95469c2"
+      "size_bytes": 196608,
+      "sha256": "473f016be50b353eb171c0bfe1bba04864ed19ca476cd6295e0a116016df1d5c",
+      "git_blob_sha": "00473ce86c3c06fd43df7e3223cf5ae6ccac370b"
     },
     {
       "path": "appendix001.json",
@@ -198,6 +199,12 @@
       "git_blob_sha": "fbe1a4ca3a6d43d4ea1a66c2d988038e5a8a0cb0"
     },
     {
+      "path": "appendix019.json",
+      "size_bytes": 12531,
+      "sha256": "998a99517e1bda96e9a98c664168b90ea059027d3c46baeb224be6b3b1a342b6",
+      "git_blob_sha": "c197f412939450daf73f1330fd6b8e6f3fd2cece"
+    },
+    {
       "path": "appendix020.json",
       "size_bytes": 21416,
       "sha256": "f8c5776826ef962432cc8f7ed621a63dcc21d915e4baae2947794a132a466165",
@@ -217,15 +224,15 @@
     },
     {
       "path": "manifest.json",
-      "size_bytes": 10321,
-      "sha256": "c3e6bae8db58c43af355d5035f98420fb200b663badb3fe9a98324697e9656d0",
-      "git_blob_sha": "fc73f422c482c77dcffddb1f7a5e320f26898cc6"
+      "size_bytes": 10697,
+      "sha256": "cebf26b9dbdfe4771405dd504f605926c3bc654baa4ed8b2751deb87cde1e9ac",
+      "git_blob_sha": "18cd59a2fb0364794e5bd16569a66e6598a58de4"
     },
     {
       "path": "README.md",
-      "size_bytes": 3014,
-      "sha256": "aef757f7bb08b90dc4963cf81e0680b9074111f1174193366c6938c2887fa2e7",
-      "git_blob_sha": "fe6a20d56da39afc0c9ff76cf72cd37cdb375e75"
+      "size_bytes": 3344,
+      "sha256": "06e95041608b685f02230066ebc8d599a60468aed09f07a40bdb01e617159cde",
+      "git_blob_sha": "deccfe6d8f12e576cc19e71bcd4082d8d6bee70f"
     }
   ],
   "public_distribution": {
@@ -265,6 +272,19 @@
     "new_image_verified": true,
     "popup_hotspots": 3,
     "actual_app_popup_implemented": false,
+    "historical_scientific_claims_verified": false
+  },
+  "update_1_3_0": {
+    "previous_public_commit": "6ea28b1ffc883c1e28c7cb46087cc2c8789caa80",
+    "added_appendices": [
+      19
+    ],
+    "missing_appendix_numbers": [],
+    "preserved_existing_appendices": 19,
+    "preserved_existing_items": 29,
+    "new_json_db_text_matches": 1,
+    "existing_images_preserved": 9,
+    "existing_popup_data_preserved": true,
     "historical_scientific_claims_verified": false
   }
 }
