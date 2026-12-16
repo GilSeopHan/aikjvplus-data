@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "dataset": "biblestudy",
+  "title": "가정성경공부 100과",
+  "version": "1.0.0",
+  "expected_lessons": 100,
+  "registered_lessons": 1,
+  "bible_version": "한글킹제임스2",
+  "categories": [
+    {
+      "id": 1,
+      "title": "아버지 하나님"
+    },
+    {
+      "id": 2,
+      "title": "그리스도"
+    },
+    {
+      "id": 3,
+      "title": "성령"
+    },
+    {
+      "id": 4,
+      "title": "성경"
+    },
+    {
+      "id": 5,
+      "title": "인간과 창조"
+    },
+    {
+      "id": 6,
+      "title": "천사와 사탄"
+    },
+    {
+      "id": 7,
+      "title": "구원"
+    },
+    {
+      "id": 8,
+      "title": "그리스도인의 삶"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "BIBLESTUDY-001",
+      "lesson_no": 1,
+      "category_id": 1,
+      "title": "하나님의 존재",
+      "path": "lessons/001.json",
+      "source_pages": [
+        9,
+        14
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    }
+  ]
+}
