@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 24,
+  "appendix_count": 29,
   "image_count": 10,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 270336,
-    "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
-    "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
+    "size_bytes": 331776,
+    "sha256": "6728971c5e273e298b05f797617c0ea2c419d810c43f20f918bca5ceafacee33",
+    "git_blob_sha": "0f7ee5b65edc5b857d1feb3b85d1cdb94102ff71"
   },
   "appendices": [
     {
@@ -159,14 +159,44 @@
       "title": "촛대(메노라, Menorah)",
       "status": "transcribed_review_pending",
       "file": "appendix024.json"
+    },
+    {
+      "id": 25,
+      "title": "몇 가지 “우연의 일치들”",
+      "status": "transcribed_review_pending",
+      "file": "appendix025.json"
+    },
+    {
+      "id": 26,
+      "title": "교황의 축복들",
+      "status": "transcribed_review_pending",
+      "file": "appendix026.json"
+    },
+    {
+      "id": 27,
+      "title": "성경대로 믿는 사람들의 장서",
+      "status": "transcribed_review_pending",
+      "file": "appendix027.json"
+    },
+    {
+      "id": 28,
+      "title": "종교로서의 진화론",
+      "status": "transcribed_review_pending",
+      "file": "appendix028.json"
+    },
+    {
+      "id": 29,
+      "title": "철학",
+      "status": "transcribed_review_pending",
+      "file": "appendix029.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 270336,
-      "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
-      "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
+      "size_bytes": 331776,
+      "sha256": "6728971c5e273e298b05f797617c0ea2c419d810c43f20f918bca5ceafacee33",
+      "git_blob_sha": "0f7ee5b65edc5b857d1feb3b85d1cdb94102ff71"
     },
     {
       "path": "appendix001.json",
@@ -359,6 +389,36 @@
       "size_bytes": 4022,
       "sha256": "8081472768deb007a562a5050b9a74a4a1507c674dbe3a3a3a3cfe200c2fedc3",
       "git_blob_sha": "176c6aba04b0a218a49a19bc38ca99ab72d1bb8e"
+    },
+    {
+      "path": "appendix025.json",
+      "size_bytes": 9713,
+      "sha256": "5ec0094ec92172849abe3c79ad1bc1a796fc103b5d5350075f6ab2c5ba9ad078",
+      "git_blob_sha": "2c9b8072c7ec2166f4ac226f8e99b6b4242cb16f"
+    },
+    {
+      "path": "appendix026.json",
+      "size_bytes": 10280,
+      "sha256": "fac29e8f4301d88e28931d6af55e969cb39831ea572573fd220e57749342ebba",
+      "git_blob_sha": "f1c9b24d3c1101d81dc662fc644a63a93917c1ff"
+    },
+    {
+      "path": "appendix027.json",
+      "size_bytes": 14427,
+      "sha256": "fcc284c6e77f970cc4e1d3fc8af000c87e9df5590528af9c1bc4e7b5a87f14cf",
+      "git_blob_sha": "255e9108c3bac0ef3ddf57510f661f4ed341191c"
+    },
+    {
+      "path": "appendix028.json",
+      "size_bytes": 11581,
+      "sha256": "c98387a0e80c825a2ea6e1f6f9e43a2167a4efea7061c8f90724ee6b052e58c7",
+      "git_blob_sha": "3da499b122ae33e346c9cc48d4beefd018adda45"
+    },
+    {
+      "path": "appendix029.json",
+      "size_bytes": 10162,
+      "sha256": "63516681ed9db22ab14e73a147696f33ebaecb62d8e1a98c8ded3c3f1c5e4767",
+      "git_blob_sha": "3d780dbda3eb048986f81805beb9354539e78cd8"
     },
     {
       "path": "images/appendix020/01.png",

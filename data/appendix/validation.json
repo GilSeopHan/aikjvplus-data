@@ -23,11 +23,16 @@
     21,
     22,
     23,
-    24
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
   ],
   "app_compatible": false,
   "app_compatibility_note": "실제 앱 계약 미확인; 검증 필요",
-  "text_review_pending": 24,
+  "text_review_pending": 29,
   "prior_omissions": [
     5,
     10,
@@ -36,15 +41,15 @@
   ],
   "sqlite_integrity": "ok",
   "sqlite_foreign_key_errors": 0,
-  "sqlite_items": 35,
+  "sqlite_items": 40,
   "original_png_count": 10,
   "image_sha256_matches": 10,
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 270336,
-      "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
-      "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
+      "size_bytes": 331776,
+      "sha256": "6728971c5e273e298b05f797617c0ea2c419d810c43f20f918bca5ceafacee33",
+      "git_blob_sha": "0f7ee5b65edc5b857d1feb3b85d1cdb94102ff71"
     },
     {
       "path": "appendix001.json",
@@ -239,6 +244,36 @@
       "git_blob_sha": "176c6aba04b0a218a49a19bc38ca99ab72d1bb8e"
     },
     {
+      "path": "appendix025.json",
+      "size_bytes": 9713,
+      "sha256": "5ec0094ec92172849abe3c79ad1bc1a796fc103b5d5350075f6ab2c5ba9ad078",
+      "git_blob_sha": "2c9b8072c7ec2166f4ac226f8e99b6b4242cb16f"
+    },
+    {
+      "path": "appendix026.json",
+      "size_bytes": 10280,
+      "sha256": "fac29e8f4301d88e28931d6af55e969cb39831ea572573fd220e57749342ebba",
+      "git_blob_sha": "f1c9b24d3c1101d81dc662fc644a63a93917c1ff"
+    },
+    {
+      "path": "appendix027.json",
+      "size_bytes": 14427,
+      "sha256": "fcc284c6e77f970cc4e1d3fc8af000c87e9df5590528af9c1bc4e7b5a87f14cf",
+      "git_blob_sha": "255e9108c3bac0ef3ddf57510f661f4ed341191c"
+    },
+    {
+      "path": "appendix028.json",
+      "size_bytes": 11581,
+      "sha256": "c98387a0e80c825a2ea6e1f6f9e43a2167a4efea7061c8f90724ee6b052e58c7",
+      "git_blob_sha": "3da499b122ae33e346c9cc48d4beefd018adda45"
+    },
+    {
+      "path": "appendix029.json",
+      "size_bytes": 10162,
+      "sha256": "63516681ed9db22ab14e73a147696f33ebaecb62d8e1a98c8ded3c3f1c5e4767",
+      "git_blob_sha": "3d780dbda3eb048986f81805beb9354539e78cd8"
+    },
+    {
       "path": "images/appendix020/01.png",
       "size_bytes": 2229559,
       "sha256": "02243b3a7735553e1aa598232dd1eb8bfbfedf852a642bf0fc0abff7780d239a",
@@ -258,15 +293,15 @@
     },
     {
       "path": "manifest.json",
-      "size_bytes": 12446,
-      "sha256": "afcb417f1b73f7d2788c432bf1d2f1fdce4828104e55c647f9f7f1ce60cea27e",
-      "git_blob_sha": "6e1dc249a47b09a607fad84b57897f9de7e93746"
+      "size_bytes": 14320,
+      "sha256": "d4ba347e7dea17b54a5cdafe610861ff78f56f65b8356934e19a15f6678e0639",
+      "git_blob_sha": "585dedcc2e77269176da45a4b28d69ccc06e8032"
     },
     {
       "path": "README.md",
-      "size_bytes": 4687,
-      "sha256": "6c4854d75078299c41a33ee4eb1356b219ec5c89280c8122cef01164983adcb8",
-      "git_blob_sha": "f1216fc214179ff62f4f4893c1ee4081c6f78e49"
+      "size_bytes": 5343,
+      "sha256": "e24b9a2ece96fa85162cf9c0ead9ec8a5f0bda2b5bd3a8ecbc2ed2e7ec546fed",
+      "git_blob_sha": "2a0879d7af828c6cfe953858e1aed0521f228f78"
     }
   ],
   "public_distribution": {
@@ -359,5 +394,31 @@
       1192
     ],
     "historical_legal_claims_verified": false
+  },
+  "update_1_6_0": {
+    "previous_public_commit": "2471f57f0903d1e56ff1175254fc4e85fdaf986f",
+    "added_appendices": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "missing_appendix_numbers": [],
+    "preserved_existing_appendices": 24,
+    "preserved_existing_items": 35,
+    "new_json_db_text_matches": 5,
+    "existing_images_preserved": 10,
+    "existing_popup_data_preserved": true,
+    "appendix27_recommended_books": 60,
+    "appendix27_secondary_books": 19,
+    "appendix27_explicit_publishers": 10,
+    "appendix30_draft": {
+      "path": "drafts/appendix030.partial.json",
+      "size_bytes": 4337,
+      "sha256": "a8e1a819d1c26003f2b8a2943e7579a029f1a55d20efb80f6f93e616b2b1c5af",
+      "git_blob_sha": "dbc3986b0a8fe71344c465d315be4d8b07eff71c"
+    },
+    "historical_scientific_claims_verified": false
   }
 }
