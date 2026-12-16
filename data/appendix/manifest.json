@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 29,
-  "image_count": 10,
+  "appendix_count": 30,
+  "image_count": 14,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 331776,
-    "sha256": "6728971c5e273e298b05f797617c0ea2c419d810c43f20f918bca5ceafacee33",
-    "git_blob_sha": "0f7ee5b65edc5b857d1feb3b85d1cdb94102ff71"
+    "size_bytes": 344064,
+    "sha256": "0f51292a04bc7ef69326da5af5757838b2b56387a70a31ef3ac6962a48f15bd6",
+    "git_blob_sha": "fe714abe67f2a45db0327f12e19bd4db99564b62"
   },
   "appendices": [
     {
@@ -189,14 +189,20 @@
       "title": "철학",
       "status": "transcribed_review_pending",
       "file": "appendix029.json"
+    },
+    {
+      "id": 30,
+      "title": "제안된(가능한) 연 체계들(Year Systems)",
+      "status": "transcribed_review_pending",
+      "file": "appendix030.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 331776,
-      "sha256": "6728971c5e273e298b05f797617c0ea2c419d810c43f20f918bca5ceafacee33",
-      "git_blob_sha": "0f7ee5b65edc5b857d1feb3b85d1cdb94102ff71"
+      "size_bytes": 344064,
+      "sha256": "0f51292a04bc7ef69326da5af5757838b2b56387a70a31ef3ac6962a48f15bd6",
+      "git_blob_sha": "fe714abe67f2a45db0327f12e19bd4db99564b62"
     },
     {
       "path": "appendix001.json",
@@ -362,9 +368,9 @@
     },
     {
       "path": "appendix020.json",
-      "size_bytes": 21416,
-      "sha256": "f8c5776826ef962432cc8f7ed621a63dcc21d915e4baae2947794a132a466165",
-      "git_blob_sha": "105501742d582635958b485b4744e8eaec484fe1"
+      "size_bytes": 28421,
+      "sha256": "3e2f59581d8eceb0df9a975168195abfcf25a0fc00166745d5466fa34b3be378",
+      "git_blob_sha": "8874fd6fbb96ecad4c6951430dbd71449f3efc36"
     },
     {
       "path": "appendix021.json",
@@ -437,6 +443,36 @@
       "size_bytes": 240681,
       "sha256": "f1ce4fb1ea69405d54c2003d31a069b238dd39fc39c90a2aceda0aae26b3a35c",
       "git_blob_sha": "abed2f0ec2f389b9a59909d4fbdfe51793bcaff6"
+    },
+    {
+      "path": "appendix030.json",
+      "size_bytes": 4258,
+      "sha256": "e0662648b17eea55dc33a6ebe452001639329dc8ccae38d5051926127b31bcb5",
+      "git_blob_sha": "54b8f6e4062d6f9c3ac0aec0cb1eee9b17f8260f"
+    },
+    {
+      "path": "images/appendix020/02.png",
+      "size_bytes": 102202,
+      "sha256": "fb0a5ab7d56b6add1190f06e787adfdad1cc070ca94070c33e44561d82e9379c",
+      "git_blob_sha": "fe20c4968710567a3479476eacc69e64edd71edd"
+    },
+    {
+      "path": "images/appendix020/03.png",
+      "size_bytes": 123318,
+      "sha256": "9fcf23daac207112d733e22a6d690609ade7407973be91eb78bcfff87b97ebcd",
+      "git_blob_sha": "c5fea88f898d28a86acff8e78541b126b0cefda4"
+    },
+    {
+      "path": "images/appendix020/04.png",
+      "size_bytes": 151779,
+      "sha256": "1217d2f8a4e752ebf0f9f01bd0b4c438c22461e87c66bf4fc09e279e783844c8",
+      "git_blob_sha": "bb838558649022f06f8261d0b2370390fb6fa445"
+    },
+    {
+      "path": "images/appendix020/05.png",
+      "size_bytes": 149880,
+      "sha256": "aca33943a12ee37f54cbadf7b3c2192e34bb6cfbf49e7a3397fbe0026f3911ff",
+      "git_blob_sha": "018821102512c7a04c8dfa3752dda147e3e05f7d"
     }
   ],
   "image_popups": [
