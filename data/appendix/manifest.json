@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 20,
+  "appendix_count": 21,
   "image_count": 9,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 196608,
-    "sha256": "473f016be50b353eb171c0bfe1bba04864ed19ca476cd6295e0a116016df1d5c",
-    "git_blob_sha": "00473ce86c3c06fd43df7e3223cf5ae6ccac370b"
+    "size_bytes": 237568,
+    "sha256": "29f0e2d3a0b6ff71690c6db6dfcbf2edeb38b9512f8f35ea2f00c1f668bbc25e",
+    "git_blob_sha": "1498f25513028d263c85c2344a12fcb0c9eba166"
   },
   "appendices": [
     {
@@ -135,14 +135,20 @@
       "title": "우주와 과학",
       "status": "transcribed_review_pending",
       "file": "appendix020.json"
+    },
+    {
+      "id": 21,
+      "title": "권위를 인정받은 〈킹제임스성경〉",
+      "status": "transcribed_review_pending",
+      "file": "appendix021.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 196608,
-      "sha256": "473f016be50b353eb171c0bfe1bba04864ed19ca476cd6295e0a116016df1d5c",
-      "git_blob_sha": "00473ce86c3c06fd43df7e3223cf5ae6ccac370b"
+      "size_bytes": 237568,
+      "sha256": "29f0e2d3a0b6ff71690c6db6dfcbf2edeb38b9512f8f35ea2f00c1f668bbc25e",
+      "git_blob_sha": "1498f25513028d263c85c2344a12fcb0c9eba166"
     },
     {
       "path": "appendix001.json",
@@ -311,6 +317,12 @@
       "size_bytes": 21416,
       "sha256": "f8c5776826ef962432cc8f7ed621a63dcc21d915e4baae2947794a132a466165",
       "git_blob_sha": "105501742d582635958b485b4744e8eaec484fe1"
+    },
+    {
+      "path": "appendix021.json",
+      "size_bytes": 32950,
+      "sha256": "9c851340e64f0031b95c041245dc668bb620a81035cd40c7da0e69e6f8983feb",
+      "git_blob_sha": "b8b684f872fbe5132355a4617ac131a66c331dff"
     },
     {
       "path": "images/appendix020/01.png",
