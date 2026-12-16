@@ -54,6 +54,17 @@
       "updatedAt": "2026-12-16",
       "size": 39267,
       "sha256": "d0b6f8e0982b024007e1267c02b02685917b58c9a88f9da64921f7a8bd9f4f64"
+    },
+    {
+      "id": "joshua",
+      "bookNo": 6,
+      "bookName": "여호수아",
+      "version": "2026.12.16.1",
+      "path": "06_여호수아.xlsx",
+      "count": 51,
+      "updatedAt": "2026-12-16",
+      "size": 20277,
+      "sha256": "52290da1042fd077a1ad4c70d12482ac0403e09a5a251b3da4313b2b72f9f438"
     }
   ]
 }
