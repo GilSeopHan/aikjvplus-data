@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 15,
-  "image_count": 8,
+  "appendix_count": 19,
+  "image_count": 9,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 131072,
-    "sha256": "3a7bf17aa2d812d2feb3fde1472433b9177b601e2d171a66badb4b2c2e18fc3c",
-    "git_blob_sha": "3e5548c504c45e79cdbc69d7bfd13d2d3ea0133e"
+    "size_bytes": 184320,
+    "sha256": "4d54ed73f175dd1795ac17bf80387a2083ba9d38d542e448b4b4feb4c4aafab9",
+    "git_blob_sha": "9eef23c0d1128ca54033a6db37c5ab82d95469c2"
   },
   "appendices": [
     {
@@ -105,14 +105,38 @@
       "title": "대량 학살",
       "status": "partial_transcription",
       "file": "appendix015.json"
+    },
+    {
+      "id": 16,
+      "title": "카톨릭 음모들",
+      "status": "partial_transcription",
+      "file": "appendix016.json"
+    },
+    {
+      "id": 17,
+      "title": "땅 위에는 화평이요",
+      "status": "transcribed_review_pending",
+      "file": "appendix017.json"
+    },
+    {
+      "id": 18,
+      "title": "예루살렘의 역사",
+      "status": "transcribed_review_pending",
+      "file": "appendix018.json"
+    },
+    {
+      "id": 20,
+      "title": "우주와 과학",
+      "status": "transcribed_review_pending",
+      "file": "appendix020.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 131072,
-      "sha256": "3a7bf17aa2d812d2feb3fde1472433b9177b601e2d171a66badb4b2c2e18fc3c",
-      "git_blob_sha": "3e5548c504c45e79cdbc69d7bfd13d2d3ea0133e"
+      "size_bytes": 184320,
+      "sha256": "4d54ed73f175dd1795ac17bf80387a2083ba9d38d542e448b4b4feb4c4aafab9",
+      "git_blob_sha": "9eef23c0d1128ca54033a6db37c5ab82d95469c2"
     },
     {
       "path": "appendix001.json",
@@ -251,6 +275,51 @@
       "size_bytes": 3185678,
       "sha256": "148d924068f01367e85699e4281cf9405b4dbf7e57adafe38f9be968c3b420da",
       "git_blob_sha": "581acac3d40273991efe8a98180c7f1a789755bb"
+    },
+    {
+      "path": "appendix016.json",
+      "size_bytes": 13988,
+      "sha256": "6aafe381c39c666eec73d03c2bd17614436af01189cbf7528603d93a0bbe45f8",
+      "git_blob_sha": "994116afadff14387f62fc5932aa54df1063d07c"
+    },
+    {
+      "path": "appendix017.json",
+      "size_bytes": 2270,
+      "sha256": "e39b9a61df5cd63c7650f74afbb2419859d5ad68c03983b27b8470180b50c313",
+      "git_blob_sha": "5e7a52e2d9149f1d93c3791560da09c77cdae5e5"
+    },
+    {
+      "path": "appendix018.json",
+      "size_bytes": 10832,
+      "sha256": "7ba0653512a263ae5783169cfe1acd1a2cfb3b418803ad09146b634a8169efd6",
+      "git_blob_sha": "fbe1a4ca3a6d43d4ea1a66c2d988038e5a8a0cb0"
+    },
+    {
+      "path": "appendix020.json",
+      "size_bytes": 21416,
+      "sha256": "f8c5776826ef962432cc8f7ed621a63dcc21d915e4baae2947794a132a466165",
+      "git_blob_sha": "105501742d582635958b485b4744e8eaec484fe1"
+    },
+    {
+      "path": "images/appendix020/01.png",
+      "size_bytes": 2229559,
+      "sha256": "02243b3a7735553e1aa598232dd1eb8bfbfedf852a642bf0fc0abff7780d239a",
+      "git_blob_sha": "2bd7ab275640f8c9f23232dd91c1bb736ce5ca3d"
+    },
+    {
+      "path": "image_popups/appendix020/01.json",
+      "size_bytes": 6235,
+      "sha256": "a64e0de22a4f83ba5eeed9e77e344a9cd826886cef9bcda9e5384f6685c301f7",
+      "git_blob_sha": "75d358ee9858d939d3bc9e4db4aa1611a0b7a0e9"
+    }
+  ],
+  "image_popups": [
+    {
+      "appendix_id": 20,
+      "item_order": 1,
+      "image": "images/appendix020/01.png",
+      "file": "image_popups/appendix020/01.json",
+      "hotspot_count": 3
     }
   ]
 }
