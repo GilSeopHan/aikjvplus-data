@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 21,
-  "image_count": 9,
+  "appendix_count": 24,
+  "image_count": 10,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 237568,
-    "sha256": "29f0e2d3a0b6ff71690c6db6dfcbf2edeb38b9512f8f35ea2f00c1f668bbc25e",
-    "git_blob_sha": "1498f25513028d263c85c2344a12fcb0c9eba166"
+    "size_bytes": 270336,
+    "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
+    "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
   },
   "appendices": [
     {
@@ -141,14 +141,32 @@
       "title": "권위를 인정받은 〈킹제임스성경〉",
       "status": "transcribed_review_pending",
       "file": "appendix021.json"
+    },
+    {
+      "id": 22,
+      "title": "가짜 종교들",
+      "status": "transcribed_review_pending",
+      "file": "appendix022.json"
+    },
+    {
+      "id": 23,
+      "title": "산타클로스(Santa Claus)",
+      "status": "transcribed_review_pending",
+      "file": "appendix023.json"
+    },
+    {
+      "id": 24,
+      "title": "촛대(메노라, Menorah)",
+      "status": "transcribed_review_pending",
+      "file": "appendix024.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 237568,
-      "sha256": "29f0e2d3a0b6ff71690c6db6dfcbf2edeb38b9512f8f35ea2f00c1f668bbc25e",
-      "git_blob_sha": "1498f25513028d263c85c2344a12fcb0c9eba166"
+      "size_bytes": 270336,
+      "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
+      "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
     },
     {
       "path": "appendix001.json",
@@ -325,6 +343,24 @@
       "git_blob_sha": "b8b684f872fbe5132355a4617ac131a66c331dff"
     },
     {
+      "path": "appendix022.json",
+      "size_bytes": 25571,
+      "sha256": "8e31508a54963e703444a5f0b024307f0fd4d625fed9bcff898060764b062954",
+      "git_blob_sha": "b4d71dbfde5a0cfa59bb929c01fb773273eaead7"
+    },
+    {
+      "path": "appendix023.json",
+      "size_bytes": 3406,
+      "sha256": "bd6f2caae45e67d8ea9f4890f9306df7336ee129b4a51a671d8344e37cd5269e",
+      "git_blob_sha": "f92cb9a3987c44e4102442c98ffcb37c5d59f736"
+    },
+    {
+      "path": "appendix024.json",
+      "size_bytes": 4022,
+      "sha256": "8081472768deb007a562a5050b9a74a4a1507c674dbe3a3a3a3cfe200c2fedc3",
+      "git_blob_sha": "176c6aba04b0a218a49a19bc38ca99ab72d1bb8e"
+    },
+    {
       "path": "images/appendix020/01.png",
       "size_bytes": 2229559,
       "sha256": "02243b3a7735553e1aa598232dd1eb8bfbfedf852a642bf0fc0abff7780d239a",
@@ -335,6 +371,12 @@
       "size_bytes": 6235,
       "sha256": "a64e0de22a4f83ba5eeed9e77e344a9cd826886cef9bcda9e5384f6685c301f7",
       "git_blob_sha": "75d358ee9858d939d3bc9e4db4aa1611a0b7a0e9"
+    },
+    {
+      "path": "images/appendix024/01.png",
+      "size_bytes": 240681,
+      "sha256": "f1ce4fb1ea69405d54c2003d31a069b238dd39fc39c90a2aceda0aae26b3a35c",
+      "git_blob_sha": "abed2f0ec2f389b9a59909d4fbdfe51793bcaff6"
     }
   ],
   "image_popups": [

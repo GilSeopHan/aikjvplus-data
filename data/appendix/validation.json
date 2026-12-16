@@ -20,11 +20,14 @@
     18,
     19,
     20,
-    21
+    21,
+    22,
+    23,
+    24
   ],
   "app_compatible": false,
   "app_compatibility_note": "실제 앱 계약 미확인; 검증 필요",
-  "text_review_pending": 21,
+  "text_review_pending": 24,
   "prior_omissions": [
     5,
     10,
@@ -33,15 +36,15 @@
   ],
   "sqlite_integrity": "ok",
   "sqlite_foreign_key_errors": 0,
-  "sqlite_items": 31,
-  "original_png_count": 9,
-  "image_sha256_matches": 9,
+  "sqlite_items": 35,
+  "original_png_count": 10,
+  "image_sha256_matches": 10,
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 237568,
-      "sha256": "29f0e2d3a0b6ff71690c6db6dfcbf2edeb38b9512f8f35ea2f00c1f668bbc25e",
-      "git_blob_sha": "1498f25513028d263c85c2344a12fcb0c9eba166"
+      "size_bytes": 270336,
+      "sha256": "259b5cb9e3bb3fecb8da1f9d2b9a2c2083f2ec798aba8e008554175dc0964b53",
+      "git_blob_sha": "e02ae09ba181420af6482db0c16db856397f046d"
     },
     {
       "path": "appendix001.json",
@@ -218,6 +221,24 @@
       "git_blob_sha": "b8b684f872fbe5132355a4617ac131a66c331dff"
     },
     {
+      "path": "appendix022.json",
+      "size_bytes": 25571,
+      "sha256": "8e31508a54963e703444a5f0b024307f0fd4d625fed9bcff898060764b062954",
+      "git_blob_sha": "b4d71dbfde5a0cfa59bb929c01fb773273eaead7"
+    },
+    {
+      "path": "appendix023.json",
+      "size_bytes": 3406,
+      "sha256": "bd6f2caae45e67d8ea9f4890f9306df7336ee129b4a51a671d8344e37cd5269e",
+      "git_blob_sha": "f92cb9a3987c44e4102442c98ffcb37c5d59f736"
+    },
+    {
+      "path": "appendix024.json",
+      "size_bytes": 4022,
+      "sha256": "8081472768deb007a562a5050b9a74a4a1507c674dbe3a3a3a3cfe200c2fedc3",
+      "git_blob_sha": "176c6aba04b0a218a49a19bc38ca99ab72d1bb8e"
+    },
+    {
       "path": "images/appendix020/01.png",
       "size_bytes": 2229559,
       "sha256": "02243b3a7735553e1aa598232dd1eb8bfbfedf852a642bf0fc0abff7780d239a",
@@ -230,16 +251,22 @@
       "git_blob_sha": "75d358ee9858d939d3bc9e4db4aa1611a0b7a0e9"
     },
     {
+      "path": "images/appendix024/01.png",
+      "size_bytes": 240681,
+      "sha256": "f1ce4fb1ea69405d54c2003d31a069b238dd39fc39c90a2aceda0aae26b3a35c",
+      "git_blob_sha": "abed2f0ec2f389b9a59909d4fbdfe51793bcaff6"
+    },
+    {
       "path": "manifest.json",
-      "size_bytes": 11094,
-      "sha256": "133148a65da077f7e6059deeb2b2ea7c88f5b43bb66fa700bb52f60fd5c1be19",
-      "git_blob_sha": "90d7f7fdadad1c09715d5528217a778dbd741083"
+      "size_bytes": 12446,
+      "sha256": "afcb417f1b73f7d2788c432bf1d2f1fdce4828104e55c647f9f7f1ce60cea27e",
+      "git_blob_sha": "6e1dc249a47b09a607fad84b57897f9de7e93746"
     },
     {
       "path": "README.md",
-      "size_bytes": 3761,
-      "sha256": "b8241423a94fecd84b823ab26878cee9d981a4be0888ef3518c196a876446682",
-      "git_blob_sha": "65510078127b45df990a3ad7ded08a770acce97a"
+      "size_bytes": 4687,
+      "sha256": "6c4854d75078299c41a33ee4eb1356b219ec5c89280c8122cef01164983adcb8",
+      "git_blob_sha": "f1216fc214179ff62f4f4893c1ee4081c6f78e49"
     }
   ],
   "public_distribution": {
@@ -305,6 +332,32 @@
     "new_json_db_text_matches": 1,
     "existing_images_preserved": 9,
     "existing_popup_data_preserved": true,
+    "historical_legal_claims_verified": false
+  },
+  "update_1_5_0": {
+    "previous_public_commit": "48075f39082eb7106323d057f0979a0506d1326b",
+    "added_appendices": [
+      22,
+      23,
+      24
+    ],
+    "missing_appendix_numbers": [],
+    "preserved_existing_appendices": 21,
+    "preserved_existing_items": 31,
+    "new_json_db_text_matches": 4,
+    "existing_images_preserved": 9,
+    "existing_popup_data_preserved": true,
+    "new_image": {
+      "path": "images/appendix024/01.png",
+      "size_bytes": 240681,
+      "sha256": "f1ce4fb1ea69405d54c2003d31a069b238dd39fc39c90a2aceda0aae26b3a35c",
+      "git_blob_sha": "abed2f0ec2f389b9a59909d4fbdfe51793bcaff6"
+    },
+    "new_image_source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Israel.svg",
+    "new_image_dimensions": [
+      960,
+      1192
+    ],
     "historical_legal_claims_verified": false
   }
 }
