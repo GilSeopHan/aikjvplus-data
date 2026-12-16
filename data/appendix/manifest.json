@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 11,
+  "appendix_count": 15,
   "image_count": 8,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 106496,
-    "sha256": "c7ebc40ab4a25c6b45f1761b8d90c656290353046d098dd1b87ee578fa975cb3",
-    "git_blob_sha": "7816d10e58c49c903ae072f2f5d15eff46e15016"
+    "size_bytes": 131072,
+    "sha256": "3a7bf17aa2d812d2feb3fde1472433b9177b601e2d171a66badb4b2c2e18fc3c",
+    "git_blob_sha": "3e5548c504c45e79cdbc69d7bfd13d2d3ea0133e"
   },
   "appendices": [
     {
@@ -81,14 +81,38 @@
       "title": "성막",
       "status": "transcribed_review_pending",
       "file": "appendix011.json"
+    },
+    {
+      "id": 12,
+      "title": "대홍수",
+      "status": "transcribed_review_pending",
+      "file": "appendix012.json"
+    },
+    {
+      "id": 13,
+      "title": "유대인의 달과 계절",
+      "status": "transcribed_review_pending",
+      "file": "appendix013.json"
+    },
+    {
+      "id": 14,
+      "title": "금과 백만장자들",
+      "status": "transcribed_review_pending",
+      "file": "appendix014.json"
+    },
+    {
+      "id": 15,
+      "title": "대량 학살",
+      "status": "partial_transcription",
+      "file": "appendix015.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 106496,
-      "sha256": "c7ebc40ab4a25c6b45f1761b8d90c656290353046d098dd1b87ee578fa975cb3",
-      "git_blob_sha": "7816d10e58c49c903ae072f2f5d15eff46e15016"
+      "size_bytes": 131072,
+      "sha256": "3a7bf17aa2d812d2feb3fde1472433b9177b601e2d171a66badb4b2c2e18fc3c",
+      "git_blob_sha": "3e5548c504c45e79cdbc69d7bfd13d2d3ea0133e"
     },
     {
       "path": "appendix001.json",
@@ -155,6 +179,30 @@
       "size_bytes": 6616,
       "sha256": "e99ab1e60d7ef24ca9535eb81a4167f434b0212f04718da1d3df155d39aaf4b4",
       "git_blob_sha": "724310c0fba9fb537e857b127001f45bac0576a8"
+    },
+    {
+      "path": "appendix012.json",
+      "size_bytes": 7390,
+      "sha256": "5cbd2099a8482b583b3d4f8d7547587a2648a78d84a99ca04b505bc836c06b87",
+      "git_blob_sha": "ffd566fcc2f84d54e4f0af603cda9ae4cc5a3f2d"
+    },
+    {
+      "path": "appendix013.json",
+      "size_bytes": 4573,
+      "sha256": "a680ec1fd4351ac4c816812fcd8839cbdfa811aa1a76bddf59964bd811cd3c22",
+      "git_blob_sha": "2630c3256a88309387424730cd70ab7a8ee9469c"
+    },
+    {
+      "path": "appendix014.json",
+      "size_bytes": 7613,
+      "sha256": "52e7ff66311e25cafa9d2f7832eefb61d1be3474c7e26c62682f5628f0a30666",
+      "git_blob_sha": "07d4b843641aaa26f952296f48cbf887f93169d6"
+    },
+    {
+      "path": "appendix015.json",
+      "size_bytes": 3910,
+      "sha256": "b961f10108f8e59686baa18484fc13e99108ba9c44bc7742e316c167cd8c8991",
+      "git_blob_sha": "6361d06bb146954da5d3fcddcd6a6051806989e2"
     },
     {
       "path": "images/appendix011/01.png",
