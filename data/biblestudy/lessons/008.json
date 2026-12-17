@@ -1,0 +1,1185 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-008",
+  "lesson_no": 8,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 동정녀 탄생",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "images": [
+      "25681.webp",
+      "25682.webp",
+      "25684.webp",
+      "25685.webp",
+      "25686.webp",
+      "25687.webp",
+      "25688.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "59–60",
+      "text": "아담이 범죄한 이후에 태어난 모든 사람은 그 부모로부터 죄성을 물려받음을 우리는 믿는다. 그렇다면 예수님은 어떻게 죄성을 물려 받지 않고 탄생했을까? 시편 51:5에 『{{q01}}』라고 기록되어 있다. 또 시편 58:3에는 『{{q02}}』라고 기록되어 있다. 만일 그리스도께서 죄성을 물려받았다면 그도 죄인이며 그가 죽은 것도 그의 죄 때문일 것이다. 또 그 분이 죄없는 생애를 살았다 할지라도 한 명의 영혼도 구원하지는 못했을 것이다. 만일 그리스도께서 죄없이 탄생했다면 어떻게 그런 일이 가능할 수 있었을까? 아버지 하나님께서는 이 난해한 문제를 소위 “동정녀 탄생”이라는 방법으로 해결하셨다.\n\n그리스도인은 동정녀 탄생의 신비를 믿고 경배하며 받아들여야 한다. 이 궁금증에 대한 유일한 논리적인 답변은 다음과 같다. 즉, 죄성은 아버지로부터 아들에게 넘겨진 것이지 어머니에게서 아들에게 넘겨진 것은 아니라는 것이다. 예수님께는 육신적인 아버지가 없었다. 다만 성령이 아버지셨다. 마리아가 어머니였지만 죄성을 아기 예수에게 전달해 주지는 않았다. 이런 난해한 문제를 해결하신 우리 하나님은 얼마나 놀라운 분인가? 그로 인해 우리는 갈보리의 십자가 위에서 죄로부터 우리를 구속하신 구세주를 소유할 수 있게 되었으니 말이다!",
+      "scripture_links": [
+        {
+          "display_text": "시편 51:5",
+          "start": 84,
+          "end": 91,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 51,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "시편 58:3",
+          "start": 116,
+          "end": 123,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 58,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 동정녀 탄생은 구약에서 예언되었다.",
+      "pages": "60",
+      "text": "창세기 3:15은 인간이 타락한 후에 하나님으로부터 받은 구속자에 대한 첫 번째 약속이다. 창세기 12:1-3에서 하나님께서는 아브라함을 불러 택하신 이스라엘 나라의 아버지가 되게 하셨다. 이 축복은 유다 족속을 통하여 주는 것이었다(창세기 49:10). 그 구세주는 다윗의 가문에서 태어나며 “다윗의 자손”이 되는 것이었다(사무엘하 7:8-16). 직접적인 예언은 이사야 7:14의 『{{q03}}』라는 말씀이었고 이것은 마태복음 1:23에서 반복되었다. 이사야 9:6의 예언에서 인간으로서의 예수는 탄생해야 하나 하나님으로서의 예수는 주어져야 함을 말하고 있다. 왜냐하면 하나님은 영원하시며 태어나실 수 없는 분이시기 때문이다.",
+      "scripture_links": [
+        {
+          "display_text": "창세기 3:15",
+          "start": 0,
+          "end": 8,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 3,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "창세기 12:1-3",
+          "start": 51,
+          "end": 61,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 12,
+          "start_verse": 1,
+          "end_verse": 3
+        },
+        {
+          "display_text": "창세기 49:10",
+          "start": 131,
+          "end": 140,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 49,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "사무엘하 7:8-16",
+          "start": 182,
+          "end": 193,
+          "book": "사무엘하",
+          "book_no": 10,
+          "chapter": 7,
+          "start_verse": 8,
+          "end_verse": 16
+        },
+        {
+          "display_text": "이사야 7:14",
+          "start": 205,
+          "end": 213,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 7,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "마태복음 1:23",
+          "start": 237,
+          "end": 246,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "이사야 9:6",
+          "start": 256,
+          "end": 263,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 9,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 예언의 역사적 성취",
+      "pages": "60–61",
+      "text": "마태복음 1:18-25에는 누가복음 2:4-7에 있는 것과 똑같은 이야기가 기록되어 있다. 마리아는 요셉과 정혼하였으나 동거하지는 않았다. 그리스도는 정혼한 처녀인 동정녀에게서 탄생했다. 그렇기 때문에 그녀는 자기의 명예를 보호받아 결혼할 수가 있었다. 마리아의 잉태는 성령으로 이루어진 것이지 정혼자인 요셉에 의해서 된 것이 아니며 또한 어떤 다른 사람에 의한 것도 아니다. 하나님께서는 우리에게 온전하신 구세주를 주시기 위하여 이것을 보증하신다. 하나님께서는 요셉에게 마리아와 결혼하여 반려자가 되라고 격려하셨으며 율법의 곤경에서 그녀를 보호하기 위하여 인도하셨다(레위기 20:10).\n\n마태복음 1:25은 요셉과 마리아가 비록 결혼은 했을지라도 구세주가 탄생하실 때까지는 남편과 아내로서 함께 생활하지는 않았다고 가르쳐 주고 있다. 하나님께서 잉태된 아기가 육신의 아버지에 의하여 결코 오염될 수 없었다는 것을 우리에게 보여 주시기 위하여 이러한 상세한 내용의 구절들을 삽입하시면서 특별한 주의를 기울이셨다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 1:18-25",
+          "start": 0,
+          "end": 12,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 25
+        },
+        {
+          "display_text": "누가복음 2:4-7",
+          "start": 15,
+          "end": 25,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 2,
+          "start_verse": 4,
+          "end_verse": 7
+        },
+        {
+          "display_text": "레위기 20:10",
+          "start": 318,
+          "end": 327,
+          "book": "레위기",
+          "book_no": 3,
+          "chapter": 20,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "마태복음 1:25",
+          "start": 331,
+          "end": 340,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 25,
+          "end_verse": 25
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 동정녀 탄생은 성경에서 가르치고 있다.",
+      "pages": "61",
+      "text": "어떤 사람은 바울이 그리스도의 동정녀 탄생은 가르치지 않았다는 것을 주장하려고 애를 쓴다. 바울이 그 점에 대해 확실한 표현을 하지 않은 것은 사실이나 바울은 고린도전서 15:8에서와 같이 부활하신 그리스도를 알았고, 이사야 7:14을 성취시키시는 분임을 인정했다. 또한 바울은 골로새서 1:15-17의 말씀을 기록함에 있어서 주 예수 그리스도의 위대하심의 형상을 제시하고 있다. 이사야 선지자는 구세주의 탄생을 그 일이 실제적으로 일어나기 740년 전에 예언하였다. 마태는 직접적으로 예수님은 성령으로 잉태되었으며 동정녀에게서 탄생했다고 기술하고 있다(마태복음 1:18, 마태복음 1:20, 마태복음 1:23). 의사인 누가는 이 의학적 현상에 대해 가장 관심이 있었을 것이다. 사람은 누구나 아버지가 있어야 한다. 아기 예수님의 아버지는 누구였는가? 만일 그 아버지가 사람이었다면 그는 죄성을 지녔을 것이며 우리들도 아직 죄 속에 있을 것이다. 누가는 누가복음 1:27, 누가복음 1:31, 누가복음 1:34-35에서 범상치 않은 개념을 조심스럽게 설명하고 있다. 누가복음 1:34에서 마리아는 천사에게 예리한 질문을 한다. 『{{q04}}』 이 질문에 대해 천사는 누가복음 1:35에서 조심스럽게 성령께서 아버지가 되실 것임을 설명한다.",
+      "scripture_links": [
+        {
+          "display_text": "고린도전서 15:8",
+          "start": 89,
+          "end": 99,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 15,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "이사야 7:14",
+          "start": 122,
+          "end": 130,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 7,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "골로새서 1:15-17",
+          "start": 156,
+          "end": 168,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 1,
+          "start_verse": 15,
+          "end_verse": 17
+        },
+        {
+          "display_text": "마태복음 1:18",
+          "start": 310,
+          "end": 319,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "마태복음 1:20",
+          "start": 321,
+          "end": 330,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "마태복음 1:23",
+          "start": 332,
+          "end": 341,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "누가복음 1:27",
+          "start": 479,
+          "end": 488,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "누가복음 1:31",
+          "start": 490,
+          "end": 499,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 31,
+          "end_verse": 31
+        },
+        {
+          "display_text": "누가복음 1:34-35",
+          "start": 501,
+          "end": 513,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 34,
+          "end_verse": 35
+        },
+        {
+          "display_text": "누가복음 1:34",
+          "start": 542,
+          "end": 551,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "누가복음 1:35",
+          "start": 599,
+          "end": 608,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 35,
+          "end_verse": 35
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 동정녀 탄생의 목적",
+      "pages": "61–62",
+      "text": "A. 하나님을 계시하기 위하여\n요한복음 1:18 말씀과 같이 예수님은 인류에게 하나님을 선포하고 계시하시기 위하여 오셨다.\n\nB. 하나님과 인간사이의 간격에 교량의 역할을 하기 위하여\n디모데전서 2:5에 『{{q05}}』고 했다.\n\nC. 인간을 구원하기 위하여\n히브리서 2:14-16 말씀과 같이 이것이 예수님을 이 지상에 오게 하신 근본 목적이었다.\n\nD. 모든 피조물을 구제하기 위하여\n로마서 8:19-22에서 이를 설명하고 있다. 『{{q06}}… {{q07}}』.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 1:18",
+          "start": 17,
+          "end": 26,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "디모데전서 2:5",
+          "start": 103,
+          "end": 112,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "히브리서 2:14-16",
+          "start": 146,
+          "end": 158,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 14,
+          "end_verse": 16
+        },
+        {
+          "display_text": "로마서 8:19-22",
+          "start": 218,
+          "end": 229,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 19,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 동정녀 탄생의 교리의 중요성",
+      "pages": "62–63",
+      "text": "오늘날 현대주의자와 자유주의자들이 인류의 완전 타락론과 그리스도의 신성론과 성경의 영감론을 공박하는 것과 마찬가지로 이 교리도 공박한다. 만일 인간이 완전히 타락했다면 그 인류에게는 자기를 구원해 줄 수 있는 구세주가 필요하다. 이러한 구세주는 정결해야 하며 자격이 있어야 한다. 예수 그리스도만이 세상의 구세주가 되시기에 합당하신 분이다. 예수 그리스도께서 죄성을 지니지 않고 인간이 되는 유일한 길은 동정녀 탄생 뿐이다. 처녀(동정녀)란 아직 남자를 모르는 여자를 말한다. 마리아는 예수님의 탄생 후 요셉과 함께 부부로서 동거했을 때 까지는 처녀로 있었다. 구원은 본 교리와 밀접하게 연결되어 있다. 만일 예수님께서 처녀에게서 탄생하시지 않았다면 나는 구원받지 못한 죄인이 되는 것이며 여러분도 마찬가지이다.\n\nA. 이것은 부인할 수 없는 진리이다.\n성경에서 분명하게 가르치고 있으며 우리는 성경의 영감성을 인정하며 이러한 가르침이 절대적으로 옳다는 것을 믿는다.\n\nB. 이것은 변화될 수 없는 진리이다.\n이 교리는 성경과 함께 정립 되어서 세월이 흐르고 인간의 사고와 이론이 변한다고 해도 바뀌지 않는다(히브리서 13:8).\n\nC. 이것은 절대적 진리이다.\n이 교리는 구원 계획에 아주 중요하다. 동정녀에게서 탄생한 구세주가 아니고서는 한 영혼도 구원할 수 없기 때문이다.\n\nD. 이것은 이해하기 어려운 진리이다.\n이것은 하나님 안에 숨겨진 신비이기 때문이다. 모든 생명과 출생은 신비라는 말이 있다. 어떻게 한 그루의 나무가 그 생명을 그 씨앗 속에 담을 수 있겠는가? 고린도전서 4:1에 따르면 우리 그리스도인은 “{{q08}}”을 맡은 선한 일꾼이 되어야 한다.\n\nE. 이것은 무조건적인 진리이다.\n우리는 이 진리를 최상의 것으로 받아들여야 한다. 로마서 10:9에서와 같이 우리는 예수님을 주님으로 시인한다. 그런데 만일 그 분이 동정녀에게서 탄생을 하지 않았다면 그 분은 구세주가 될 수 없다. 왜냐하면 그 분은 성경의 예언을 이루지 못했기 때문이다.\n\nF. 전능하신 하나님께서 한 인간으로 세상에 오셨다는 것은 매우 유용한 진리이다.\n그 분께서는 죄 없는 인간으로 또한 죄성도 갖지 않은 인간으로, 다른 사람을 구원할 수 있는 인간으로 이제 세상에 들어오셨다. “임마누엘”이란 “하나님이 우리와 함께 하신다”는 뜻이다. 이 말씀은 이제 진리가 되었다. 하나님께서는 이 세상에서 살기 위하여 오셨기 때문이다.\n\nG. 동정녀에게서 탄생하신 구세주께서 세상에 임재하고 계심을 우리들의 마음 속에 끊임없이 기억하자.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 13:8",
+          "start": 565,
+          "end": 574,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 13,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "고린도전서 4:1",
+          "start": 771,
+          "end": 780,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 4,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "로마서 10:9",
+          "start": 873,
+          "end": 881,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 10,
+          "start_verse": 9,
+          "end_verse": 9
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 동정녀 탄생의 의의",
+      "pages": "63–64",
+      "text": "예수님은 유령이 아니시다. 그 분은 실제의 사람이시다. 우리의 살과 같은 살과 우리의 뼈와 같은 뼈를 가지신 참다운 사람이시다. 빌립보서 2:7에서와 같이 그 분은 우리의 형제가 되셨다. 또한 그 분은 성령으로 잉태되었으므로 예수 그리스도는 하나님이셨으며 하나님으로 남아 계셨다. 예수 그리스도는 죄가 없으시다. 왜냐하면 그 분은 타락한 죄성을 물려받지 않고 처녀의 몸에서 탄생하셨기 때문이다. 그 분은 원죄가 없으시다.",
+      "scripture_links": [
+        {
+          "display_text": "빌립보서 2:7",
+          "start": 72,
+          "end": 80,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 2,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 이 교리에 대한 반대론",
+      "pages": "64",
+      "text": "A. 이 교리는 성경의 두 세 군데 정도에서만 발견될 뿐이다. 그러나 이 예언은 성경의 한 곳만으로도 충분하며 이사야, 마태, 누가 등 세 명의 영감받은 저자들이 확인해 주고 있다.\n\nB. 예수님께서는 동정녀 탄생을 개인적으로 주장하지 않으셨다. 그러나 예수님 자신이 요한복음 6:51에서 이 점을 언급하고 계신다.\n\nC. 과학자들은 생태학적으로 옳지 않기 때문에 시인하지 않는다. 그러나 예수님은 자연적인 잉태의 방법으로 오시지 않고 이적적인 잉태의 방법으로 오셨다.\n\nD. 어떤 사람들은 그것이 이적적이기 때문에 부인한다. 그러나 모든 생명은 이적적이고 경이로우며, 신비롭다.\n\nE. 근대 신학자들은 그 교리를 부인한다. 하지만 그들이 이 사실을 변경시킬 수는 없다. 이는 성경이 그 예언과 역사 속에서 그렇게 가르쳤기 때문이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 6:51",
+          "start": 150,
+          "end": 159,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 51,
+          "end_verse": 51
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "64",
+      "text": "이러한 놀라운 진리를 우리들의 자녀들과 학생들에게 가르칠 수 있는 풍성한 계기가 되게 하자. 원죄에 오염됨이 없이 구세주를 이 세상에 보낼 수 있는 길을 찾아 주신 하나님께 감사하자.",
+      "scripture_links": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 51,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "보소서 내가 죄악 중에서 태어났고 죄 중에서 내 어머니가 나를 배었나이다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 58,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "full",
+      "source_quote": "악인들은 모태에서부터 사이가 멀어졌으며, 그들은 태어나면서부터 거짓말을 하며 곁길로 나갔도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 7,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 1,
+      "verse": 34,
+      "end_verse": 34,
+      "scope": "partial",
+      "source_quote": "내가 남자를 모르는데 어찌 이런 일이 있을 수 있겠나이까?",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "디모데전서",
+      "book_no": 54,
+      "chapter": 2,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "하나님은 한 분이시요, 하나님과 사람 사이에 중보자도 한 분이시니, 곧 사람이신 그리스도 예수시라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 8,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "피조물이 간절한 기대를 가지고 하나님의 아들들이 나타날 것을 기다리고 있나니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 8,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "full",
+      "source_quote": "모든 피조물이 이제까지 함께 신음하며 고통받는 것을 우리가 아노니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q08",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 4,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "하나님의 신비들",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 71,
+      "question_id": "008-71",
+      "lesson_question_no": 1,
+      "question": "왜 예수님은 죄성을 물려받지 않으셨는가?(시편 51:5).",
+      "answer": "예수님은 육신의 아버지 없이 성령으로 잉태되어 동정녀 마리아에게서 죄 없이 탄생하셨기 때문이다.",
+      "explanation": "교재는 아담의 타락과 죄성을 배경으로 동정녀 탄생을 설명한다. 마태복음 1:18-25와 누가복음 1:34-35는 성령으로 잉태되심을 증거한다. 죄성이 오직 부계로만 전달된다는 교재의 설명은 성경의 명시적 진술이나 유전학적 사실로 단정하지 않는다. 성령은 잉태에 역사하신 분이며 성부와 동일 위격이 아니다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "시편 51:5",
+        "시편 58:3",
+        "마태복음 1:18-25",
+        "누가복음 1:34-35"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "예수님께는 육신적인 아버지가 없었다. 다만 성령이 아버지셨다. 마리아가 어머니였지만 죄성을 아기 예수에게 전달해 주지는 않았다.",
+          "evidence_start": 462,
+          "evidence_end": 533,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "육신의 아버지 없음",
+        "성령으로 잉태",
+        "동정녀 탄생",
+        "죄 없으심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성령으로 잉태(4), 동정녀에게서 탄생/육신의 아버지 없음(4), 죄 없으심(2). 부계 전달 가설 자체를 정답 필수 요소로 요구하지 않음. 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "시편 51:5",
+            "start": 23,
+            "end": 30,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 51,
+            "start_verse": 5,
+            "end_verse": 5
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 1:18-25",
+            "start": 35,
+            "end": 47,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 1,
+            "start_verse": 18,
+            "end_verse": 25
+          },
+          {
+            "display_text": "누가복음 1:34-35",
+            "start": 49,
+            "end": 61,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 1,
+            "start_verse": 34,
+            "end_verse": 35
+          }
+        ]
+      }
+    },
+    {
+      "number": 72,
+      "question_id": "008-72",
+      "lesson_question_no": 2,
+      "question": "성경에 있는 구속자에 대한 첫 번째 약속은 무엇인가?",
+      "answer": "창세기 3:15의 여자의 씨가 뱀의 머리를 상하게 하리라는 약속이다.",
+      "explanation": "인간이 타락한 직후 주어진 이 약속을 교재는 구속자 그리스도의 오심에 대한 최초의 약속으로 이해한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "창세기 3:15"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "창세기 3:15은 인간이 타락한 후에 하나님으로부터 받은 구속자에 대한 첫 번째 약속이다.",
+          "evidence_start": 0,
+          "evidence_end": 50,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "창세기 3:15",
+        "여자의 씨",
+        "뱀의 머리"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성구 또는 최초 약속 맥락(3), 여자의 씨(3), 뱀의 머리를 상하게 함(4). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "창세기 3:15",
+            "start": 0,
+            "end": 8,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 3,
+            "start_verse": 15,
+            "end_verse": 15
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 73,
+      "question_id": "008-73",
+      "lesson_question_no": 3,
+      "question": "동정녀 탄생에 대한 구약의 예언을 들라.",
+      "answer": "이사야 7:14에서 처녀가 임신하여 아들을 낳고 그의 이름을 임마누엘이라 부를 것이라고 예언하였다.",
+      "explanation": "창세기 3:15은 최초의 구속 약속이며, 이사야 7:14은 동정녀 탄생의 직접적인 예언이다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "이사야 7:14",
+        "창세기 3:15",
+        "마태복음 1:23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "직접적인 예언은 이사야 7:14의 『{{q03}}』라는 말씀이었고 이것은 마태복음 1:23에서 반복되었다.",
+          "evidence_start": 196,
+          "evidence_end": 255,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "이사야 7:14",
+        "처녀",
+        "아들",
+        "임마누엘"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "처녀가 아들을 낳음(6), 임마누엘(2), 이사야 7:14 또는 이에 해당하는 예언 인식(2). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "이사야 7:14",
+            "start": 0,
+            "end": 8,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 7,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "창세기 3:15",
+            "start": 0,
+            "end": 8,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 3,
+            "start_verse": 15,
+            "end_verse": 15
+          },
+          {
+            "display_text": "이사야 7:14",
+            "start": 23,
+            "end": 31,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 7,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 74,
+      "question_id": "008-74",
+      "lesson_question_no": 4,
+      "question": "어떻게 이 예언이 성취되었는가?",
+      "answer": "요셉과 정혼한 동정녀 마리아가 남자를 알기 전에 성령으로 잉태하여 예수 그리스도를 낳음으로 성취되었다.",
+      "explanation": "마태복음 1:18-25는 마리아가 요셉과 동침하기 전에 성령으로 잉태하였음을 기록하며 이사야의 예언 성취를 밝힌다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "마태복음 1:18-25",
+        "누가복음 1:34-35",
+        "누가복음 2:4-7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "마리아는 요셉과 정혼하였으나 동거하지는 않았다. 그리스도는 정혼한 처녀인 동정녀에게서 탄생했다.",
+          "evidence_start": 51,
+          "evidence_end": 104,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "마리아의 잉태는 성령으로 이루어진 것이지 정혼자인 요셉에 의해서 된 것이 아니며 또한 어떤 다른 사람에 의한 것도 아니다.",
+          "evidence_start": 142,
+          "evidence_end": 210,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "마리아",
+        "요셉",
+        "동정녀",
+        "성령",
+        "예수 탄생"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "동정녀 마리아(3), 성령으로 잉태(4), 예수 그리스도 탄생으로 성취(3). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 1:18-25",
+            "start": 0,
+            "end": 12,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 1,
+            "start_verse": 18,
+            "end_verse": 25
+          }
+        ]
+      }
+    },
+    {
+      "number": 75,
+      "question_id": "008-75",
+      "lesson_question_no": 5,
+      "question": "동정녀 탄생의 4가지 목적을 들라.",
+      "answer": "① 하나님을 계시하기 위하여 ② 하나님과 인간 사이의 중보자가 되기 위하여 ③ 인간을 구원하기 위하여 ④ 모든 피조물을 구제하기 위하여.",
+      "explanation": "요한복음 1:18, 디모데전서 2:5, 히브리서 2:14-16, 로마서 8:19-22에 대응한다. 네 번째는 피조세계의 회복을 뜻하며 모든 사람의 자동적인 구원을 뜻하지 않는다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "요한복음 1:18",
+        "디모데전서 2:5",
+        "히브리서 2:14-16",
+        "로마서 8:19-22"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 하나님을 계시하기 위하여",
+          "evidence_start": 0,
+          "evidence_end": 16,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "B. 하나님과 인간사이의 간격에 교량의 역할을 하기 위하여",
+          "evidence_start": 70,
+          "evidence_end": 102,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "C. 인간을 구원하기 위하여",
+          "evidence_start": 130,
+          "evidence_end": 145,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "D. 모든 피조물을 구제하기 위하여",
+          "evidence_start": 198,
+          "evidence_end": 217,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님 계시",
+        "중보",
+        "인간 구원",
+        "피조물 구제"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "네 항목 각각 2.5점. 중보·교량, 피조세계 회복·구제 등 동의 표현 허용. 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 1:18",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 18,
+            "end_verse": 18
+          },
+          {
+            "display_text": "디모데전서 2:5",
+            "start": 11,
+            "end": 20,
+            "book": "디모데전서",
+            "book_no": 54,
+            "chapter": 2,
+            "start_verse": 5,
+            "end_verse": 5
+          },
+          {
+            "display_text": "히브리서 2:14-16",
+            "start": 22,
+            "end": 34,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 2,
+            "start_verse": 14,
+            "end_verse": 16
+          },
+          {
+            "display_text": "로마서 8:19-22",
+            "start": 36,
+            "end": 47,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 19,
+            "end_verse": 22
+          }
+        ]
+      }
+    },
+    {
+      "number": 76,
+      "question_id": "008-76",
+      "lesson_question_no": 6,
+      "question": "그리스도의 신성과 동정녀 탄생을 부인하는 결과는 무엇인가?",
+      "answer": "죄 없는 구세주로서의 그리스도와 성경 예언의 성취를 부인하게 되며, 교재의 논리에서는 인류 구원의 근거를 무너뜨리게 된다.",
+      "explanation": "구원에는 죄 없으신 구세주가 필요하다는 것이 교재의 요지다. 그리스도의 신성과 동정녀 탄생은 그분의 성육신과 구속을 이해하는 핵심 교리이다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "마태복음 1:21-23",
+        "로마서 10:9",
+        "히브리서 2:14-16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "구원은 본 교리와 밀접하게 연결되어 있다. 만일 예수님께서 처녀에게서 탄생하시지 않았다면 나는 구원받지 못한 죄인이 되는 것이며 여러분도 마찬가지이다.",
+          "evidence_start": 314,
+          "evidence_end": 398,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "그런데 만일 그 분이 동정녀에게서 탄생을 하지 않았다면 그 분은 구세주가 될 수 없다. 왜냐하면 그 분은 성경의 예언을 이루지 못했기 때문이다.",
+          "evidence_start": 908,
+          "evidence_end": 988,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "죄 없는 구세주",
+        "예언 성취",
+        "구원 근거"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "죄 없는 구세주 부인(4), 구원의 근거 부인(4), 예언 성취 부인(2). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 77,
+      "question_id": "008-77",
+      "lesson_question_no": 7,
+      "question": "왜 동정녀 탄생의 신비는 완전히 이해되기 어려운가?",
+      "answer": "하나님 안에 숨겨진 신비이며 통상적인 인간의 이해로는 그 초자연적 역사를 완전히 설명할 수 없기 때문이다.",
+      "explanation": "교재는 씨앗 속 생명의 비유를 사용하고 고린도전서 4:1을 들어 하나님의 신비들을 맡은 일꾼으로서 신실할 것을 권한다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "고린도전서 4:1",
+        "누가복음 1:35"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "이것은 하나님 안에 숨겨진 신비이기 때문이다.",
+          "evidence_start": 683,
+          "evidence_end": 708,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 신비",
+        "인간 이해의 한계",
+        "초자연적 역사"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님의 신비(6), 인간 이해의 한계(4). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "고린도전서 4:1",
+            "start": 22,
+            "end": 31,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 4,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ]
+      }
+    },
+    {
+      "number": 78,
+      "question_id": "008-78",
+      "lesson_question_no": 8,
+      "question": "그리스도의 신성과 동정녀 탄생 사이의 중요한 관계는 무엇인가?",
+      "answer": "영원하신 하나님의 아들이 성령으로 잉태되어 참 사람이 되셨으나 하나님이심을 잃지 않으셨고 죄 없이 탄생하셨다.",
+      "explanation": "동정녀 탄생은 그리스도의 신성이 그때 시작되었다는 의미가 아니다. 이미 영원히 계신 아들 하나님께서 사람의 몸을 입고 오셨다는 성육신과 관련된다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "이사야 9:6",
+        "누가복음 1:35",
+        "빌립보서 2:7",
+        "골로새서 1:15-17"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "또한 그 분은 성령으로 잉태되었으므로 예수 그리스도는 하나님이셨으며 하나님으로 남아 계셨다. 예수 그리스도는 죄가 없으시다.",
+          "evidence_start": 105,
+          "evidence_end": 174,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "영원하신 하나님",
+        "성령으로 잉태",
+        "참 사람",
+        "죄 없으심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "신성 유지 및 영원성(4), 성령으로 잉태된 참 사람(4), 죄 없으심(2). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 79,
+      "question_id": "008-79",
+      "lesson_question_no": 9,
+      "question": "오늘날 이 교리가 우리에게 실제적으로 주는 진리는 무엇인가?",
+      "answer": "임마누엘, 곧 하나님이 우리와 함께하신다는 진리이며, 죄 없으신 구세주께서 우리를 구원하시려고 오셨다는 사실이다.",
+      "explanation": "교재는 하나님께서 사람으로 오신 사실과 그분의 임재를 계속 기억하도록 권한다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "마태복음 1:23",
+        "요한복음 1:18"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "“임마누엘”이란 “하나님이 우리와 함께 하신다”는 뜻이다.",
+          "evidence_start": 1107,
+          "evidence_end": 1139,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "G. 동정녀에게서 탄생하신 구세주께서 세상에 임재하고 계심을 우리들의 마음 속에 끊임없이 기억하자.",
+          "evidence_start": 1190,
+          "evidence_end": 1245,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "임마누엘",
+        "하나님이 우리와 함께",
+        "구세주",
+        "구원"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님이 우리와 함께하심(6), 죄 없는 구세주로 오심 또는 그 임재를 기억함(4). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 80,
+      "question_id": "008-80",
+      "lesson_question_no": 10,
+      "question": "왜 근대주의자들은 이런 교리를 불신하려고 드는가?",
+      "answer": "교재가 설명하는 근대주의적 관점은 성경의 영감과 초자연적인 이적을 인정하지 않고 그리스도의 신성과 동정녀 탄생을 부인하기 때문이다.",
+      "explanation": "교재의 반대론은 이적적 잉태를 자연적 설명만으로 판단하거나 성경의 예언과 증언을 받아들이지 않는 관점을 다룬다. 모든 현대 학자에게 동일한 동기를 단정하는 것은 아니다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "이사야 7:14",
+        "마태복음 1:18-25",
+        "누가복음 1:34-35"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "C. 과학자들은 생태학적으로 옳지 않기 때문에 시인하지 않는다. 그러나 예수님은 자연적인 잉태의 방법으로 오시지 않고 이적적인 잉태의 방법으로 오셨다.",
+          "evidence_start": 178,
+          "evidence_end": 262,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "D. 어떤 사람들은 그것이 이적적이기 때문에 부인한다.",
+          "evidence_start": 264,
+          "evidence_end": 294,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "E. 근대 신학자들은 그 교리를 부인한다.",
+          "evidence_start": 326,
+          "evidence_end": 349,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "성경 영감 부인",
+        "이적 부인",
+        "자연적 설명",
+        "신성 부인"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성경의 영감·증언 불신(4), 초자연적 이적 불신 또는 자연주의적 관점(4), 신성·동정녀 탄생 부인(2). 모순된 답은 키워드 일치만으로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 65,
+  "review_pages": [
+    65
+  ],
+  "notes": [
+    "59–65쪽 육안 전사. 손글씨, 밑줄, 뒷면 비침 제외. 페이지 간 이어지는 문장 연결 및 성구 약칭 풀어쓰기.",
+    "직접 인용은 app_hkjv2 슬롯 연결. source_quote는 구판 대조용이며 최종 표시 금지. 앱 DB의 실제 한킹2 본문, 부분 인용 범위·특수기호 서식 최종 대조 필요.",
+    "evidence 오프셋은 sections.text 기준 UTF-16. 슬롯 렌더링 후 재매핑 필요. 해답·설명·채점 기준은 AI 초안.",
+    "59·61쪽 교재의 '성령이 아버지셨다' 표현은 원문 보존. 성령으로 잉태되셨으나 성령과 성부는 구별되는 위격임을 해설에서 설명. 죄성의 부계 전용 전달에 관한 교재 추론은 성경이 명시한 기전 또는 유전학적 사실로 간주하지 않음.",
+    "61쪽 740년은 교재의 연대 진술로 보존하며 별도 검증 필요. 고린도전서 15:8은 부활 증언, 요한복음 6:51은 하늘에서 내려오심에 관한 말씀으로 동정녀 탄생의 직접 진술과 구별.",
+    "62쪽 로마서 8:19-22는 피조세계 회복의 문맥이며 보편구원과 구별. 63–64쪽 그리스도의 신성은 잉태 때 시작된 것이 아니라 영원하심을 해설에 명시.",
+    "71–80번 복습 원문 및 AI 기반 해답·해설·부분점수 초안. 교재의 관점과 추가 설명 구별."
+  ]
+}
