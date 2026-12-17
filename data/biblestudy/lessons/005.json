@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-005",
+  "lesson_no": 5,
+  "category_id": 1,
+  "category": "아버지 하나님",
+  "title": "하나님의 이름과 부권(父權)과 침묵",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "images": [
+      "25655.webp",
+      "25656.webp",
+      "25657.webp",
+      "25658(1).webp",
+      "25659.webp",
+      "25660.webp",
+      "25661.webp",
+      "25662.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "34",
+      "text": "우리는 하나님의 존재와 그의 성품과 유일성에 관하여 배웠다. 성경에는 많은 하나님의 이름들이 있으나, 우리는 그 의미심장함을 제대로 알지 못한다. 이제 하나님의 이름들을 공부함으로써 하나님에 관하여 많은 것을 배우게 될 것이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1",
+      "title": "1. 하나님의 이름들",
+      "pages": "34–35",
+      "text": "A. 기본적 이름—독립적으로\n1) 하나님(God; El(엘), Elah(엘라), Elohim(엘로힘))—창세기 1:1\n2) 주(LORD; Jehovah(여호와))—창세기 2:4\n* 하나님(GOD; Jehovah(여호와))—“하나님”(GOD)은 주(LORD; Jehovah)를 뜻한다. 독립적으로 쓰이지 아니하고 “주”(Lord)와 결합해서 쓰인다.\n3) 주(Lord; Adonai(아도나이))—창세기 15:2\n\nB. 주(LORD; Jehovah) 또는 하나님(GOD; Jehovah)과 결합된 이름\n1) 주 하나님(LORD God; Jehovah Elohim(여호와 엘로힘))—창세기 2:4\n2) 주 하나님(Lord GOD; Adonai Jehovah(아도나이 여호와))—창세기 15:2\n3) 만군의 주(LORD of hosts; Jehovah Sabaoth(여호와 사바오쓰))—사무엘상 1:3\n\nC. 하나님(God; Elohim)과 결합된 형태\n1) 전능하신 하나님(Almighty God; El Shaddai(엘 샤다이))—창세기 17:1\n2) 지극히 높으신 하나님(Most High/the most high God; El Elyon(엘 엘욘))—창세기 14:18\n3) 영원하신 하나님(Everlasting God; El Olam(엘 올람))—창세기 21:23\n\nD. 여호와(JEHOVAH)와 결합된 이름\n1) 여호와 이레(JEHOVAH JIREH, 창세기 22:14): 구속하시는 분—예비하시는 주\n2) 여호와 닛시(JEHOVAH NISSI, 출애굽기 17:15): 싸우시는 분—치료하시는 주\n3) 여호와 샬롬(JEHOVAH SHALOM, 재판관기 6:24): 화평을 주시는 분—우리의 화평이신 주\n\nE. 주(LORD)와 연관된 다양한 표현들\n1) 치료하시는 주(출애굽기 15:26): 치료하시는 분\n2) 거룩하게 하시는 주(출애굽기 31:13): 거룩하신 분\n3) 우리의 의이신 주(예레미야 23:6): 의로우신 분\n4) 거기 계시는 주(에스겔 48:35): 임재하시는 분\n5) 목자되시는 주(시편 23:1): 돌보시는 분",
+      "scripture_links": [
+        {
+          "display_text": "창세기 1:1",
+          "start": 58,
+          "end": 65,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "창세기 2:4",
+          "start": 91,
+          "end": 98,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 2,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "창세기 15:2",
+          "start": 220,
+          "end": 228,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 15,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "창세기 2:4",
+          "start": 323,
+          "end": 330,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 2,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "창세기 15:2",
+          "start": 376,
+          "end": 384,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 15,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "사무엘상 1:3",
+          "start": 436,
+          "end": 444,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 1,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "창세기 17:1",
+          "start": 519,
+          "end": 527,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 17,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "창세기 14:18",
+          "start": 588,
+          "end": 597,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 14,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "창세기 21:23",
+          "start": 642,
+          "end": 651,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 21,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "창세기 22:14",
+          "start": 702,
+          "end": 711,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 22,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "출애굽기 17:15",
+          "start": 755,
+          "end": 765,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 17,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "재판관기 6:24",
+          "start": 809,
+          "end": 818,
+          "book": "재판관기",
+          "book_no": 7,
+          "chapter": 6,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "출애굽기 15:26",
+          "start": 878,
+          "end": 888,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 15,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "출애굽기 31:13",
+          "start": 913,
+          "end": 923,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 31,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "예레미야 23:6",
+          "start": 946,
+          "end": 955,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 23,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "에스겔 48:35",
+          "start": 977,
+          "end": 986,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 48,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "시편 23:1",
+          "start": 1008,
+          "end": 1015,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 23,
+          "start_verse": 1,
+          "end_verse": 1
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 하나님의 부권(父權)",
+      "pages": "35–37",
+      "text": "『{{q01}}』(마태복음 6:9), 이 말은 우리에게 있어서 하나님에 관한 가장 행복한 개념이다. 이방 종교는 “사랑이 많으신 하늘에 계신 아버지”로서의 하나님을 전혀 모른다. 이방 종교는 하나님을 거대하고 무서우며, 잔인하고 두려운 분으로 묘사한다. 성경은 하나님을 ‘사랑이 많으시고 다정하시며 친교하기 쉽고 친근하시며 바람직하신 분’으로 묘사하고 있다. “우리 아버지”에게 기도하라고 가르쳐 주신 분은 구세주이셨다. 즉, 하나님의 새로운 계시였다. 하나님은 두 가지 면에서 아버지로 계시되었다.\n\nA. 우리 주 예수 그리스도의 아버지로서(요한복음 5:17, 요한복음 1:14).\n\nB. 예수님을 믿는 사람들의 아버지로서\n『{{q02}}』(요한복음 1:12).\n\n유대인들은 하나님을 국가적인 차원에서 시(詩)적 감정을 가지고 생각했다.\n\nA. 시적 감정\n시편 68:5에 『{{q03}}』고 했다.\n\nB. 국가적 차원\n출애굽기 4:22에 『{{q04}}』 하셨으나, 이스라엘은 “하나님은 나의 아버지”라는 개인적인 아들의 의식을 지니고 있지 않았다.\n근대주의(Modernism)는 그 이유를 “하나님은 우리 아버지시므로 나를 해치지 않으실 것이다. 그러므로 나는 내가 하고 싶은대로 하며 먹고 마시고 즐길 것이다. 그래도 그 분은 결국 나에게 자비로우실 것이다.”라고 말한다. 요한복음 8:44에서 예수님은 유대 아들들에게 말씀하시기를 『{{q05}}』라고 하셨다. 하나님은 만물의 창조주이시다. 그러나 오직 하나님의 가정 안에 거하는 사람들에게 아버지가 되실 따름이다. 고린도후서 6:17-18에서는 『{{q06}}』고 했다.\n아버지로서 하나님께서는 자기의 자녀들에게 생명을 주셨다. 그러므로 거듭남이 없이는 아들의 자격이 없는 것이다. 또 하나님께서는 아버지로서 자기의 자녀들에게 사랑을 주셨다. 즉, 하나님의 가정 안에 있는 사람들에게 아버지와 아들이란 이 관계는 어떠한 일을 하려할 때 매우 이상적인 관계가 된다. 이것은 어떤 주종(主從)관계가 아니다. 아버지로서 그 분은 우리의 기도에 응답하시며, 참다운 아버지로서 우리의 요청을 가려내신다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 6:9",
+          "start": 10,
+          "end": 18,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 5:17",
+          "start": 304,
+          "end": 313,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 5,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "요한복음 1:14",
+          "start": 315,
+          "end": 324,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 1:12",
+          "start": 360,
+          "end": 369,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "시편 68:5",
+          "start": 424,
+          "end": 431,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 68,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "출애굽기 4:22",
+          "start": 459,
+          "end": 468,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 4,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "요한복음 8:44",
+          "start": 660,
+          "end": 669,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 44,
+          "end_verse": 44
+        },
+        {
+          "display_text": "고린도후서 6:17-18",
+          "start": 769,
+          "end": 782,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 6,
+          "start_verse": 17,
+          "end_verse": 18
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 하나님의 침묵",
+      "pages": "37–40",
+      "text": "어려움에 직면한 사람들은 이웃들에게 말하기를 “사랑의 하나님이 계시다면, 왜 대답이 없으실까?”, “왜 이런 일이 일어나게 하셨을까?”, “왜 이런 일을 예방하지 않으셨을까?”라고 한다. 왜 그 분은 재난과 사고와 태풍과 홍수와 전쟁을 예방하지 않으실까? 하나님의 존재에 대하여 믿음이 없는 불신자는 하나님의 침묵에 대하여 쟁론한다. 이것이야말로 우리 세대에 있어서 가장 큰 문제이다. 욥기 23:3-4에서 『{{q07}}』고 하며, 또 시편 28:1에서는 『{{q08}}』라고 했다. 인간들은 이런 고리타분한 문제에 대하여 몇 가지 그럴듯한 대답을 궁리해 냈다.\n\nA. 이신론(理神論, Deism)\n하나님은 선하시다. 그러나 생활의 자상한 부분은 돌보실 시간이 없으시다. 하나님은 단지 이 세대의 사건에 대한 방관자일 뿐이다.\n\nB. 무신론(無神論, Atheism)\n침묵은 하나님이 한갓 신비에 불과하다는 것을 증명한다. 만일 살아 계신 하나님이라면 말을 할 것이기 때문이다.\n\nC. 물질주의(物質主義, Materialism)\n인격적인 하나님은 없고 법칙만이 세상을 다스린다. 인간은 우연의 일치라는 자비 속에 있다고 가르치고 있다. “하나님을 거역하라. 성경은 단지 인간을 더 큰 암흑의 심연으로 빠뜨릴 뿐이다. 그렇지 않다면 하나님은 왜 응답하지 않는가?”\n\n여기에 몇 가지 부정적인 대답이 그들에게 주어진다.\n1) 무관심—그리스도는 십자가 위에서 그 고통을 부르짖었다. 『{{q09}}』(마태복음 27:46, 인용 주소 보완) 그러나 하나님께서는 우리의 생명을 너무나 사랑해서 그의 진노를 아들에게 계속 지우셨다. 따라서 이 대답은 타당성이 없다.\n2) 부주의—이것은 하나님의 전지하신 지성에 모순이 된다.\n3) 사랑이 없음—자식을 참으로 사랑하는 부모는 자식을 징계한다(히브리서 12:7).\n4) 내키지 않음—그 분은 처음부터 끝까지 아시며 우리의 전 생애에 대한 계획을 가지고 계신다.\n\n만일 이상과 같은 네 가지의 부정적인 답변이 틀린 것이라면 대체 무엇이 올바른 해답이 될 것인가?\n\nA. 상식적인 관조\n여러 가지 어려운 문제는 어떤 사고처럼 전적으로 인간의 부주의, 소홀함, 어리석음으로 빚어진 점진적인 죄의 결과이다. 『{{q10}}』(갈라디아서 6:7).\n\nB. 경건한 관조\n나의 비루한 생각이 전능하신 하나님의 큰 뜻에 의심을 품는 것이 타당한 일인가(이사야 55:8-9)? 의심할 여지 없이 우리 생애에 대한 하나님의 근본 계획에는 슬픔과 고통과 아픔도 내포되어 있다.\n\nC. 철학적인 관조—인간의 자유의사에는 그 행위에 따른 결과를 내포하고 있다. 인간자유는 도덕적 책임을 의미한다.\n\nD. 애인의 관조\n하나님은 질투하시는 애인이시다. 『{{q11}}』(출애굽기 20:5, 교재 표기 20:15). 그 분께서는 우리를 모든 것으로부터 분리시키시고 그 분 자신만 사랑하기를 원하신다.\n\nE. 섭리적인 관조\n하나님이 손짓하여 “돌아오라”고 하실 때 이것은 인간의 날이요, 죄의 날이요, 은혜의 날이다. 그러나 하나님의 마지막 심판과 훼방과 침묵의 날에 들리는 것은 저주의 소리로 분쇄될 것이다. 여전히 하나님은 자신과 사회 속에서 각 개인과 인간적 관계를 형성하고 계신다.\n\nF. 믿음의 관조\n요한복음 13:7에 『{{q12}}』 주님은 참고 기다리라고 가르쳐 주신다.\n\nG. 자기 믿음의 측정\n베드로전서 1:7에 『{{q13}}』고 했다.\n\nH. 하나님의 신비로운 사역\n요한복음 9:3에 『{{q14}}』고 했다. 이것은 나면서부터 소경되었던 사람의 이야기이다. 내가 받는 고통은 내 죄 때문이 아니요, 다른 사람에게 축복이 되기 위한 것인지도 모른다. 고통과 슬픔을 겪는 자 만이 다른 사람을 위로할 수 있다.",
+      "scripture_links": [
+        {
+          "display_text": "욥기 23:3-4",
+          "start": 216,
+          "end": 225,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 23,
+          "start_verse": 3,
+          "end_verse": 4
+        },
+        {
+          "display_text": "시편 28:1",
+          "start": 245,
+          "end": 252,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 28,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "마태복음 27:46",
+          "start": 725,
+          "end": 735,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 27,
+          "start_verse": 46,
+          "end_verse": 46
+        },
+        {
+          "display_text": "히브리서 12:7",
+          "start": 884,
+          "end": 893,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "갈라디아서 6:7",
+          "start": 1094,
+          "end": 1103,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 6,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "이사야 55:8-9",
+          "start": 1161,
+          "end": 1171,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 55,
+          "start_verse": 8,
+          "end_verse": 9
+        },
+        {
+          "display_text": "출애굽기 20:5",
+          "start": 1332,
+          "end": 1341,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 20,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "요한복음 13:7",
+          "start": 1576,
+          "end": 1585,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "베드로전서 1:7",
+          "start": 1633,
+          "end": 1642,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "요한복음 9:3",
+          "start": 1676,
+          "end": 1684,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 9,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "40",
+      "text": "하나님께서 침묵을 지키시는 것같이 보일지라도 그 분의 임재를 의식하며 생활하라. 긍정적으로 생각하는 법을 배우라. 나는 하나님을 알고 있다. 나는 오늘 그 분과 대화를 나누었다. 하나님께서는 그 분의 귀중한 말씀을 통하여서 나에게 말씀하여 주셨고, 또 응답받은 기도를 통하여 말씀하셨다. 배워서 안 지식에 따라 살라. 로마서 1:21에 『{{q15}}』라고 기록되어 있다. 24절부터 33절까지 읽어보라(로마서 1:24-32, 교재의 33절 표기는 범위 오류). 마태복음 11:27에서는 모든 것이 아버지에게 있고 나타내는 것은 아들의 일이라고 가르치고 있다. 경건의 시간은 주 하나님과의 관계를 돈독케 하는 좋은 기회이다. 시편 46:10에는 『{{q16}}』고 기록하고 있다.",
+      "scripture_links": [
+        {
+          "display_text": "로마서 1:21",
+          "start": 178,
+          "end": 186,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "로마서 1:24-32",
+          "start": 226,
+          "end": 237,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 1,
+          "start_verse": 24,
+          "end_verse": 32
+        },
+        {
+          "display_text": "마태복음 11:27",
+          "start": 259,
+          "end": 269,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 11,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "시편 46:10",
+          "start": 350,
+          "end": 358,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 46,
+          "start_verse": 10,
+          "end_verse": 10
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 6,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "하늘에 계신 우리 아버지",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 1,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "partial",
+      "source_quote": "그러나 누구든지 그를 영접하는 사람들에게는 하나님의 아들들이 되는 권세를 주셨으니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 68,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "그의 거룩한 처소에 계신 하나님은 아비없는 자들의 아버지이시며 과부들의 재판장이시라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 4,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "full",
+      "source_quote": "그러면 네가 바로에게 말할지니 주께서 이렇게 말씀하셨느니라. 이스라엘은 내 아들이요 내 맏아들이니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 8,
+      "verse": 44,
+      "end_verse": 44,
+      "scope": "partial",
+      "source_quote": "너희는 너희 아비 마귀에게서 나서 너희 아비의 정욕을 행하고자 하는도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 6,
+      "verse": 17,
+      "end_verse": 18,
+      "scope": "full",
+      "source_quote": "그러므로 주께서 말씀하기를 “너희는 그들에게서 나와 따로 있고 더러운 것을 만지지 말라. 그리하면 내가 너희를 영접할 것이며 또 나는 너희에게 아버지가 되고 너희는 내 아들들과 딸들이 되리라. 전능하신 주께서 말씀하시니라.”",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 23,
+      "verse": 3,
+      "end_verse": 4,
+      "scope": "full",
+      "source_quote": "아 내가 어찌해야 하나님을 찾을 곳을 알까! 그리하여 그의 보좌로 나아갈까! 내가 그 분 앞에 나의 송사를 고하고 항변으로 내 입을 채우기 원하노라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q08",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 28,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "오, 주 나의 반석이시여 내가 주께 부르짖으오니 내게 잠잠하지 마소서. 그렇지 않고 만일 주께서 잠잠하시면 나는 무덤으로 내려가는 자들과 같을까 하나이다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q09",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 27,
+      "verse": 46,
+      "end_verse": 46,
+      "scope": "partial",
+      "source_quote": "나의 하나님, 나의 하나님",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q10",
+      "book": "갈라디아서",
+      "book_no": 48,
+      "chapter": 6,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "사람이 무엇으로 심든지 그대로 거둘 것이기 때문이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q11",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 20,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "partial",
+      "source_quote": "나 주 너의 하나님은 질투하는 하나님이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q12",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 13,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "full",
+      "source_quote": "예수께서 대답하여 그에게 말씀하시기를 “내가 하고 있는 일을 네가 지금은 몰라도 이 후에는 알게 되리라.”",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q13",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 1,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "full",
+      "source_quote": "너희 믿음의 시련은 불로써 단련되어도 없어질 금보다 훨씬 더 귀하여 예수 그리스도께서 나타나실 때에 칭찬과 존귀와 영광을 받게 하려 함이니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q14",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 9,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "이 사람이나 그의 부모가 죄를 지은 것이 아니요 오직 그 사람 안에서 하나님의 일을 나타내고자 함이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q15",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 1,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "partial",
+      "source_quote": "하나님을 알되 하나님께 합당한 영광을 돌리지 아니하고…",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q16",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 46,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "partial",
+      "source_quote": "조용히 하라. 내가 하나님인 것을 알라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 41,
+      "question_id": "005-41",
+      "lesson_question_no": 1,
+      "question": "하나님의 3가지 종류의 이름과 그 의미를 들라.",
+      "answer": "하나님(God, 엘로힘 등)은 하나님, 주(LORD, 여호와)는 하나님의 이름, 주(Lord, 아도나이)는 주권자라는 뜻이다.",
+      "explanation": "기본 이름 세 가지를 구분하는 문제이다. GOD(대문자)는 Lord와 결합하여 여호와를 나타낸다. 다른 본문상의 이름 세 가지와 정확한 의미를 제시한 답도 인정한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "창세기 1:1",
+        "창세기 2:4",
+        "창세기 15:2"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "A. 기본적 이름—독립적으로\n1) 하나님(God; El(엘), Elah(엘라), Elohim(엘로힘))—창세기 1:1\n2) 주(LORD; Jehovah(여호와))—창세기 2:4\n* 하나님(GOD; Jehovah(여호와))—“하나님”(GOD)은 주(LORD; Jehovah)를 뜻한다. 독립적으로 쓰이지 아니하고 “주”(Lord)와 결합해서 쓰인다.\n3) 주(Lord; Adonai(아도나이))—창세기 15:2\n\nB. 주(LORD; Jehovah) 또는 하나님(GOD; Jehovah)과 결합된 이름\n1) 주 하나님(LORD God; Jehovah Elohim(여호와 엘로힘))—창세기 2:4\n2) 주 하나님(Lord GOD; Adonai Jehovah(아도나이 여호와))—창세기 15:2\n3) 만군의 주(LORD of hosts; Jehovah Sabaoth(여호와 사바오쓰))—사무엘상 1:3\n\nC. 하나님(God; Elohim)과 결합된 형태\n1) 전능하신 하나님(Almighty God; El Shaddai(엘 샤다이))—창세기 17:1\n2) 지극히 높으신 하나님(Most High/the most high God; El Elyon(엘 엘욘))—창세기 14:18\n3) 영원하신 하나님(Everlasting God; El Olam(엘 올람))—창세기 21:23\n\nD. 여호와(JEHOVAH)와 결합된 이름\n1) 여호와 이레(JEHOVAH JIREH, 창세기 22:14): 구속하시는 분—예비하시는 주\n2) 여호와 닛시(JEHOVAH NISSI, 출애굽기 17:15): 싸우시는 분—치료하시는 주\n3) 여호와 샬롬(JEHOVAH SHALOM, 재판관기 6:24): 화평을 주시는 분—우리의 화평이신 주\n\nE. 주(LORD)와 연관된 다양한 표현들\n1) 치료하시는 주(출애굽기 15:26): 치료하시는 분\n2) 거룩하게 하시는 주(출애굽기 31:13): 거룩하신 분\n3) 우리의 의이신 주(예레미야 23:6): 의로우신 분\n4) 거기 계시는 주(에스겔 48:35): 임재하시는 분\n5) 목자되시는 주(시편 23:1): 돌보시는 분",
+          "evidence_start": 0,
+          "evidence_end": 1024,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "God/엘로힘",
+        "LORD/여호와",
+        "Lord/아도나이",
+        "각 의미"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 42,
+      "question_id": "005-42",
+      "lesson_question_no": 2,
+      "question": "하나님에 대한 가장 긍정적 관념은 무엇인가?",
+      "answer": "하늘에 계신 사랑이 많으신 우리 아버지이시라는 것이다.",
+      "explanation": "예수님께서 아버지께 기도하도록 가르치셨다는 것이 핵심이다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "마태복음 6:9"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "이 말은 우리에게 있어서 하나님에 관한 가장 행복한 개념이다. 이방 종교는 “사랑이 많으신 하늘에 계신 아버지”로서의 하나님을 전혀 모른다. 이방 종교는 하나님을 거대하고 무서우며, 잔인하고 두려운 분으로 묘사한다. 성경은 하나님을 ‘사랑이 많으시고 다정하시며 친교하기 쉽고 친근하시며 바람직하신 분’으로 묘사하고 있다. “우리 아버지”에게 기도하라고 가르쳐 주신 분은 구세주이셨다. 즉, 하나님의 새로운 계시였다. 하나님은 두 가지 면에서 아버지로 계시되었다.",
+          "evidence_start": 21,
+          "evidence_end": 279,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하늘에 계신 우리 아버지",
+        "사랑"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 43,
+      "question_id": "005-43",
+      "lesson_question_no": 3,
+      "question": "우리의 아버지이신 하나님과 바람직한 관계를 갖는 것의 댓가는 무엇인가?",
+      "answer": "예수 그리스도를 영접하여 거듭나고 하나님의 자녀가 되며, 더러운 것에서 분리되어 아버지와 교제하는 것이다.",
+      "explanation": "거듭남은 행위의 대가가 아니라 그리스도를 믿음으로 받는 생명이다. 분리는 구원 유지 조건이 아닌 자녀로서의 교제와 생활에 관한 것이다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "요한복음 1:12",
+        "고린도후서 6:17-18"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "하나님은 만물의 창조주이시다. 그러나 오직 하나님의 가정 안에 거하는 사람들에게 아버지가 되실 따름이다. 고린도후서 6:17-18에서는 『{{q06}}』고 했다.\n아버지로서 하나님께서는 자기의 자녀들에게 생명을 주셨다. 그러므로 거듭남이 없이는 아들의 자격이 없는 것이다. 또 하나님께서는 아버지로서 자기의 자녀들에게 사랑을 주셨다. 즉, 하나님의 가정 안에 있는 사람들에게 아버지와 아들이란 이 관계는 어떠한 일을 하려할 때 매우 이상적인 관계가 된다. 이것은 어떤 주종(主從)관계가 아니다. 아버지로서 그 분은 우리의 기도에 응답하시며, 참다운 아버지로서 우리의 요청을 가려내신다.",
+          "evidence_start": 710,
+          "evidence_end": 1037,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "예수 그리스도 영접",
+        "거듭남",
+        "분리와 교제"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 44,
+      "question_id": "005-44",
+      "lesson_question_no": 4,
+      "question": "하나님의 침묵이 곧 그 분의 부재와 무관하심을 증명하는 것인가? 그렇다면 왜 그렇고, 아니라면 왜 아닌가?",
+      "answer": "아니다. 하나님은 우리를 사랑하시며 모든 것을 아시고 우리의 생애에 대한 계획을 가지고 계신다.",
+      "explanation": "즉각적인 응답이 없다고 하나님의 부재나 무관심을 단정할 수 없다. 교재는 십자가, 하나님의 전지, 징계, 계획을 근거로 제시한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "히브리서 12:7",
+        "요한복음 13:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "여기에 몇 가지 부정적인 대답이 그들에게 주어진다.\n1) 무관심—그리스도는 십자가 위에서 그 고통을 부르짖었다. 『{{q09}}』(마태복음 27:46, 인용 주소 보완) 그러나 하나님께서는 우리의 생명을 너무나 사랑해서 그의 진노를 아들에게 계속 지우셨다. 따라서 이 대답은 타당성이 없다.\n2) 부주의—이것은 하나님의 전지하신 지성에 모순이 된다.\n3) 사랑이 없음—자식을 참으로 사랑하는 부모는 자식을 징계한다(히브리서 12:7).\n4) 내키지 않음—그 분은 처음부터 끝까지 아시며 우리의 전 생애에 대한 계획을 가지고 계신다.",
+          "evidence_start": 652,
+          "evidence_end": 949,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아니다",
+        "사랑",
+        "전지",
+        "계획"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 45,
+      "question_id": "005-45",
+      "lesson_question_no": 5,
+      "question": "이신론(Deism)의 교리는 무엇인가?",
+      "answer": "하나님의 존재와 선하심은 인정하면서 하나님이 세상과 개인의 일에 관여하지 않는 방관자라고 보는 견해이다.",
+      "explanation": "교재가 소개하는 이신론의 관점이며, 교재의 결론은 이를 받아들이지 않는다.",
+      "section_id": "s3",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 이신론(理神論, Deism)\n하나님은 선하시다. 그러나 생활의 자상한 부분은 돌보실 시간이 없으시다. 하나님은 단지 이 세대의 사건에 대한 방관자일 뿐이다.",
+          "evidence_start": 317,
+          "evidence_end": 407,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 존재 인정",
+        "개입하지 않음"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 46,
+      "question_id": "005-46",
+      "lesson_question_no": 6,
+      "question": "하나님의 침묵을 설명하는 데 있어서 3가지 잘못된 견해를 들라.",
+      "answer": "이신론, 무신론, 물질주의.",
+      "explanation": "본문의 세 견해를 들면 된다. 뒤의 네 가지 부정적 대답 중 세 가지를 제시하고 설명한 답도 문항의 모호성을 고려하여 인정할 수 있다.",
+      "section_id": "s3",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 이신론(理神論, Deism)\n하나님은 선하시다. 그러나 생활의 자상한 부분은 돌보실 시간이 없으시다. 하나님은 단지 이 세대의 사건에 대한 방관자일 뿐이다.\n\nB. 무신론(無神論, Atheism)\n침묵은 하나님이 한갓 신비에 불과하다는 것을 증명한다. 만일 살아 계신 하나님이라면 말을 할 것이기 때문이다.\n\nC. 물질주의(物質主義, Materialism)\n인격적인 하나님은 없고 법칙만이 세상을 다스린다. 인간은 우연의 일치라는 자비 속에 있다고 가르치고 있다. “하나님을 거역하라. 성경은 단지 인간을 더 큰 암흑의 심연으로 빠뜨릴 뿐이다. 그렇지 않다면 하나님은 왜 응답하지 않는가?”\n\n여기에 몇 가지 부정적인 대답이 그들에게 주어진다.\n1) 무관심—그리스도는 십자가 위에서 그 고통을 부르짖었다. 『{{q09}}』(마태복음 27:46, 인용 주소 보완) 그러나 하나님께서는 우리의 생명을 너무나 사랑해서 그의 진노를 아들에게 계속 지우셨다. 따라서 이 대답은 타당성이 없다.\n2) 부주의—이것은 하나님의 전지하신 지성에 모순이 된다.\n3) 사랑이 없음—자식을 참으로 사랑하는 부모는 자식을 징계한다(히브리서 12:7).\n4) 내키지 않음—그 분은 처음부터 끝까지 아시며 우리의 전 생애에 대한 계획을 가지고 계신다.\n\n만일 이상과 같은 네 가지의 부정적인 답변이 틀린 것이라면 대체 무엇이 올바른 해답이 될 것인가?\n\nA. 상식적인 관조\n여러 가지 어려운 문제는 어떤 사고처럼 전적으로 인간의 부주의, 소홀함, 어리석음으로 빚어진 점진적인 죄의 결과이다. 『{{q10}}』(갈라디아서 6:7).\n\nB. 경건한 관조\n나의 비루한 생각이 전능하신 하나님의 큰 뜻에 의심을 품는 것이 타당한 일인가(이사야 55:8-9)? 의심할 여지 없이 우리 생애에 대한 하나님의 근본 계획에는 슬픔과 고통과 아픔도 내포되어 있다.\n\nC. 철학적인 관조—인간의 자유의사에는 그 행위에 따른 결과를 내포하고 있다. 인간자유는 도덕적 책임을 의미한다.\n\nD. 애인의 관조\n하나님은 질투하시는 애인이시다. 『{{q11}}』(출애굽기 20:5, 교재 표기 20:15). 그 분께서는 우리를 모든 것으로부터 분리시키시고 그 분 자신만 사랑하기를 원하신다.\n\nE. 섭리적인 관조\n하나님이 손짓하여 “돌아오라”고 하실 때 이것은 인간의 날이요, 죄의 날이요, 은혜의 날이다. 그러나 하나님의 마지막 심판과 훼방과 침묵의 날에 들리는 것은 저주의 소리로 분쇄될 것이다. 여전히 하나님은 자신과 사회 속에서 각 개인과 인간적 관계를 형성하고 계신다.\n\nF. 믿음의 관조\n요한복음 13:7에 『{{q12}}』 주님은 참고 기다리라고 가르쳐 주신다.\n\nG. 자기 믿음의 측정\n베드로전서 1:7에 『{{q13}}』고 했다.\n\nH. 하나님의 신비로운 사역\n요한복음 9:3에 『{{q14}}』고 했다. 이것은 나면서부터 소경되었던 사람의 이야기이다. 내가 받는 고통은 내 죄 때문이 아니요, 다른 사람에게 축복이 되기 위한 것인지도 모른다. 고통과 슬픔을 겪는 자 만이 다른 사람을 위로할 수 있다.",
+          "evidence_start": 317,
+          "evidence_end": 1811,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "이신론",
+        "무신론",
+        "물질주의"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 47,
+      "question_id": "005-47",
+      "lesson_question_no": 7,
+      "question": "하나님의 침묵에 대한 물질주의적 관점은 무엇인가?",
+      "answer": "인격적인 하나님은 없고 법칙만이 세상을 다스리며 인간은 우연에 맡겨져 있다는 견해이다.",
+      "explanation": "이것은 교재가 소개하고 반박하는 견해이지 교재의 결론이 아니다.",
+      "section_id": "s3",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "C. 물질주의(物質主義, Materialism)\n인격적인 하나님은 없고 법칙만이 세상을 다스린다. 인간은 우연의 일치라는 자비 속에 있다고 가르치고 있다. “하나님을 거역하라. 성경은 단지 인간을 더 큰 암흑의 심연으로 빠뜨릴 뿐이다. 그렇지 않다면 하나님은 왜 응답하지 않는가?”",
+          "evidence_start": 493,
+          "evidence_end": 650,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "인격적 하나님 부정",
+        "법칙",
+        "우연"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 48,
+      "question_id": "005-48",
+      "lesson_question_no": 8,
+      "question": "하나님의 침묵을 설명할 수 있는 가능한 이유 5가지를 들라.",
+      "answer": "인간의 부주의와 죄의 결과, 하나님의 크신 뜻, 자유의사와 책임, 하나님께 향하도록 하심, 하나님의 섭리. 믿음으로 기다림, 믿음의 시련, 하나님의 신비로운 사역도 인정한다.",
+      "explanation": "본문 A~H 중 서로 다른 다섯 가지를 들면 된다. 개별 고통이 언제나 당사자의 죄 때문이라고 단정하지 않는다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "갈라디아서 6:7",
+        "이사야 55:8-9",
+        "요한복음 13:7",
+        "베드로전서 1:7",
+        "요한복음 9:3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 상식적인 관조\n여러 가지 어려운 문제는 어떤 사고처럼 전적으로 인간의 부주의, 소홀함, 어리석음으로 빚어진 점진적인 죄의 결과이다. 『{{q10}}』(갈라디아서 6:7).\n\nB. 경건한 관조\n나의 비루한 생각이 전능하신 하나님의 큰 뜻에 의심을 품는 것이 타당한 일인가(이사야 55:8-9)? 의심할 여지 없이 우리 생애에 대한 하나님의 근본 계획에는 슬픔과 고통과 아픔도 내포되어 있다.\n\nC. 철학적인 관조—인간의 자유의사에는 그 행위에 따른 결과를 내포하고 있다. 인간자유는 도덕적 책임을 의미한다.\n\nD. 애인의 관조\n하나님은 질투하시는 애인이시다. 『{{q11}}』(출애굽기 20:5, 교재 표기 20:15). 그 분께서는 우리를 모든 것으로부터 분리시키시고 그 분 자신만 사랑하기를 원하신다.\n\nE. 섭리적인 관조\n하나님이 손짓하여 “돌아오라”고 하실 때 이것은 인간의 날이요, 죄의 날이요, 은혜의 날이다. 그러나 하나님의 마지막 심판과 훼방과 침묵의 날에 들리는 것은 저주의 소리로 분쇄될 것이다. 여전히 하나님은 자신과 사회 속에서 각 개인과 인간적 관계를 형성하고 계신다.\n\nF. 믿음의 관조\n요한복음 13:7에 『{{q12}}』 주님은 참고 기다리라고 가르쳐 주신다.\n\nG. 자기 믿음의 측정\n베드로전서 1:7에 『{{q13}}』고 했다.\n\nH. 하나님의 신비로운 사역\n요한복음 9:3에 『{{q14}}』고 했다. 이것은 나면서부터 소경되었던 사람의 이야기이다. 내가 받는 고통은 내 죄 때문이 아니요, 다른 사람에게 축복이 되기 위한 것인지도 모른다. 고통과 슬픔을 겪는 자 만이 다른 사람을 위로할 수 있다.",
+          "evidence_start": 1007,
+          "evidence_end": 1811,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "A~H 중 서로 다른 5가지"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 49,
+      "question_id": "005-49",
+      "lesson_question_no": 9,
+      "question": "하나님을 조금 더 의식하며 사는 방법에는 무엇이 있는가?",
+      "answer": "말씀을 읽고 기도하며 하나님의 임재를 의식하고 배운 말씀에 따라 살아가는 것이다.",
+      "explanation": "하나님과의 교제는 말씀과 기도, 배운 진리의 실천을 통해 깊어진다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "시편 46:10",
+        "로마서 1:21"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "하나님께서 침묵을 지키시는 것같이 보일지라도 그 분의 임재를 의식하며 생활하라. 긍정적으로 생각하는 법을 배우라. 나는 하나님을 알고 있다. 나는 오늘 그 분과 대화를 나누었다. 하나님께서는 그 분의 귀중한 말씀을 통하여서 나에게 말씀하여 주셨고, 또 응답받은 기도를 통하여 말씀하셨다. 배워서 안 지식에 따라 살라. 로마서 1:21에 『{{q15}}』라고 기록되어 있다. 24절부터 33절까지 읽어보라(로마서 1:24-32, 교재의 33절 표기는 범위 오류). 마태복음 11:27에서는 모든 것이 아버지에게 있고 나타내는 것은 아들의 일이라고 가르치고 있다. 경건의 시간은 주 하나님과의 관계를 돈독케 하는 좋은 기회이다. 시편 46:10에는 『{{q16}}』고 기록하고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 380,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "임재 의식",
+        "말씀",
+        "기도",
+        "실천"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 50,
+      "question_id": "005-50",
+      "lesson_question_no": 10,
+      "question": "하나님과의 관계를 돈독케 하기 위한 가장 좋은 때는 언제인가?",
+      "answer": "말씀과 기도로 하나님과 교제하는 경건의 시간이다.",
+      "explanation": "교재는 특정 시각을 정하지 않고 하나님과 교제하는 경건의 시간을 강조한다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "시편 46:10"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "경건의 시간은 주 하나님과의 관계를 돈독케 하는 좋은 기회이다. 시편 46:10에는 『{{q16}}』고 기록하고 있다.",
+          "evidence_start": 314,
+          "evidence_end": 380,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "경건의 시간",
+        "말씀과 기도"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 40,
+  "review_pages": [
+    40,
+    41
+  ],
+  "notes": [
+    "육안 전사 초안, 페이지 간 문단 연결, 밑줄과 뒷면 비침 제외.",
+    "성구 풀어쓰기 및 링크 오프셋 UTF-16. source_quote는 구판 대조용이며 앱 최종 표시에는 실제 한킹2 DB 사용. 부분 인용 범위와 특수기호 서식 대조 필요.",
+    "evidence 오프셋은 sections.text 기준이며 슬롯 렌더링 시 재매핑 필요. 해답·설명·채점 기준은 AI 초안.",
+    "35쪽 여호와 닛시의 '치료하시는 주'는 원문 유지하되 출애굽기 17:15의 깃발/기치 의미 및 출애굽기 15:26과 대조 검수 필요.",
+    "39쪽 원문 출애굽기 20:15는 인용 내용상 20:5로 연결하도록 교정 후보 표시. 40쪽 로마서 1:33은 존재하지 않는 절이므로 24-32로 연결하며 원문 기록 보존. 마태복음 27:46은 교재에 주소 없이 인용되어 편집자가 보완.",
+    "43번 해설에서 거듭남과 자녀의 교제를 구별. 46번 해답은 문항이 모호하므로 대안도 인정. 고통을 개별 죄의 결과로 단정하지 않음."
+  ]
+}
