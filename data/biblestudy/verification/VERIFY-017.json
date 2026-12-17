@@ -1,0 +1,80 @@
+{
+  "scope": "Lesson 17 and cumulative 1–17",
+  "status": "partial_not_final_verified",
+  "date": "2026-12-17",
+  "baseline_commit": "b960ea8750c1a4dbc26b7c149fb42cdecb60b591",
+  "source": {
+    "file": "6종대역성경_최종20260921_흠정역교체OK_한글 이텔릭체 수정중2(7).xlsx",
+    "sheet": "5kjvheidsql0613csv",
+    "column": "한글킹제임스2",
+    "unique_verses": 31102,
+    "sha256": "b17e29fc9bc8412ef95844ab1f9b60f11dce4236e4edc6fd86865237ede32519",
+    "app_database_identity_verified": false
+  },
+  "checks": {
+    "VERIFY_001": {
+      "status": "partial",
+      "lesson17_pages_transcribed": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "review_numbers": [
+        161,
+        170
+      ],
+      "independent_final_proofread": false
+    },
+    "VERIFY_002": {
+      "status": "xlsx_only",
+      "cumulative_quote_ref_count": 390,
+      "normalized_comparison": {
+        "exact_normalized": 26,
+        "contained_normalized": 88,
+        "needs_manual_alignment": 276
+      },
+      "lesson17": [
+        {
+          "id": "q01",
+          "ref": "요한복음 2:11",
+          "state": "needs_manual_alignment",
+          "finding": "표적 → 기적, 문장 순서 및 동사 차이"
+        },
+        {
+          "id": "q02",
+          "ref": "마태복음 8:26-27",
+          "state": "needs_manual_alignment",
+          "finding": "부분 인용의 이 분은 → 이분이, 물음표 → 느낌표 등 차이"
+        }
+      ],
+      "actual_app_database_verified": false
+    },
+    "VERIFY_003": {
+      "status": "partial",
+      "cumulative_clickable_link_count": 1107,
+      "lesson17_clickable_links": 46,
+      "invalid_ranges": 0,
+      "lesson17_review_count": 10,
+      "lesson17_hint_ranges": 10,
+      "hint_mismatch": 0,
+      "app_ui_tested": false,
+      "official_answer_key_verified": false
+    },
+    "VERIFY_004": {
+      "status": "partial_release",
+      "manifest_version": "1.4.0"
+    }
+  },
+  "changes": [
+    "123~129쪽 육안 전사. 사진의 밑줄·손글씨 제외. 성구 주소는 온전한 책명으로 표준화.",
+    "125쪽 C(3) 원문 마태복음 13:12 → 누가복음 13:12: 첨부 한킹2 실제 엑셀에서 전자는 관련 없는 구절, 후자는 병약한 여인 치유 구절로 확인. 원문 주소는 이 수정 이력에 보존.",
+    "124쪽 사십세로 기록했으나 사도행전 4:22 실제 첨부 한킹2는 사십 세가 넘었다고 말함. 교재 설명은 원문 보존.",
+    "125쪽 마태복음 8:13은 백부장의 종 치유 결과이며 8:6의 중풍 문맥과 연결된다. 누가복음 14:2는 수종 환자 소개, 치유는 14:4에 있음. 교재 주소 유지.",
+    "인용문은 source_quote 원문 보존, 앱 실제 DB 미대조. 엑셀 본문과 두 인용문 대조 결과 교정 후보 별도 기록. 정답·해설은 AI 초안, 공식 해답지와 미대조."
+  ],
+  "preservation": "Existing lessons 1–16 unchanged; user learning records not accessed or modified."
+}
