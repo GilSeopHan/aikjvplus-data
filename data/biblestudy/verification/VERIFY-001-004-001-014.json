@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-17",
+  "scope": "BIBLESTUDY-001–014",
+  "baseline_commit": "6835ede55cc1004d9707d55d19b102d6564b5103",
+  "overall_status": "partial_not_final_verified",
+  "checks": {
+    "VERIFY-001": {
+      "status": "partial",
+      "verified_source_pages": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "note": "14과 사진 7장 육안 전사 및 문항 131–140 대조. 1–13과 전체 페이지 전수 대조 미완료. 9–13과 복습 질문은 제공된 사진과 대조하여 번호 및 의미를 확인했으나 원문 자구 전수 검수는 아님. 7과 50쪽이 source.pages에 없으므로 해당 페이지가 과 시작/빈 페이지인지 원본 확인 필요."
+    },
+    "VERIFY-002": {
+      "status": "blocked",
+      "actual_app_database_compared": 0,
+      "note": "현재 사용 중인 앱의 한킹2 실제 DB 파일을 확보하지 못함. 구판 인용 보존, source_quote를 검증된 한킹2로 표시하지 않음. 325개 인용 슬롯 모두 최종 대조 대기."
+    },
+    "VERIFY-003": {
+      "status": "partial",
+      "totals": {
+        "sections": 143,
+        "quotes": 325,
+        "questions": 140,
+        "links": 910,
+        "evidence": 273,
+        "evidence_missing_page": 149,
+        "explicit_scoring_notes": 84
+      },
+      "per_lesson": [
+        {
+          "lesson": 1,
+          "title": "하나님의 존재",
+          "sections": 9,
+          "quotes": 14,
+          "questions": 10,
+          "links": 24,
+          "evidence": 10,
+          "evidence_missing_page": 0,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        },
+        {
+          "lesson": 2,
+          "title": "인격자이신 하나님",
+          "sections": 7,
+          "quotes": 37,
+          "questions": 10,
+          "links": 104,
+          "evidence": 19,
+          "evidence_missing_page": 19,
+          "explicit_scoring_notes": 0,
+          "errors": []
+        },
+        {
+          "lesson": 3,
+          "title": "하나님은 균형을 이루시는 분이시다",
+          "sections": 7,
+          "quotes": 29,
+          "questions": 10,
+          "links": 39,
+          "evidence": 18,
+          "evidence_missing_page": 18,
+          "explicit_scoring_notes": 0,
+          "errors": []
+        },
+        {
+          "lesson": 4,
+          "title": "삼위일체",
+          "sections": 6,
+          "quotes": 10,
+          "questions": 10,
+          "links": 71,
+          "evidence": 10,
+          "evidence_missing_page": 10,
+          "explicit_scoring_notes": 0,
+          "errors": []
+        },
+        {
+          "lesson": 5,
+          "title": "하나님의 이름과 부권(父權)과 침묵",
+          "sections": 5,
+          "quotes": 16,
+          "questions": 10,
+          "links": 39,
+          "evidence": 10,
+          "evidence_missing_page": 10,
+          "explicit_scoring_notes": 0,
+          "errors": []
+        },
+        {
+          "lesson": 6,
+          "title": "하나님을 경외함",
+          "sections": 9,
+          "quotes": 55,
+          "questions": 10,
+          "links": 73,
+          "evidence": 39,
+          "evidence_missing_page": 39,
+          "explicit_scoring_notes": 3,
+          "errors": []
+        },
+        {
+          "lesson": 7,
+          "title": "그리스도의 예언과 생애",
+          "sections": 6,
+          "quotes": 21,
+          "questions": 10,
+          "links": 83,
+          "evidence": 12,
+          "evidence_missing_page": 12,
+          "explicit_scoring_notes": 3,
+          "errors": []
+        },
+        {
+          "lesson": 8,
+          "title": "그리스도의 동정녀 탄생",
+          "sections": 9,
+          "quotes": 8,
+          "questions": 10,
+          "links": 46,
+          "evidence": 18,
+          "evidence_missing_page": 18,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        },
+        {
+          "lesson": 9,
+          "title": "그리스도의 신성(1)",
+          "sections": 17,
+          "quotes": 21,
+          "questions": 10,
+          "links": 84,
+          "evidence": 13,
+          "evidence_missing_page": 13,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        },
+        {
+          "lesson": 10,
+          "title": "그리스도의 신성(2)",
+          "sections": 23,
+          "quotes": 7,
+          "questions": 10,
+          "links": 98,
+          "evidence": 10,
+          "evidence_missing_page": 10,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        },
+        {
+          "lesson": 11,
+          "title": "아버지와 아들과의 관계",
+          "sections": 18,
+          "quotes": 30,
+          "questions": 10,
+          "links": 69,
+          "evidence": 24,
+          "evidence_missing_page": 0,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        },
+        {
+          "lesson": 12,
+          "title": "그리스도의 인간되심",
+          "sections": 9,
+          "quotes": 40,
+          "questions": 10,
+          "links": 76,
+          "evidence": 43,
+          "evidence_missing_page": 0,
+          "explicit_scoring_notes": 9,
+          "errors": []
+        },
+        {
+          "lesson": 13,
+          "title": "그리스도의 무죄성",
+          "sections": 9,
+          "quotes": 18,
+          "questions": 10,
+          "links": 34,
+          "evidence": 29,
+          "evidence_missing_page": 0,
+          "explicit_scoring_notes": 9,
+          "errors": []
+        },
+        {
+          "lesson": 14,
+          "title": "그리스도의 인격",
+          "sections": 9,
+          "quotes": 19,
+          "questions": 10,
+          "links": 70,
+          "evidence": 18,
+          "evidence_missing_page": 0,
+          "explicit_scoring_notes": 10,
+          "errors": []
+        }
+      ],
+      "note": "전 과 JSON 구조, 성구 주소 위치 및 형식, 인용 슬롯 연결, 문제 순번과 필수 필드, 원문 텍스트 기준 힌트 위치 일치 검사. 실제 구절 존재/내용, 앱 렌더링/채점 엔진 테스트 및 전체 정답 의미 재검수 미완료. 2–10과 힌트 149개 정확한 원본 쪽 번호가 미기록. 56문제는 배점이 일반 원칙 또는 수치 미명시로 별도 검토 필요. 서버 데이터 수정은 완료 표시와 분리."
+    },
+    "VERIFY-004": {
+      "status": "partial_release_candidate",
+      "note": "14과 추가 및 1과 보완, 3과 25번 주소 정규화, manifest 1.2.0. 완전 검수 완료 재업로드가 아니라 중간 데이터 배포. 등록 상태 유지. 다른 과 데이터와 사용자 답안/채점 기록 파일은 변경하지 않음."
+    }
+  },
+  "changes": [
+    {
+      "lesson": 1,
+      "description": "본문 및 복습 성구 링크 24개, 기존 문제 10개 부분점수/힌트/ID, 인용 book_no/end_verse 누락 보완. 창세기 1:27, 요한복음 14:6 및 10:28 주소 완전 표기. 원문·한킹2 대조는 별도."
+    },
+    {
+      "lesson": 3,
+      "description": "25번 주소 베드로전서 1:15, 16 → 베드로전서 1:15-16. 기존 ID 유지."
+    },
+    {
+      "lesson": 14,
+      "description": "103–109쪽 전사, 9개 섹션, 19개 인용 슬롯, 70개 링크, 문제 131–140, 근거 18개, 채점기준 제작."
+    }
+  ],
+  "rendering_contract": {
+    "quote": {
+      "color": "blue",
+      "underline": false,
+      "clickable": false,
+      "popup": false,
+      "source": "app_hkjv2 only after verified; preserve quoted scope and source_quote for audit"
+    },
+    "scripture_address": {
+      "color": "blue",
+      "underline": true,
+      "clickable": true,
+      "popup": "actual app Bible DB"
+    },
+    "format_markers": {
+      "hide": [
+        "{",
+        "}",
+        "[",
+        "]",
+        "<",
+        ">"
+      ],
+      "note": "Apply formatting semantics before hiding DB formatting delimiters; never display {{qNN}} as literal."
+    },
+    "hint": {
+      "color": "purple",
+      "background": "light purple optional",
+      "trigger": "per-question hint",
+      "scroll_to_evidence": true,
+      "stay_on_input": true,
+      "no_score_penalty": true,
+      "remap_offsets_after_quote_render": true
+    },
+    "app_implementation_verified": false
+  },
+  "outstanding": [
+    "현재 앱 한킹2 실제 DB 확보 및 인용/성구 전수 대조",
+    "1–13 사진 전수 원문 재검수",
+    "140문항 정답 및 배점 의미 전수 검증과 실제 앱 시험",
+    "VERIFY-004 최종 검수본 재배포"
+  ]
+}

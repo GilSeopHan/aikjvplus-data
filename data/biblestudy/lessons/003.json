@@ -989,7 +989,7 @@
       "number": 25,
       "question_id": "003-25",
       "lesson_question_no": 5,
-      "question": "베드로전서 1:15, 16에 따르면 이 가르침의 실제적인 적용은 무엇인가?",
+      "question": "베드로전서 1:15-16에 따르면 이 가르침의 실제적인 적용은 무엇인가?",
       "answer": "하나님께서 거룩하시므로 성도도 모든 행실에 거룩해야 한다.",
       "explanation": "구절은 하나님의 거룩하심을 성도의 삶에 적용하도록 가르친다.",
       "section_id": "s1",
@@ -1039,9 +1039,9 @@
       "scripture_links": {
         "question": [
           {
-            "display_text": "베드로전서 1:15, 16",
+            "display_text": "베드로전서 1:15-16",
             "start": 0,
-            "end": 14,
+            "end": 13,
             "book": "베드로전서",
             "book_no": 60,
             "chapter": 1,

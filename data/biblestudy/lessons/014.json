@@ -1,0 +1,1601 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-014",
+  "lesson_no": 14,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 인격",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "images": [
+      "26605(1).webp",
+      "26608(1).webp",
+      "26609(1).webp",
+      "26610(1).webp",
+      "26611(1).webp",
+      "26612.webp",
+      "26613.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "103",
+      "text": "본 과목에서는 예수 그리스도는 과연 어떤 분이었는가를 설명하고자 한다. 토레이 박사(Dr. R.A.Torrey)는 그의 저서 “성경은 무엇을 가르치는가”(What the Bible teaches) 56페이지에서 본 주제를 다루었다. 우리는 간혹 찬송하고 기도할 때 “예수 닮기 원합니다”라고 한다. 이 말의 뜻은 무엇인가? 이 소원은 가장 고상한 것으로서, 우리는 많은 점에서 그 분을 닮기 위하여 노력해야 한다. 그 분은 행동에서 뿐만 아니라 인격에 있어서도 우리가 본받아야 할 예표이다(베드로전서 2:21). 로마서 8:29에서는 그의 형상을 본받기 위하여는 근본적으로 그의 인격을 본받아야 한다고 말씀하신다.",
+      "scripture_links": [
+        {
+          "display_text": "베드로전서 2:21",
+          "start": 274,
+          "end": 284,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "로마서 8:29",
+          "start": 287,
+          "end": 295,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 29,
+          "end_verse": 29
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 예수 그리스도는 거룩하시다.",
+      "pages": "103–104",
+      "text": "본 주제는 그리스도의 무죄성을 공부할 때 다루었다. 예수 그리스도는 거룩하시되 완전히 거룩하셨다. 왜냐하면 그 분은 출생에서부터 죄성이 없으셨기 때문이다. 게다가 그 분은 아무런 죄도 짓지 않았으며 늘 옳고 정결한 일만 하셨다. 사도행전 3:14에서 베드로는 예수님을 『{{q01}}』이라고 언급하고 있다. 구세주께서는 의로운 것을 사랑하시고 악을 미워하심으로써 자신의 거룩함을 나타내셨다. 이것은 그 분이 성전을 깨끗게 하시고 죄와 위선을 비난하셨던 사실에서 볼 수 있다.\n\n예수님은 죄를 너무나 미워하셨으므로 죄를 이기기 위하여 기꺼이 갈보리에서 죽기를 선택하셨고 이로 인하여 그를 믿는 모든 사람에게 의롭게 되는 길을 마련하셨다. 갈라디아서 3:13에 그리스도께서 우리를 위하여 율법 아래서 저주가 되셨다고 기록되어 있으며, 로마서 4:6에는 하나님께서 예수 그리스도를 구세주로 영접하는 사람들을 의롭게 여기신다고 기록하고 있다(요한계시록 19:8 참조).",
+      "scripture_links": [
+        {
+          "display_text": "사도행전 3:14",
+          "start": 128,
+          "end": 137,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "갈라디아서 3:13",
+          "start": 356,
+          "end": 366,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 3,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "로마서 4:6",
+          "start": 409,
+          "end": 416,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 4,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "요한계시록 19:8",
+          "start": 467,
+          "end": 477,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 19,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 예수 그리스도는 사랑이시다.",
+      "pages": "104–105",
+      "text": "구세주의 사랑은 두 가지로 나타나고 있다. 첫 번째는, 아버지에 대한 것이요 두 번째는, 인류에 대한 것이다. 요한복음 14:31에서 예수님께서 말씀하시기를 『{{q02}}』고 하셨다. 예수님은 아버지께 복종하시는 것으로서 아버지에 대한 사랑을 나타내셨다. 『{{q03}}』(요한복음 6:38).\n\n예수님은 아버지께서 분부하신 일을 완수하셨다(요한복음 17:4, 요한복음 19:30). 주님은 특별히 교회를 사랑하신다. 에베소서 5:25에 『{{q04}}』라고 기록되어 있다. 주님은 자신에게 속한 사람들에게 특별한 애정을 가지고 계셨다. 『{{q05}}』(요한복음 13:1). 그 분은 죄인들도 역시 사랑하셨다. 누가복음 19:10은 그 분이 잃어버린 자를 찾아 구원하러 오셨음을 말하고 있다. 마태복음 9:13에서 우리는 예수님께서 자신의 교훈(마태복음 5:44)을 준수하셨음과 원수를 사랑하셨음(누가복음 23:34)을 볼 수 있다. 예수님은 아이들을 사랑하셨다. 성경은 이 아름다운 장면을 마가복음 10:13-16에서 보여주고 있다.\n\n예수님은 우리를 부요하게 하시기 위하여 자신이 가난하게 되심으로써 그 분의 사랑을 나타내셨다. 『{{q06}}』(고린도후서 8:9). 그 분의 사랑을 증명하는 최고의 증거는 그 분이 우리를 위하여 돌아가셨다는 사실이다. 『{{q07}}』(요한복음 15:13). 예수님은 매일 우리를 보호하시고 우리의 삶을 지탱해 주심으로써 지속적으로 우리를 향한 그 분의 사랑을 나타내 보여주신다(마태복음 6:33).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 14:31",
+          "start": 62,
+          "end": 72,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 31,
+          "end_verse": 31
+        },
+        {
+          "display_text": "요한복음 6:38",
+          "start": 154,
+          "end": 163,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 38,
+          "end_verse": 38
+        },
+        {
+          "display_text": "요한복음 17:4",
+          "start": 192,
+          "end": 201,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "요한복음 19:30",
+          "start": 203,
+          "end": 213,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 19,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "에베소서 5:25",
+          "start": 235,
+          "end": 244,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 5,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "요한복음 13:1",
+          "start": 312,
+          "end": 321,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "누가복음 19:10",
+          "start": 344,
+          "end": 354,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 19,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "마태복음 9:13",
+          "start": 390,
+          "end": 399,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 9,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "마태복음 5:44",
+          "start": 419,
+          "end": 428,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 44,
+          "end_verse": 44
+        },
+        {
+          "display_text": "누가복음 23:34",
+          "start": 448,
+          "end": 458,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 23,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "마가복음 10:13-16",
+          "start": 501,
+          "end": 514,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 10,
+          "start_verse": 13,
+          "end_verse": 16
+        },
+        {
+          "display_text": "고린도후서 8:9",
+          "start": 590,
+          "end": 599,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 8,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 15:13",
+          "start": 660,
+          "end": 670,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "마태복음 6:33",
+          "start": 740,
+          "end": 749,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 33,
+          "end_verse": 33
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 예수 그리스도는 영혼을 사랑하셨다.",
+      "pages": "105",
+      "text": "죄 가운데서 방황하는 영혼들에 대한 꺼지지 않는 사랑을 지니신 우리 주님을 본받자. 그 분은 선한 목자로서 유대인과 이방인의 잃어버린 양들을 찾기 위하여 오셨다. 『{{q08}}』(요한복음 10:16). 주님은 우리를 사랑하셨다. 그는 세상을 위하여 목숨을 바치기 위하여 오셨다(요한복음 3:16)\n\n그러나 그 분의 사역은 대개 일대 일로 하는 개인 구령이었다. 요한복음 1장에서는 요한복음 1:37-40에서 요한의 제자, 안드레와 그의 친구를 요한복음 1:42에서는 베드로를, 요한복음 1:43에서는 빌립, 요한복음 1:47에서는 나다나엘을 개인적으로 대하고 계심을 기록하고 있다. 또 요한복음 3장에서는 니코데모와 요한복음 4장에서는 사마리아의 우물에서 한 여자와, 요한복음 9장에서는 태어나면서부터 소경된 사람과 함께 하셨다. 한 사람의 영혼을 위하여 시간을 사용하는 것을 두려워하지 말자.\n\n누가복음 15:4에 보면 그 분은 잃어버린 영혼을 찾아나서는데 전심을 다하셨던 것을 알 수 있다. 『{{q09}}』 예수님은 잃어버린 죄인을 찾은 기쁨에 참여하셨다(누가복음 15:5-7). 예수님은 탕자가 집에 돌아왔을 때 『{{q10}}』고 말씀하신다(누가복음 15:24). 그러나 예수님은 자신을 거역한 영혼들을 보시고서는 심히 슬퍼하셨다. 그 분은 목이 곧은 예루살렘을 보고 우셨다. 그 도성에 대한 슬픔 때문이 아니라, 그 안에 살고 있는 영혼들 때문이었다. 우리도 개개인의 영혼을 위하셨던 주님의 그 사랑에 동참할 수 있도록 다 같이 기도하자.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 10:16",
+          "start": 101,
+          "end": 111,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "요한복음 3:16",
+          "start": 156,
+          "end": 165,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "요한복음 1:37-40",
+          "start": 214,
+          "end": 226,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 37,
+          "end_verse": 40
+        },
+        {
+          "display_text": "요한복음 1:42",
+          "start": 249,
+          "end": 258,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 42,
+          "end_verse": 42
+        },
+        {
+          "display_text": "요한복음 1:43",
+          "start": 268,
+          "end": 277,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 43,
+          "end_verse": 43
+        },
+        {
+          "display_text": "요한복음 1:47",
+          "start": 285,
+          "end": 294,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 47,
+          "end_verse": 47
+        },
+        {
+          "display_text": "누가복음 15:4",
+          "start": 447,
+          "end": 456,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "누가복음 15:5-7",
+          "start": 539,
+          "end": 550,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 5,
+          "end_verse": 7
+        },
+        {
+          "display_text": "누가복음 15:24",
+          "start": 589,
+          "end": 599,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 24,
+          "end_verse": 24
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 예수 그리스도는 연민이 많으셨다.",
+      "pages": "105–106",
+      "text": "주님은 연민이 많으셨다. 성경에서 가장 짧은 구절은 『{{q11}}』(요한복음 11:35)이다. 예수님의 연민은 대중에게도 나타났다. 마가복음 6:34에 『{{q12}}』고 말씀하고 있다. 우리도 역시 이와 같은 연민을 가져야하겠다. 예수님의 연민은 사람들의 육신적 필요에도 관심을 가지게 했으며(요한복음 6:5), 장님들을 치유케 하는 원동력이 되었다(요한복음 9:1-38; 마태복음 20:34). 그 분은 귀신들린 사람들에게도 연민을 보이셨으며(마가복음 9:22, 마가복음 9:25, 마가복음 5:1-13; 누가복음 4:41) 불쌍한 나병환자들에게도 자비를 베푸셨다(마가복음 1:40-41; 누가복음 5:12-15). 우리는 우리에게도 동정심이 있다고 말한다. 그러나 예수님은 자신이 가지고 있는 연민을 행동으로 보여 주셨다. 잃어버린 양들에게는 목자가 되시고 멸망당할 자들에게는 구세주가 되시며, 병자를 고치시고 귀신을 쫓아내셨다. 우리도 말 뿐만 아니라 행동으로 사랑하도록 하자.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 11:35",
+          "start": 39,
+          "end": 49,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 11,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "마가복음 6:34",
+          "start": 75,
+          "end": 84,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 6,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "요한복음 6:5",
+          "start": 166,
+          "end": 174,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "요한복음 9:1-38",
+          "start": 198,
+          "end": 209,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 9,
+          "start_verse": 1,
+          "end_verse": 38
+        },
+        {
+          "display_text": "마태복음 20:34",
+          "start": 211,
+          "end": 221,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 20,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "마가복음 9:22",
+          "start": 251,
+          "end": 260,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 9,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "마가복음 9:25",
+          "start": 262,
+          "end": 271,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 9,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "마가복음 5:1-13",
+          "start": 273,
+          "end": 284,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 13
+        },
+        {
+          "display_text": "누가복음 4:41",
+          "start": 286,
+          "end": 295,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 41,
+          "end_verse": 41
+        },
+        {
+          "display_text": "마가복음 1:40-41",
+          "start": 319,
+          "end": 331,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 1,
+          "start_verse": 40,
+          "end_verse": 41
+        },
+        {
+          "display_text": "누가복음 5:12-15",
+          "start": 333,
+          "end": 345,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 5,
+          "start_verse": 12,
+          "end_verse": 15
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 예수님은 열심히 기도하셨다.",
+      "pages": "106–107",
+      "text": "사복음서는 우리에게 주님이 하셨던 훌륭한 기도 생활의 일면을 보여 주고 있으나, 히브리서 5:7만큼 강력하지는 못하다. 『{{q13}}』 예수님께서 밤을 새우며 기도하신 것은 특별한 일이 아니었다(누가복음 6:12; 마가복음 1:35). 그 분은 자신의 침례나 광야의 시험과 같이 커다란 일을 앞두고서 먼저 기도하셨다(누가복음 3:21; 요한복음 6:15). 또 아버지께 이적을 간구하실 때 공개적으로 기도하셨다(마태복음 14:19; 요한복음 11:41-42). 예수님께서는 십자가의 마지막 순간에도 자신의 입술로 아버지께 기도드리며 지상 생활을 마치셨다(누가복음 23:46). 주님은 가끔 홀로 기도하시기 위하여 한적한 곳이나 산을 찾으셨다. 때로는 홀로 기도하셨고(마태복음 14:13), 때로는 제자들과 함께 기도하셨다.\n\n예수님께서는 개개인들을 위하여, 예를 들어 베드로를 위하여 기도하셨고, 자기에게 주신 자들을 위하여 기도하셨다(요한복음 17:9, 요한복음 17:20). 겟세마네에서는 아버지의 뜻에 복종할 것을 기도하셨다(마태복음 26:42). 열두 제자들에게 기도하는 법을 가르쳐 주셨다(마태복음 6:9-13). 기도로써 시험을 극복하셨고, 이적을 행하셨으며, 죽음을 이기셨고, 하나님께 영광을 돌리셨다.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 5:7",
+          "start": 45,
+          "end": 53,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "누가복음 6:12",
+          "start": 110,
+          "end": 119,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 6,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "마가복음 1:35",
+          "start": 121,
+          "end": 130,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 1,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "누가복음 3:21",
+          "start": 178,
+          "end": 187,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 3,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "요한복음 6:15",
+          "start": 189,
+          "end": 198,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "마태복음 14:19",
+          "start": 231,
+          "end": 241,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 14,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "요한복음 11:41-42",
+          "start": 243,
+          "end": 256,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 11,
+          "start_verse": 41,
+          "end_verse": 42
+        },
+        {
+          "display_text": "누가복음 23:46",
+          "start": 311,
+          "end": 321,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 23,
+          "start_verse": 46,
+          "end_verse": 46
+        },
+        {
+          "display_text": "마태복음 14:13",
+          "start": 374,
+          "end": 384,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 14,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 17:9",
+          "start": 469,
+          "end": 478,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 17:20",
+          "start": 480,
+          "end": 490,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "마태복음 26:42",
+          "start": 522,
+          "end": 532,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 26,
+          "start_verse": 42,
+          "end_verse": 42
+        },
+        {
+          "display_text": "마태복음 6:9-13",
+          "start": 560,
+          "end": 571,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 9,
+          "end_verse": 13
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 예수님은 온유하셨다.",
+      "pages": "107",
+      "text": "온유는 사나움과 다툼을 싫어하는 마음의 자세이다(토레이). 온유는 상대방에게 얌전하고 상냥하게 보이는 것을 말한다. 예수님은 스스로 자신이 온유하다고 말씀하시면서 『{{q14}}』(마태복음 11:29)고 하셨다. 바울은 고린도 교회 성도들에게 이렇게 물었다. 『{{q15}}』(고린도전서 4:21). 우리는 그리스도인으로서 온유를 배워야 한다. 갈라디아서 6:1에 『{{q16}}』고 기록되어 있다. 예수님은 상한 갈대를 꺾지 아니하시며 연기나는 심지도 끄지 아니하는데서 자신의 온유함을 보여주셨다(마태복음 12:20).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 11:29",
+          "start": 101,
+          "end": 111,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 11,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "고린도전서 4:21",
+          "start": 155,
+          "end": 165,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 4,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "갈라디아서 6:1",
+          "start": 193,
+          "end": 202,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 6,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "마태복음 12:20",
+          "start": 279,
+          "end": 289,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 12,
+          "start_verse": 20,
+          "end_verse": 20
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 예수님은 겸손하셨다.",
+      "pages": "107",
+      "text": "예수님은 온유하시고 또 겸손하셨다(마태복음 11:29). 그는 겸손하셔서 자기 자신의 영광을 구하지 아니하시고, 아버지의 영광만을 구하셨다(요한복음 8:50). 주님은 널리 알려지는 것과 자만심을 일으키는 터무니없는 선전을 피하셨다. 예수님의 겸손은 세리와 죄수들과 어울리심을 스스로 허용하셨다(누가복음 15:1-2). 예수님의 겸손은 난폭하게 취급 받으시면서도 침묵을 지키심으로 나타내셨다(이사야 53:7; 베드로전서 2:23). 또 자신의 제자들의 발을 씻기심으로써 자신의 겸손을 나타내셨다(요한복음 13:4-5). 또 빌립보서 2:8에는 『{{q17}}』고 기록되어 있다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 11:29",
+          "start": 19,
+          "end": 29,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 11,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "요한복음 8:50",
+          "start": 78,
+          "end": 87,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 50,
+          "end_verse": 50
+        },
+        {
+          "display_text": "누가복음 15:1-2",
+          "start": 165,
+          "end": 176,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 1,
+          "end_verse": 2
+        },
+        {
+          "display_text": "이사야 53:7",
+          "start": 219,
+          "end": 227,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "베드로전서 2:23",
+          "start": 229,
+          "end": 239,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "요한복음 13:4-5",
+          "start": 277,
+          "end": 288,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 4,
+          "end_verse": 5
+        },
+        {
+          "display_text": "빌립보서 2:8",
+          "start": 293,
+          "end": 301,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 2,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "108",
+      "text": "『{{q18}}』(빌립보서 2:5)고 말씀하신다. 구세주이신 우리 주 예수 그리스도의 거룩하심과 사랑과 연민과 온유와 겸손을 흉내내지 말고 실현하자. 예수님을 닮는 것을 표면적으로만 하지 말고 내적으로 더 충실해서 주님이 하신 것과 같이 정하고 참되며, 열심히 기도하는 생활로서 살아가자. 주님은 우리가 우리 자아를 그 분께 드릴 때 우리 안에서 이런 인격적인 삶을 살기를 원하신다. 『{{q19}}』(로마서 6:19)고 하신 것처럼 우리 자신을 그 분께 드리자.",
+      "scripture_links": [
+        {
+          "display_text": "빌립보서 2:5",
+          "start": 10,
+          "end": 18,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "로마서 6:19",
+          "start": 225,
+          "end": 233,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 6,
+          "start_verse": 19,
+          "end_verse": 19
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 3,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "거룩하고 의로운 분",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 31,
+      "end_verse": 31,
+      "scope": "partial",
+      "source_quote": "내가 아버지를 사랑하는 것과 아버지께서 내게 명령하신 대로 내가 행하는 것을 세상으로 알게 하려는 것이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 6,
+      "verse": 38,
+      "end_verse": 38,
+      "scope": "full",
+      "source_quote": "내가 하늘에서 내려온 것은 내 자신의 뜻을 행하려는 것이 아니요, 나를 보내신 분의 뜻을 행하려 함이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "에베소서",
+      "book_no": 49,
+      "chapter": 5,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "partial",
+      "source_quote": "그리스도께서 교회를 사랑하셔서",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 13,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "자기 사람들을 사랑하시되",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 8,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "full",
+      "source_quote": "너희가 우리 주 예수 그리스도의 은혜를 알거니와 부요하신 분이 너희를 위하여 가난하게 되신 것은 그 가난함으로 인하여 너희를 부요하게 되도록 하심이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 15,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "사람이 친구들을 위하여 자기 생명을 내어놓는 것보다 더 위대한 사랑은 없나니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q08",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 10,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "또 나에게 이 양우리에 들지 아니한 다른 양들이 있어 내가 그들도 데려와야 하리니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q09",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 15,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "full",
+      "source_quote": "너희 가운데 어떤 사람에게 양 일백 마리가 있는데, 그 중 한 마리를 잃었다면 아흔아홉 마리를 광야에 두고 그 잃어 버린 양을 찾을 때까지 찾아 다니지 아니하겠느냐?",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q10",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 15,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "그들이 기뻐하더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q11",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 11,
+      "verse": 35,
+      "end_verse": 35,
+      "scope": "full",
+      "source_quote": "예수께서 우시더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q12",
+      "book": "마가복음",
+      "book_no": 41,
+      "chapter": 6,
+      "verse": 34,
+      "end_verse": 34,
+      "scope": "partial",
+      "source_quote": "예수께서 나오셔서 많은 무리를 보시고 가엾게 여기시니…그리하여 그들에게 많은 것을 가르치기 시작하시더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q13",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 5,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "full",
+      "source_quote": "그는 육체로 계시는 동안 자기를 죽음에서 능히 구원하실 수 있는 분께 심한 통곡과 눈물로 기도와 간구를 드렸고 하나님께서는 그의 경외하심을 인하여 들으셨느니라.",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q14",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 11,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "full",
+      "source_quote": "나는 마음이 온유하고 겸손하니 내 멍에를 메고 나에게서 배우라. 그리하면 너희가 너희 혼들에 쉼을 얻으리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q15",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 4,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "너희가 무엇을 원하느냐? 내가 매를 가지고 너희에게 나아가랴? 아니면 사랑과 온유의 영으로 나아가랴?",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q16",
+      "book": "갈라디아서",
+      "book_no": 48,
+      "chapter": 6,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "형제들아, 어떤 사람이 무슨 잘못을 범하였으면 영에 속한 너희는 온유의 영으로 그런 자를 바로잡고 네 자신을 돌아보아 너도 시험을 받지 아니하도록 하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q17",
+      "book": "빌립보서",
+      "book_no": 50,
+      "chapter": 2,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "full",
+      "source_quote": "사람과 같은 모습으로 나타나셔서 자신을 낮추시고 죽음에까지 순종하셨으니, 십자가의 죽음에까지라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q18",
+      "book": "빌립보서",
+      "book_no": 50,
+      "chapter": 2,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q19",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 6,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "partial",
+      "source_quote": "이제는 너희 지체를 의에게 종으로 드려 거룩함에 이르라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 131,
+      "question_id": "014-131",
+      "lesson_question_no": 1,
+      "question": "예수님의 인격 가운데 7가지를 열거하라.",
+      "answer": "거룩하심, 사랑, 영혼에 대한 사랑, 연민, 열심히 기도하심, 온유, 겸손.",
+      "explanation": "103~107쪽의 일곱 소제목을 차례로 확인한다. 인류에 대한 사랑과 개인의 영혼 구령에 대한 사랑을 구분한다.",
+      "section_id": "s1",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "예수 그리스도는 거룩하시되 완전히 거룩하셨다.",
+          "evidence_start": 29,
+          "evidence_end": 54,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            103
+          ]
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "구세주의 사랑은 두 가지로 나타나고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 23,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            104
+          ]
+        },
+        {
+          "section_id": "s3",
+          "evidence_text": "죄 가운데서 방황하는 영혼들에 대한 꺼지지 않는 사랑을 지니신 우리 주님을 본받자.",
+          "evidence_start": 0,
+          "evidence_end": 46,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            105
+          ]
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "주님은 연민이 많으셨다.",
+          "evidence_start": 0,
+          "evidence_end": 13,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            106
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "예수님께서 밤을 새우며 기도하신 것은 특별한 일이 아니었다",
+          "evidence_start": 77,
+          "evidence_end": 109,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            106
+          ]
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "온유는 사나움과 다툼을 싫어하는 마음의 자세이다",
+          "evidence_start": 0,
+          "evidence_end": 26,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            107
+          ]
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "예수님은 온유하시고 또 겸손하셨다",
+          "evidence_start": 0,
+          "evidence_end": 18,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            107
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "거룩",
+        "사랑",
+        "영혼 사랑",
+        "연민",
+        "기도",
+        "온유",
+        "겸손"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 7항목 각 10/7점, 합계 10점 상한."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 132,
+      "question_id": "014-132",
+      "lesson_question_no": 2,
+      "question": "예수님께서는 자신의 사랑을 어떤 방법으로 나타내셨는가? (2가지).",
+      "answer": "아버지의 뜻에 복종하여 맡기신 일을 완수하셨고, 인류를 위해 자신을 낮추어 가난하게 되시고 생명을 내어주셨다. 인류를 향한 사랑의 두 구체적 방법으로는 가난하게 되심과 대속의 죽으심을 들 수 있다.",
+      "explanation": "104~105쪽 제2항은 아버지와 인류에 대한 사랑을 나누어 설명하며, 가난하게 되심과 죽으심을 인류 사랑의 증거로 제시한다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "요한복음 14:31",
+        "고린도후서 8:9",
+        "요한복음 15:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "구세주의 사랑은 두 가지로 나타나고 있다. 첫 번째는, 아버지에 대한 것이요 두 번째는, 인류에 대한 것이다. 요한복음 14:31에서 예수님께서 말씀하시기를 『{{q02}}』고 하셨다. 예수님은 아버지께 복종하시는 것으로서 아버지에 대한 사랑을 나타내셨다. 『{{q03}}』(요한복음 6:38).",
+          "evidence_start": 0,
+          "evidence_end": 165,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            104
+          ]
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "예수님은 우리를 부요하게 하시기 위하여 자신이 가난하게 되심으로써 그 분의 사랑을 나타내셨다. 『{{q06}}』(고린도후서 8:9). 그 분의 사랑을 증명하는 최고의 증거는 그 분이 우리를 위하여 돌아가셨다는 사실이다. 『{{q07}}』(요한복음 15:13). 예수님은 매일 우리를 보호하시고 우리의 삶을 지탱해 주심으로써 지속적으로 우리를 향한 그 분의 사랑을 나타내 보여주신다(마태복음 6:33).",
+          "evidence_start": 527,
+          "evidence_end": 751,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            104,
+            105
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "복종",
+        "가난하게 되심",
+        "생명을 내어주심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재에 나오는 서로 다른 구체적 방법 2가지 각 5점. 아버지와 인류에 대한 사랑의 표현을 각각 설명해도 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 133,
+      "question_id": "014-133",
+      "lesson_question_no": 3,
+      "question": "예수님께서 사랑하셨던 사람들은 어떤 사람들이었는가?",
+      "answer": "아버지와 교회, 자신에게 속한 사람들, 죄인과 잃어버린 자, 원수, 아이들 등이다.",
+      "explanation": "104쪽 제2항은 특별히 교회와 자기 사람들뿐 아니라 죄인과 원수와 아이들을 사랑하셨음을 설명한다.",
+      "section_id": "s2",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "예수님은 아버지께서 분부하신 일을 완수하셨다(요한복음 17:4, 요한복음 19:30). 주님은 특별히 교회를 사랑하신다. 에베소서 5:25에 『{{q04}}』라고 기록되어 있다. 주님은 자신에게 속한 사람들에게 특별한 애정을 가지고 계셨다. 『{{q05}}』(요한복음 13:1). 그 분은 죄인들도 역시 사랑하셨다. 누가복음 19:10은 그 분이 잃어버린 자를 찾아 구원하러 오셨음을 말하고 있다. 마태복음 9:13에서 우리는 예수님께서 자신의 교훈(마태복음 5:44)을 준수하셨음과 원수를 사랑하셨음(누가복음 23:34)을 볼 수 있다. 예수님은 아이들을 사랑하셨다. 성경은 이 아름다운 장면을 마가복음 10:13-16에서 보여주고 있다.",
+          "evidence_start": 167,
+          "evidence_end": 525,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            104
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "교회",
+        "자기 사람들",
+        "죄인",
+        "원수",
+        "아이들"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "다섯 인류 대상 각각 2점. 동의 표현 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 134,
+      "question_id": "014-134",
+      "lesson_question_no": 4,
+      "question": "요한복음 10:16의 의미는 무엇인가?",
+      "answer": "예수님은 유대인뿐 아니라 다른 양들인 이방인도 데려오셔서 한 목자 아래 한 양 무리를 이루게 하신다는 뜻이다.",
+      "explanation": "105쪽 제3항에서 선한 목자가 유대인과 이방인의 잃어버린 양을 찾으러 오셨음을 설명한다. 한 양 무리라는 부분은 성구 전체의 의미를 설명한 것이며 앱 DB 대조가 필요하다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 10:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "죄 가운데서 방황하는 영혼들에 대한 꺼지지 않는 사랑을 지니신 우리 주님을 본받자. 그 분은 선한 목자로서 유대인과 이방인의 잃어버린 양들을 찾기 위하여 오셨다. 『{{q08}}』(요한복음 10:16). 주님은 우리를 사랑하셨다. 그는 세상을 위하여 목숨을 바치기 위하여 오셨다(요한복음 3:16)",
+          "evidence_start": 0,
+          "evidence_end": 166,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            105
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "선한 목자",
+        "유대인",
+        "이방인",
+        "한 양 무리"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "다른 양들(이방인) 5, 유대인과 함께 한 목자 아래 모음 5."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 10:16",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 10,
+            "start_verse": 16,
+            "end_verse": 16
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 135,
+      "question_id": "014-135",
+      "lesson_question_no": 5,
+      "question": "예수님께서는 대중 전도에 치중하셨는가, 아니면 개인 전도에 치중하셨는가?",
+      "answer": "대중도 가르치셨지만 교재에 따르면 사역은 대개 일대일 개인 구령이었다.",
+      "explanation": "105쪽 제3항에서 안드레와 친구, 베드로, 빌립, 나다나엘, 니코데모, 사마리아 여인 등 개인을 만나신 예를 든다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 1:37-40",
+        "요한복음 1:42",
+        "요한복음 1:43",
+        "요한복음 1:47"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "그러나 그 분의 사역은 대개 일대 일로 하는 개인 구령이었다. 요한복음 1장에서는 요한복음 1:37-40에서 요한의 제자, 안드레와 그의 친구를 요한복음 1:42에서는 베드로를, 요한복음 1:43에서는 빌립, 요한복음 1:47에서는 나다나엘을 개인적으로 대하고 계심을 기록하고 있다. 또 요한복음 3장에서는 니코데모와 요한복음 4장에서는 사마리아의 우물에서 한 여자와, 요한복음 9장에서는 태어나면서부터 소경된 사람과 함께 하셨다. 한 사람의 영혼을 위하여 시간을 사용하는 것을 두려워하지 말자.",
+          "evidence_start": 168,
+          "evidence_end": 445,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            105
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "개인 전도",
+        "개인 구령",
+        "일대일"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "개인 전도에 치중하셨음을 답하면 10점. 대중 사역도 함께 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 136,
+      "question_id": "014-136",
+      "lesson_question_no": 6,
+      "question": "예수님께서 연민을 베푸신 사람들은 어떤 종류의 사람들이었는가?",
+      "answer": "무리와 육신적 필요가 있는 사람들, 장님, 귀신들린 사람, 나병환자, 잃어버린 양과 멸망당할 자들이다.",
+      "explanation": "106쪽 제4항에서 예수님이 연민을 행동으로 보여 주신 여러 사례를 확인한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "마가복음 6:34",
+        "요한복음 6:5",
+        "마태복음 20:34",
+        "마가복음 1:40-41"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "주님은 연민이 많으셨다. 성경에서 가장 짧은 구절은 『{{q11}}』(요한복음 11:35)이다. 예수님의 연민은 대중에게도 나타났다. 마가복음 6:34에 『{{q12}}』고 말씀하고 있다. 우리도 역시 이와 같은 연민을 가져야하겠다. 예수님의 연민은 사람들의 육신적 필요에도 관심을 가지게 했으며(요한복음 6:5), 장님들을 치유케 하는 원동력이 되었다(요한복음 9:1-38; 마태복음 20:34). 그 분은 귀신들린 사람들에게도 연민을 보이셨으며(마가복음 9:22, 마가복음 9:25, 마가복음 5:1-13; 누가복음 4:41) 불쌍한 나병환자들에게도 자비를 베푸셨다(마가복음 1:40-41; 누가복음 5:12-15). 우리는 우리에게도 동정심이 있다고 말한다. 그러나 예수님은 자신이 가지고 있는 연민을 행동으로 보여 주셨다. 잃어버린 양들에게는 목자가 되시고 멸망당할 자들에게는 구세주가 되시며, 병자를 고치시고 귀신을 쫓아내셨다. 우리도 말 뿐만 아니라 행동으로 사랑하도록 하자.",
+          "evidence_start": 0,
+          "evidence_end": 496,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            106
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "무리",
+        "육신적 필요",
+        "장님",
+        "귀신들린 사람",
+        "나병환자",
+        "잃어버린 자"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 5가지 이상 만점, 각 2점(최대 10)."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 137,
+      "question_id": "014-137",
+      "lesson_question_no": 7,
+      "question": "예수님께서 우리에게 주신 기도에 대한 가장 큰 교훈은 무엇인가?",
+      "answer": "기도를 생활의 중심에 두고 모든 일에서 하나님께 의지하며 무엇보다 아버지의 뜻에 복종해야 한다는 것이다.",
+      "explanation": "106~107쪽 제5항은 홀로 또는 함께 기도하신 예, 다른 사람을 위한 간구, 겟세마네의 복종과 제자들에게 가르치신 기도를 제시한다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "마태복음 26:42",
+        "마태복음 6:9-13",
+        "히브리서 5:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "사복음서는 우리에게 주님이 하셨던 훌륭한 기도 생활의 일면을 보여 주고 있으나, 히브리서 5:7만큼 강력하지는 못하다. 『{{q13}}』 예수님께서 밤을 새우며 기도하신 것은 특별한 일이 아니었다(누가복음 6:12; 마가복음 1:35). 그 분은 자신의 침례나 광야의 시험과 같이 커다란 일을 앞두고서 먼저 기도하셨다(누가복음 3:21; 요한복음 6:15). 또 아버지께 이적을 간구하실 때 공개적으로 기도하셨다(마태복음 14:19; 요한복음 11:41-42). 예수님께서는 십자가의 마지막 순간에도 자신의 입술로 아버지께 기도드리며 지상 생활을 마치셨다(누가복음 23:46). 주님은 가끔 홀로 기도하시기 위하여 한적한 곳이나 산을 찾으셨다. 때로는 홀로 기도하셨고(마태복음 14:13), 때로는 제자들과 함께 기도하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 405,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            106
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "예수님께서는 개개인들을 위하여, 예를 들어 베드로를 위하여 기도하셨고, 자기에게 주신 자들을 위하여 기도하셨다(요한복음 17:9, 요한복음 17:20). 겟세마네에서는 아버지의 뜻에 복종할 것을 기도하셨다(마태복음 26:42). 열두 제자들에게 기도하는 법을 가르쳐 주셨다(마태복음 6:9-13). 기도로써 시험을 극복하셨고, 이적을 행하셨으며, 죽음을 이기셨고, 하나님께 영광을 돌리셨다.",
+          "evidence_start": 407,
+          "evidence_end": 625,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            106,
+            107
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "기도 생활",
+        "하나님 의지",
+        "아버지 뜻 복종"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "지속적 기도 또는 모든 일에서 기도 5, 하나님의 뜻에 복종 또는 의지 5. 성경적 근거 있는 동의 설명 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 138,
+      "question_id": "014-138",
+      "lesson_question_no": 8,
+      "question": "온유함이란 단어의 뜻은 무엇인가?",
+      "answer": "사나움과 다툼을 싫어하는 마음의 자세이며 상대방을 얌전하고 상냥하게 대하는 것이다.",
+      "explanation": "107쪽 제6항 첫 두 문장에 정의가 있다. 온유는 거칠고 다투는 태도와 반대된다.",
+      "section_id": "s6",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "온유는 사나움과 다툼을 싫어하는 마음의 자세이다(토레이). 온유는 상대방에게 얌전하고 상냥하게 보이는 것을 말한다.",
+          "evidence_start": 0,
+          "evidence_end": 64,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            107
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "사나움과 다툼을 싫어함",
+        "상냥함"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "다툼을 피하는 마음 5, 부드럽고 상냥하게 대함 5."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 139,
+      "question_id": "014-139",
+      "lesson_question_no": 9,
+      "question": "예수님이 온유하셨다는 것을 증명하라.",
+      "answer": "스스로 마음이 온유하고 겸손하다고 말씀하셨으며, 상한 갈대를 꺾지 않고 연기나는 심지를 끄지 않으시는 모습으로 온유함을 보여 주셨다.",
+      "explanation": "107쪽 제6항의 마태복음 11:29와 마태복음 12:20이 근거이다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "마태복음 11:29",
+        "마태복음 12:20"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "온유는 사나움과 다툼을 싫어하는 마음의 자세이다(토레이). 온유는 상대방에게 얌전하고 상냥하게 보이는 것을 말한다. 예수님은 스스로 자신이 온유하다고 말씀하시면서 『{{q14}}』(마태복음 11:29)고 하셨다. 바울은 고린도 교회 성도들에게 이렇게 물었다. 『{{q15}}』(고린도전서 4:21). 우리는 그리스도인으로서 온유를 배워야 한다. 갈라디아서 6:1에 『{{q16}}』고 기록되어 있다. 예수님은 상한 갈대를 꺾지 아니하시며 연기나는 심지도 끄지 아니하는데서 자신의 온유함을 보여주셨다(마태복음 12:20).",
+          "evidence_start": 0,
+          "evidence_end": 291,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            107
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "마음이 온유",
+        "상한 갈대",
+        "연기나는 심지"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "자신의 말씀 5, 행동의 증거 5."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 11:29",
+            "start": 10,
+            "end": 20,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 11,
+            "start_verse": 29,
+            "end_verse": 29
+          },
+          {
+            "display_text": "마태복음 12:20",
+            "start": 22,
+            "end": 32,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 12,
+            "start_verse": 20,
+            "end_verse": 20
+          }
+        ]
+      }
+    },
+    {
+      "number": 140,
+      "question_id": "014-140",
+      "lesson_question_no": 10,
+      "question": "예수님은 자기 겸손을 어떻게 제시하셨는가?",
+      "answer": "자기 영광이 아니라 아버지 영광을 구하시고, 선전을 피하시며, 세리와 죄인들과 어울리시고, 난폭한 대우에도 침묵하시며, 제자들의 발을 씻기시고 십자가 죽음에까지 순종하셨다.",
+      "explanation": "107쪽 제7항의 사례들이다. 교재에는 '죄수들'이라고 인쇄되어 있으나 연결 성구 누가복음 15:1-2의 실제 앱 본문은 대조가 필요하다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "요한복음 8:50",
+        "누가복음 15:1-2",
+        "이사야 53:7",
+        "베드로전서 2:23",
+        "요한복음 13:4-5",
+        "빌립보서 2:8"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "예수님은 온유하시고 또 겸손하셨다(마태복음 11:29). 그는 겸손하셔서 자기 자신의 영광을 구하지 아니하시고, 아버지의 영광만을 구하셨다(요한복음 8:50). 주님은 널리 알려지는 것과 자만심을 일으키는 터무니없는 선전을 피하셨다. 예수님의 겸손은 세리와 죄수들과 어울리심을 스스로 허용하셨다(누가복음 15:1-2). 예수님의 겸손은 난폭하게 취급 받으시면서도 침묵을 지키심으로 나타내셨다(이사야 53:7; 베드로전서 2:23). 또 자신의 제자들의 발을 씻기심으로써 자신의 겸손을 나타내셨다(요한복음 13:4-5). 또 빌립보서 2:8에는 『{{q17}}』고 기록되어 있다.",
+          "evidence_start": 0,
+          "evidence_end": 323,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            107
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아버지 영광",
+        "선전 피함",
+        "세리와 어울림",
+        "침묵",
+        "발 씻김",
+        "십자가까지 순종"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 5가지 이상 10점, 각 2점. 핵심 겸손의 사례를 동의 표현으로 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "누가복음 15:1-2",
+            "start": 46,
+            "end": 57,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 15,
+            "start_verse": 1,
+            "end_verse": 2
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 108,
+  "review_pages": [
+    108,
+    109
+  ],
+  "notes": [
+    "103–109쪽 사진을 육안 전사. 페이지 간 문장 연결 및 성구 주소 정규화. 105쪽 요한복음 1장 연속 절 주소 확장. 장 단위 참조는 장 번호 그대로 표시.",
+    "인용 source_quote는 교재 원문이며 앱 한킹2 실제 본문 대조는 미완료. 부분 인용은 원문 범위를 유지. 106쪽 기도 관련 참조 및 107쪽 죄수 표기는 인쇄 원문 보존, 실제 DB 대조 시 검토 필요.",
+    "정답·해설·부분점수는 교재 근거 AI 작성. evidence는 원문 텍스트 UTF16 반개구간; 앱 렌더링 후 위치 변환 필요. 힌트는 입력 보존 및 무감점, 보라색 강조."
+  ]
+}
