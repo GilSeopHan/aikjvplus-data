@@ -1,0 +1,4019 @@
+{
+  "scope": "1–16",
+  "status": "partial_not_final_verified",
+  "date": "2026-12-17",
+  "baseline_commit": "fc318ca6a9ba2be671312d9de3eb7090abf2d588",
+  "source": {
+    "file": "6종대역성경_최종20260921_흠정역교체OK_한글 이텔릭체 수정중2(7).xlsx",
+    "sheet": "5kjvheidsql0613csv",
+    "column": "한글킹제임스2",
+    "unique_verses": 31102,
+    "sha256": "b17e29fc9bc8412ef95844ab1f9b60f11dce4236e4edc6fd86865237ede32519",
+    "app_database_identity_verified": false
+  },
+  "checks": {
+    "VERIFY_001": {
+      "status": "partial",
+      "lesson15_16_photos_transcribed": true,
+      "prior_1_14_final_proofread_pending": true
+    },
+    "VERIFY_002": {
+      "status": "xlsx_preliminary_comparison_only",
+      "reference_presence": 388,
+      "normalized_comparison": {
+        "exact_normalized": 26,
+        "needs_manual_alignment": 274,
+        "contained_normalized": 88
+      },
+      "by_lesson": {
+        "1": {
+          "exact_normalized": 2,
+          "needs_manual_alignment": 10,
+          "contained_normalized": 2
+        },
+        "2": {
+          "needs_manual_alignment": 30,
+          "contained_normalized": 3,
+          "exact_normalized": 4
+        },
+        "3": {
+          "contained_normalized": 1,
+          "needs_manual_alignment": 26,
+          "exact_normalized": 2
+        },
+        "4": {
+          "needs_manual_alignment": 8,
+          "contained_normalized": 2
+        },
+        "5": {
+          "contained_normalized": 4,
+          "needs_manual_alignment": 12
+        },
+        "6": {
+          "needs_manual_alignment": 52,
+          "contained_normalized": 3
+        },
+        "7": {
+          "needs_manual_alignment": 21
+        },
+        "8": {
+          "needs_manual_alignment": 5,
+          "contained_normalized": 2,
+          "exact_normalized": 1
+        },
+        "9": {
+          "needs_manual_alignment": 14,
+          "contained_normalized": 5,
+          "exact_normalized": 2
+        },
+        "10": {
+          "needs_manual_alignment": 6,
+          "contained_normalized": 1
+        },
+        "11": {
+          "needs_manual_alignment": 22,
+          "contained_normalized": 8
+        },
+        "12": {
+          "exact_normalized": 6,
+          "needs_manual_alignment": 19,
+          "contained_normalized": 15
+        },
+        "13": {
+          "needs_manual_alignment": 8,
+          "contained_normalized": 10
+        },
+        "14": {
+          "needs_manual_alignment": 11,
+          "contained_normalized": 4,
+          "exact_normalized": 4
+        },
+        "15": {
+          "needs_manual_alignment": 7,
+          "contained_normalized": 3
+        },
+        "16": {
+          "contained_normalized": 25,
+          "needs_manual_alignment": 23,
+          "exact_normalized": 5
+        }
+      },
+      "items": [
+        {
+          "lesson": 1,
+          "id": "q01",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 1,
+          "id": "q02",
+          "book_no": 19,
+          "chapter": 14,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q03",
+          "book_no": 19,
+          "chapter": 19,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q04",
+          "book_no": 45,
+          "chapter": 1,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q05",
+          "book_no": 45,
+          "chapter": 2,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q06",
+          "book_no": 44,
+          "chapter": 17,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 1,
+          "id": "q07",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q08",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q09",
+          "book_no": 19,
+          "chapter": 94,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q10",
+          "book_no": 19,
+          "chapter": 36,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q11",
+          "book_no": 43,
+          "chapter": 11,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q12",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 1,
+          "id": "q13",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 1,
+          "id": "q14",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q01",
+          "book_no": 43,
+          "chapter": 1,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q02",
+          "book_no": 62,
+          "chapter": 4,
+          "verse": 12,
+          "end_verse": 12,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q03",
+          "book_no": 2,
+          "chapter": 33,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q04",
+          "book_no": 2,
+          "chapter": 33,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 17,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q06",
+          "book_no": 24,
+          "chapter": 10,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q07",
+          "book_no": 44,
+          "chapter": 14,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q08",
+          "book_no": 52,
+          "chapter": 1,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q09",
+          "book_no": 14,
+          "chapter": 16,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q10",
+          "book_no": 19,
+          "chapter": 94,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q11",
+          "book_no": 42,
+          "chapter": 24,
+          "verse": 39,
+          "end_verse": 39,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q12",
+          "book_no": 43,
+          "chapter": 4,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q13",
+          "book_no": 54,
+          "chapter": 1,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q14",
+          "book_no": 54,
+          "chapter": 6,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q15",
+          "book_no": 5,
+          "chapter": 6,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q16",
+          "book_no": 23,
+          "chapter": 44,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q17",
+          "book_no": 23,
+          "chapter": 45,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q18",
+          "book_no": 19,
+          "chapter": 90,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q19",
+          "book_no": 54,
+          "chapter": 1,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q20",
+          "book_no": 9,
+          "chapter": 15,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q21",
+          "book_no": 39,
+          "chapter": 3,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q22",
+          "book_no": 59,
+          "chapter": 1,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q23",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q24",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q25",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q26",
+          "book_no": 18,
+          "chapter": 42,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q27",
+          "book_no": 19,
+          "chapter": 33,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q28",
+          "book_no": 24,
+          "chapter": 32,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q29",
+          "book_no": 19,
+          "chapter": 139,
+          "verse": 7,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q30",
+          "book_no": 24,
+          "chapter": 23,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q31",
+          "book_no": 49,
+          "chapter": 1,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 2,
+          "id": "q32",
+          "book_no": 13,
+          "chapter": 28,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q33",
+          "book_no": 14,
+          "chapter": 16,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q34",
+          "book_no": 19,
+          "chapter": 94,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q35",
+          "book_no": 27,
+          "chapter": 2,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q36",
+          "book_no": 18,
+          "chapter": 42,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 2,
+          "id": "q37",
+          "book_no": 23,
+          "chapter": 40,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 3,
+          "id": "q01",
+          "book_no": 45,
+          "chapter": 6,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 3,
+          "id": "q02",
+          "book_no": 35,
+          "chapter": 1,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q03",
+          "book_no": 2,
+          "chapter": 15,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q04",
+          "book_no": 9,
+          "chapter": 2,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q05",
+          "book_no": 23,
+          "chapter": 6,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q06",
+          "book_no": 60,
+          "chapter": 1,
+          "verse": 15,
+          "end_verse": 16,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q07",
+          "book_no": 49,
+          "chapter": 2,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q08",
+          "book_no": 62,
+          "chapter": 4,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 3,
+          "id": "q09",
+          "book_no": 62,
+          "chapter": 4,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q10",
+          "book_no": 43,
+          "chapter": 16,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 3,
+          "id": "q11",
+          "book_no": 46,
+          "chapter": 1,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q12",
+          "book_no": 5,
+          "chapter": 7,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q13",
+          "book_no": 19,
+          "chapter": 36,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q14",
+          "book_no": 19,
+          "chapter": 33,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q15",
+          "book_no": 55,
+          "chapter": 2,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q16",
+          "book_no": 46,
+          "chapter": 10,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q17",
+          "book_no": 19,
+          "chapter": 103,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q18",
+          "book_no": 5,
+          "chapter": 4,
+          "verse": 31,
+          "end_verse": 31,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q19",
+          "book_no": 40,
+          "chapter": 5,
+          "verse": 45,
+          "end_verse": 45,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q20",
+          "book_no": 2,
+          "chapter": 20,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q21",
+          "book_no": 19,
+          "chapter": 103,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q22",
+          "book_no": 19,
+          "chapter": 103,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q23",
+          "book_no": 19,
+          "chapter": 32,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q24",
+          "book_no": 19,
+          "chapter": 51,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q25",
+          "book_no": 5,
+          "chapter": 32,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q26",
+          "book_no": 19,
+          "chapter": 19,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q27",
+          "book_no": 23,
+          "chapter": 45,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q28",
+          "book_no": 9,
+          "chapter": 2,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 3,
+          "id": "q29",
+          "book_no": 1,
+          "chapter": 18,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q01",
+          "book_no": 5,
+          "chapter": 6,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q02",
+          "book_no": 51,
+          "chapter": 2,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q03",
+          "book_no": 23,
+          "chapter": 55,
+          "verse": 8,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q04",
+          "book_no": 40,
+          "chapter": 3,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q05",
+          "book_no": 40,
+          "chapter": 28,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q06",
+          "book_no": 47,
+          "chapter": 13,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 4,
+          "id": "q07",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q08",
+          "book_no": 62,
+          "chapter": 5,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q09",
+          "book_no": 1,
+          "chapter": 1,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 4,
+          "id": "q10",
+          "book_no": 43,
+          "chapter": 1,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 5,
+          "id": "q01",
+          "book_no": 40,
+          "chapter": 6,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 5,
+          "id": "q02",
+          "book_no": 43,
+          "chapter": 1,
+          "verse": 12,
+          "end_verse": 12,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q03",
+          "book_no": 19,
+          "chapter": 68,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q04",
+          "book_no": 2,
+          "chapter": 4,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 8,
+          "verse": 44,
+          "end_verse": 44,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q06",
+          "book_no": 47,
+          "chapter": 6,
+          "verse": 17,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q07",
+          "book_no": 18,
+          "chapter": 23,
+          "verse": 3,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q08",
+          "book_no": 19,
+          "chapter": 28,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q09",
+          "book_no": 40,
+          "chapter": 27,
+          "verse": 46,
+          "end_verse": 46,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 5,
+          "id": "q10",
+          "book_no": 48,
+          "chapter": 6,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q11",
+          "book_no": 2,
+          "chapter": 20,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q12",
+          "book_no": 43,
+          "chapter": 13,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 5,
+          "id": "q13",
+          "book_no": 60,
+          "chapter": 1,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q14",
+          "book_no": 43,
+          "chapter": 9,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 5,
+          "id": "q15",
+          "book_no": 45,
+          "chapter": 1,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 5,
+          "id": "q16",
+          "book_no": 19,
+          "chapter": 46,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q01",
+          "book_no": 43,
+          "chapter": 6,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q02",
+          "book_no": 18,
+          "chapter": 28,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q03",
+          "book_no": 19,
+          "chapter": 19,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q04",
+          "book_no": 10,
+          "chapter": 23,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q05",
+          "book_no": 1,
+          "chapter": 20,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q06",
+          "book_no": 45,
+          "chapter": 3,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 6,
+          "id": "q07",
+          "book_no": 5,
+          "chapter": 4,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q08",
+          "book_no": 5,
+          "chapter": 6,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q09",
+          "book_no": 21,
+          "chapter": 12,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q10",
+          "book_no": 12,
+          "chapter": 17,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q11",
+          "book_no": 9,
+          "chapter": 15,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q12",
+          "book_no": 20,
+          "chapter": 29,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q13",
+          "book_no": 42,
+          "chapter": 21,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 6,
+          "id": "q14",
+          "book_no": 42,
+          "chapter": 21,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q15",
+          "book_no": 58,
+          "chapter": 10,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q16",
+          "book_no": 18,
+          "chapter": 15,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q17",
+          "book_no": 60,
+          "chapter": 5,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 6,
+          "id": "q18",
+          "book_no": 5,
+          "chapter": 13,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q19",
+          "book_no": 60,
+          "chapter": 2,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q20",
+          "book_no": 19,
+          "chapter": 22,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q21",
+          "book_no": 44,
+          "chapter": 9,
+          "verse": 31,
+          "end_verse": 31,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q22",
+          "book_no": 44,
+          "chapter": 10,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q23",
+          "book_no": 20,
+          "chapter": 8,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q24",
+          "book_no": 19,
+          "chapter": 111,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q25",
+          "book_no": 20,
+          "chapter": 15,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q26",
+          "book_no": 23,
+          "chapter": 33,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q27",
+          "book_no": 20,
+          "chapter": 14,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q28",
+          "book_no": 19,
+          "chapter": 19,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q29",
+          "book_no": 19,
+          "chapter": 19,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q30",
+          "book_no": 58,
+          "chapter": 12,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q31",
+          "book_no": 66,
+          "chapter": 15,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q32",
+          "book_no": 5,
+          "chapter": 10,
+          "verse": 12,
+          "end_verse": 12,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q33",
+          "book_no": 9,
+          "chapter": 12,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q34",
+          "book_no": 19,
+          "chapter": 130,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q35",
+          "book_no": 6,
+          "chapter": 4,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q36",
+          "book_no": 66,
+          "chapter": 14,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q37",
+          "book_no": 19,
+          "chapter": 5,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q38",
+          "book_no": 19,
+          "chapter": 2,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q39",
+          "book_no": 2,
+          "chapter": 20,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q40",
+          "book_no": 10,
+          "chapter": 23,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q41",
+          "book_no": 14,
+          "chapter": 19,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q42",
+          "book_no": 47,
+          "chapter": 7,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q43",
+          "book_no": 19,
+          "chapter": 147,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q44",
+          "book_no": 19,
+          "chapter": 103,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q45",
+          "book_no": 44,
+          "chapter": 10,
+          "verse": 35,
+          "end_verse": 35,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q46",
+          "book_no": 19,
+          "chapter": 103,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q47",
+          "book_no": 42,
+          "chapter": 1,
+          "verse": 50,
+          "end_verse": 50,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q48",
+          "book_no": 19,
+          "chapter": 112,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q49",
+          "book_no": 20,
+          "chapter": 14,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q50",
+          "book_no": 20,
+          "chapter": 16,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q51",
+          "book_no": 39,
+          "chapter": 3,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q52",
+          "book_no": 23,
+          "chapter": 8,
+          "verse": 12,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q53",
+          "book_no": 19,
+          "chapter": 145,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q54",
+          "book_no": 20,
+          "chapter": 10,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 6,
+          "id": "q55",
+          "book_no": 19,
+          "chapter": 86,
+          "verse": 11,
+          "end_verse": 11,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q01",
+          "book_no": 48,
+          "chapter": 4,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q02",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q03",
+          "book_no": 4,
+          "chapter": 24,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q04",
+          "book_no": 1,
+          "chapter": 49,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q05",
+          "book_no": 23,
+          "chapter": 11,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q06",
+          "book_no": 33,
+          "chapter": 5,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q07",
+          "book_no": 23,
+          "chapter": 7,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q08",
+          "book_no": 27,
+          "chapter": 9,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q09",
+          "book_no": 23,
+          "chapter": 40,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q10",
+          "book_no": 23,
+          "chapter": 9,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q11",
+          "book_no": 28,
+          "chapter": 11,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q12",
+          "book_no": 23,
+          "chapter": 53,
+          "verse": 4,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q13",
+          "book_no": 47,
+          "chapter": 5,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q14",
+          "book_no": 38,
+          "chapter": 9,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q15",
+          "book_no": 19,
+          "chapter": 69,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q16",
+          "book_no": 19,
+          "chapter": 34,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q17",
+          "book_no": 19,
+          "chapter": 22,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q18",
+          "book_no": 19,
+          "chapter": 22,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q19",
+          "book_no": 19,
+          "chapter": 16,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q20",
+          "book_no": 44,
+          "chapter": 10,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 7,
+          "id": "q21",
+          "book_no": 60,
+          "chapter": 2,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q01",
+          "book_no": 19,
+          "chapter": 51,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q02",
+          "book_no": 19,
+          "chapter": 58,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q03",
+          "book_no": 23,
+          "chapter": 7,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q04",
+          "book_no": 42,
+          "chapter": 1,
+          "verse": 34,
+          "end_verse": 34,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 8,
+          "id": "q05",
+          "book_no": 54,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 8,
+          "id": "q06",
+          "book_no": 45,
+          "chapter": 8,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q07",
+          "book_no": 45,
+          "chapter": 8,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 8,
+          "id": "q08",
+          "book_no": 46,
+          "chapter": 4,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q01",
+          "book_no": 45,
+          "chapter": 10,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q02",
+          "book_no": 19,
+          "chapter": 110,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q03",
+          "book_no": 23,
+          "chapter": 7,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q04",
+          "book_no": 23,
+          "chapter": 9,
+          "verse": 6,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 30,
+          "end_verse": 30,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q06",
+          "book_no": 33,
+          "chapter": 5,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q07",
+          "book_no": 2,
+          "chapter": 3,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q08",
+          "book_no": 43,
+          "chapter": 8,
+          "verse": 58,
+          "end_verse": 58,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q09",
+          "book_no": 41,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q10",
+          "book_no": 41,
+          "chapter": 2,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q11",
+          "book_no": 40,
+          "chapter": 28,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q12",
+          "book_no": 43,
+          "chapter": 9,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q13",
+          "book_no": 42,
+          "chapter": 4,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q14",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q15",
+          "book_no": 45,
+          "chapter": 1,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q16",
+          "book_no": 33,
+          "chapter": 5,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q17",
+          "book_no": 58,
+          "chapter": 13,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q18",
+          "book_no": 41,
+          "chapter": 1,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q19",
+          "book_no": 43,
+          "chapter": 15,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 9,
+          "id": "q20",
+          "book_no": 56,
+          "chapter": 3,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 9,
+          "id": "q21",
+          "book_no": 55,
+          "chapter": 2,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q01",
+          "book_no": 54,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q02",
+          "book_no": 54,
+          "chapter": 3,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q03",
+          "book_no": 46,
+          "chapter": 11,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 10,
+          "id": "q04",
+          "book_no": 44,
+          "chapter": 2,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q06",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 30,
+          "end_verse": 30,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 10,
+          "id": "q07",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q01",
+          "book_no": 43,
+          "chapter": 5,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q02",
+          "book_no": 5,
+          "chapter": 6,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q03",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 30,
+          "end_verse": 30,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q04",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q05",
+          "book_no": 51,
+          "chapter": 1,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q06",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 33,
+          "end_verse": 33,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q07",
+          "book_no": 50,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 6,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q08",
+          "book_no": 43,
+          "chapter": 17,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q09",
+          "book_no": 43,
+          "chapter": 1,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q10",
+          "book_no": 62,
+          "chapter": 5,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q11",
+          "book_no": 56,
+          "chapter": 2,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q12",
+          "book_no": 58,
+          "chapter": 1,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q13",
+          "book_no": 65,
+          "chapter": 1,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q14",
+          "book_no": 51,
+          "chapter": 2,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q15",
+          "book_no": 40,
+          "chapter": 17,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q16",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q17",
+          "book_no": 58,
+          "chapter": 1,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q18",
+          "book_no": 43,
+          "chapter": 6,
+          "verse": 57,
+          "end_verse": 57,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q19",
+          "book_no": 43,
+          "chapter": 5,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q20",
+          "book_no": 43,
+          "chapter": 6,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q21",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q22",
+          "book_no": 43,
+          "chapter": 8,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q23",
+          "book_no": 43,
+          "chapter": 5,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q24",
+          "book_no": 42,
+          "chapter": 22,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q25",
+          "book_no": 46,
+          "chapter": 11,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 11,
+          "id": "q26",
+          "book_no": 58,
+          "chapter": 7,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q27",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q28",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q29",
+          "book_no": 46,
+          "chapter": 15,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 11,
+          "id": "q30",
+          "book_no": 46,
+          "chapter": 15,
+          "verse": 27,
+          "end_verse": 28,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q01",
+          "book_no": 54,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q02",
+          "book_no": 58,
+          "chapter": 2,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q03",
+          "book_no": 40,
+          "chapter": 1,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q04",
+          "book_no": 42,
+          "chapter": 2,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q05",
+          "book_no": 48,
+          "chapter": 4,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q06",
+          "book_no": 44,
+          "chapter": 13,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q07",
+          "book_no": 58,
+          "chapter": 7,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q08",
+          "book_no": 43,
+          "chapter": 1,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q09",
+          "book_no": 58,
+          "chapter": 2,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q10",
+          "book_no": 62,
+          "chapter": 4,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q11",
+          "book_no": 42,
+          "chapter": 2,
+          "verse": 40,
+          "end_verse": 40,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q12",
+          "book_no": 42,
+          "chapter": 2,
+          "verse": 46,
+          "end_verse": 46,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q13",
+          "book_no": 42,
+          "chapter": 2,
+          "verse": 52,
+          "end_verse": 52,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q14",
+          "book_no": 58,
+          "chapter": 5,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q15",
+          "book_no": 58,
+          "chapter": 2,
+          "verse": 18,
+          "end_verse": 18,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q16",
+          "book_no": 58,
+          "chapter": 2,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q17",
+          "book_no": 41,
+          "chapter": 6,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q18",
+          "book_no": 42,
+          "chapter": 3,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q19",
+          "book_no": 40,
+          "chapter": 4,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q20",
+          "book_no": 43,
+          "chapter": 4,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q21",
+          "book_no": 43,
+          "chapter": 19,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q22",
+          "book_no": 43,
+          "chapter": 4,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q23",
+          "book_no": 40,
+          "chapter": 8,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q24",
+          "book_no": 41,
+          "chapter": 10,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q25",
+          "book_no": 43,
+          "chapter": 11,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q26",
+          "book_no": 40,
+          "chapter": 9,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q27",
+          "book_no": 40,
+          "chapter": 23,
+          "verse": 37,
+          "end_verse": 37,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q28",
+          "book_no": 41,
+          "chapter": 3,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q29",
+          "book_no": 58,
+          "chapter": 5,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q30",
+          "book_no": 43,
+          "chapter": 11,
+          "verse": 33,
+          "end_verse": 33,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q31",
+          "book_no": 43,
+          "chapter": 11,
+          "verse": 35,
+          "end_verse": 35,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q32",
+          "book_no": 40,
+          "chapter": 14,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q33",
+          "book_no": 58,
+          "chapter": 4,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q34",
+          "book_no": 40,
+          "chapter": 26,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q35",
+          "book_no": 42,
+          "chapter": 23,
+          "verse": 46,
+          "end_verse": 46,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q36",
+          "book_no": 58,
+          "chapter": 9,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q37",
+          "book_no": 42,
+          "chapter": 23,
+          "verse": 33,
+          "end_verse": 33,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 12,
+          "id": "q38",
+          "book_no": 58,
+          "chapter": 2,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q39",
+          "book_no": 42,
+          "chapter": 24,
+          "verse": 39,
+          "end_verse": 39,
+          "scope": "full",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 12,
+          "id": "q40",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q01",
+          "book_no": 58,
+          "chapter": 10,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q02",
+          "book_no": 43,
+          "chapter": 17,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q03",
+          "book_no": 58,
+          "chapter": 7,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q04",
+          "book_no": 60,
+          "chapter": 1,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q05",
+          "book_no": 44,
+          "chapter": 4,
+          "verse": 27,
+          "end_verse": 30,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q06",
+          "book_no": 41,
+          "chapter": 1,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q07",
+          "book_no": 42,
+          "chapter": 4,
+          "verse": 34,
+          "end_verse": 34,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q08",
+          "book_no": 60,
+          "chapter": 2,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q09",
+          "book_no": 62,
+          "chapter": 3,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q10",
+          "book_no": 47,
+          "chapter": 5,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q11",
+          "book_no": 58,
+          "chapter": 4,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q12",
+          "book_no": 62,
+          "chapter": 3,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q13",
+          "book_no": 43,
+          "chapter": 8,
+          "verse": 46,
+          "end_verse": 46,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q14",
+          "book_no": 43,
+          "chapter": 18,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q15",
+          "book_no": 40,
+          "chapter": 27,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q16",
+          "book_no": 42,
+          "chapter": 23,
+          "verse": 41,
+          "end_verse": 41,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 13,
+          "id": "q17",
+          "book_no": 40,
+          "chapter": 27,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 13,
+          "id": "q18",
+          "book_no": 42,
+          "chapter": 23,
+          "verse": 47,
+          "end_verse": 47,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q01",
+          "book_no": 44,
+          "chapter": 3,
+          "verse": 14,
+          "end_verse": 14,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q02",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 31,
+          "end_verse": 31,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q03",
+          "book_no": 43,
+          "chapter": 6,
+          "verse": 38,
+          "end_verse": 38,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q04",
+          "book_no": 49,
+          "chapter": 5,
+          "verse": 25,
+          "end_verse": 25,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 13,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q06",
+          "book_no": 47,
+          "chapter": 8,
+          "verse": 9,
+          "end_verse": 9,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q07",
+          "book_no": 43,
+          "chapter": 15,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q08",
+          "book_no": 43,
+          "chapter": 10,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q09",
+          "book_no": 42,
+          "chapter": 15,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q10",
+          "book_no": 42,
+          "chapter": 15,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q11",
+          "book_no": 43,
+          "chapter": 11,
+          "verse": 35,
+          "end_verse": 35,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q12",
+          "book_no": 41,
+          "chapter": 6,
+          "verse": 34,
+          "end_verse": 34,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q13",
+          "book_no": 58,
+          "chapter": 5,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q14",
+          "book_no": 40,
+          "chapter": 11,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q15",
+          "book_no": 46,
+          "chapter": 4,
+          "verse": 21,
+          "end_verse": 21,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q16",
+          "book_no": 48,
+          "chapter": 6,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q17",
+          "book_no": 50,
+          "chapter": 2,
+          "verse": 8,
+          "end_verse": 8,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 14,
+          "id": "q18",
+          "book_no": 50,
+          "chapter": 2,
+          "verse": 5,
+          "end_verse": 5,
+          "scope": "full",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 14,
+          "id": "q19",
+          "book_no": 45,
+          "chapter": 6,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q01",
+          "book_no": 40,
+          "chapter": 7,
+          "verse": 28,
+          "end_verse": 29,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q02",
+          "book_no": 42,
+          "chapter": 4,
+          "verse": 32,
+          "end_verse": 32,
+          "scope": "full",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q03",
+          "book_no": 42,
+          "chapter": 4,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q04",
+          "book_no": 40,
+          "chapter": 23,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q05",
+          "book_no": 40,
+          "chapter": 23,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q06",
+          "book_no": 42,
+          "chapter": 19,
+          "verse": 13,
+          "end_verse": 13,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 15,
+          "id": "q07",
+          "book_no": 40,
+          "chapter": 25,
+          "verse": 41,
+          "end_verse": 41,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 15,
+          "id": "q08",
+          "book_no": 42,
+          "chapter": 23,
+          "verse": 43,
+          "end_verse": 43,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 15,
+          "id": "q09",
+          "book_no": 40,
+          "chapter": 7,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 15,
+          "id": "q10",
+          "book_no": 43,
+          "chapter": 13,
+          "verse": 35,
+          "end_verse": 35,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q01",
+          "book_no": 40,
+          "chapter": 4,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q02",
+          "book_no": 42,
+          "chapter": 13,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q03",
+          "book_no": 40,
+          "chapter": 6,
+          "verse": 33,
+          "end_verse": 33,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q04",
+          "book_no": 41,
+          "chapter": 1,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q05",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q06",
+          "book_no": 43,
+          "chapter": 6,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q07",
+          "book_no": 43,
+          "chapter": 3,
+          "verse": 7,
+          "end_verse": 7,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q08",
+          "book_no": 42,
+          "chapter": 10,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q09",
+          "book_no": 40,
+          "chapter": 12,
+          "verse": 33,
+          "end_verse": 33,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q10",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q11",
+          "book_no": 42,
+          "chapter": 24,
+          "verse": 49,
+          "end_verse": 49,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q12",
+          "book_no": 43,
+          "chapter": 12,
+          "verse": 26,
+          "end_verse": 26,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q13",
+          "book_no": 42,
+          "chapter": 9,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q14",
+          "book_no": 43,
+          "chapter": 21,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q15",
+          "book_no": 42,
+          "chapter": 5,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q16",
+          "book_no": 42,
+          "chapter": 21,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q17",
+          "book_no": 42,
+          "chapter": 22,
+          "verse": 40,
+          "end_verse": 40,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q18",
+          "book_no": 42,
+          "chapter": 10,
+          "verse": 2,
+          "end_verse": 2,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q19",
+          "book_no": 42,
+          "chapter": 6,
+          "verse": 28,
+          "end_verse": 28,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q20",
+          "book_no": 41,
+          "chapter": 11,
+          "verse": 22,
+          "end_verse": 22,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q21",
+          "book_no": 43,
+          "chapter": 20,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q22",
+          "book_no": 40,
+          "chapter": 14,
+          "verse": 27,
+          "end_verse": 27,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q23",
+          "book_no": 43,
+          "chapter": 5,
+          "verse": 39,
+          "end_verse": 39,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q24",
+          "book_no": 43,
+          "chapter": 15,
+          "verse": 20,
+          "end_verse": 20,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q25",
+          "book_no": 40,
+          "chapter": 5,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q26",
+          "book_no": 43,
+          "chapter": 15,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q27",
+          "book_no": 41,
+          "chapter": 5,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q28",
+          "book_no": 41,
+          "chapter": 12,
+          "verse": 30,
+          "end_verse": 30,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q29",
+          "book_no": 40,
+          "chapter": 4,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q30",
+          "book_no": 41,
+          "chapter": 12,
+          "verse": 17,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q31",
+          "book_no": 40,
+          "chapter": 19,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q32",
+          "book_no": 42,
+          "chapter": 6,
+          "verse": 31,
+          "end_verse": 31,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q33",
+          "book_no": 42,
+          "chapter": 12,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q34",
+          "book_no": 40,
+          "chapter": 5,
+          "verse": 42,
+          "end_verse": 42,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q35",
+          "book_no": 40,
+          "chapter": 6,
+          "verse": 19,
+          "end_verse": 19,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q36",
+          "book_no": 42,
+          "chapter": 12,
+          "verse": 1,
+          "end_verse": 1,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q37",
+          "book_no": 40,
+          "chapter": 23,
+          "verse": 3,
+          "end_verse": 3,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q38",
+          "book_no": 40,
+          "chapter": 11,
+          "verse": 29,
+          "end_verse": 29,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q39",
+          "book_no": 41,
+          "chapter": 10,
+          "verse": 44,
+          "end_verse": 44,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q40",
+          "book_no": 43,
+          "chapter": 15,
+          "verse": 12,
+          "end_verse": 12,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q41",
+          "book_no": 40,
+          "chapter": 18,
+          "verse": 10,
+          "end_verse": 10,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q42",
+          "book_no": 40,
+          "chapter": 5,
+          "verse": 24,
+          "end_verse": 24,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q43",
+          "book_no": 42,
+          "chapter": 17,
+          "verse": 4,
+          "end_verse": 4,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q44",
+          "book_no": 42,
+          "chapter": 6,
+          "verse": 37,
+          "end_verse": 37,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q45",
+          "book_no": 40,
+          "chapter": 5,
+          "verse": 48,
+          "end_verse": 48,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q46",
+          "book_no": 42,
+          "chapter": 6,
+          "verse": 36,
+          "end_verse": 36,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q47",
+          "book_no": 40,
+          "chapter": 10,
+          "verse": 16,
+          "end_verse": 16,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q48",
+          "book_no": 40,
+          "chapter": 7,
+          "verse": 6,
+          "end_verse": 6,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q49",
+          "book_no": 41,
+          "chapter": 16,
+          "verse": 15,
+          "end_verse": 15,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q50",
+          "book_no": 42,
+          "chapter": 24,
+          "verse": 47,
+          "end_verse": 47,
+          "scope": "partial",
+          "state": "exact_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q51",
+          "book_no": 43,
+          "chapter": 21,
+          "verse": 15,
+          "end_verse": 17,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        },
+        {
+          "lesson": 16,
+          "id": "q52",
+          "book_no": 42,
+          "chapter": 12,
+          "verse": 40,
+          "end_verse": 40,
+          "scope": "partial",
+          "state": "contained_normalized"
+        },
+        {
+          "lesson": 16,
+          "id": "q53",
+          "book_no": 43,
+          "chapter": 14,
+          "verse": 23,
+          "end_verse": 23,
+          "scope": "partial",
+          "state": "needs_manual_alignment"
+        }
+      ],
+      "method": "NFC, strip non-alphanumeric Korean and punctuation including formatting symbols; exact and substring indicate text alignment only, not final verification. Other results require manual alignment."
+    },
+    "VERIFY_003": {
+      "status": "partial",
+      "link_count": 1061,
+      "link_range_invalid": 0,
+      "new_lesson15": {
+        "links": 90,
+        "errors": [],
+        "quotes": 10,
+        "evidence": 12
+      },
+      "new_lesson16": {
+        "links": 61,
+        "errors": [],
+        "quotes": 53,
+        "evidence": 10
+      },
+      "app_rendering_tested": false,
+      "all_160_answer_semantic_final_review_pending": true
+    },
+    "VERIFY_004": {
+      "status": "partial_release",
+      "manifest_version": "1.3.0"
+    }
+  },
+  "notes": [
+    "110쪽 중복 촬영 1장 제외. 110~115쪽 육안 전사, 페이지간 문장 연결, 성구 주소 정규화. 115쪽 43~49로 인쇄된 문항 번호는 연속번호 143~149로 정정.",
+    "한킹2 대역 엑셀의 실제 열 대조를 시행했으나 실제 앱 DB 동일 여부 미확인. source_quote는 교재 원문, reference_hkjv2_quote는 엑셀 대조 참고 문구. 기호와 앞뒤 문장 연결은 앱 렌더링 검증 필요.",
+    "원문 의심 참조: 마태복음 16:16-18(금식, 6:16-18 가능), 마태복음 25:48(절 없음, 링크 제외), 누가복음 11:20(하늘 아버지, 11:2 가능), 마태복음 23장 여덟 경고에서 29절 누락. 마태복음 13:1-18은 열매 수확량 설명 23절까지도 참고. 원문 유지, 최종 교정 보류.",
+    "정답·해설·부분점수는 교재 근거 AI 작성. 원문에 대한 교리적 해석은 교재와 별개로 검토 필요(열매 없는 나무 및 지옥 언급을 교회 시대 성도의 구원 상실로 연결하지 않음). 힌트 오프셋 UTF16 원문 기준; 표시문 변환 시 재매핑 필요.",
+    "116~122쪽 육안 전사. 본문 20개 명령. 151번의 잡지 147개와 복음서 20개 주제는 구별, 서신서·요한계시록의 정확한 명령 개수는 교재가 명시하지 않아 공식 해답지 확인 전 수동 검토 필수.",
+    "source_quote는 교재 원문이며 실제 앱 한킹2 DB 대조 미완료. 첨부 엑셀 한킹2 열의 절 존재 여부 검사는 별도 기록.",
+    "정답·해설·부분점수는 교재 근거 AI 작성. 세대주의적 적용 구분과 구원 보장 관련 보충은 해설로만 제공. 힌트는 UTF16 원문 위치; 앱 표기 변환 후 위치 재매핑 필요."
+  ],
+  "prior_pending": "1–14 full proofreading, numerical rubric and hint page completeness, actual app database comparison and UI test remain pending."
+}

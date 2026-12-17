@@ -1,0 +1,1660 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-015",
+  "lesson_no": 15,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 가르침",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "images": [
+      "26621.webp",
+      "26622.webp",
+      "26623.webp",
+      "26624.webp",
+      "26625.webp",
+      "26626.webp",
+      "26627.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "110",
+      "text": "본 과목에서는 그리스도께서 지상에 계시는 동안 피력하셨던 중요한 가르침을 요약해 보려고 한다. 예수님께서는 지상 사역을 통하여 세 가지의 긴 설교를 하셨다. 첫 번째는 마태복음 5장, 마태복음 6장, 마태복음 7장까지의 산상설교, 두 번째는 마태복음 24장과 마태복음 25장의 감람산 설교, 세 번째는 요한복음 13장, 요한복음 14장, 요한복음 15장, 요한복음 16장, 요한복음 17장 일부와 여러 개의 짧은 말씀을 포함한 다락방 설교등이다. 혹자는 산상설교에서 주님은 18개의 주제를 다루셨다고 말한다.\n\n마태복음 7:28-29에 『{{q01}}』고 기록되어 있다. 또 누가복음 4:32에는 『{{q02}}』고 기록되어 있다. 또 『{{q03}}』(누가복음 4:22)라고 기록되어 있다. 그 분의 가르치심은 어떤 면에서는 새롭고 혁신적이었으며 인간의 이성에는 모순되는 것이었다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 5장",
+          "start": 94,
+          "end": 101,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 48
+        },
+        {
+          "display_text": "마태복음 6장",
+          "start": 103,
+          "end": 110,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 1,
+          "end_verse": 34
+        },
+        {
+          "display_text": "마태복음 7장",
+          "start": 112,
+          "end": 119,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 7,
+          "start_verse": 1,
+          "end_verse": 29
+        },
+        {
+          "display_text": "마태복음 24장",
+          "start": 135,
+          "end": 143,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 24,
+          "start_verse": 1,
+          "end_verse": 51
+        },
+        {
+          "display_text": "마태복음 25장",
+          "start": 145,
+          "end": 153,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 1,
+          "end_verse": 46
+        },
+        {
+          "display_text": "요한복음 13장",
+          "start": 169,
+          "end": 177,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 1,
+          "end_verse": 38
+        },
+        {
+          "display_text": "요한복음 14장",
+          "start": 179,
+          "end": 187,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 1,
+          "end_verse": 31
+        },
+        {
+          "display_text": "요한복음 15장",
+          "start": 189,
+          "end": 197,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 1,
+          "end_verse": 27
+        },
+        {
+          "display_text": "요한복음 16장",
+          "start": 199,
+          "end": 207,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 1,
+          "end_verse": 33
+        },
+        {
+          "display_text": "요한복음 17장",
+          "start": 209,
+          "end": 217,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 1,
+          "end_verse": 26
+        },
+        {
+          "display_text": "마태복음 7:28-29",
+          "start": 286,
+          "end": 298,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 7,
+          "start_verse": 28,
+          "end_verse": 29
+        },
+        {
+          "display_text": "누가복음 4:32",
+          "start": 322,
+          "end": 331,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 32,
+          "end_verse": 32
+        },
+        {
+          "display_text": "누가복음 4:22",
+          "start": 366,
+          "end": 375,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 22,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 구원에 관한 예수님의 가르침",
+      "pages": "110-111",
+      "text": "예수님께서는 니코데모와의 대화에서 그에게 “거듭나야 된다”고 말씀하셨다(요한복음 3:1-5). 또 사마리아 여인과 말씀을 나누시면서는 그 여인으로 하여금 생명수이신 자신에 대하여 갈급하게 하셨다. 요한복음 6장에서는 자신을 참된 빵으로 묘사하셔서 영혼의 양식에 굶주린 사람들을 배부르게 하셨고 또 예수님 자신이 참회하는 자의 죄를 용서하는 권능을 갖고 계심을 가르치셨으며(누가복음 7:47), 요한복음 10장의 선한 목자에 관한 설교에서는 자신만이 구원에 이르는 문이므로 자신을 통과하지 않고서는 아무도 구원받을 수 없다고 말씀하셨다. 마태복음 11:28-30에서 주님께서는 일꾼들과 짐진 자들에게 그들의 구원과 영혼의 안식을 준비하시고 초청하셨다. 이 경이로운 구원의 초청을 누가복음 14:16-24까지 확대 연장하시어 거리와 골목에서 빈둥거리는 가난한 자들과 불구자들과 소경들과 저는 자들까지도 포함시키셨다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 3:1-5",
+          "start": 40,
+          "end": 50,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 1,
+          "end_verse": 5
+        },
+        {
+          "display_text": "요한복음 6장",
+          "start": 110,
+          "end": 117,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 1,
+          "end_verse": 71
+        },
+        {
+          "display_text": "누가복음 7:47",
+          "start": 208,
+          "end": 217,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 7,
+          "start_verse": 47,
+          "end_verse": 47
+        },
+        {
+          "display_text": "요한복음 10장",
+          "start": 220,
+          "end": 228,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 1,
+          "end_verse": 42
+        },
+        {
+          "display_text": "마태복음 11:28-30",
+          "start": 300,
+          "end": 313,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 11,
+          "start_verse": 28,
+          "end_verse": 30
+        },
+        {
+          "display_text": "누가복음 14:16-24",
+          "start": 379,
+          "end": 392,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 24
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 그리스도인의 일상 생활에 관한 주님의 가르침",
+      "pages": "111-112",
+      "text": "마태복음 5:33-48에서 우리는 맹세하지 말 것과 다른 쪽 뺨도 대주고 원수를 사랑하라는 교훈을 배웠다. 또 마태복음 6:4과 마태복음 19:21에서 예수님께서는 우리에게 구제할 때에는 은밀한 가운데에서 행할 것과 하늘나라에 영원하고 보장된 투자를 하라고 가르치셨다.\n\n예수님은 기도에 대한 위대한 성취를 가르치셨다. 기도는 은밀한 가운데서 하고 쉬지 말고 기도하며, 그 한계와 능력이 무한하다고 가르치셨다(마태복음 6:5-13; 누가복음 11:1-13; 요한복음 14:13-14; 요한복음 16:23-24).\n\n또 주님께서 우리를 용서하시기 전에 우리가 다른 사람을 용서해야 한다고 가르치셨다(마태복음 6:14-15; 마태복음 5:23, 마태복음 5:25). 예수님께서는 마귀에게 시험을 받으시기 전에 금식하셨고 또 그것을 가르치셨다(마태복음 16:16-18; 누가복음 4:2). 주님께서는 우리가 생활의 필요에 대하여 염려하는 것에 관하여 주의를 주시면서 먼저 하나님의 나라와 그 분의 의를 구하면 이러한 것들, 즉 일용할 양식과 거할 처소와 의복들을 마련해 주신다고 가르치셨다(마태복음 6:25-34). 또 우리가 공개적으로 예수님을 우리의 주로 고백하는 것이 필요하다고 가르치셨고(마태복음 10:32-33; 요한복음 9:38), 회심한 자들에게는 집에 돌아가서 친속들에게 주님을 알리라고 명하셨다(마가복음 5:19).\n\n그 분의 교훈은 구원을 받은 자들에게는 구원의 확신을 일깨워 주시는 것이었다(요한복음 3:16, 요한복음 3:18, 요한복음 3:36; 요한복음 5:24). 다락방 설교의 대부분은 믿는 자들을 인도하시고 그들에게 역사하시고 강권하시고 능력을 주시는 내재하시는 성령님의 사역에 관한 것이다(요한복음 14:16-26). 주님께서는 자기를 믿는 자들에게나 제자들에게 안이한 세월을 약속하지 않으시고 이와는 반대로 끊임없는 박해가 있을 것과 그런 경우에 처한 모든 사람에게 도움과 은혜를 주시겠다고 약속하셨다(요한복음 16:1-16; 누가복음 12:11-12).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 5:33-48",
+          "start": 0,
+          "end": 12,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 33,
+          "end_verse": 48
+        },
+        {
+          "display_text": "마태복음 6:4",
+          "start": 62,
+          "end": 70,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "마태복음 19:21",
+          "start": 72,
+          "end": 82,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 19,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "마태복음 6:5-13",
+          "start": 229,
+          "end": 240,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 5,
+          "end_verse": 13
+        },
+        {
+          "display_text": "누가복음 11:1-13",
+          "start": 242,
+          "end": 254,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 11,
+          "start_verse": 1,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 14:13-14",
+          "start": 256,
+          "end": 269,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 13,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 16:23-24",
+          "start": 271,
+          "end": 284,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 23,
+          "end_verse": 24
+        },
+        {
+          "display_text": "마태복음 6:14-15",
+          "start": 334,
+          "end": 346,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 14,
+          "end_verse": 15
+        },
+        {
+          "display_text": "마태복음 5:23",
+          "start": 348,
+          "end": 357,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "마태복음 5:25",
+          "start": 359,
+          "end": 368,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "마태복음 16:16-18",
+          "start": 413,
+          "end": 426,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 16,
+          "start_verse": 16,
+          "end_verse": 18
+        },
+        {
+          "display_text": "누가복음 4:2",
+          "start": 428,
+          "end": 436,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "마태복음 6:25-34",
+          "start": 551,
+          "end": 563,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 25,
+          "end_verse": 34
+        },
+        {
+          "display_text": "마태복음 10:32-33",
+          "start": 610,
+          "end": 623,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 10,
+          "start_verse": 32,
+          "end_verse": 33
+        },
+        {
+          "display_text": "요한복음 9:38",
+          "start": 625,
+          "end": 634,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 9,
+          "start_verse": 38,
+          "end_verse": 38
+        },
+        {
+          "display_text": "마가복음 5:19",
+          "start": 675,
+          "end": 684,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 5,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "요한복음 3:16",
+          "start": 731,
+          "end": 740,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "요한복음 3:18",
+          "start": 742,
+          "end": 751,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "요한복음 3:36",
+          "start": 753,
+          "end": 762,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 36,
+          "end_verse": 36
+        },
+        {
+          "display_text": "요한복음 5:24",
+          "start": 764,
+          "end": 773,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 5,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "요한복음 14:16-26",
+          "start": 849,
+          "end": 862,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 16:1-16",
+          "start": 969,
+          "end": 981,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 1,
+          "end_verse": 16
+        },
+        {
+          "display_text": "누가복음 12:11-12",
+          "start": 983,
+          "end": 996,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 12,
+          "start_verse": 11,
+          "end_verse": 12
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 바리새인들과 거짓 교사들에 대한 가르침",
+      "pages": "112",
+      "text": "예수님께서는 거짓 교사들과 외식하는 자들을 심히 비난하셨다. 마태복음 23:13-36에서는 『{{q04}}』는 말을 여덟 번 반복하셨으며(마태복음 23:13-16, 마태복음 23:23, 마태복음 23:25, 마태복음 23:27), 그들을 일컬어 소경된 인도자와 어리석은 자라고 불렀다. 요한복음 8:44에서 주님께서는 그들이 “아비 마귀”에서 난 자들이라고 매우 강력한 어조로 말씀하셨다. 마태복음 16:6에서는 제자들에게 부활을 부인하는 거짓 교리를 가르치는 바리새인과 사두개인들의 누룩을 주의하라고 경고하셨으며, 마태복음 23:15에서는 거짓 교회 지도자들이 교인을 얻기 위하여서는 최선을 다하는 것 같으나 얻은 후에는 그들을 자신들보다 『{{q05}}』고 말씀하셨다. 또 마태복음 7:15-20에서는 양의 옷을 입고 노략질하는 “이리”로 비유한 거짓 선지자들을 주의하라고 경고하셨다. 누가복음 20:45-47은 서기관들을 조심할 것을 제자들에게 가르치신 하나의 분명한 경고이다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 23:13-36",
+          "start": 34,
+          "end": 47,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 13,
+          "end_verse": 36
+        },
+        {
+          "display_text": "마태복음 23:13-16",
+          "start": 77,
+          "end": 90,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 13,
+          "end_verse": 16
+        },
+        {
+          "display_text": "마태복음 23:23",
+          "start": 92,
+          "end": 102,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "마태복음 23:25",
+          "start": 104,
+          "end": 114,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "마태복음 23:27",
+          "start": 116,
+          "end": 126,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "요한복음 8:44",
+          "start": 160,
+          "end": 169,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 44,
+          "end_verse": 44
+        },
+        {
+          "display_text": "마태복음 16:6",
+          "start": 218,
+          "end": 227,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 16,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "마태복음 23:15",
+          "start": 289,
+          "end": 299,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 23,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "마태복음 7:15-20",
+          "start": 379,
+          "end": 391,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 7,
+          "start_verse": 15,
+          "end_verse": 20
+        },
+        {
+          "display_text": "누가복음 20:45-47",
+          "start": 442,
+          "end": 455,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 20,
+          "start_verse": 45,
+          "end_verse": 47
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 청지기 직분에 대한 가르침",
+      "pages": "112-113",
+      "text": "예수님께서는 돈과 재물을 올바르게 사용하는 것에 대하여 가르쳐 주셨다(누가복음 12:16-34). 재물이란 부자의 개인적인 만족을 위한 것이라고 생각한다면 그것은 바보같은 생각이다. 참다운 재물은 모든 것을 하기 전에 먼저 주님께 드려져야 한다(누가복음 12:33-34).\n\n마가복음 12:41-44에서 과부가 두 렙돈을 연보궤에 넣었을 때 주님은 그 여인을 높이 칭찬하셨다. 여인은 풍족한 중에서 바친 것이 아니라 빈궁한 가운데서 바쳤기 때문이다. 마태복음 25:14-30에서 예수님께서는 하나님께로부터 받은 달란트를 하나님의 영광을 위하여 사용하라고 가르쳐 주셨다. 누가복음 19:11-27에서도 예수님께서는 제자들에게 주님의 영광과 천국의 확장을 위하여 우리에게 주신 돈(또는 재능)을 사용하여 『{{q06}}』고 하셨다. 그리스도인은 자기들의 금전과 시간, 재능과 은사, 또 기회의 청지기들이다.",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 12:16-34",
+          "start": 39,
+          "end": 52,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 12,
+          "start_verse": 16,
+          "end_verse": 34
+        },
+        {
+          "display_text": "누가복음 12:33-34",
+          "start": 137,
+          "end": 150,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 12,
+          "start_verse": 33,
+          "end_verse": 34
+        },
+        {
+          "display_text": "마가복음 12:41-44",
+          "start": 154,
+          "end": 167,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 12,
+          "start_verse": 41,
+          "end_verse": 44
+        },
+        {
+          "display_text": "마태복음 25:14-30",
+          "start": 252,
+          "end": 265,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 14,
+          "end_verse": 30
+        },
+        {
+          "display_text": "누가복음 19:11-27",
+          "start": 319,
+          "end": 332,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 19,
+          "start_verse": 11,
+          "end_verse": 27
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 천국과 지옥에 관한 가르침",
+      "pages": "113",
+      "text": "예수님께서는 성경에서 지옥과 영원한 형벌에 관하여 적어도 70회 이상을 언급하셨다. 마태복음 25:41에 말씀하시기를 『{{q07}}』고 하셨다(마태복음 25:44, 마태복음 25:46, 48절 참조).\n\n또 다락방 설교에서 예수님께서는 우리들의 처소를 마련하시기 위하여 잠시 떠나시게 될 것과 처소를 마련하시면 다시 오셔서 우리를 영접하여 가신다는 말씀을 재강조하셨다(요한복음 14:1-3). 십자가에서 죽어가는 죄수에게 예수님께서는 『{{q08}}』고 말씀하셨다. 그 분은 천국을 하나님 아버지와 함께 사는 집으로 묘사하셨다(마태복음 6:9; 누가복음 11:20). 예수님께서는 죽기 위하여 하늘로부터 오셨고 수많은 영혼들을 하늘의 집으로 데려가실 것이다(히브리서 2:10).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 25:41",
+          "start": 47,
+          "end": 57,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 41,
+          "end_verse": 41
+        },
+        {
+          "display_text": "마태복음 25:44",
+          "start": 81,
+          "end": 91,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 44,
+          "end_verse": 44
+        },
+        {
+          "display_text": "마태복음 25:46",
+          "start": 93,
+          "end": 103,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 46,
+          "end_verse": 46
+        },
+        {
+          "display_text": "요한복음 14:1-3",
+          "start": 207,
+          "end": 218,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 1,
+          "end_verse": 3
+        },
+        {
+          "display_text": "마태복음 6:9",
+          "start": 296,
+          "end": 304,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 6,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "누가복음 11:20",
+          "start": 306,
+          "end": 316,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 11,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "히브리서 2:10",
+          "start": 369,
+          "end": 378,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 10,
+          "end_verse": 10
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 열매를 맺는 일에 관한 가르침",
+      "pages": "113-114",
+      "text": "다락방 설교의 핵심은 포도나무와 그 가지에 관한 것이며, 여기에서 예수님께서는 우리에게 열매를 맺고 더 많은 열매를 맺으며 아주 많은 열매를 맺고자 하는 열망이 있어야 한다고 강조하셨다(요한복음 15:1-17). 쓸모없는 무화과나무 비유에서는(누가복음 13:6-9) 열매를 맺지 못하는 나무(성도)는 베어서 쪼개어 불에 던져야 한다고 하셨다. 마태복음 7:16-20에서는 『{{q09}}』라고 말씀하신다. 씨앗과 씨 뿌리는 자의 비유에서(마태복음 13:1-18) 주님께서는 모든 성도들이 열매를 맺어야 하며 삼십 배, 육십 배, 백 배, 열매 맺어야 함에 대한 그 분의 바램을 표현하셨다. 그리스도인으로서 우리는 보다 많은 열매를 맺기 위하여 우리들 자신을 가려내야 할 것이다(요한복음 15:2). 가려낸다는 것은 “파고 거름을 주는”(누가복음 13:8) 쓰라린 경험이다. 그러나 이것은 매우 중요한 일이다. 성도로서 우리는 성령의 열매를 맺고 주님 앞으로 영혼을 인도해야 될 것이다(누가복음 6:43-46).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 15:1-17",
+          "start": 104,
+          "end": 116,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 1,
+          "end_verse": 17
+        },
+        {
+          "display_text": "누가복음 13:6-9",
+          "start": 136,
+          "end": 147,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 13,
+          "start_verse": 6,
+          "end_verse": 9
+        },
+        {
+          "display_text": "마태복음 7:16-20",
+          "start": 192,
+          "end": 204,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 7,
+          "start_verse": 16,
+          "end_verse": 20
+        },
+        {
+          "display_text": "마태복음 13:1-18",
+          "start": 245,
+          "end": 257,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 13,
+          "start_verse": 1,
+          "end_verse": 18
+        },
+        {
+          "display_text": "요한복음 15:2",
+          "start": 379,
+          "end": 388,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "누가복음 13:8",
+          "start": 412,
+          "end": 421,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 13,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "누가복음 6:43-46",
+          "start": 495,
+          "end": 507,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 6,
+          "start_verse": 43,
+          "end_verse": 46
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 예언에 관한 가르침",
+      "pages": "114",
+      "text": "마태복음 24장과 마태복음 25장의 감람산 설교에서 예수님께서는 설교의 대부분을 예언의 주제에 관하여 말씀하셨는데, 특히 마지막 시대에 환란과 영광 중에 오실 주님의 재림, 모든 민족에 대한 심판에 관하여 예언하고 있으며, 마태복음 13:1-52에서는 천국의 신비를 일곱가지의 모습으로 말씀하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 24장",
+          "start": 0,
+          "end": 8,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 24,
+          "start_verse": 1,
+          "end_verse": 51
+        },
+        {
+          "display_text": "마태복음 25장",
+          "start": 10,
+          "end": 18,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 1,
+          "end_verse": 46
+        },
+        {
+          "display_text": "마태복음 13:1-52",
+          "start": 125,
+          "end": 137,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 13,
+          "start_verse": 1,
+          "end_verse": 52
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "114",
+      "text": "예수님의 가르침을 한 마디로 말한다면 그것은 사랑이다. 주님께서는 정통 유대인들이 율법 아래 살면서 준수한 600개의 수칙을 단 2개로 요약하셨는데, 그 첫 번째는 ‘하나님을 사랑하라.’이고 두 번째는 ‘네 이웃을 사랑하라’(마태복음 22:37-39)이다. 사랑은 성도의 최상의 표식이다. 『{{q10}}』고 하셨다(요한복음 13:35). 요한복음 15:13에서 예수님께서는 십자가상의 대속적인 죽음에 관하여 언급하시면서 이는 그 분이 각 개인에게 해 줄 수 있는 가장 위대한 사랑을 나타낸 것이라고 말씀하신다. 예수님께서는 자신이 땅에 계시지 않는 동안 증거하기 위하여 몸된 교회를 지상에 두셨다(마태복음 28:19; 마가복음 16:15). 예수님께서는 우리에게 사랑스러운 사람만을 사랑할 것이 아니라, 누구나 사랑하되 심지어는 원수까지도 사랑하라고 가르쳐 주고 계신다. 왜냐하면 주님께서는 이미 그들을 사랑하고 계시기 때문이다(마태복음 5:44; 요한일서 4:19; 로마서 5:8).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 22:37-39",
+          "start": 126,
+          "end": 139,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 22,
+          "start_verse": 37,
+          "end_verse": 39
+        },
+        {
+          "display_text": "요한복음 13:35",
+          "start": 177,
+          "end": 187,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "요한복음 15:13",
+          "start": 190,
+          "end": 200,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "마태복음 28:19",
+          "start": 335,
+          "end": 345,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 28,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "마가복음 16:15",
+          "start": 347,
+          "end": 357,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 16,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "마태복음 5:44",
+          "start": 465,
+          "end": 474,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 5,
+          "start_verse": 44,
+          "end_verse": 44
+        },
+        {
+          "display_text": "요한일서 4:19",
+          "start": 476,
+          "end": 485,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 4,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "로마서 5:8",
+          "start": 487,
+          "end": 494,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 7,
+      "verse": 28,
+      "end_verse": 29,
+      "scope": "full",
+      "source_quote": "예수께서 이 말씀을 마치시니 무리가 그의 가르치심에 놀라더라. 이는 예수께서 가르치시는 것이 권세 있는 이 같고 서기관들과 같지 아니하기 때문이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "예수께서 이 말씀들을 마치시니 주의 교리에 백성들이 놀라더라. 이는 주께서 가르치시는 것이 권위 있는 분 같고 서기관들과 같지 아니하였기 때문이라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q02",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 4,
+      "verse": 32,
+      "end_verse": 32,
+      "scope": "full",
+      "source_quote": "사람들이 주의 가르치심에 놀라니 이는 주의 말씀에 권위가 있기 때문이더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "사람들이 주의 교리에 놀라니 이는 주의 말씀에 능력이 있기 때문이더라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q03",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 4,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "partial",
+      "source_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜의 말씀을 이상히 여기고…",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜로운 말씀들을 이상히 여기고…",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q04",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 23,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "이 위선자인 서기관들과 바리새인들아, 너희에게 화 있으리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "그러나 위선자인 서기관들과 바리새인들아, 너희에게 화가 있으리라!",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q05",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 23,
+      "verse": 15,
+      "end_verse": 15,
+      "scope": "partial",
+      "source_quote": "두 배나 더 악한 지옥의 자식으로 만들게 한다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "두 배나 더 악한 지옥의 자식으로 만들기 때문이라",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q06",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 19,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "내가 올 때까지 장사하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "내가 올 때까지 장사하라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q07",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 25,
+      "verse": 41,
+      "end_verse": 41,
+      "scope": "partial",
+      "source_quote": "이 저주받을 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q08",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 23,
+      "verse": 43,
+      "end_verse": 43,
+      "scope": "partial",
+      "source_quote": "오늘 네가 나와 함께 낙원에 있으리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "오늘 네가 나와 함께 낙원에 있으리라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q09",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 7,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "그들의 열매로 그들을 알게 되리니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "그들의 열매로 그들을 알게 되리니",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    },
+    {
+      "id": "q10",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 13,
+      "verse": 35,
+      "end_verse": 35,
+      "scope": "partial",
+      "source_quote": "만일 너희가 서로 사랑하면 이것으로 너희가 나의 제자인 줄 모두가 알리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2",
+      "reference_hkjv2_quote": "너희가 서로 사랑하면 이것으로 모든 사람이 너희가 나의 제자인 줄 알리라.",
+      "reference_verification": "xlsx_column_checked_pending_app_db"
+    }
+  ],
+  "review": [
+    {
+      "number": 141,
+      "question_id": "015-141",
+      "lesson_question_no": 1,
+      "question": "그리스도께서 설교하신 가운데서 주요한 3대 설교는 무엇인가?",
+      "answer": "산상설교, 감람산 설교, 다락방 설교.",
+      "explanation": "교재 110쪽 서론에 세 설교와 각각의 성경 범위가 나온다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "마태복음 5장",
+        "마태복음 6장",
+        "마태복음 7장",
+        "마태복음 24장",
+        "마태복음 25장",
+        "요한복음 13장",
+        "요한복음 14장",
+        "요한복음 15장",
+        "요한복음 16장",
+        "요한복음 17장"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "산상설교",
+        "감람산",
+        "다락방"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 세 설교 각 10/3점, 합계 10점 상한."
+      },
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "첫 번째는 마태복음 5장, 마태복음 6장, 마태복음 7장까지의 산상설교, 두 번째는 마태복음 24장과 마태복음 25장의 감람산 설교, 세 번째는 요한복음 13장, 요한복음 14장, 요한복음 15장, 요한복음 16장, 요한복음 17장 일부와 여러 개의 짧은 말씀을 포함한 다락방 설교등이다.",
+          "evidence_start": 88,
+          "evidence_end": 249,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            110
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 142,
+      "question_id": "015-142",
+      "lesson_question_no": 2,
+      "question": "구원에 관한 주님의 가르침을 3가지로 요약하라.",
+      "answer": "거듭나야 한다. 예수님은 생명수와 참된 빵이시다. 예수님만이 죄를 용서하시고 구원에 이르는 문이시다.",
+      "explanation": "교재 1항에 구원 관련 내용이 여럿 나오므로, 거듭남, 그리스도 안의 생명, 죄 사함과 유일한 구원의 길 등 서로 다른 핵심을 세 가지로 요약하면 된다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "요한복음 3:1-5",
+        "요한복음 6장",
+        "누가복음 7:47",
+        "요한복음 10장",
+        "마태복음 11:28-30",
+        "누가복음 14:16-24"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "거듭남",
+        "생명수",
+        "참된 빵",
+        "죄 용서",
+        "구원의 문",
+        "안식"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 교재 근거 3개 각 10/3점. 생명수·빵·죄 용서·구원의 문·안식과 초청 등도 별개 핵심으로 인정하되 같은 뜻 중복 제외."
+      },
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "예수님께서는 니코데모와의 대화에서 그에게 “거듭나야 된다”고 말씀하셨다(요한복음 3:1-5). 또 사마리아 여인과 말씀을 나누시면서는 그 여인으로 하여금 생명수이신 자신에 대하여 갈급하게 하셨다. 요한복음 6장에서는 자신을 참된 빵으로 묘사하셔서 영혼의 양식에 굶주린 사람들을 배부르게 하셨고 또 예수님 자신이 참회하는 자의 죄를 용서하는 권능을 갖고 계심을 가르치셨으며(누가복음 7:47), 요한복음 10장의 선한 목자에 관한 설교에서는 자신만이 구원에 이르는 문이므로 자신을 통과하지 않고서는 아무도 구원받을 수 없다고 말씀하셨다. 마태복음 11:28-30에서 주님께서는 일꾼들과 짐진 자들에게 그들의 구원과 영혼의 안식을 준비하시고 초청하셨다. 이 경이로운 구원의 초청을 누가복음 14:16-24까지 확대 연장하시어 거리와 골목에서 빈둥거리는 가난한 자들과 불구자들과 소경들과 저는 자들까지도 포함시키셨다.",
+          "evidence_start": 0,
+          "evidence_end": 454,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            110,
+            111
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 143,
+      "question_id": "015-143",
+      "lesson_question_no": 3,
+      "question": "어떤 면에서 예수님의 가르침이 새롭고 혁신적이었다고 생각하는가?",
+      "answer": "다른 뺨을 대주고 원수를 사랑하며, 은밀히 구제하고 기도하며, 재물보다 하나님의 나라와 의를 먼저 구하도록 가르치셨다.",
+      "explanation": "교재의 일상 생활에 관한 가르침에서 세상의 보복·과시·재물 중심 가치관과 대조되는 구체적인 예를 들 수 있다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "마태복음 5:33-48",
+        "마태복음 6:4",
+        "마태복음 6:25-34"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "원수 사랑",
+        "다른 뺨",
+        "은밀",
+        "하나님의 나라"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "구체적 예 두 가지 각 4점, 무엇이 새롭고 혁신적인지 설명 2점. 다른 교재 근거도 인정."
+      },
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "마태복음 5:33-48에서 우리는 맹세하지 말 것과 다른 쪽 뺨도 대주고 원수를 사랑하라는 교훈을 배웠다. 또 마태복음 6:4과 마태복음 19:21에서 예수님께서는 우리에게 구제할 때에는 은밀한 가운데에서 행할 것과 하늘나라에 영원하고 보장된 투자를 하라고 가르치셨다.",
+          "evidence_start": 0,
+          "evidence_end": 150,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            111
+          ]
+        },
+        {
+          "section_id": "conclusion",
+          "evidence_text": "예수님께서는 우리에게 사랑스러운 사람만을 사랑할 것이 아니라, 누구나 사랑하되 심지어는 원수까지도 사랑하라고 가르쳐 주고 계신다.",
+          "evidence_start": 360,
+          "evidence_end": 432,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            114
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 144,
+      "question_id": "015-144",
+      "lesson_question_no": 4,
+      "question": "다락방 설교에서 주님께서는 주로 누구에 관하여 말씀하셨나?",
+      "answer": "믿는 자 안에 거하시며 인도하시고 능력을 주시는 성령님.",
+      "explanation": "112쪽에 다락방 설교의 대부분이 내재하시는 성령님의 사역에 관한 것이라고 설명한다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "요한복음 14:16-26"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "성령",
+        "인도",
+        "내재"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성령님 10점. 성령님의 사역을 명확히 설명한 답도 인정."
+      },
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "다락방 설교의 대부분은 믿는 자들을 인도하시고 그들에게 역사하시고 강권하시고 능력을 주시는 내재하시는 성령님의 사역에 관한 것이다(요한복음 14:16-26).",
+          "evidence_start": 776,
+          "evidence_end": 864,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            112
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 145,
+      "question_id": "015-145",
+      "lesson_question_no": 5,
+      "question": "성경 어디에서 바리새인과 위선자들에게 내린 8가지 재앙을 명시했는가?",
+      "answer": "마태복음 23:13-36.",
+      "explanation": "교재 112쪽 제3항의 본문 범위이다. 교재에 열거된 절 번호는 일곱 곳이므로 여덟 번째 경고인 29절에 대한 대조 기록을 별도로 남긴다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "마태복음 23:13-36"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "마태복음",
+        "23장",
+        "13",
+        "36"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "마태복음 23장 7점, 해당 범위 또는 관련 여덟 경고의 정확한 위치 3점."
+      },
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "마태복음 23:13-36에서는 『{{q04}}』는 말을 여덟 번 반복하셨으며",
+          "evidence_start": 34,
+          "evidence_end": 76,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            112
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "마태복음 23:13-36",
+            "start": 0,
+            "end": 13,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 23,
+            "start_verse": 13,
+            "end_verse": 36
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 146,
+      "question_id": "015-146",
+      "lesson_question_no": 6,
+      "question": "성도들은 다만 금전에 대해서만 청지기인가? 설명하라.",
+      "answer": "아니다. 금전뿐 아니라 시간, 재능, 은사, 기회도 주님을 위해 사용하는 청지기이다.",
+      "explanation": "교재 113쪽 제4항 끝부분에서 다섯 영역을 제시한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "마태복음 25:14-30",
+        "누가복음 19:11-27"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "금전",
+        "시간",
+        "재능",
+        "은사",
+        "기회"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "금전에 국한되지 않음을 설명 2점, 금전 이외의 네 영역 각 2점."
+      },
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "그리스도인은 자기들의 금전과 시간, 재능과 은사, 또 기회의 청지기들이다.",
+          "evidence_start": 408,
+          "evidence_end": 449,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            113
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 147,
+      "question_id": "015-147",
+      "lesson_question_no": 7,
+      "question": "주님께서 사랑에 관하여 그리고 지옥에 던짐에 관하여 가르친 것이 사실인가? 설명하라.",
+      "answer": "그렇다. 예수님께서는 사랑을 가르치시고 대속적인 죽음으로 사랑을 나타내셨으며, 동시에 지옥과 영원한 형벌을 경고하셨다.",
+      "explanation": "주님의 사랑은 심판에 대한 경고와 모순되지 않는다. 교재 5항과 결론을 함께 읽는다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "마태복음 25:41",
+        "요한복음 15:13",
+        "마태복음 22:37-39"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "사랑",
+        "지옥",
+        "영원한 형벌",
+        "대속"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "사랑에 대한 설명 5점, 지옥·영원한 형벌 경고에 대한 설명 5점."
+      },
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "예수님께서는 성경에서 지옥과 영원한 형벌에 관하여 적어도 70회 이상을 언급하셨다. 마태복음 25:41에 말씀하시기를 『{{q07}}』고 하셨다",
+          "evidence_start": 0,
+          "evidence_end": 80,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            113
+          ]
+        },
+        {
+          "section_id": "conclusion",
+          "evidence_text": "예수님의 가르침을 한 마디로 말한다면 그것은 사랑이다.",
+          "evidence_start": 0,
+          "evidence_end": 30,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            114
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 148,
+      "question_id": "015-148",
+      "lesson_question_no": 8,
+      "question": "열매 맺음에 관하여 다룬 성경구절 3개를 들라.",
+      "answer": "요한복음 15:1-17, 누가복음 13:6-9, 마태복음 7:16-20.",
+      "explanation": "교재 6항의 대표 성구 세 곳이다. 마태복음 13:1-18, 요한복음 15:2, 누가복음 6:43-46도 교재에 나온다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "요한복음 15:1-17",
+        "누가복음 13:6-9",
+        "마태복음 7:16-20",
+        "마태복음 13:1-18",
+        "누가복음 6:43-46"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "요한복음 15",
+        "누가복음 13",
+        "마태복음 7",
+        "마태복음 13",
+        "누가복음 6"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 관련 성구 세 곳 각 10/3점. 동일 문맥 반복은 하나로 계산."
+      },
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "다락방 설교의 핵심은 포도나무와 그 가지에 관한 것이며, 여기에서 예수님께서는 우리에게 열매를 맺고 더 많은 열매를 맺으며 아주 많은 열매를 맺고자 하는 열망이 있어야 한다고 강조하셨다(요한복음 15:1-17). 쓸모없는 무화과나무 비유에서는(누가복음 13:6-9) 열매를 맺지 못하는 나무(성도)는 베어서 쪼개어 불에 던져야 한다고 하셨다. 마태복음 7:16-20에서는 『{{q09}}』라고 말씀하신다. 씨앗과 씨 뿌리는 자의 비유에서(마태복음 13:1-18) 주님께서는 모든 성도들이 열매를 맺어야 하며 삼십 배, 육십 배, 백 배, 열매 맺어야 함에 대한 그 분의 바램을 표현하셨다. 그리스도인으로서 우리는 보다 많은 열매를 맺기 위하여 우리들 자신을 가려내야 할 것이다(요한복음 15:2). 가려낸다는 것은 “파고 거름을 주는”(누가복음 13:8) 쓰라린 경험이다. 그러나 이것은 매우 중요한 일이다. 성도로서 우리는 성령의 열매를 맺고 주님 앞으로 영혼을 인도해야 될 것이다(누가복음 6:43-46).",
+          "evidence_start": 0,
+          "evidence_end": 509,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            113,
+            114
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "요한복음 15:1-17",
+            "start": 0,
+            "end": 12,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 15,
+            "start_verse": 1,
+            "end_verse": 17
+          },
+          {
+            "display_text": "누가복음 13:6-9",
+            "start": 14,
+            "end": 25,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 13,
+            "start_verse": 6,
+            "end_verse": 9
+          },
+          {
+            "display_text": "마태복음 7:16-20",
+            "start": 27,
+            "end": 39,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 7,
+            "start_verse": 16,
+            "end_verse": 20
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "마태복음 13:1-18",
+            "start": 20,
+            "end": 32,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 13,
+            "start_verse": 1,
+            "end_verse": 18
+          },
+          {
+            "display_text": "요한복음 15:2",
+            "start": 34,
+            "end": 43,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 15,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "누가복음 6:43-46",
+            "start": 45,
+            "end": 57,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 6,
+            "start_verse": 43,
+            "end_verse": 46
+          }
+        ]
+      }
+    },
+    {
+      "number": 149,
+      "question_id": "015-149",
+      "lesson_question_no": 9,
+      "question": "주님께서 어떤 설교에서 예언을 다루셨는가?",
+      "answer": "감람산 설교(마태복음 24장과 25장).",
+      "explanation": "교재 114쪽 제7항에서 환란, 재림, 모든 민족에 대한 심판을 다룬 설교라고 설명한다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "마태복음 24장",
+        "마태복음 25장"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "감람산",
+        "마태복음 24",
+        "마태복음 25"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "감람산 설교 또는 마태복음 24~25장 10점. 관련 장 하나만 정확히 제시하면 5점."
+      },
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "마태복음 24장과 마태복음 25장의 감람산 설교에서 예수님께서는 설교의 대부분을 예언의 주제에 관하여 말씀하셨는데, 특히 마지막 시대에 환란과 영광 중에 오실 주님의 재림, 모든 민족에 대한 심판에 관하여 예언하고 있으며, 마태복음 13:1-52에서는 천국의 신비를 일곱가지의 모습으로 말씀하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 166,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            114
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "마태복음 24장",
+            "start": 7,
+            "end": 15,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 24,
+            "start_verse": 1,
+            "end_verse": 51
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 150,
+      "question_id": "015-150",
+      "lesson_question_no": 10,
+      "question": "“사랑하라”는 동사로 어떻게 모든 명령을 요약시킬 수 있는가?",
+      "answer": "하나님을 사랑하고 이웃을 사랑하라는 두 명령이 모든 율법의 핵심을 요약한다.",
+      "explanation": "교재 결론에서 하나님 사랑과 이웃 사랑을 제시한다. 이웃 사랑은 원수 사랑도 포함한다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "마태복음 22:37-39",
+        "마태복음 5:44",
+        "요한복음 13:35"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "grading_keywords": [
+        "하나님 사랑",
+        "이웃 사랑"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님 사랑 5점, 이웃 사랑 5점."
+      },
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "그 첫 번째는 ‘하나님을 사랑하라.’이고 두 번째는 ‘네 이웃을 사랑하라’(마태복음 22:37-39)이다.",
+          "evidence_start": 84,
+          "evidence_end": 143,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            114
+          ]
+        }
+      ],
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 115,
+  "review_pages": [
+    115
+  ],
+  "notes": [
+    "110쪽 중복 촬영 1장 제외. 110~115쪽 육안 전사, 페이지간 문장 연결, 성구 주소 정규화. 115쪽 43~49로 인쇄된 문항 번호는 연속번호 143~149로 정정.",
+    "한킹2 대역 엑셀의 실제 열 대조를 시행했으나 실제 앱 DB 동일 여부 미확인. source_quote는 교재 원문, reference_hkjv2_quote는 엑셀 대조 참고 문구. 기호와 앞뒤 문장 연결은 앱 렌더링 검증 필요.",
+    "원문 의심 참조: 마태복음 16:16-18(금식, 6:16-18 가능), 마태복음 25:48(절 없음, 링크 제외), 누가복음 11:20(하늘 아버지, 11:2 가능), 마태복음 23장 여덟 경고에서 29절 누락. 마태복음 13:1-18은 열매 수확량 설명 23절까지도 참고. 원문 유지, 최종 교정 보류.",
+    "정답·해설·부분점수는 교재 근거 AI 작성. 원문에 대한 교리적 해석은 교재와 별개로 검토 필요(열매 없는 나무 및 지옥 언급을 교회 시대 성도의 구원 상실로 연결하지 않음). 힌트 오프셋 UTF16 원문 기준; 표시문 변환 시 재매핑 필요."
+  ]
+}
