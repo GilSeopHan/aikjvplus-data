@@ -1,0 +1,1343 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-004",
+  "lesson_no": 4,
+  "category_id": 1,
+  "category": "아버지 하나님",
+  "title": "삼위일체",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "images": [
+      "25649.webp",
+      "25650.webp",
+      "25651.webp",
+      "25652.webp",
+      "25653.webp",
+      "25654.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "28",
+      "text": "지금까지 우리는 한 분 하나님 즉, 세상의 창조주가 계시다는 것을 배웠다. 『{{q01}}』는 신명기 6:4의 말씀이다. 하나님은 오직 한 분이시다. 그러나 성경을 조심스럽게 연구해 보면 하나님이 세 인격자로 나타나심을 알 수 있다. 즉, 하나님의 신성(Godhead)은 세 분의 인격자를 말하는 것이다. 골로새서 2:9에 『{{q02}}』라고 기록되어 있다. 그것은 이해하기가 힘들다. 어떻게 하나님은 동시에 세 인격자도 되었다가 한 분의 하나님도 될 수 있단 말인가? 그것은 신명기 6:4에 모순되고 세속 철학과 유사한 세 분의 하나님을 만드는 것이 아닌가? 삼위일체의 이론은 불가능하며 이성에 어긋나지 않는가?\n\n그러나 이사야 55:8-9 말씀은 인간의 이성으로는 하나님을 연구할 길이 없다고 우리에게 가르쳐 주고 있다. 『{{q03}}』 “‘삼위일체’라는 단어나 ‘세 분 하나님’(Triune God)이라는 말은 성경에서는 찾아볼 수 없다”라고 주장하며 삼위일체론을 반대하는 사람들도 있다.",
+      "scripture_links": [
+        {
+          "display_text": "신명기 6:4",
+          "start": 53,
+          "end": 60,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 6,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "골로새서 2:9",
+          "start": 171,
+          "end": 179,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 2,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "신명기 6:4",
+          "start": 268,
+          "end": 275,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 6,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "이사야 55:8-9",
+          "start": 350,
+          "end": 360,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 55,
+          "start_verse": 8,
+          "end_verse": 9
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 삼위일체론의 근거",
+      "pages": "28–29",
+      "text": "A. 마태복음 3:13-17에 있는 예수님의 침례에서 우리는 삼위가 역사하신 것을 볼 수 있다.\n아버지 하나님이 하늘로부터 소리를 발하여 『{{q04}}』고 말씀하셨고, 하나님의 아들, 즉 아들 하나님이신 우리 주 예수 그리스도께서 침례를 받으셨고, 성령 하나님께서 비둘기 같이 내려오셔서 구세주 위에 머무르셨다.\n\nB. 마태복음 28:19의 침례의식은 『{{q05}}』라고 기록되어 있다.\n\nC. 고린도후서 13:14에 『{{q06}}』라고 기록되어 있다.\n\nD. 인간의 창조 때에는 복수형을 사용했다. 창세기 1:26에 보면 『{{q07}}』라고 했다.\n\nE. 요한일서 5:7에는 『{{q08}}』(개역 성경은 삭제)고 되어 있어 아버지(성부)와 말씀(예수 그리스도)과 성령의 삼위일체를 결정적으로 증거하고 있다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 3:13-17",
+          "start": 3,
+          "end": 15,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 3,
+          "start_verse": 13,
+          "end_verse": 17
+        },
+        {
+          "display_text": "마태복음 28:19",
+          "start": 180,
+          "end": 190,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 28,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "고린도후서 13:14",
+          "start": 223,
+          "end": 234,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 13,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "창세기 1:26",
+          "start": 283,
+          "end": 291,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한일서 5:7",
+          "start": 316,
+          "end": 324,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 5,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 삼위일체론의 예증",
+      "pages": "29–30",
+      "text": "A. 크로버 잎(Sham rock)\n패트릭(Patrick)은 본 이론을 예증하는데 세 잎이 달린 크로버 잎을 사용했다. 그것은 하나의 잎이지만 세 개의 별개 부분으로 나뉘어져 있다.\n\nB. 물은 세 가지 형태로 나타난다.\n즉, 액체와 얼음과 수증기이다. 그러나 그것은 어디까지나 물(H₂O)이다.\n\nC. 빛\n1) 자외선은 보이지 않는 빛(picturing)이다.—아버지 하나님\n2) 가시광선은 보이는 빛이다.—아들 하나님\n3) 초록색 화학 광선은 그들의 영향력에 의하여 보인다.—성령 하나님\n\nD. 나\n나는 혼자이나 세 사람으로 제시될 수 있다. 즉, 나의 어머니는 나를 대할 때 다른 사람과 다르게 ‘아들’로 대하며, 나도 어머니를 대할 때 다른 사람과 다르게 대한다. 내 자녀들은 나에 대한 모든 관계에서 나를 ‘아버지’로 알고 있으며, 또 나의 학생들은 좀 특이하게 나에 대한 관계에서 나를 ‘선생’으로 대한다. 나는 한 사람이지만 아들로서, 아버지로서, 또 선생으로서 동시에 보일 수 있다. 하나님은 세 개의 다른 인격으로 나타나는 나눌 수 없는 한 분이시다.\n\n삼위일체는 경이로움으로 남아있으며 한 마디의 단순한 예증으로써는 그 전부를 설명할 수 없다는 점이 강조되어야 한다. 그러나 우리가 이와 같은 여러가지 예증을 사용하여 이 난해하고 복잡한 문제에 어느 정도의 해답을 제시할 수 있다고 나는 믿는다. 하나님은 영이시고 우리는 육신이기에 인간이 하나님을 이해한다는 것은 어려운 일이다. 우리가 유한적인 반면 하나님은 무한적이기 때문이다. 하나님의 삼위일체를 철학적으로 해석하려 든다는 것은 무한적인 사실을 한정적인 범주에 넣으려는 시도와 같다. 한 분 하나님이 영원히 존재하시고, 세 인격, 즉 아버지와 아들과 성령으로 친히 우리에게 나타나신 것을 우리는 확실히 믿는다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s3",
+      "title": "3. 유일성 속에 행하시는 삼위일체",
+      "pages": "30–32",
+      "text": "A. 창조 속에서\n아버지 하나님께서 말씀하셨다. 『{{q09}}』(창세기 1:3). 요한복음 1:1에 『{{q10}}』라고 말씀하신 분은 아들 하나님이셨다. 창세기 1:2와 욥기 26:12-13에서 성령 하나님은 수면 위를 거니셨다.\n\nB. 육신 속에서\n아버지 하나님은 그의 독생자를 주셨다(요한복음 3:16). 아들 하나님이 세상에 태어나셨다(누가복음 2:11). 성령 하나님께서 마리아에게 임하셔서 잉태케 하셨다(누가복음 1:35).\n\nC. 구속함에 있어서\n아버지 하나님께서는 갈보리의 희생제물을 받으셨다(히브리서 9:14). 아들 하나님께서는 우리의 대속자로 자신을 드렸다(히브리서 9:14). 성령 하나님은 예수님께서는 영원한 성령을 통하여 자신을 드렸다(히브리서 9:14).\n\nD. 구원함에 있어서\n아버지 하나님은 먼 나라에서 돌아온 탕자를 받아주셨다(누가복음 15:22). 아버지는 죄인을 환영하시고 용서하셨으며, 의복과 반지를 주셨고 또 잔치를 베푸셨다. 아들 하나님은 잃어버린 양을 찾아 다니시는 목자이시다(누가복음 15:4). 성령 하나님은 새로 거듭난 자들을 인치신다(에베소서 1:13).\n\nE. 교제함에 있어서\n아버지 하나님은 우리를 불러 교제케 하신다(에베소서 2:18). 아들 하나님은 화목케 하신다(고린도후서 5:19). 성령 하나님은 이러한 연합과 교제를 이루어 주신다(에베소서 2:18).\n\nF. 기도 속에서\n아버지 하나님은 요구를 받아주시는 분이시다(요한복음 16:23). 아들 하나님은 그 분의 이름으로 우리가 기도하는 분이시다(요한복음 16:33). 성령 하나님은 우리의 간구함을 알게 하신다(로마서 8:26).\n\nG. 영광 속에서\n아버지 하나님은 끝에 천년 왕국을 받으신다(고린도전서 15:24). 아들 하나님은 우리의 하찮은 몸을 자기의 영광스러운 몸의 형체와 같게 하실 것이다(빌립보서 3:21). 성령 하나님은 우리를 오라고 부르신다(요한계시록 22:17).\n\nH. 거듭남에 있어서\n아버지 하나님은 영광 중에 새로운 이름을 기록하신다(누가복음 10:20). 아들 하나님은 자기의 귀중한 피로 우리 죄를 깨끗게 하셨다(에베소서 1:7). 성령 하나님께서는 거듭남의 변화된 기적을 이룩하신다(요한복음 3:3-6).",
+      "scripture_links": [
+        {
+          "display_text": "창세기 1:3",
+          "start": 37,
+          "end": 44,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "요한복음 1:1",
+          "start": 47,
+          "end": 55,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "창세기 1:2",
+          "start": 88,
+          "end": 95,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "욥기 26:12-13",
+          "start": 97,
+          "end": 108,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 26,
+          "start_verse": 12,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 3:16",
+          "start": 163,
+          "end": 172,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "누가복음 2:11",
+          "start": 193,
+          "end": 202,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 2,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "누가복음 1:35",
+          "start": 233,
+          "end": 242,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 285,
+          "end": 294,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 324,
+          "end": 333,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 371,
+          "end": 380,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "누가복음 15:22",
+          "start": 426,
+          "end": 436,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "누가복음 15:4",
+          "start": 516,
+          "end": 525,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 15,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "에베소서 1:13",
+          "start": 552,
+          "end": 561,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 1,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "에베소서 2:18",
+          "start": 601,
+          "end": 610,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 2,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "고린도후서 5:19",
+          "start": 629,
+          "end": 639,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 5,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "에베소서 2:18",
+          "start": 670,
+          "end": 679,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 2,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "요한복음 16:23",
+          "start": 717,
+          "end": 727,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "요한복음 16:33",
+          "start": 762,
+          "end": 772,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 33,
+          "end_verse": 33
+        },
+        {
+          "display_text": "로마서 8:26",
+          "start": 799,
+          "end": 807,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "고린도전서 15:24",
+          "start": 845,
+          "end": 856,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 15,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "빌립보서 3:21",
+          "start": 905,
+          "end": 914,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 3,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "요한계시록 22:17",
+          "start": 938,
+          "end": 949,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 22,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "누가복음 10:20",
+          "start": 994,
+          "end": 1004,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 10,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "에베소서 1:7",
+          "start": 1040,
+          "end": 1048,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 1,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "요한복음 3:3-6",
+          "start": 1080,
+          "end": 1090,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 3,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 삼위일체와 하나님의 속성",
+      "pages": "32",
+      "text": "속성 | 아버지 하나님 | 아들 하나님 | 성령 하나님\n영원성 | 시편 90:2 | 요한계시록 1:8, 요한계시록 1:11 | 히브리서 9:14\n전능성 | 베드로전서 1:5 | 고린도후서 12:9 | 로마서 15:18\n전지성 | 예레미야 17:10 | 요한계시록 2:23 | 고린도전서 2:11\n편재성 | 예레미야 23:24 | 마태복음 18:20 | 시편 139:7\n거룩함 | 요한계시록 15:4 | 사도행전 3:14 | 누가복음 1:15\n진리 | 요한복음 7:28 | 요한계시록 3:7 | 요한일서 5:6\n자비 | 요한복음 2:4 | 에베소서 5:25 | 느헤미야 9:20\n영교 | 요한일서 1:3 | 요한일서 1:3 | 고린도후서 13:14",
+      "scripture_links": [
+        {
+          "display_text": "시편 90:2",
+          "start": 37,
+          "end": 44,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 90,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "요한계시록 1:8",
+          "start": 47,
+          "end": 56,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 1,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "요한계시록 1:11",
+          "start": 58,
+          "end": 68,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 1,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 71,
+          "end": 80,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "베드로전서 1:5",
+          "start": 87,
+          "end": 96,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "고린도후서 12:9",
+          "start": 99,
+          "end": 109,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 12,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "로마서 15:18",
+          "start": 112,
+          "end": 121,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 15,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "예레미야 17:10",
+          "start": 128,
+          "end": 138,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 17,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "요한계시록 2:23",
+          "start": 141,
+          "end": 151,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 2,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "고린도전서 2:11",
+          "start": 154,
+          "end": 164,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "예레미야 23:24",
+          "start": 171,
+          "end": 181,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 23,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "마태복음 18:20",
+          "start": 184,
+          "end": 194,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 18,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "시편 139:7",
+          "start": 197,
+          "end": 205,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 139,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "요한계시록 15:4",
+          "start": 212,
+          "end": 222,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 15,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "사도행전 3:14",
+          "start": 225,
+          "end": 234,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "누가복음 1:15",
+          "start": 237,
+          "end": 246,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "요한복음 7:28",
+          "start": 252,
+          "end": 261,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 7,
+          "start_verse": 28,
+          "end_verse": 28
+        },
+        {
+          "display_text": "요한계시록 3:7",
+          "start": 264,
+          "end": 273,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 3,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "요한일서 5:6",
+          "start": 276,
+          "end": 284,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 5,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "요한복음 2:4",
+          "start": 290,
+          "end": 298,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 2,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "에베소서 5:25",
+          "start": 301,
+          "end": 310,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 5,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "느헤미야 9:20",
+          "start": 313,
+          "end": 322,
+          "book": "느헤미야",
+          "book_no": 16,
+          "chapter": 9,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "요한일서 1:3",
+          "start": 328,
+          "end": 336,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 1,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "요한일서 1:3",
+          "start": 339,
+          "end": 347,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 1,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "고린도후서 13:14",
+          "start": 350,
+          "end": 361,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 13,
+          "start_verse": 14,
+          "end_verse": 14
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "32–33",
+      "text": "이런 난해한 이론을 이해할 수 없다고 해서 고심할 필요는 없다. “삼위일체를 완전히 이해하려고 드는 사람은 자기의 마음(지성)을 잃어 버릴 것이고, 삼위일체를 부인하는 사람은 자기의 영혼을 잃게 될 것이다.” — 린셀, 우드브리지(Lindsell and Woodbridge).\n그것은 신비이며 그 신비는 우리가 영광 속에서 주님을 만날 때까지 남아 있을 것이다. 그렇다고해서 믿을 수 없다는 의미는 아니다. 우리는 그것을 꼭 믿어야 한다. 하나님은 우리와는 전혀 다르시다. 하나님은 영이시고 우리는 인간이다. 우리가 이런 교리를 믿음으로써 하나님께서 영광 받으신다는 것을 나는 믿는다. 인간도 세 부분으로 나누어진 존재이다(육과 혼과 영). 우리도 하나님의 형상대로 만들어졌기 때문이다. 이런 위대하신 하나님을 경배하자. 우리를 위하여 개별적으로 행하시는 아버지와 아들과 성령의 각 위에게 감사드리자.",
+      "scripture_links": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 6,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "full",
+      "source_quote": "오 이스라엘아, 들으라, 우리의 하나님 주는 한 분 주이시니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "골로새서",
+      "book_no": 51,
+      "chapter": 2,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "full",
+      "source_quote": "그의 안에는 신성의 모든 충만함이 몸의 형태로 거하시나니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 55,
+      "verse": 8,
+      "end_verse": 9,
+      "scope": "full",
+      "source_quote": "이는 내 생각이 너희 생각과 다르며 내 길은 너희 길이 아님이라. 주가 말하노라. 하늘들이 땅보다 높음 같이 내 길이 너희 길보다, 내 생각이 너희 생각보다 더 높으니라.",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 3,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "이는 내 사랑하는 아들이요, 내가 기뻐하는 자라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 28,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "그러므로 너희는 가서 모든 민족을 제자로 삼아 아버지와 아들과 성령의 이름으로 침례를 주고",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 13,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 교제가 너희 모두와 함께 있을지어다.",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 1,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "partial",
+      "source_quote": "또 하나님께서 말씀하시기를 우리의 형상으로 우리의 모습대로 사람을 만들자…",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q08",
+      "book": "요한일서",
+      "book_no": 62,
+      "chapter": 5,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "full",
+      "source_quote": "이는 하늘에서 증거하시는 이가 세 분이시니, 아버지와 말씀과 성령이시요 이 세 분은 하나이시라.",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q09",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 1,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "full",
+      "source_quote": "하나님께서 말씀하기를 빛이 있으라 하시니 빛이 있더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q10",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 1,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "태초에 말씀이 계셨고",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 31,
+      "question_id": "004-31",
+      "lesson_question_no": 1,
+      "question": "하나님은 삼위일체시라는 것을 마태복음 3:13-17에서는 어떻게 증명하고 있는가?",
+      "answer": "아버지는 하늘에서 말씀하시고, 아들은 침례를 받으시며, 성령은 비둘기 같이 내려오셨다.",
+      "explanation": "예수님의 침례에서 세 위가 동시에 구별되어 역사하셨다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "마태복음 3:13-17"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "아버지 하나님이 하늘로부터 소리를 발하여 『{{q04}}』고 말씀하셨고, 하나님의 아들, 즉 아들 하나님이신 우리 주 예수 그리스도께서 침례를 받으셨고, 성령 하나님께서 비둘기 같이 내려오셔서 구세주 위에 머무르셨다.",
+          "evidence_start": 54,
+          "evidence_end": 175,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아버지의 음성",
+        "아들의 침례",
+        "성령의 강림"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "마태복음 3:13-17",
+            "start": 16,
+            "end": 28,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 3,
+            "start_verse": 13,
+            "end_verse": 17
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 32,
+      "question_id": "004-32",
+      "lesson_question_no": 2,
+      "question": "삼위일체를 증명할 2개의 다른 성경구절을 들라.",
+      "answer": "마태복음 28:19, 요한일서 5:7.",
+      "explanation": "고린도후서 13:14도 정답으로 인정한다. 세 위가 함께 나타나는 다른 적절한 성구도 인정한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "마태복음 28:19",
+        "고린도후서 13:14",
+        "요한일서 5:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "B. 마태복음 28:19의 침례의식은 『{{q05}}』라고 기록되어 있다.\n\nC. 고린도후서 13:14에 『{{q06}}』라고 기록되어 있다.\n\nD. 인간의 창조 때에는 복수형을 사용했다. 창세기 1:26에 보면 『{{q07}}』라고 했다.\n\nE. 요한일서 5:7에는 『{{q08}}』(개역 성경은 삭제)고 되어 있어 아버지(성부)와 말씀(예수 그리스도)과 성령의 삼위일체를 결정적으로 증거하고 있다.",
+          "evidence_start": 177,
+          "evidence_end": 401,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "서로 다른 적절한 성구 2개"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "마태복음 28:19",
+            "start": 0,
+            "end": 10,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 28,
+            "start_verse": 19,
+            "end_verse": 19
+          },
+          {
+            "display_text": "요한일서 5:7",
+            "start": 12,
+            "end": 20,
+            "book": "요한일서",
+            "book_no": 62,
+            "chapter": 5,
+            "start_verse": 7,
+            "end_verse": 7
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "고린도후서 13:14",
+            "start": 0,
+            "end": 11,
+            "book": "고린도후서",
+            "book_no": 47,
+            "chapter": 13,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 33,
+      "question_id": "004-33",
+      "lesson_question_no": 3,
+      "question": "삼위일체에 대한 최초의 암시는 성경의 어디에 있는가?",
+      "answer": "창세기 1:26의 복수형 표현이다.",
+      "explanation": "교재가 제시하는 근거는 인간을 창조하실 때 사용하신 복수형이다. 창세기 1:1-3을 근거로 설명한 답도 검토한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "창세기 1:26",
+        "창세기 1:1-3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "D. 인간의 창조 때에는 복수형을 사용했다. 창세기 1:26에 보면 『{{q07}}』라고 했다.",
+          "evidence_start": 258,
+          "evidence_end": 311,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "창세기 1:26",
+        "우리의 형상과 모습"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "창세기 1:26",
+            "start": 0,
+            "end": 8,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 1,
+            "start_verse": 26,
+            "end_verse": 26
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "창세기 1:1-3",
+            "start": 36,
+            "end": 45,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 34,
+      "question_id": "004-34",
+      "lesson_question_no": 4,
+      "question": "삼위일체에 대한 3개의 예증을 들라.",
+      "answer": "클로버 잎, 물의 세 가지 형태, 빛. 한 사람이 아들·아버지·선생인 예도 인정한다.",
+      "explanation": "교재에 나오는 네 예증 중 세 가지를 들면 된다. 예증은 한 분 하나님과 세 위를 이해하는 보조수단일 뿐 세 위가 부분이나 단순한 역할이라는 뜻은 아니다.",
+      "section_id": "s2",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 크로버 잎(Sham rock)\n패트릭(Patrick)은 본 이론을 예증하는데 세 잎이 달린 크로버 잎을 사용했다. 그것은 하나의 잎이지만 세 개의 별개 부분으로 나뉘어져 있다.\n\nB. 물은 세 가지 형태로 나타난다.\n즉, 액체와 얼음과 수증기이다. 그러나 그것은 어디까지나 물(H₂O)이다.\n\nC. 빛\n1) 자외선은 보이지 않는 빛(picturing)이다.—아버지 하나님\n2) 가시광선은 보이는 빛이다.—아들 하나님\n3) 초록색 화학 광선은 그들의 영향력에 의하여 보인다.—성령 하나님\n\nD. 나\n나는 혼자이나 세 사람으로 제시될 수 있다. 즉, 나의 어머니는 나를 대할 때 다른 사람과 다르게 ‘아들’로 대하며, 나도 어머니를 대할 때 다른 사람과 다르게 대한다. 내 자녀들은 나에 대한 모든 관계에서 나를 ‘아버지’로 알고 있으며, 또 나의 학생들은 좀 특이하게 나에 대한 관계에서 나를 ‘선생’으로 대한다. 나는 한 사람이지만 아들로서, 아버지로서, 또 선생으로서 동시에 보일 수 있다. 하나님은 세 개의 다른 인격으로 나타나는 나눌 수 없는 한 분이시다.\n\n삼위일체는 경이로움으로 남아있으며 한 마디의 단순한 예증으로써는 그 전부를 설명할 수 없다는 점이 강조되어야 한다. 그러나 우리가 이와 같은 여러가지 예증을 사용하여 이 난해하고 복잡한 문제에 어느 정도의 해답을 제시할 수 있다고 나는 믿는다. 하나님은 영이시고 우리는 육신이기에 인간이 하나님을 이해한다는 것은 어려운 일이다. 우리가 유한적인 반면 하나님은 무한적이기 때문이다. 하나님의 삼위일체를 철학적으로 해석하려 든다는 것은 무한적인 사실을 한정적인 범주에 넣으려는 시도와 같다. 한 분 하나님이 영원히 존재하시고, 세 인격, 즉 아버지와 아들과 성령으로 친히 우리에게 나타나신 것을 우리는 확실히 믿는다.",
+          "evidence_start": 0,
+          "evidence_end": 886,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "네 예증 중 세 가지"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 35,
+      "question_id": "004-35",
+      "lesson_question_no": 5,
+      "question": "삼위일체는 창조 속에서 어떻게 작용했는가?",
+      "answer": "아버지는 말씀하시고, 아들은 말씀이시며, 성령은 물들의 표면에서 역사하셨다.",
+      "explanation": "창세기 1:2-3과 요한복음 1:1을 연결하여 세 위가 창조에서 역사하심을 설명한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "창세기 1:2-3",
+        "요한복음 1:1",
+        "욥기 26:12-13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 창조 속에서\n아버지 하나님께서 말씀하셨다. 『{{q09}}』(창세기 1:3). 요한복음 1:1에 『{{q10}}』라고 말씀하신 분은 아들 하나님이셨다. 창세기 1:2와 욥기 26:12-13에서 성령 하나님은 수면 위를 거니셨다.",
+          "evidence_start": 0,
+          "evidence_end": 130,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아버지 말씀",
+        "아들 말씀",
+        "성령 역사"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "창세기 1:2-3",
+            "start": 0,
+            "end": 9,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 1,
+            "start_verse": 2,
+            "end_verse": 3
+          },
+          {
+            "display_text": "요한복음 1:1",
+            "start": 11,
+            "end": 19,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ]
+      }
+    },
+    {
+      "number": 36,
+      "question_id": "004-36",
+      "lesson_question_no": 6,
+      "question": "삼위일체는 구속에 있어서 어떻게 작용했는가?",
+      "answer": "아버지는 희생제물을 받으시고, 아들은 대속자로 자신을 드리셨으며, 영원한 성령을 통하여 그 제사를 드리셨다.",
+      "explanation": "히브리서 9:14는 그리스도께서 영원한 성령을 통하여 자신을 하나님께 드리신 것을 보여 준다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "히브리서 9:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "C. 구속함에 있어서\n아버지 하나님께서는 갈보리의 희생제물을 받으셨다(히브리서 9:14). 아들 하나님께서는 우리의 대속자로 자신을 드렸다(히브리서 9:14). 성령 하나님은 예수님께서는 영원한 성령을 통하여 자신을 드렸다(히브리서 9:14).",
+          "evidence_start": 246,
+          "evidence_end": 382,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아버지 받으심",
+        "아들 대속",
+        "영원한 성령"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 9:14",
+            "start": 0,
+            "end": 9,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 37,
+      "question_id": "004-37",
+      "lesson_question_no": 7,
+      "question": "삼위일체는 구원에 있어서 어떻게 작용했는가?",
+      "answer": "아버지는 돌아온 죄인을 받아주시고, 아들은 잃어버린 양을 찾으시며, 성령은 믿는 자들을 인치신다.",
+      "explanation": "탕자와 잃어버린 양의 예 및 성령의 인치심을 연결한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "누가복음 15:22",
+        "누가복음 15:4",
+        "에베소서 1:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "D. 구원함에 있어서\n아버지 하나님은 먼 나라에서 돌아온 탕자를 받아주셨다(누가복음 15:22). 아버지는 죄인을 환영하시고 용서하셨으며, 의복과 반지를 주셨고 또 잔치를 베푸셨다. 아들 하나님은 잃어버린 양을 찾아 다니시는 목자이시다(누가복음 15:4). 성령 하나님은 새로 거듭난 자들을 인치신다(에베소서 1:13).",
+          "evidence_start": 384,
+          "evidence_end": 563,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아버지 영접",
+        "아들 찾으심",
+        "성령 인치심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 38,
+      "question_id": "004-38",
+      "lesson_question_no": 8,
+      "question": "삼위일체는 기도에 관하여 어떻게 역사하는가?",
+      "answer": "아버지께 간구하고 아들의 이름으로 기도하며 성령께서 우리의 연약함을 도우시고 간구하신다.",
+      "explanation": "요한복음 16:23과 로마서 8:26을 근거로 설명한다. 교재의 요한복음 16:33 표기는 검수 대상이다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 16:23",
+        "로마서 8:26"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "F. 기도 속에서\n아버지 하나님은 요구를 받아주시는 분이시다(요한복음 16:23). 아들 하나님은 그 분의 이름으로 우리가 기도하는 분이시다(요한복음 16:33). 성령 하나님은 우리의 간구함을 알게 하신다(로마서 8:26).",
+          "evidence_start": 683,
+          "evidence_end": 809,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "아버지께",
+        "아들의 이름",
+        "성령의 간구"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 16:23",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 16,
+            "start_verse": 23,
+            "end_verse": 23
+          },
+          {
+            "display_text": "로마서 8:26",
+            "start": 12,
+            "end": 20,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "요한복음 16:33",
+            "start": 36,
+            "end": 46,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 16,
+            "start_verse": 33,
+            "end_verse": 33
+          }
+        ]
+      }
+    },
+    {
+      "number": 39,
+      "question_id": "004-39",
+      "lesson_question_no": 9,
+      "question": "삼위일체는 죄인의 회생에 있어서 어떻게 함께 작용했는가?",
+      "answer": "아버지는 하늘에 이름을 기록하시고, 아들은 자신의 피로 죄를 깨끗하게 하시며, 성령은 거듭남을 이루신다.",
+      "explanation": "교재의 회생은 제3절 H의 거듭남에 대응한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "누가복음 10:20",
+        "에베소서 1:7",
+        "요한복음 3:3-6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "H. 거듭남에 있어서\n아버지 하나님은 영광 중에 새로운 이름을 기록하신다(누가복음 10:20). 아들 하나님은 자기의 귀중한 피로 우리 죄를 깨끗게 하셨다(에베소서 1:7). 성령 하나님께서는 거듭남의 변화된 기적을 이룩하신다(요한복음 3:3-6).",
+          "evidence_start": 953,
+          "evidence_end": 1092,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "이름 기록",
+        "피로 죄 사함",
+        "성령 거듭남"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 40,
+      "question_id": "004-40",
+      "lesson_question_no": 10,
+      "question": "왜 삼위일체의 교리를 완전히 이해하는 것이 불가능한가?",
+      "answer": "인간은 유한하고 하나님은 무한하시기 때문이다.",
+      "explanation": "유한한 인간의 이성만으로 무한하신 하나님을 완전히 설명할 수 없으며 성경의 계시를 믿는다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "이사야 55:8-9"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "하나님은 영이시고 우리는 육신이기에 인간이 하나님을 이해한다는 것은 어려운 일이다. 우리가 유한적인 반면 하나님은 무한적이기 때문이다. 하나님의 삼위일체를 철학적으로 해석하려 든다는 것은 무한적인 사실을 한정적인 범주에 넣으려는 시도와 같다. 한 분 하나님이 영원히 존재하시고, 세 인격, 즉 아버지와 아들과 성령으로 친히 우리에게 나타나신 것을 우리는 확실히 믿는다.",
+          "evidence_start": 680,
+          "evidence_end": 886,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "인간 유한",
+        "하나님 무한",
+        "성경의 계시"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미 기준. 열거형은 요구 개수에 비례하여 부분점수 인정. 불확실한 답은 수동 검토. 부정·모순 답안은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 33,
+  "review_pages": [
+    33
+  ],
+  "notes": [
+    "육안 전사 초안, 페이지 간 문단 연결, 밑줄과 뒷면 비침 제외.",
+    "성구 풀어쓰기 및 링크 오프셋 UTF-16. source_quote는 구판 대조용이며 앱 최종 표시에는 실제 한킹2 DB 사용. 부분 인용 범위와 특수기호 서식 대조 필요.",
+    "evidence 오프셋은 sections.text 기준이며 슬롯 렌더링 시 재매핑 필요. 해답·설명·채점 기준은 AI 초안.",
+    "32쪽 표는 4열 텍스트로 유지. 원문 표의 요한복음 2:4(자비), 로마서 15:18(성령 전능성), 31쪽 요한복음 16:33(기도)은 성구 문맥 재검수 필요. 원문 주소 유지.",
+    "물, 한 사람의 세 역할, 클로버 등의 예증은 세 위의 독립적 인격과 하나님의 단일 본질을 완전히 설명하지 못하므로 교리적 등치 금지. 39번 회생은 원문 유지.",
+    "31쪽 구속 문장의 중복 주어는 원문 유지."
+  ]
+}
