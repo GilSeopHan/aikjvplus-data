@@ -1,0 +1,1585 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-018",
+  "lesson_no": 18,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 죽음",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "images": [
+      "26636.webp",
+      "26637.webp",
+      "26638.webp",
+      "26639.webp",
+      "26640.webp",
+      "26641.webp",
+      "26643.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "130",
+      "text": "타락한 사람들이 가장 많이 반대하는 두 가지의 교리는 성육신과 속죄 문제이다. “이 두 가지 교리는 가련하고 죄 많은 인간을 위한 하나님의 경이롭고 상상할 수도 없는 무한하신 사랑을 보여주는 것이다.”－아돌프 사피어 박사(Dr. Adolph Saphir)\n대속(Substitution)이란 사도행전에서 베드로, 바울, 야고보와 빌립이 가르친 위대한 교리이다. “대속 밖에 있는 사람에게는 희망의 빛이 없다”고 무디(D.L.Moody)는 말하였다. 죽음은 주 예수님께서 이 지상에서 하신 일 가운데 가장 위대한 일이었다. 우리는 살기 위하여 왔으나 죽음은 우리의 삶을 끝내 버린다.\n예수님께서는 죽기 위하여 오셨다. 다른 방법으로는 그 분의 목적을 달성할 수가 없었다. 죄는 사망의 댓가를 안고 있다. 죄인 당사자나 아니면 적절한 대속자가 죄의 댓가를 받아야 한다. 천국의 법정에서는 뇌물을 주고 받을 수 있는 가능성이란 전혀 없다.\n속죄의 교리는 기독교에 있어서 심장이라고 할 수 있다. 속죄는 죄의 문제를 해결해 준다. “설교의 왕자”라고 불리운 스펄젼은 한 본문을 선택해서 갈보리를 소개하였다고 한다. 죄 문제와 보혈의 구속은 성경의 핵심적 문제이다. 피의 붉은 선이 창세기로부터 요한계시록까지 성경 전체를 통해서 흐르고 있다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1a",
+      "title": "1. 예수님의 죽음의 교리 — A. 그 분의 죽음은 하나님에 의하여 예언되었다.",
+      "pages": "131",
+      "text": "이사야 53:8은 『{{q01}}』이라고 말하고 있고, 다니엘 9:26에는 『{{q02}}』라고 했다(여기에서 “끊어짐”이란 죽음을 말하는 예언이다). 『{{q03}}』(스카랴 13:7).",
+      "scripture_links": [
+        {
+          "display_text": "이사야 53:8",
+          "start": 0,
+          "end": 8,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "다니엘 9:26",
+          "start": 31,
+          "end": 39,
+          "book": "다니엘",
+          "book_no": 27,
+          "chapter": 9,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "스카랴 13:7",
+          "start": 95,
+          "end": 103,
+          "book": "스카랴",
+          "book_no": 38,
+          "chapter": 13,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s1b",
+      "title": "B. 그 분의 죽음은 하나님께서 정하신 것이다.",
+      "pages": "131",
+      "text": "이사야 53:6에 기록되기를 『{{q04}}』라고 하며, 이사야 53:10에서는 『{{q05}}』고 했다. 또 사도행전 2:23에는 『{{q06}}』라고 기록되어 있다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 53:6",
+          "start": 0,
+          "end": 8,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "이사야 53:10",
+          "start": 32,
+          "end": 41,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "사도행전 2:23",
+          "start": 62,
+          "end": 71,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s1c",
+      "title": "C. 그 분의 죽음이 주는 의미",
+      "pages": "131-132",
+      "text": "1) 속죄(Atonement)\n‘죄를 덮어준다’는 의미로서 77번 사용되었다. 이 말은 구약에 나와 있는 단어이며 신약에서는 단 한번 로마서 5:11에서 찾아볼 수 있다.\n2) 화목 제물(Propitiation)\n이것은 속죄소를 생각나게 한다. 『{{q07}}』(요한일서 2:2).\n3) 대속(Substitution)\n이것은 ‘한 사람이 다른 사람의 몫을 대신해서 맡는다’는 뜻이다. 무죄한 사람이 악인을 위하여 형벌을 받는 것이다. 『{{q08}}』(요한복음 10:11).\n4) 죄에서 구속(Redemption)\n속박당한 죄인이 하나님께서 치르신 상당한 댓가로 인하여 풀려나는 것을 말한다. 『{{q09}}』(베드로전서 1:18-19).\n5) 화해(Reconciliation)\n하나님과 인간은 원수였으나 이제는 친구가 되었음을 뜻한다. 『{{q10}}』(로마서 5:10). 갈보리에서의 예수님의 죽음이 인간을 하나님과 화목케 했다.\n6) 몸값(Ransom)\n죄인을 석방시키기 위하여 지불한 댓가를 말한다. 인간은 죄에게 인질로 잡혀있는 것이다. 『{{q11}}』(마태복음 20:28).",
+      "scripture_links": [
+        {
+          "display_text": "로마서 5:11",
+          "start": 75,
+          "end": 83,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한일서 2:2",
+          "start": 147,
+          "end": 155,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 2,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "요한복음 10:11",
+          "start": 253,
+          "end": 263,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "베드로전서 1:18-19",
+          "start": 342,
+          "end": 355,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 19
+        },
+        {
+          "display_text": "로마서 5:10",
+          "start": 423,
+          "end": 431,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "마태복음 20:28",
+          "start": 540,
+          "end": 550,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 20,
+          "start_verse": 28,
+          "end_verse": 28
+        }
+      ]
+    },
+    {
+      "id": "s1d",
+      "title": "D. 그 분의 죽음의 양상",
+      "pages": "132",
+      "text": "1) 그 분은 십자가에서 못 박혀 돌아가셨다(마태복음 27:35, 마가복음 15:24, 누가복음 23:23).\n2) 나무에 달리실 것이라는 사실은 미리 예시되었다(민수기 21:8, 요한복음 3:14).\n3) 수치스런 죽음이었다. 『{{q12}}』(히브리서 12:2).\n4) 그것은 저주 받은 죽음이었다. 『{{q13}}』(갈라디아서 3:13).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 27:35",
+          "start": 25,
+          "end": 35,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 27,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "마가복음 15:24",
+          "start": 37,
+          "end": 47,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 15,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "누가복음 23:23",
+          "start": 49,
+          "end": 59,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 23,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "민수기 21:8",
+          "start": 91,
+          "end": 99,
+          "book": "민수기",
+          "book_no": 4,
+          "chapter": 21,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "요한복음 3:14",
+          "start": 101,
+          "end": 110,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "히브리서 12:2",
+          "start": 138,
+          "end": 147,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "갈라디아서 3:13",
+          "start": 180,
+          "end": 190,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 3,
+          "start_verse": 13,
+          "end_verse": 13
+        }
+      ]
+    },
+    {
+      "id": "s1e",
+      "title": "E. 그 분의 죽음은 자발적이었다.",
+      "pages": "132-133",
+      "text": "그 분은 우리를 위하여 자원하여 죽으셨다. 그 분은 죽음을 강요당하지 않았다. 요한복음 10:18에서 예수님께서는 『{{q14}}』라고 말씀하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 10:18",
+          "start": 44,
+          "end": 54,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 18,
+          "end_verse": 18
+        }
+      ]
+    },
+    {
+      "id": "s1f",
+      "title": "F. 그 분이 죽으셨던 이유",
+      "pages": "133",
+      "text": "죄 없으신 주 예수님께서 왜 죽으셔야만 했는가? 우리는 죄인은 자신이 지은 죄의 결과로 말미암아 필연코 죽어야만 된다는 것을 알게 되었다. 예수님은 우리 죄를 취하사 하늘에 계신 거룩하신 하나님의 의를 이루시기 위해서 죽으셨다. 죄는 값을 요구한다. 그 죄의 값은 사망이다. 오직 그리스도만이 그 죄의 값을 전부 치루실 수가 있다. 구원 받으려면 하나님의 모든 속성과 조화를 이루지 않으면 안된다. 하나님의 자비하심의 속성도 그 분의 합법적 속성을 충족시켜야만 비로소 죄를 용서할 수가 있는 것이다. 하나님께서는 갈보리에서 그 분의 모든 속성을 충족시키는 완전한 해결점을 찾으셨다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1g",
+      "title": "G. 그 분의 죽으심의 결과",
+      "pages": "133",
+      "text": "대속자로서 그 분은 자신을 영접한 모든 인류에게 구원을 주신다. 『{{q15}}』(디모데전서 4:10).",
+      "scripture_links": [
+        {
+          "display_text": "디모데전서 4:10",
+          "start": 46,
+          "end": 56,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 4,
+          "start_verse": 10,
+          "end_verse": 10
+        }
+      ]
+    },
+    {
+      "id": "s2a",
+      "title": "2. 그리스도의 대속적 죽음에 대한 질문들 — A. 인간은 자신의 죄로 말미암아 반드시 고통을 받아야 하는가?",
+      "pages": "133",
+      "text": "물론 받아야 한다. 완전한 죄값은 영원한 사망이며 그 영원도 빚을 완전히 갚기에는 그다지 길지 않다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2b",
+      "title": "B. 인간은 자기 죄를 스스로 속죄할 수 있는가?",
+      "pages": "133",
+      "text": "없다. 영원한 고통으로도 충분하지 못하다. 히브리서 9:22에는 『{{q16}}』고 기록되어 있다. 오직 죽음만이 하나님의 요구를 충족시킬 수 있다. 영혼은 지옥에서 죽음을 계승시킬 수가 없다(혹자는 지옥을 정의할 때에 영원히 죽는 것으로 또 결코 죽을 수 없는 것으로 한다).",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 9:22",
+          "start": 24,
+          "end": 33,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 22,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s2c",
+      "title": "C. 속죄의 교리는 바울이 창안했는가?",
+      "pages": "134",
+      "text": "아니다. 그것은 예수님께서 지상에 계시는 동안 주님 자신이 전파하신 것이다. 『{{q17}}』(마태복음 16:21). 『{{q18}}』(요한복음 12:24).",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 16:21",
+          "start": 53,
+          "end": 63,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 16,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "요한복음 12:24",
+          "start": 76,
+          "end": 86,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 12,
+          "start_verse": 24,
+          "end_verse": 24
+        }
+      ]
+    },
+    {
+      "id": "s2d",
+      "title": "D. 본 교리가 사람들에게서 소망을 없애며 나아가 죄를 더 짓게 하는 것이 아닌가?",
+      "pages": "134",
+      "text": "아니다. 십자가는 죄에 대한 하나님의 큰 증오를 가르치고 있다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2e",
+      "title": "E. 죄 없으신 예수님께 그 분의 뜻과는 달리 우리의 죄 때문에 고통을 받게 하는 것은 부당한 일이 아닌가?",
+      "pages": "134",
+      "text": "만일 예수님께서 자기는 원치도 않으시는데 강압에 못이겨 고통을 받으셨다면 부당한 일이 될 것이다. 그러나 예수님께서는 우리를 위하여 죽으실 것을 자청하셨다. 그것은 그 분 스스로의 선택이었다. 우리 각자도 지금 당장 죄수로서 고난받기를 자원할 수 있다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2f",
+      "title": "F. 하나님께서는 갈보리에서의 엄청난 죽음을 치루지 않고 거저 죄인을 용서해 주실 수 없었을까?",
+      "pages": "134",
+      "text": "죄는 하나님을 거역하여 지은 것이다. 왜 하나님께서는 죄를 거저 용서하실 수 없었을까? 하나님의 법이 충족되어져야 했기 때문에 하나님으로서는 그렇게 하실 수 없었다. 『{{q19}}』(창세기 2:17). 『{{q20}}』(에스겔 18:4). 『{{q21}}』(로마서 6:23). 회개란 죄에 대한 형벌의 필요성을 제거하는 것은 아니다. 죄는 저질러졌으며 죄는 하나님 자신의 법칙에 따라서 다루어지지 않으면 안된다. 하나님의 정의와 명예가 위태로워지지 않기 위해서는 하나님의 법이 준수되어야만 한다. 하나님의 거룩하심은 죄에 대한 형벌로서 죽음을 요구하신다.",
+      "scripture_links": [
+        {
+          "display_text": "창세기 2:17",
+          "start": 103,
+          "end": 111,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 2,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "에스겔 18:4",
+          "start": 124,
+          "end": 132,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 18,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "로마서 6:23",
+          "start": 145,
+          "end": 153,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 6,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s2g",
+      "title": "G. 형벌을 죄인에게서 결백한 사람에게 전가시킨다는 것이 불가능하지 않는가?",
+      "pages": "135",
+      "text": "세상의 법정에서는 죄인에게 형벌을 내린다. 그러나 하늘 법정은 대속자가 원하면 대속자를 벌할 수 있다. 그 이유는 그 대속자가 자발적으로 다른 사람의 죄를 맡았기 때문이다. 『{{q22}}』(이사야 53:4). 『{{q23}}』(이사야 53:5). 『{{q24}}』(베드로전서 2:24).",
+      "scripture_links": [
+        {
+          "display_text": "이사야 53:4",
+          "start": 107,
+          "end": 115,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "이사야 53:5",
+          "start": 128,
+          "end": 136,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "베드로전서 2:24",
+          "start": 149,
+          "end": 159,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 24,
+          "end_verse": 24
+        }
+      ]
+    },
+    {
+      "id": "s2h",
+      "title": "H. 죄 마다 영원한 죽음을 필요로 한다면 어떻게 그리스도께서는 갈보리의 몇 시간 안되는 짧은 시간에 헤아릴 수 없이 많은 죽음의 횟수를 견디어 낼 수가 있었는가?",
+      "pages": "135",
+      "text": "그것은 계산되는 양적 고통이 아니고 충족되어야 하는 하나님의 의이다. 거룩하시고 죄 없으신 분이 고통받는다는 사실은 의미가 다르다. 고통을 받는 분은 단순한 사람이 아니고 사람이신 하나님이시다(디모데전서 2:5). 이사야 52:14에 『{{q25}}』라고 기록되어 있다. 이 구절은 사망이란 그처럼 무서운 것이므로 하나님께서 어둠의 휘장을 내리셔서 사람들이 예수님의 상한 얼굴을 볼 수 없도록 했다는 사실을 나타내준다(누가복음 23:44).",
+      "scripture_links": [
+        {
+          "display_text": "디모데전서 2:5",
+          "start": 108,
+          "end": 117,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "이사야 52:14",
+          "start": 120,
+          "end": 129,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 52,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "누가복음 23:44",
+          "start": 234,
+          "end": 244,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 23,
+          "start_verse": 44,
+          "end_verse": 44
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "135",
+      "text": "예수 그리스도의 죽음은 모든 죄인을 구속하기에 충분하다. 그 분은 온 세상의 죄 때문에 돌아가셨다. 그 분은 여러분의 죄 때문에 돌아가셨고 특별히 “나의” 죄 때문에 돌아가셨다.",
+      "scripture_links": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "partial",
+      "source_quote": "그가 산 자들의 땅에서 끊어졌음이요",
+      "textbook_quote": "그가 산 자의 땅에서 끊어짐은",
+      "hkjv2_quote": "그가 산 자들의 땅에서 끊어졌음이요",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          38,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "다니엘",
+      "book_no": 27,
+      "chapter": 9,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "partial",
+      "source_quote": "육십이 주 후에는 메시아가 끊어질 것이나…",
+      "textbook_quote": "육십이 주 후에는 메시야가 끊어질 것이나…",
+      "hkjv2_quote": "육십이 주 후에는 메시아가 끊어질 것이나…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "스카랴",
+      "book_no": 38,
+      "chapter": 13,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "목자를 치라. 그리하면 양들이 흩어질 것이라",
+      "textbook_quote": "목자를 치라 그리하면 양이 흩어지려니와",
+      "hkjv2_quote": "목자를 치라. 그리하면 양들이 흩어질 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          52,
+          76
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "주께서는 우리 모두의 죄악을 그에게 지우셨도다",
+      "textbook_quote": "주께서는 우리 모두의 죄악을 그에게 지우셨도다",
+      "hkjv2_quote": "{주}께서는 우리 모두의 죄악을 그에게 지우셨도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          33,
+          60
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "full",
+      "source_quote": "그를 상하게 하는 것이 주를 기쁘시게 하였기에 주께서 그를 고난에 두셨도다. 주께서 그의 혼을 속죄제물로 만드실 때 그가 자신의 씨를 보리니 그가 자신의 날들을 늘릴 것이요, 주의 기쁨이 그의 손에서 번창하리라.",
+      "textbook_quote": "그를 상하게 하는 것이 주를 기쁘게 하셨기에 주께서 그를 고난에 두셨으니 주께서 그의 혼을 속죄 제물로 만드실 때 그가 그의 씨를 보리니 주께서 그의 날들을 늘려 주실 것이요 주의 기쁨이 그의 손에서 번창하리라",
+      "hkjv2_quote": "그를 상하게 하는 것이 {주}를 기쁘시게 하였기에 주께서 그를 고난에 두셨도다. 주께서 그의 혼을 속죄제물로 만드실 때 그가 자신의 씨를 보리니 그가 자신의 날들을 늘릴 것이요, {주}의 기쁨이 그의 손에서 번창하리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          122
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 2,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "full",
+      "source_quote": "하나님의 정하신 뜻과 미리 아심을 따라 내어주신 그를 너희가 붙잡아 무법자들의 손을 통해 십자가에 못박아 죽였으나,",
+      "textbook_quote": "하나님의 정하신 뜻과 미리 아심을 따라 내어 주신 그를 너희가 붙잡아 무법자들의 손을 빌어 십자가에 못 박아 죽였으나",
+      "hkjv2_quote": "[하나님]의 정하신 뜻과 미리 아심을 따라 내어주신 그를 너희가 붙잡아 무법자들의 손을 통해 십자가에 못박아 죽였으나,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          66
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "요한일서",
+      "book_no": 62,
+      "chapter": 2,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "그는 우리의 죄들을 위한 화목제물이시니",
+      "textbook_quote": "그는 우리의 죄들을 위한 화목 제물이시니",
+      "hkjv2_quote": "그는 우리의 죄들을 위한 화목제물이시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          21
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 10,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "partial",
+      "source_quote": "선한 목자는 양들을 위하여 자기 생명을 내어 놓으나",
+      "textbook_quote": "선한 목자는 양들을 위하여 자기 생명을 내어놓으나",
+      "hkjv2_quote": "선한 목자는 양들을 위하여 자기 생명을 내어 놓으나",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          11,
+          39
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 1,
+      "verse": 18,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "이는 너희가 아는 바와 같이, 너희가 너희 조상들로부터 전통으로 이어받은 너희의 허망한 행실에서 은이나 금 같은 썩어질 것들로 구속된 것이 아니라, 흠도 없고 점도 없는 어린양 같은 그리스도의 보배로운 피로 된 것이기 때문이니라.",
+      "textbook_quote": "너희 조상들로부터 전통으로 이어받은 너희의 허망한 행실에서 은이나 금처럼 썩어질 것들로 속죄함 받은 것이 아니라 오직 흠도 없고 점도 없는 어린 양 같은 그리스도의 보배로운 피로 된 것임을 너희가 알기 때문이니라",
+      "hkjv2_quote": "이는 너희가 아는 바와 같이, 너희가 너희 조상들로부터 전통으로 이어받은 너희의 허망한 행실에서 은이나 금 같은 썩어질 것들로 구속된 것이 아니라, 흠도 없고 점도 없는 어린양 같은 [그리스도]의 보배로운 피로 된 것이기 때문이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          130
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 5,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "full",
+      "source_quote": "우리가 원수 되었을 때에도 그의 아들의 죽음으로 인하여 하나님과 화해하게 되었으니 더욱더 화해하게 된 우리는 그의 생명으로 인하여 구원받게 되리라.",
+      "textbook_quote": "우리가 원수되었을 때에도 그의 아들의 죽음으로 인하여 하나님과 화목하게 되었으니, 하물며 화목된 우리가 그의 생명으로 인하여 구원받지 아니하겠느뇨",
+      "hkjv2_quote": "우리가 원수 되었을 때에도 그의 [아들]의 죽음으로 인하여 [하나님]과 화해하게 되었으니 더욱더 화해하게 된 우리는 그의 생명으로 인하여 구원받게 되리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          86
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 20,
+      "verse": 28,
+      "end_verse": 28,
+      "scope": "full",
+      "source_quote": "인자도 섬김을 받으려고 온 것이 아니라 섬기러 왔고, 또 많은 사람을 위하여 자기 생명을 몸값으로 주려고 온 것이라.\"고 하시더라.",
+      "textbook_quote": "인자도 섬김을 받으려고 온 것이 아니라 섬기러 왔고, 또 많은 사람을 위하여 자기 생명으로 몸 값을 치르려고 온 것이라",
+      "hkjv2_quote": "[인자]도 섬김을 받으려고 온 것이 아니라 섬기러 왔고, 또 많은 사람을 위하여 자기 생명을 몸값으로 주려고 온 것이라.\"고 하시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 12,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "…그는 자기 앞에 놓인 즐거움을 위하여 십자가를 견디시고 수치를 개의치 아니하시더니",
+      "textbook_quote": "…그는 자기 앞에 있는 즐거움을 위하여 십자가를 참으시고 수치를 개의치 아니하시더니",
+      "hkjv2_quote": "…그는 자기 앞에 놓인 즐거움을 위하여 십자가를 견디시고 수치를 개의치 아니하시더니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          36,
+          81
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "갈라디아서",
+      "book_no": 48,
+      "chapter": 3,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "그리스도께서 우리를 위하여 저주가 되셔서 율법의 저주로부터 우리를 구속하셨으니 기록되기를 \"나무에 매달린 자는 누구나 저주받은 자라.\"고 하였도다.",
+      "textbook_quote": "그리스도께서 우리를 위하여 저주가 되셔서 율법의 저주로부터 우리를 구속하셨으니, 기록되기를 “나무에 매달린 자는 누구나 저주받은 자라.”고 하였도다",
+      "hkjv2_quote": "[그리스도]께서 우리를 위하여 저주가 되셔서 율법의 저주로부터 우리를 구속하셨으니 기록되기를 \"나무에 매달린 자는 누구나 저주받은 자라.\"고 하였도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          84
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 10,
+      "verse": 18,
+      "end_verse": 18,
+      "scope": "partial",
+      "source_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어 놓느니라",
+      "textbook_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어놓느니라",
+      "hkjv2_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어 놓느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          40
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "디모데전서",
+      "book_no": 54,
+      "chapter": 4,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "partial",
+      "source_quote": "그분은 모든 사람들 특히 믿는 사람들의 구주이시니라",
+      "textbook_quote": "그 분은 모든 사람들 특히 믿는 사람들의 구주이시기 때문이라",
+      "hkjv2_quote": "그분은 모든 사람들 특히 믿는 사람들의 구주이시니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          49,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "full",
+      "source_quote": "율법에 따르면 거의 모든 것이 피로써 정결케 되나니, 피흘림이 없이는 죄사함이 없느니라.",
+      "textbook_quote": "율법에 따르면 거의 모든 것이 피로써 정결케 되나니, 피 흘림이 없이는 죄사함이 없느니라",
+      "hkjv2_quote": "율법에 따르면 거의 모든 것이 피로써 정결케 되나니, 피흘림이 없이는 죄사함이 없느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q17",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 16,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "그 때로부터 예수께서 자기가 예루살렘에 가야 될 것과, 장로들과 선임 제사장들과 서기관들로부터 많은 고난을 받아야 될 것과 죽임을 당할 것과, 셋째 날에 다시 일으켜질 것을 제자들에게 알려 주기 시작하시더라.",
+      "textbook_quote": "그 때로부터 예수께서 자기가 예루살렘에 가야 될 것과 장로들과 대제사장들과 서기관들로부터 많은 고난을 받아 죽임을 당할 것과 삼일만에 다시 살아날 것을 제자들에게 알려 주기 시작하시더라",
+      "hkjv2_quote": "그 때로부터 [예수]께서 자기가 예루살렘에 가야 될 것과, 장로들과 선임 제사장들과 서기관들로부터 많은 고난을 받아야 될 것과 죽임을 당할 것과, 셋째 날에 *다시* 일으켜질 것을 제자들에게 알려 주기 시작하시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          120
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q18",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 12,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 남아 있지만 죽으면 많은 열매를 맺느니라",
+      "textbook_quote": "한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 남아 있지만 죽으면 많은 열매를 맺느니라",
+      "hkjv2_quote": "한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 남아 있지만 죽으면 많은 열매를 맺느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q19",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 2,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "네가 거기서 나는 것을 먹는 날에는 반드시 죽으리라",
+      "textbook_quote": "네가 그것을 먹는 날에는 반드시 죽으리라",
+      "hkjv2_quote": "네가 거기서 나는 것을 먹는 날에는 반드시 죽으리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          28,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q20",
+      "book": "에스겔",
+      "book_no": 26,
+      "chapter": 18,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "범죄하는 혼은 죽으리라",
+      "textbook_quote": "범죄하는 영혼은 죽으리라",
+      "hkjv2_quote": "범죄하는 혼은 죽으리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          44,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q21",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 6,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "partial",
+      "source_quote": "죄의 삯은 사망이요",
+      "textbook_quote": "죄의 삯은 사망이요",
+      "hkjv2_quote": "죄의 삯은 사망이요",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          13
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q22",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "실로 그가 우리의 질고를 지고 우리의 슬픔을 지었는데도",
+      "textbook_quote": "실로 그는 우리의 질고를 지고 우리의 슬픔을 메었도다",
+      "hkjv2_quote": "실로 그가 우리의 질고를 지고 우리의 슬픔을 지었는데도",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          30
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q23",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "그러나 그는 우리의 허물로 인하여 상처를 입었고, 그는 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위한 징계가 그에게 내려졌고, 그가 맞은 채찍으로 우리가 치유되었도다.",
+      "textbook_quote": "그러나 그는 우리의 허물로 인하여 찔림을 받았고 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위하여 징계가 그에게 내려졌고 그가 맞은 채찍으로 우리가 치유되었도다",
+      "hkjv2_quote": "그러나 그는 우리의 허물로 인하여 상처를 입었고, 그는 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위한 징계가 그에게 내려졌고, 그가 맞은 채찍으로 우리가 치유되었도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          98
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q24",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 2,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "그가 친히 나무에 달린 자신의 몸으로 우리의 죄들을 담당하셨으니, 이는 우리가 죄들에는 죽고 의에는 살게 하려 하심이니라. 그가 채찍에 맞음으로 너희가 낫게 되었느니라.",
+      "textbook_quote": "그가 친히 나무에 달린 자신의 몸으로 우리의 죄들을 담당하셨으니, 이는 우리가 죄들에 대하여는 죽고 의에 대하여는 살게 하려 하심이니라. 그가 채찍에 맞음으로 너희가 낫게 되었느니라",
+      "hkjv2_quote": "그가 친히 나무에 달린 자신의 몸으로 우리의 죄들을 담당하셨으니, 이는 우리가 죄들에는 죽고 의에는 살게 하려 하심이니라. 그가 채찍에 맞음으로 너희가 낫게 되었느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q25",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 52,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "그의 용모가 다른 사람보다 더 많이 상하였고, 그의 모습이 사람들의 아들들보다 더 상하였도다",
+      "textbook_quote": "그의 용모가 다른 사람들보다 많이 상하였고 그의 모습이 인간들보다 (더 상하여서)",
+      "hkjv2_quote": "그의 용모가 다른 사람보다 더 많이 상하였고, 그의 모습이 사람들의 아들들보다 더 상하였도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          20,
+          71
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 171,
+      "question_id": "018-171",
+      "lesson_question_no": 1,
+      "question": "예수님께서는 자신의 지상 사역을 완수하시기 위하여 반드시 무엇을 하셔야 했는가?",
+      "answer": "우리 죄를 대속하기 위해 죽으셔야 했다.",
+      "explanation": "죄의 삯인 사망을 대신 담당하시는 것이 지상 사역의 핵심이었다.",
+      "section_id": "intro",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "타락한 사람들이 가장 많이 반대하는 두 가지의 교리는 성육신과 속죄 문제이다. “이 두 가지 교리는 가련하고 죄 많은 인간을 위한 하나님의 경이롭고 상상할 수도 없는 무한하신 사랑을 보여주는 것이다.”－아돌프 사피어 박사(Dr. Adolph Saphir)\n대속(Substitution)이란 사도행전에서 베드로, 바울, 야고보와 빌립이 가르친 위대한 교리이다. “대속 밖에 있는 사람에게는 희망의 빛이 없다”고 무디(D.L.Moody)는 말하였다. 죽음은 주 예수님께서 이 지상에서 하신 일 가운데 가장 위대한 일이었다. 우리는 살기 위하여 왔으나 죽음은 우리의 삶을 끝내 버린다.\n예수님께서는 죽기 위하여 오셨다. 다른 방법으로는 그 분의 목적을 달성할 수가 없었다. 죄는 사망의 댓가를 안고 있다. 죄인 당사자나 아니면 적절한 대속자가 죄의 댓가를 받아야 한다. 천국의 법정에서는 뇌물을 주고 받을 수 있는 가능성이란 전혀 없다.\n속죄의 교리는 기독교에 있어서 심장이라고 할 수 있다. 속죄는 죄의 문제를 해결해 준다. “설교의 왕자”라고 불리운 스펄젼은 한 본문을 선택해서 갈보리를 소개하였다고 한다. 죄 문제와 보혈의 구속은 성경의 핵심적 문제이다. 피의 붉은 선이 창세기로부터 요한계시록까지 성경 전체를 통해서 흐르고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 633,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            130
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죽음",
+        "대속"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 172,
+      "question_id": "018-172",
+      "lesson_question_no": 2,
+      "question": "질문 171에 대한 당신의 해답을 증명하는 구약의 예언을 2가지 들라.",
+      "answer": "이사야 53:8, 다니엘 9:26 (스카랴 13:7도 가능).",
+      "explanation": "구약에서 메시야의 끊어짐과 목자가 맞을 것을 예언했다.",
+      "section_id": "s1a",
+      "scripture_refs": [
+        "이사야 53:8",
+        "다니엘 9:26",
+        "스카랴 13:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1a",
+          "evidence_text": "이사야 53:8은 『{{q01}}』이라고 말하고 있고, 다니엘 9:26에는 『{{q02}}』라고 했다(여기에서 “끊어짐”이란 죽음을 말하는 예언이다). 『{{q03}}』(스카랴 13:7).",
+          "evidence_start": 0,
+          "evidence_end": 105,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            131
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "이사야 53:8",
+        "다니엘 9:26",
+        "스카랴 13:7"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "이사야 53:8",
+            "start": 0,
+            "end": 8,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 53,
+            "start_verse": 8,
+            "end_verse": 8
+          },
+          {
+            "display_text": "다니엘 9:26",
+            "start": 10,
+            "end": 18,
+            "book": "다니엘",
+            "book_no": 27,
+            "chapter": 9,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "스카랴 13:7",
+            "start": 20,
+            "end": 28,
+            "book": "스카랴",
+            "book_no": 38,
+            "chapter": 13,
+            "start_verse": 7,
+            "end_verse": 7
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 173,
+      "question_id": "018-173",
+      "lesson_question_no": 3,
+      "question": "하나님께서 지상에서의 예수님의 죽음을 의도적으로 허용하셨다는 것을 증명하는 2개의 성경구절을 들라.",
+      "answer": "이사야 53:6, 이사야 53:10 또는 사도행전 2:23 중 두 개.",
+      "explanation": "하나님의 계획과 뜻에 따라 그리스도가 죄를 담당하셨다.",
+      "section_id": "s1b",
+      "scripture_refs": [
+        "이사야 53:6",
+        "이사야 53:10",
+        "사도행전 2:23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1b",
+          "evidence_text": "이사야 53:6에 기록되기를 『{{q04}}』라고 하며, 이사야 53:10에서는 『{{q05}}』고 했다. 또 사도행전 2:23에는 『{{q06}}』라고 기록되어 있다.",
+          "evidence_start": 0,
+          "evidence_end": 94,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            131
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "이사야 53:6",
+        "이사야 53:10",
+        "사도행전 2:23"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "이사야 53:6",
+            "start": 0,
+            "end": 8,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 53,
+            "start_verse": 6,
+            "end_verse": 6
+          },
+          {
+            "display_text": "이사야 53:10",
+            "start": 10,
+            "end": 19,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 53,
+            "start_verse": 10,
+            "end_verse": 10
+          },
+          {
+            "display_text": "사도행전 2:23",
+            "start": 23,
+            "end": 32,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 2,
+            "start_verse": 23,
+            "end_verse": 23
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 174,
+      "question_id": "018-174",
+      "lesson_question_no": 4,
+      "question": "그리스도의 죽음에 대한 6가지 의미를 들고 각각을 설명하라.",
+      "answer": "속죄(죄를 덮음), 화목 제물(죄에 대한 제물), 대속(대신 형벌 받음), 구속(값을 치러 풀어 줌), 화해(하나님과 화목), 몸값(석방을 위한 값).",
+      "explanation": "여섯 용어의 의미를 교재에 따라 구분한다.",
+      "section_id": "s1c",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1c",
+          "evidence_text": "1) 속죄(Atonement)\n‘죄를 덮어준다’는 의미로서 77번 사용되었다. 이 말은 구약에 나와 있는 단어이며 신약에서는 단 한번 로마서 5:11에서 찾아볼 수 있다.\n2) 화목 제물(Propitiation)\n이것은 속죄소를 생각나게 한다. 『{{q07}}』(요한일서 2:2).\n3) 대속(Substitution)\n이것은 ‘한 사람이 다른 사람의 몫을 대신해서 맡는다’는 뜻이다. 무죄한 사람이 악인을 위하여 형벌을 받는 것이다. 『{{q08}}』(요한복음 10:11).\n4) 죄에서 구속(Redemption)\n속박당한 죄인이 하나님께서 치르신 상당한 댓가로 인하여 풀려나는 것을 말한다. 『{{q09}}』(베드로전서 1:18-19).\n5) 화해(Reconciliation)\n하나님과 인간은 원수였으나 이제는 친구가 되었음을 뜻한다. 『{{q10}}』(로마서 5:10). 갈보리에서의 예수님의 죽음이 인간을 하나님과 화목케 했다.\n6) 몸값(Ransom)\n죄인을 석방시키기 위하여 지불한 댓가를 말한다. 인간은 죄에게 인질로 잡혀있는 것이다. 『{{q11}}』(마태복음 20:28).",
+          "evidence_start": 0,
+          "evidence_end": 552,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            131,
+            132
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "속죄",
+        "화목 제물",
+        "대속",
+        "구속",
+        "화해",
+        "몸값"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 175,
+      "question_id": "018-175",
+      "lesson_question_no": 5,
+      "question": "인간은 자기 자신의 죄를 구속할 수 있는가?",
+      "answer": "없다. 인간의 고통이나 노력으로는 죄값을 지불할 수 없다.",
+      "explanation": "히브리서 9:22는 피 흘림과 죄사함의 관계를 보여 준다.",
+      "section_id": "s2b",
+      "scripture_refs": [
+        "히브리서 9:22"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2b",
+          "evidence_text": "없다. 영원한 고통으로도 충분하지 못하다. 히브리서 9:22에는 『{{q16}}』고 기록되어 있다. 오직 죽음만이 하나님의 요구를 충족시킬 수 있다. 영혼은 지옥에서 죽음을 계승시킬 수가 없다(혹자는 지옥을 정의할 때에 영원히 죽는 것으로 또 결코 죽을 수 없는 것으로 한다).",
+          "evidence_start": 0,
+          "evidence_end": 155,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            133
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "없다",
+        "피 흘림"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 9:22",
+            "start": 0,
+            "end": 9,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 22,
+            "end_verse": 22
+          }
+        ]
+      }
+    },
+    {
+      "number": 176,
+      "question_id": "018-176",
+      "lesson_question_no": 6,
+      "question": "예수님은 왜 갈보리에서 돌아가셨는가?",
+      "answer": "우리 죄의 값을 대신 치르고 하나님의 의를 충족시키기 위해서이다.",
+      "explanation": "그리스도만이 완전한 대속자가 되실 수 있다.",
+      "section_id": "s1f",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1f",
+          "evidence_text": "죄 없으신 주 예수님께서 왜 죽으셔야만 했는가? 우리는 죄인은 자신이 지은 죄의 결과로 말미암아 필연코 죽어야만 된다는 것을 알게 되었다. 예수님은 우리 죄를 취하사 하늘에 계신 거룩하신 하나님의 의를 이루시기 위해서 죽으셨다. 죄는 값을 요구한다. 그 죄의 값은 사망이다. 오직 그리스도만이 그 죄의 값을 전부 치루실 수가 있다. 구원 받으려면 하나님의 모든 속성과 조화를 이루지 않으면 안된다. 하나님의 자비하심의 속성도 그 분의 합법적 속성을 충족시켜야만 비로소 죄를 용서할 수가 있는 것이다. 하나님께서는 갈보리에서 그 분의 모든 속성을 충족시키는 완전한 해결점을 찾으셨다.",
+          "evidence_start": 0,
+          "evidence_end": 325,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            133
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죄값",
+        "하나님의 의",
+        "대속"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 177,
+      "question_id": "018-177",
+      "lesson_question_no": 7,
+      "question": "예수 그리스도의 죽음의 결과는 무엇인가?",
+      "answer": "그분을 영접하는 사람들이 구원을 받는다.",
+      "explanation": "디모데전서 4:10을 교재가 근거로 든다.",
+      "section_id": "s1g",
+      "scripture_refs": [
+        "디모데전서 4:10"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1g",
+          "evidence_text": "대속자로서 그 분은 자신을 영접한 모든 인류에게 구원을 주신다. 『{{q15}}』(디모데전서 4:10).",
+          "evidence_start": 0,
+          "evidence_end": 58,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            133
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "영접",
+        "구원"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "디모데전서 4:10",
+            "start": 0,
+            "end": 10,
+            "book": "디모데전서",
+            "book_no": 54,
+            "chapter": 4,
+            "start_verse": 10,
+            "end_verse": 10
+          }
+        ]
+      }
+    },
+    {
+      "number": 178,
+      "question_id": "018-178",
+      "lesson_question_no": 8,
+      "question": "하나님께서는 예수님의 죽음이 없이는 죄를 사하실 수 없었는가? 그 이유는?",
+      "answer": "그렇다. 죄에 대한 하나님의 공의와 법의 요구를 충족해야 했기 때문이다.",
+      "explanation": "죄의 삯은 사망이며 대속으로 그 요구가 충족된다.",
+      "section_id": "s2f",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2f",
+          "evidence_text": "죄는 하나님을 거역하여 지은 것이다. 왜 하나님께서는 죄를 거저 용서하실 수 없었을까? 하나님의 법이 충족되어져야 했기 때문에 하나님으로서는 그렇게 하실 수 없었다. 『{{q19}}』(창세기 2:17). 『{{q20}}』(에스겔 18:4). 『{{q21}}』(로마서 6:23). 회개란 죄에 대한 형벌의 필요성을 제거하는 것은 아니다. 죄는 저질러졌으며 죄는 하나님 자신의 법칙에 따라서 다루어지지 않으면 안된다. 하나님의 정의와 명예가 위태로워지지 않기 위해서는 하나님의 법이 준수되어야만 한다. 하나님의 거룩하심은 죄에 대한 형벌로서 죽음을 요구하신다.",
+          "evidence_start": 0,
+          "evidence_end": 311,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            134
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "공의",
+        "법",
+        "사망"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 179,
+      "question_id": "018-179",
+      "lesson_question_no": 9,
+      "question": "죄인의 죄를 결백한 사람에게 전가시키는 일이 가능한가?",
+      "answer": "그리스도의 자발적 대속의 경우 가능하다.",
+      "explanation": "죄 없으신 그리스도께서 우리 죄를 맡으셨다(베드로전서 2:24).",
+      "section_id": "s2g",
+      "scripture_refs": [
+        "베드로전서 2:24"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2g",
+          "evidence_text": "세상의 법정에서는 죄인에게 형벌을 내린다. 그러나 하늘 법정은 대속자가 원하면 대속자를 벌할 수 있다. 그 이유는 그 대속자가 자발적으로 다른 사람의 죄를 맡았기 때문이다. 『{{q22}}』(이사야 53:4). 『{{q23}}』(이사야 53:5). 『{{q24}}』(베드로전서 2:24).",
+          "evidence_start": 0,
+          "evidence_end": 161,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            135
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "자발적",
+        "대속",
+        "죄 담당"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "베드로전서 2:24",
+            "start": 24,
+            "end": 34,
+            "book": "베드로전서",
+            "book_no": 60,
+            "chapter": 2,
+            "start_verse": 24,
+            "end_verse": 24
+          }
+        ]
+      }
+    },
+    {
+      "number": 180,
+      "question_id": "018-180",
+      "lesson_question_no": 10,
+      "question": "죄에 대한 형벌이 사망이라면 어떻게 예수님은 헤아릴 수 없는 사망으로 고통을 받으실 수가 있는가?",
+      "answer": "그분은 죄 없는 사람이신 하나님이며, 죽음은 수량적 고통 계산이 아니라 하나님의 의를 충족시킨 완전한 대속이다.",
+      "explanation": "교재는 대속의 충분성을 그리스도의 인격과 하나님의 의에 연결한다.",
+      "section_id": "s2h",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2h",
+          "evidence_text": "그것은 계산되는 양적 고통이 아니고 충족되어야 하는 하나님의 의이다. 거룩하시고 죄 없으신 분이 고통받는다는 사실은 의미가 다르다. 고통을 받는 분은 단순한 사람이 아니고 사람이신 하나님이시다(디모데전서 2:5). 이사야 52:14에 『{{q25}}』라고 기록되어 있다. 이 구절은 사망이란 그처럼 무서운 것이므로 하나님께서 어둠의 휘장을 내리셔서 사람들이 예수님의 상한 얼굴을 볼 수 없도록 했다는 사실을 나타내준다(누가복음 23:44).",
+          "evidence_start": 0,
+          "evidence_end": 246,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            135
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님",
+        "죄 없음",
+        "하나님의 의"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 136,
+  "review_pages": [
+    136
+  ],
+  "notes": [
+    "130~136쪽 사진 육안 전사. 성구 주소 표준화. 질문의 해답 및 해설은 공식 해답지가 아닌 AI 초안.",
+    "교재의 신학적 서술과 성구 인용을 구분하고 인용문만 한킹2로 대체.",
+    "한킹2 대역 엑셀 직접 대조. 실제 앱 DB 및 화면 렌더링은 미검증. 부분 인용 전체절 대체 가능. 관련 문제 힌트는 우선 단락 전체를 연결한 초안."
+  ]
+}
