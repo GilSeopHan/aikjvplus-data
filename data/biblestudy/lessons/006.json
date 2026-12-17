@@ -1,0 +1,2209 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-006",
+  "lesson_no": 6,
+  "category_id": 1,
+  "category": "아버지 하나님",
+  "title": "하나님을 경외함",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "images": [
+      "25663.webp",
+      "25664.webp",
+      "25665.webp",
+      "25666.webp",
+      "25667.webp",
+      "25668.webp",
+      "25669.webp",
+      "25670.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "42",
+      "text": "경외함에는 잘못된 경외함과 올바른 경외함이 있는 것 같다. 성경의 귀중한 메시지 가운데 하나는 약 50회에 걸쳐 사용된 말, 즉 “두려워 말라”이다(창세기 15:1, 창세기 26:24; 출애굽기 14:13; 이사야 43:1; 누가복음 2:10, 누가복음 12:32; 사도행전 27:24; 요한계시록 1:17). 이 말씀은 예수님의 말씀에서와 같이 다양한 형태로 나타나기도 한다. 『{{q01}}』(요한복음 6:20).\n\n그러나 본 주제는 다른 종류의 두려움이다. 그것은 우리가 꼭 지녀야 할 것, 곧 ‘하나님을 경외함’이다. 욥기 28:28에 『{{q02}}』고 했고, 시편 19:9에는 『{{q03}}』라고 했으며 사무엘하 23:3에는 『{{q04}}』라고 했다. 이런 두려움이 부족하고 부재하는 곳에서의 종말은 죄의 환멸과 비극만이 있을 뿐이다. 창세기 20:11에서 아브라함은 『{{q05}}』라고 말함으로써 범죄하게 된다. 그는 아마도 자신은 하나님의 두려움 밖에 있어서 자유로운 줄로 잘못 생각했던 것 같다. 로마서 3:18에 『{{q06}}』는 말씀이 있다. 즉, 타락한 사람의 표본인 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "창세기 15:1",
+          "start": 83,
+          "end": 91,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 15,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "창세기 26:24",
+          "start": 93,
+          "end": 102,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 26,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "출애굽기 14:13",
+          "start": 104,
+          "end": 114,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 14,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "이사야 43:1",
+          "start": 116,
+          "end": 124,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 43,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "누가복음 2:10",
+          "start": 126,
+          "end": 135,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 2,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "누가복음 12:32",
+          "start": 137,
+          "end": 147,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 12,
+          "start_verse": 32,
+          "end_verse": 32
+        },
+        {
+          "display_text": "사도행전 27:24",
+          "start": 149,
+          "end": 159,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 27,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "요한계시록 1:17",
+          "start": 161,
+          "end": 171,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 1,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "요한복음 6:20",
+          "start": 222,
+          "end": 231,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "욥기 28:28",
+          "start": 294,
+          "end": 302,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 28,
+          "start_verse": 28,
+          "end_verse": 28
+        },
+        {
+          "display_text": "시편 19:9",
+          "start": 319,
+          "end": 326,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 19,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "사무엘하 23:3",
+          "start": 345,
+          "end": 354,
+          "book": "사무엘하",
+          "book_no": 10,
+          "chapter": 23,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "창세기 20:11",
+          "start": 420,
+          "end": 429,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 20,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "로마서 3:18",
+          "start": 514,
+          "end": 522,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 3,
+          "start_verse": 18,
+          "end_verse": 18
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. “주를 경외함”이나 또는 “하나님을 경외함”의 의미",
+      "pages": "42–43",
+      "text": "(잠언 14:26-27)\n\n이 말은 현재의 위치에서 느끼는 육체적인 두려움이나 또는 전능자의 임재 가운데 나타나는 떨림을 의미하는 것인가? 스코필드 박사(Dr. C. I. Scofield)는 그 의미를 “죄를 미워하는 경건한 믿음”이라고 정의했다. 주님을 경외한다는 것은 신앙심을 말한다. 그것은 하나님을 향한 우리의 신앙을 표현하는 것이다. 신명기 4:10에 『{{q07}}』라고 했다. 이 말씀에서 우리는 하나님을 경외하는 것의 중요함과 더불어 이 경외함은 가르치고 배워야하는 것임을 알 수 있다. 자손들과 또 다른 사람들에게 무엇인가를 가르쳐서 각 세대들이 하나님을 경외하는 법을 알게 해야 할 것이다.\n\n경외함이란 하나님께서 우리 각인에게 원하시는 것이다. 그것은 창조의 목적이기도 하다. 신명기 6:13에 기록되기를 『{{q08}}』고 했고, 전도서 12:13에는 『{{q09}}』고 기록되어 있다.",
+      "scripture_links": [
+        {
+          "display_text": "잠언 14:26-27",
+          "start": 1,
+          "end": 12,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 27
+        },
+        {
+          "display_text": "신명기 4:10",
+          "start": 192,
+          "end": 200,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 4,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "신명기 6:13",
+          "start": 390,
+          "end": 398,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 6,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "전도서 12:13",
+          "start": 421,
+          "end": 430,
+          "book": "전도서",
+          "book_no": 21,
+          "chapter": 12,
+          "start_verse": 13,
+          "end_verse": 13
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 우리가 두려워하지 않아야 할 것들",
+      "pages": "43–44",
+      "text": "A. 우상이나 다른 신들\n열왕기하 17:38에 기록되기를 『{{q10}}』라고 했다.\n\nB. 인간\n사무엘상 15:24에서 사무엘은 실수하여 『{{q11}}』라고 했다. 그러나 잠언 29:25에는 『{{q12}}』고 했다. 우리는 오직 하나님만을 경외해야 한다.\n\nC. 지상의 재난\n재난을 두려워하지 말아야 할 이유는 그것이 주님의 재림이 가까움을 보여주기 때문이다. 누가복음 21:25-28에서 『…{{q13}}…{{q14}}』고 한다. 참 믿음 위에 선 성도는 미래의 징벌을 두려워하지 않는다. 『{{q15}}』(히브리서 10:27).\n\nD. “두려움” 그 자체\n『{{q16}}』(욥기 15:24)라는 말씀이 있으나 성도는 자기의 모든 두려움을 주님께 맡겨 놓는다. 베드로전서 5:7에는 『{{q17}}』고 했다. 우리가 지녀야 할 단 한가지 두려움은 주 하나님만을 두려워하는 거룩한 경외 뿐이다.",
+      "scripture_links": [
+        {
+          "display_text": "열왕기하 17:38",
+          "start": 14,
+          "end": 24,
+          "book": "열왕기하",
+          "book_no": 12,
+          "chapter": 17,
+          "start_verse": 38,
+          "end_verse": 38
+        },
+        {
+          "display_text": "사무엘상 15:24",
+          "start": 55,
+          "end": 65,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 15,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "잠언 29:25",
+          "start": 98,
+          "end": 106,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 29,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "누가복음 21:25-28",
+          "start": 205,
+          "end": 218,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 21,
+          "start_verse": 25,
+          "end_verse": 28
+        },
+        {
+          "display_text": "히브리서 10:27",
+          "start": 288,
+          "end": 298,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 10,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "욥기 15:24",
+          "start": 326,
+          "end": 334,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 15,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "베드로전서 5:7",
+          "start": 374,
+          "end": 383,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 5,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 하나님을 경외하는 것은 명령이다.",
+      "pages": "44",
+      "text": "신명기 13:4에 『{{q18}}』고 되어 있다. 『{{q19}}』(베드로전서 2:17). 또 『{{q20}}』(시편 22:23)라고 했다. 지상에 있던 제자들은 이 문제에 대하여 참된 한 예를 수립했다. 사도행전 9:31에서 『{{q21}}』고 했다. 고넬료는 하나님을 경외한 사람이었다. 『{{q22}}』(사도행전 10:2). 하나님께서 고넬료에게 복음을 보내주신 것은 얼마나 기이한 일인가? 고린도후서 7:1에서는 하나님을 경외하는 것이 우리가 흠 없는 생활을 영위하는 길임을 가르쳐 준다. 하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자. 이런 경건한 두려움이 우리의 생활에 강력한 원동력이 된다.",
+      "scripture_links": [
+        {
+          "display_text": "신명기 13:4",
+          "start": 0,
+          "end": 8,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 13,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "베드로전서 2:17",
+          "start": 38,
+          "end": 48,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "시편 22:23",
+          "start": 63,
+          "end": 71,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 22,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "사도행전 9:31",
+          "start": 115,
+          "end": 124,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 9,
+          "start_verse": 31,
+          "end_verse": 31
+        },
+        {
+          "display_text": "사도행전 10:2",
+          "start": 173,
+          "end": 182,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 10,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "고린도후서 7:1",
+          "start": 222,
+          "end": 231,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 7,
+          "start_verse": 1,
+          "end_verse": 1
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 하나님을 경외할 때 드러나는 특징들",
+      "pages": "45",
+      "text": "A. 악을 미워함\n『{{q23}}』(잠언 8:13).\n\nB. 지혜\n『{{q24}}』(시편 111:10).\n\nC. 재산\n『{{q25}}』(잠언 15:16). 『{{q26}}』(이사야 33:6).\n\nD. 생명의 샘\n『{{q27}}』(잠언 14:27).\n\nE. 정결\n『{{q28}}』(시편 19:9).\n\nF. 영원함\n『{{q29}}』(시편 19:9).\n\nG. 경건함\n『{{q30}}』(히브리서 12:28). 경건함과 경외함과는 차이가 있다.",
+      "scripture_links": [
+        {
+          "display_text": "잠언 8:13",
+          "start": 20,
+          "end": 27,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 8,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "시편 111:10",
+          "start": 47,
+          "end": 56,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 111,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "잠언 15:16",
+          "start": 76,
+          "end": 84,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 15,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "이사야 33:6",
+          "start": 97,
+          "end": 105,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 33,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "잠언 14:27",
+          "start": 128,
+          "end": 136,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 14,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "시편 19:9",
+          "start": 156,
+          "end": 163,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 19,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "시편 19:9",
+          "start": 184,
+          "end": 191,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 19,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "히브리서 12:28",
+          "start": 212,
+          "end": 222,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 28,
+          "end_verse": 28
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 무엇이 하나님을 경외하게 하는 동기가 되는가?",
+      "pages": "45–46",
+      "text": "A. 하나님의 거룩하심이 그 분을 경외하게 한다.\n『{{q31}}』(요한계시록 15:4).\n\nB. 하나님의 위대하심이 그 분을 경외하게 한다.\n『{{q32}}』(신명기 10:12-17).\n\nC. 하나님의 선하심이 그 분을 경외하게 한다.\n『{{q33}}』(사무엘상 12:24).\n\nD. 하나님의 용서하심이 그 분을 경외하게 한다.\n『{{q34}}』(시편 130:4).\n\nE. 하나님의 이적이 그 분을 경외하게 한다.\n『{{q35}}』(여호수아 4:24).\n\nF. 다가오는 심판이 주님을 경외하게 한다.\n『{{q36}}』(요한계시록 14:7).",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 15:4",
+          "start": 38,
+          "end": 48,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 15,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "신명기 10:12-17",
+          "start": 90,
+          "end": 102,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 10,
+          "start_verse": 12,
+          "end_verse": 17
+        },
+        {
+          "display_text": "사무엘상 12:24",
+          "start": 143,
+          "end": 153,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 12,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "시편 130:4",
+          "start": 195,
+          "end": 203,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 130,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "여호수아 4:24",
+          "start": 243,
+          "end": 252,
+          "book": "여호수아",
+          "book_no": 6,
+          "chapter": 4,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "요한계시록 14:7",
+          "start": 291,
+          "end": 301,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 14,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 하나님을 경외하는 것은 필요하다.",
+      "pages": "46–47",
+      "text": "A. 하나님을 경외함은 경배에 필요하다.\n『{{q37}}』(시편 5:7).\n\nB. 하나님을 경외함은 섬기는 데 필요하다.\n『{{q38}}』(시편 2:11).\n\nC. 하나님을 경외함은 죄로부터 우리를 보호한다.\n『{{q39}}』(출애굽기 20:20).\n\nD. 하나님을 경외함은 선한 치리(治理)에 필요하다.\n『{{q40}}』(사무엘하 23:3, 교재 표기 23:4). 오늘날은 이렇게 다스리는 정부가 적다.\n\nE. 하나님을 경외함은 공의로 다스릴 때 필요하다.\n『{{q41}}』(역대하 19:9).\n\nF. 하나님을 경외함은 성도의 생활이 경건하게 되는데 필요하다.\n『{{q42}}』(고린도후서 7:1).",
+      "scripture_links": [
+        {
+          "display_text": "시편 5:7",
+          "start": 33,
+          "end": 39,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 5,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "시편 2:11",
+          "start": 78,
+          "end": 85,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 2,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "출애굽기 20:20",
+          "start": 127,
+          "end": 137,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 20,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "사무엘하 23:3",
+          "start": 181,
+          "end": 190,
+          "book": "사무엘하",
+          "book_no": 10,
+          "chapter": 23,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "역대하 19:9",
+          "start": 267,
+          "end": 275,
+          "book": "역대하",
+          "book_no": 14,
+          "chapter": 19,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "고린도후서 7:1",
+          "start": 325,
+          "end": 334,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 7,
+          "start_verse": 1,
+          "end_verse": 1
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 하나님을 경외함으로 오는 결과",
+      "pages": "47–48",
+      "text": "A. 하나님께 기쁨을 드린다.\n『{{q43}}』(시편 147:11).\n\nB. 하나님의 자손에게 주님의 긍휼을 더 하신다.\n『{{q44}}』(시편 103:13).\n\nC. 하나님께서 받으신다.\n『{{q45}}』(사도행전 10:35). 베드로를 통하여 고넬료와 그의 친구들을 받으셨다.\n\nD. 하나님의 자비를 가져온다.\n『{{q46}}』(시편 103:17). 『{{q47}}』(누가복음 1:50).\n\nE. 축복을 가져온다.\n『{{q48}}』(시편 112:1).\n\nF. 신념을 가져다 준다.\n『{{q49}}』(잠언 14:26).\n\nG. 악으로부터 분리를 가져온다.\n『{{q50}}』(잠언 16:6). 오늘날에는 주를 경외함은 거의 없고 악만이 팽배해 있다.\n\nH. 성도의 교제를 가져온다.\n『{{q51}}』(말라키 3:16).\n\nI. 인간의 두려움을 없애준다.\n『{{q52}}』(이사야 8:12-13).\n\nJ. 기도의 응답을 가져온다.\n『{{q53}}』(시편 145:19).\n\nK. 장수한다.\n『{{q54}}』(잠언 10:27).",
+      "scripture_links": [
+        {
+          "display_text": "시편 147:11",
+          "start": 27,
+          "end": 36,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 147,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "시편 103:13",
+          "start": 78,
+          "end": 87,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 103,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "사도행전 10:35",
+          "start": 116,
+          "end": 126,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 10,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "시편 103:17",
+          "start": 186,
+          "end": 195,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 103,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "누가복음 1:50",
+          "start": 208,
+          "end": 217,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 50,
+          "end_verse": 50
+        },
+        {
+          "display_text": "시편 112:1",
+          "start": 244,
+          "end": 252,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 112,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "잠언 14:26",
+          "start": 281,
+          "end": 289,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "잠언 16:6",
+          "start": 322,
+          "end": 329,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 16,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "말라키 3:16",
+          "start": 392,
+          "end": 400,
+          "book": "말라키",
+          "book_no": 39,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "이사야 8:12-13",
+          "start": 432,
+          "end": 443,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 8,
+          "start_verse": 12,
+          "end_verse": 13
+        },
+        {
+          "display_text": "시편 145:19",
+          "start": 474,
+          "end": 483,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 145,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "잠언 10:27",
+          "start": 506,
+          "end": 514,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 10,
+          "start_verse": 27,
+          "end_verse": 27
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "48–49",
+      "text": "하나님을 경외하는 법을 가르쳐 주시도록 기도하자. 『{{q55}}』(시편 86:11, 참조—잠언 15:16, 잠언 19:23).",
+      "scripture_links": [
+        {
+          "display_text": "시편 86:11",
+          "start": 38,
+          "end": 46,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 86,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "잠언 15:16",
+          "start": 51,
+          "end": 59,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 15,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "잠언 19:23",
+          "start": 61,
+          "end": 69,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 19,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 6,
+      "verse": 20,
+      "end_verse": 20,
+      "scope": "partial",
+      "source_quote": "내니 놀라지 말라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 28,
+      "verse": 28,
+      "end_verse": 28,
+      "scope": "full",
+      "source_quote": "또 인간에게 말씀하시기를 보라, 주를 경외함이 곧 지혜요 악에서 떠나는 것이 명철이라 하셨느니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 19,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "주를 경외함은 순결하여 영원히 지속하고",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "사무엘하",
+      "book_no": 10,
+      "chapter": 23,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 자여",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 20,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "partial",
+      "source_quote": "참으로 하나님을 경외함이 이 곳에는 없었기에",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 3,
+      "verse": 18,
+      "end_verse": 18,
+      "scope": "full",
+      "source_quote": "그들의 눈 앞에는 하나님을 두려워함이 없도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 4,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "partial",
+      "source_quote": "백성들을 함께 내게 모으라. 그리하면 내가 그들에게 내 말을 들려주어 그들로 세상에 사는 모든 날 동안 나를 경외함을 배우게 하고 또 그들의 자녀들을 가르치게 하려는 것이라 하시니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q08",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 6,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "너는 네 하나님 주를 경외하고 섬기며 그의 이름으로 맹세할지니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q09",
+      "book": "전도서",
+      "book_no": 21,
+      "chapter": 12,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "하나님을 경외하고 그의 계명을 지키라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q10",
+      "book": "열왕기하",
+      "book_no": 12,
+      "chapter": 17,
+      "verse": 38,
+      "end_verse": 38,
+      "scope": "full",
+      "source_quote": "또 내가 너희와 세운 언약을 잊지 말며 다른 신들을 경외하지 말며",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q11",
+      "book": "사무엘상",
+      "book_no": 9,
+      "chapter": 15,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "나는 백성을 두려워하여",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q12",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 29,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "full",
+      "source_quote": "사람을 두려워하면 덫에 걸리나 주를 의지하는 자는 안전하리라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q13",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 21,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "partial",
+      "source_quote": "이 땅에 앞으로 무슨 일이 일어날 것인가를 생각하면, 사람들의 마음은 두려움으로 인하여 실신할 것이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q14",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 21,
+      "verse": 28,
+      "end_verse": 28,
+      "scope": "partial",
+      "source_quote": "그러나 이런 일이 일어나기 시작하면 일어나서 너희의 머리를 들라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q15",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 10,
+      "verse": 27,
+      "end_verse": 27,
+      "scope": "full",
+      "source_quote": "다만 두려운 마음으로 심판을 기다리는 것과 대적하는 자들을 집어 삼킬 맹렬한 분노만 있느니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q16",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 15,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "환난과 고통이 그를 두렵게 하며",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q17",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 5,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "너희의 염려를 다 하나님께 맡기라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q18",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 13,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "full",
+      "source_quote": "너희는 너희 하나님 주를 따르며 그를 경외하고 그의 명령을 지키며 그의 음성에 복종하고 또 너희는 그를 섬기며 그에게 밀착할지니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q19",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 2,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "full",
+      "source_quote": "모든 사람을 존경하고 형제를 사랑하며 하나님을 경외하고 왕을 존경하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q20",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 22,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "partial",
+      "source_quote": "주를 두려워하는 너희여 그를 찬양하라…그를 영화롭게 할지어다…그를 경외할 지어다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q21",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 9,
+      "verse": 31,
+      "end_verse": 31,
+      "scope": "partial",
+      "source_quote": "…주를 경외함과 성령의 위로 가운데서 행하여 그 수가 늘어가더라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q22",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 10,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "그는 경건한 사람으로 온 집안과 더불어 하나님을 경외하고",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q23",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 8,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "주를 경외함은 악을 미워하는 것이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q24",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 111,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "partial",
+      "source_quote": "주를 경외함이 지혜의 시작이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q25",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 15,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "full",
+      "source_quote": "적은 소유로 주를 경외하는 것이 큰 재물로 인하여 고뇌하는 것보다 더 좋으니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q26",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 33,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "주를 경외함이 너의 보배니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q27",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 14,
+      "verse": 27,
+      "end_verse": 27,
+      "scope": "partial",
+      "source_quote": "주를 경외하는 것은 생명의 샘이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q28",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 19,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "주를 경외함은 순결하여",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q29",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 19,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "영원히 지속하고",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q30",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 12,
+      "verse": 28,
+      "end_verse": 28,
+      "scope": "partial",
+      "source_quote": "은혜를 소유하자. 우리가 이 은혜로써 하나님을 기쁘게 섬기되, 경건한 마음과 두려움으로 할지니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q31",
+      "book": "요한계시록",
+      "book_no": 66,
+      "chapter": 15,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "오, 주여! 누가 주를 경외하지 아니하며 주의 이름을 영화롭게 하지 아니하리이까? 오직 주만 거룩하시나이다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q32",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 10,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "partial",
+      "source_quote": "이제, 이스라엘아 네 하나님 주께서 네게 무엇을 요구하시느냐 다만 네 하나님 주를 경외하고 그의 모든 서원을 행하고 그를 사랑하며 네 모든 마음과 네 모든 생명으로 네 하나님 주를 섬기며",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q33",
+      "book": "사무엘상",
+      "book_no": 9,
+      "chapter": 12,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "너희는 주께서 너희를 위하여 행하신 그 큰 일을 생각하고 오직 그를 경외하며, 너희 마음을 다하여 진리로 그 분을 섬기라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q34",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 130,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "full",
+      "source_quote": "주와 더불어 용서하심이 있으니 주는 경외함을 받으심이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q35",
+      "book": "여호수아",
+      "book_no": 6,
+      "chapter": 4,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "이는 땅의 모든 백성으로 주의 손이 능력있으심을 알게 하려는 것이며 너희로 너희 하나님 주를 영원히 경외하게 하려 함이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q36",
+      "book": "요한계시록",
+      "book_no": 66,
+      "chapter": 14,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "큰 음성으로 말하기를 “하나님을 경외하며 그 분께 영광을 돌리라. 이는 그 분의 심판의 때가 이르렀음이라”",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q37",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 5,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "주의 경외함 속에서 주의 거룩한 성전을 향하여 내가 경배하리이다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q38",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 2,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "경외함으로 주를 섬기고 떨림으로 즐거워하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q39",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 20,
+      "verse": 20,
+      "end_verse": 20,
+      "scope": "partial",
+      "source_quote": "두려워 말라. 하나님께서 강림하심은 너희를 시험하고 그의 경외함이 너희 앞에 있게 하여 너희로 범죄하지 않게 하려 하심이니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q40",
+      "book": "사무엘하",
+      "book_no": 10,
+      "chapter": 23,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 이여",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q41",
+      "book": "역대하",
+      "book_no": 14,
+      "chapter": 19,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "너희는 주를 경외하고 충의와 성심으로 이 일을 행하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q42",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 7,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗이 하자",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q43",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 147,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "partial",
+      "source_quote": "자기를 경외하는 자들에게서와 그의 자비를 바라는 자들에게서 기쁨을 취하시도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q44",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 103,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "마치 아비가 자식을 불쌍히 여김같이 주께서도 자기를 경외하는 자들을 불쌍히 여기시나니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q45",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 10,
+      "verse": 35,
+      "end_verse": 35,
+      "scope": "full",
+      "source_quote": "어느 나라에서나 자기를 경외하고 의를 행하는 사람을 받아 주신다는 것이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q46",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 103,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "그러나 주의 자비는 자기를 경외하는 자들 위에 영원부터 영원까지 이르며",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q47",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 1,
+      "verse": 50,
+      "end_verse": 50,
+      "scope": "full",
+      "source_quote": "주의 자비가 주를 경외하는 자들에게 대대로 있도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q48",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 112,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "주를 찬양하라. 주를 경외하는 사람과 그의 계명을 크게 기뻐하는 사람은 복이 있도다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q49",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 14,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "partial",
+      "source_quote": "주를 경외함에는 견고한 신뢰가 있나니",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q50",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 16,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "주를 경외함으로 악에서 떠나게 되느니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q51",
+      "book": "말라키",
+      "book_no": 39,
+      "chapter": 3,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "그 때에 주를 경외하는 자들이 종종 서로 말하나니 주께서는 경청하시며 그것을 들으시며",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q52",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 8,
+      "verse": 12,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "그들의 두려워하는 것을 너희는 두려워하지 말며 만군의 주 그를 너희가 거룩하다 하고, 그로 너희의 두려워하며 놀랄 자를 삼으라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q53",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 145,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "주께서는 자기를 경외하는 자들의 욕구를 이루어 주시며 그는 또한 그들의 부르짖음을 들으시고 그들을 구원하시리로다",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q54",
+      "book": "잠언",
+      "book_no": 20,
+      "chapter": 10,
+      "verse": 27,
+      "end_verse": 27,
+      "scope": "full",
+      "source_quote": "주의 경외는 날들을 늘려주나 악인의 연수는 짧아 지느니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q55",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 86,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "오 주여, 주의 길을 내게 가르쳐 주소서. 내가 주의 진리 안에서 행하리니 내 마음이 하나되어 주를 경외하게 하소서",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 51,
+      "question_id": "006-51",
+      "lesson_question_no": 1,
+      "question": "“하나님을 경외함”을 정의하라.",
+      "answer": "죄를 미워하는 경건한 믿음으로, 하나님을 향한 존경과 거룩한 두려움을 가지고 그분을 믿는 것이다.",
+      "explanation": "교재는 스코필드의 정의를 제시한다. 단순한 육체적 공포와 달리 하나님을 믿고 악을 미워하는 태도이다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "잠언 8:13",
+        "잠언 14:26-27"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "스코필드 박사(Dr. C. I. Scofield)는 그 의미를 “죄를 미워하는 경건한 믿음”이라고 정의했다. 주님을 경외한다는 것은 신앙심을 말한다. 그것은 하나님을 향한 우리의 신앙을 표현하는 것이다. 신명기 4:10에 『{{q07}}』라고 했다. 이 말씀에서 우리는 하나님을 경외하는 것의 중요함과 더불어 이 경외함은 가르치고 배워야하는 것임을 알 수 있다. 자손들과 또 다른 사람들에게 무엇인가를 가르쳐서 각 세대들이 하나님을 경외하는 법을 알게 해야 할 것이다.",
+          "evidence_start": 78,
+          "evidence_end": 340,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "죄를 미워함",
+        "경건한 믿음",
+        "하나님 경외"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 52,
+      "question_id": "006-52",
+      "lesson_question_no": 2,
+      "question": "하나님의 경외함에 대하여 신명기 4:10에서 무엇을 배웠는가?",
+      "answer": "하나님의 말씀을 듣고 평생 하나님을 경외하는 법을 배우며 자녀들에게도 가르쳐야 한다.",
+      "explanation": "이스라엘 백성에게 주어진 말씀으로, 경외함을 가르치고 배우며 다음 세대에 전하는 원리를 보여 준다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "신명기 4:10"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "이 말씀에서 우리는 하나님을 경외하는 것의 중요함과 더불어 이 경외함은 가르치고 배워야하는 것임을 알 수 있다. 자손들과 또 다른 사람들에게 무엇인가를 가르쳐서 각 세대들이 하나님을 경외하는 법을 알게 해야 할 것이다.",
+          "evidence_start": 218,
+          "evidence_end": 340,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "말씀 듣기",
+        "경외함 배우기",
+        "자녀 가르치기"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "신명기 4:10",
+            "start": 14,
+            "end": 22,
+            "book": "신명기",
+            "book_no": 5,
+            "chapter": 4,
+            "start_verse": 10,
+            "end_verse": 10
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 53,
+      "question_id": "006-53",
+      "lesson_question_no": 3,
+      "question": "전도서 12:13에 따라서 인간이 해야할 2가지 일은 무엇인가?",
+      "answer": "하나님을 경외하고 그분의 계명을 지키는 것이다.",
+      "explanation": "전도서 12:13에서 제시한 두 가지 의무이다. 이것을 교회 시대의 영원한 구원을 얻거나 유지하는 행위 조건으로 혼동하지 않는다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "전도서 12:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "경외함이란 하나님께서 우리 각인에게 원하시는 것이다. 그것은 창조의 목적이기도 하다. 신명기 6:13에 기록되기를 『{{q08}}』고 했고, 전도서 12:13에는 『{{q09}}』고 기록되어 있다.",
+          "evidence_start": 342,
+          "evidence_end": 452,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님 경외",
+        "계명 지킴"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "전도서 12:13",
+            "start": 0,
+            "end": 9,
+            "book": "전도서",
+            "book_no": 21,
+            "chapter": 12,
+            "start_verse": 13,
+            "end_verse": 13
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "전도서 12:13",
+            "start": 0,
+            "end": 9,
+            "book": "전도서",
+            "book_no": 21,
+            "chapter": 12,
+            "start_verse": 13,
+            "end_verse": 13
+          }
+        ]
+      }
+    },
+    {
+      "number": 54,
+      "question_id": "006-54",
+      "lesson_question_no": 4,
+      "question": "우리가 두려워 하지 않는 것 4가지를 들라.",
+      "answer": "우상이나 다른 신들, 인간, 지상의 재난, 두려움 자체.",
+      "explanation": "본문 2항의 네 가지이다. 하나님을 신뢰하는 것과 실제 위험에 대한 합리적인 대비는 서로 모순되지 않는다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "열왕기하 17:38",
+        "잠언 29:25",
+        "누가복음 21:25-28",
+        "베드로전서 5:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 우상이나 다른 신들\n열왕기하 17:38에 기록되기를 『{{q10}}』라고 했다.",
+          "evidence_start": 0,
+          "evidence_end": 47,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "B. 인간\n사무엘상 15:24에서 사무엘은 실수하여 『{{q11}}』라고 했다. 그러나 잠언 29:25에는 『{{q12}}』고 했다. 우리는 오직 하나님만을 경외해야 한다.",
+          "evidence_start": 49,
+          "evidence_end": 145,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "C. 지상의 재난\n재난을 두려워하지 말아야 할 이유는 그것이 주님의 재림이 가까움을 보여주기 때문이다. 누가복음 21:25-28에서 『…{{q13}}…{{q14}}』고 한다. 참 믿음 위에 선 성도는 미래의 징벌을 두려워하지 않는다. 『{{q15}}』(히브리서 10:27).",
+          "evidence_start": 147,
+          "evidence_end": 300,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "D. “두려움” 그 자체\n『{{q16}}』(욥기 15:24)라는 말씀이 있으나 성도는 자기의 모든 두려움을 주님께 맡겨 놓는다. 베드로전서 5:7에는 『{{q17}}』고 했다. 우리가 지녀야 할 단 한가지 두려움은 주 하나님만을 두려워하는 거룩한 경외 뿐이다.",
+          "evidence_start": 302,
+          "evidence_end": 447,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "우상 또는 다른 신",
+        "인간",
+        "지상의 재난",
+        "두려움 자체"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 55,
+      "question_id": "006-55",
+      "lesson_question_no": 5,
+      "question": "우리가 하나님을 경외하는 이유를 설명하는 성경구절 둘을 들라.",
+      "answer": "신명기 13:4, 베드로전서 2:17이다.",
+      "explanation": "본문 3항은 하나님을 경외하는 것이 명령임을 설명한다. 시편 22:23 등 경외의 명령이나 근거를 보여 주는 다른 적절한 두 성구도 인정한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "신명기 13:4",
+        "베드로전서 2:17",
+        "시편 22:23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "신명기 13:4에 『{{q18}}』고 되어 있다. 『{{q19}}』(베드로전서 2:17). 또 『{{q20}}』(시편 22:23)라고 했다. 지상에 있던 제자들은 이 문제에 대하여 참된 한 예를 수립했다. 사도행전 9:31에서 『{{q21}}』고 했다. 고넬료는 하나님을 경외한 사람이었다. 『{{q22}}』(사도행전 10:2). 하나님께서 고넬료에게 복음을 보내주신 것은 얼마나 기이한 일인가? 고린도후서 7:1에서는 하나님을 경외하는 것이 우리가 흠 없는 생활을 영위하는 길임을 가르쳐 준다. 하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자. 이런 경건한 두려움이 우리의 생활에 강력한 원동력이 된다.",
+          "evidence_start": 0,
+          "evidence_end": 368,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "적절한 서로 다른 성구 두 개"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "타당한 서로 다른 성구 2개를 각각 5점. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "신명기 13:4",
+            "start": 0,
+            "end": 8,
+            "book": "신명기",
+            "book_no": 5,
+            "chapter": 13,
+            "start_verse": 4,
+            "end_verse": 4
+          },
+          {
+            "display_text": "베드로전서 2:17",
+            "start": 10,
+            "end": 20,
+            "book": "베드로전서",
+            "book_no": 60,
+            "chapter": 2,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "시편 22:23",
+            "start": 31,
+            "end": 39,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 22,
+            "start_verse": 23,
+            "end_verse": 23
+          }
+        ]
+      }
+    },
+    {
+      "number": 56,
+      "question_id": "006-56",
+      "lesson_question_no": 6,
+      "question": "하나님을 경외하는 7가지 특징을 열거하라.",
+      "answer": "악을 미워함, 지혜, 재산(참된 보배), 생명의 샘, 정결, 영원함, 경건함.",
+      "explanation": "본문 4항의 일곱 특징이다. 재산은 물질적 부를 반드시 얻는다는 약속이 아니라 하나님을 경외하는 것이 참된 보배라는 뜻이다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "잠언 8:13",
+        "시편 111:10",
+        "이사야 33:6",
+        "잠언 14:27",
+        "시편 19:9",
+        "히브리서 12:28"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 악을 미워함\n『{{q23}}』(잠언 8:13).",
+          "evidence_start": 0,
+          "evidence_end": 29,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "B. 지혜\n『{{q24}}』(시편 111:10).",
+          "evidence_start": 31,
+          "evidence_end": 58,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "C. 재산\n『{{q25}}』(잠언 15:16). 『{{q26}}』(이사야 33:6).",
+          "evidence_start": 60,
+          "evidence_end": 107,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "D. 생명의 샘\n『{{q27}}』(잠언 14:27).",
+          "evidence_start": 109,
+          "evidence_end": 138,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "E. 정결\n『{{q28}}』(시편 19:9).",
+          "evidence_start": 140,
+          "evidence_end": 165,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "F. 영원함\n『{{q29}}』(시편 19:9).",
+          "evidence_start": 167,
+          "evidence_end": 193,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "G. 경건함\n『{{q30}}』(히브리서 12:28). 경건함과 경외함과는 차이가 있다.",
+          "evidence_start": 195,
+          "evidence_end": 243,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "악을 미워함",
+        "지혜",
+        "재산 또는 보배",
+        "생명의 샘",
+        "정결",
+        "영원함",
+        "경건함"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 57,
+      "question_id": "006-57",
+      "lesson_question_no": 7,
+      "question": "하나님을 경외하게 하는 5가지 동기를 들라.",
+      "answer": "하나님의 거룩하심, 위대하심, 선하심, 용서하심, 이적이다. 다가오는 심판도 인정한다.",
+      "explanation": "본문 5항에는 여섯 동기가 있다. 그 중 서로 다른 다섯 가지를 말하면 만점이다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "요한계시록 15:4",
+        "신명기 10:12-17",
+        "사무엘상 12:24",
+        "시편 130:4",
+        "여호수아 4:24",
+        "요한계시록 14:7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 하나님의 거룩하심이 그 분을 경외하게 한다.\n『{{q31}}』(요한계시록 15:4).",
+          "evidence_start": 0,
+          "evidence_end": 50,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "B. 하나님의 위대하심이 그 분을 경외하게 한다.\n『{{q32}}』(신명기 10:12-17).",
+          "evidence_start": 52,
+          "evidence_end": 104,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "C. 하나님의 선하심이 그 분을 경외하게 한다.\n『{{q33}}』(사무엘상 12:24).",
+          "evidence_start": 106,
+          "evidence_end": 155,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "D. 하나님의 용서하심이 그 분을 경외하게 한다.\n『{{q34}}』(시편 130:4).",
+          "evidence_start": 157,
+          "evidence_end": 205,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "E. 하나님의 이적이 그 분을 경외하게 한다.\n『{{q35}}』(여호수아 4:24).",
+          "evidence_start": 207,
+          "evidence_end": 254,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "F. 다가오는 심판이 주님을 경외하게 한다.\n『{{q36}}』(요한계시록 14:7).",
+          "evidence_start": 256,
+          "evidence_end": 303,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "거룩하심",
+        "위대하심",
+        "선하심",
+        "용서하심",
+        "이적",
+        "다가오는 심판"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 5개 이상 만점, 그 미만은 2점씩 부분점수. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 58,
+      "question_id": "006-58",
+      "lesson_question_no": 8,
+      "question": "주님을 경외하는 것이 왜 필요한가?",
+      "answer": "올바른 경배와 섬김, 죄로부터의 보호, 선한 치리와 공의로운 다스림, 경건한 성도의 생활을 위해 필요하다.",
+      "explanation": "본문 6항은 경외함의 필요성을 여섯 가지 생활 영역에 적용한다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "시편 5:7",
+        "시편 2:11",
+        "출애굽기 20:20",
+        "사무엘하 23:3",
+        "역대하 19:9",
+        "고린도후서 7:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 하나님을 경외함은 경배에 필요하다.\n『{{q37}}』(시편 5:7).",
+          "evidence_start": 0,
+          "evidence_end": 41,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "B. 하나님을 경외함은 섬기는 데 필요하다.\n『{{q38}}』(시편 2:11).",
+          "evidence_start": 43,
+          "evidence_end": 87,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "C. 하나님을 경외함은 죄로부터 우리를 보호한다.\n『{{q39}}』(출애굽기 20:20).",
+          "evidence_start": 89,
+          "evidence_end": 139,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "D. 하나님을 경외함은 선한 치리(治理)에 필요하다.\n『{{q40}}』(사무엘하 23:3, 교재 표기 23:4). 오늘날은 이렇게 다스리는 정부가 적다.",
+          "evidence_start": 141,
+          "evidence_end": 226,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "E. 하나님을 경외함은 공의로 다스릴 때 필요하다.\n『{{q41}}』(역대하 19:9).",
+          "evidence_start": 228,
+          "evidence_end": 277,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "F. 하나님을 경외함은 성도의 생활이 경건하게 되는데 필요하다.\n『{{q42}}』(고린도후서 7:1).",
+          "evidence_start": 279,
+          "evidence_end": 336,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "경배",
+        "섬김",
+        "죄로부터 보호",
+        "선한 치리",
+        "공의",
+        "경건한 생활"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 59,
+      "question_id": "006-59",
+      "lesson_question_no": 9,
+      "question": "주님을 경외함으로써 오는 결과 10가지를 들라.",
+      "answer": "하나님께 기쁨을 드림, 긍휼, 받아 주심, 자비, 축복, 견고한 신뢰, 악으로부터 분리, 성도의 교제, 인간에 대한 두려움 극복, 기도 응답. 장수도 인정한다.",
+      "explanation": "본문 7항의 열한 가지 가운데 서로 다른 열 가지를 답하면 만점이다. 장수와 복은 잠언의 일반적 원리이며 모든 성도에게 예외 없이 건강·장수가 보장된다는 뜻이 아니다. 고넬료의 경외와 선행을 복음에 대한 믿음 없이 구원받는 조건으로 보지 않는다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "시편 147:11",
+        "시편 103:13",
+        "사도행전 10:35",
+        "시편 103:17",
+        "시편 112:1",
+        "잠언 14:26",
+        "잠언 16:6",
+        "말라키 3:16",
+        "이사야 8:12-13",
+        "시편 145:19",
+        "잠언 10:27"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 하나님께 기쁨을 드린다.\n『{{q43}}』(시편 147:11).",
+          "evidence_start": 0,
+          "evidence_end": 38,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "B. 하나님의 자손에게 주님의 긍휼을 더 하신다.\n『{{q44}}』(시편 103:13).",
+          "evidence_start": 40,
+          "evidence_end": 89,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "C. 하나님께서 받으신다.\n『{{q45}}』(사도행전 10:35). 베드로를 통하여 고넬료와 그의 친구들을 받으셨다.",
+          "evidence_start": 91,
+          "evidence_end": 156,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "D. 하나님의 자비를 가져온다.\n『{{q46}}』(시편 103:17). 『{{q47}}』(누가복음 1:50).",
+          "evidence_start": 158,
+          "evidence_end": 219,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "E. 축복을 가져온다.\n『{{q48}}』(시편 112:1).",
+          "evidence_start": 221,
+          "evidence_end": 254,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "F. 신념을 가져다 준다.\n『{{q49}}』(잠언 14:26).",
+          "evidence_start": 256,
+          "evidence_end": 291,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "G. 악으로부터 분리를 가져온다.\n『{{q50}}』(잠언 16:6). 오늘날에는 주를 경외함은 거의 없고 악만이 팽배해 있다.",
+          "evidence_start": 293,
+          "evidence_end": 363,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "H. 성도의 교제를 가져온다.\n『{{q51}}』(말라키 3:16).",
+          "evidence_start": 365,
+          "evidence_end": 402,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "I. 인간의 두려움을 없애준다.\n『{{q52}}』(이사야 8:12-13).",
+          "evidence_start": 404,
+          "evidence_end": 445,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "J. 기도의 응답을 가져온다.\n『{{q53}}』(시편 145:19).",
+          "evidence_start": 447,
+          "evidence_end": 485,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "K. 장수한다.\n『{{q54}}』(잠언 10:27).",
+          "evidence_start": 487,
+          "evidence_end": 516,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님께 기쁨",
+        "긍휼",
+        "받아 주심",
+        "자비",
+        "축복",
+        "신뢰",
+        "악에서 분리",
+        "성도의 교제",
+        "인간에 대한 두려움 극복",
+        "기도 응답",
+        "장수"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 10개 이상 만점, 그 미만은 항목당 1점. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 60,
+      "question_id": "006-60",
+      "lesson_question_no": 10,
+      "question": "시편 86:11에서 어떤 교훈을 배울 수 있는가?",
+      "answer": "하나님께 그분의 길을 가르쳐 달라고 기도하며 진리 안에서 행하고 마음을 하나로 모아 주를 경외해야 한다.",
+      "explanation": "경외함을 배우도록 기도하고 말씀에 따라 하나님을 섬기는 삶을 살아야 한다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "시편 86:11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "하나님을 경외하는 법을 가르쳐 주시도록 기도하자. 『{{q55}}』(시편 86:11, 참조—잠언 15:16, 잠언 19:23).",
+          "evidence_start": 0,
+          "evidence_end": 71,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "주의 길 가르쳐 주심",
+        "진리 안에서 행함",
+        "마음을 하나로 함",
+        "주를 경외"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 의미를 기준으로 채점. 열거형은 항목별 부분점수 인정. 부정하거나 의미가 모순된 경우 단순 키워드 일치로 정답 처리 금지."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "시편 86:11",
+            "start": 0,
+            "end": 8,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 86,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 49,
+  "review_pages": [
+    49
+  ],
+  "notes": [
+    "사진 42–49쪽 육안 전사. 페이지 사이 이어지는 문장 연결, 뒷면 비침 제외.",
+    "원문 성구 주소는 풀어 썼으며 직접 인용은 app_hkjv2 슬롯으로 연결. source_quote는 구판 대조용이고 실제 앱 한킹2 DB 검증 및 부분 인용 범위·특수기호 서식 대조 필요.",
+    "evidence는 sections.text UTF-16 기준으로 실제 렌더링 시 재매핑 필요. 해답·해설·채점 기준은 AI 작성 초안.",
+    "43쪽 사무엘상 15:24의 발언자 '사무엘'은 교재 원문 유지. 발언자는 사울인 것으로 검수 표시.",
+    "47쪽의 사무엘하 23:4 인용은 본문 내용상 23:3으로 연결하고 교재 표기를 보존. 46쪽 신명기 10:12-17 중 직접 인용은 12절 일부로 지정하고 '서원' 표현은 원문 유지 후 한킹2 대조 필요.",
+    "42쪽 '두려워 말라' 약 50회는 교재의 서술이며 실제 한킹2 빈도 미검증.",
+    "57번은 6가지 중 5가지, 59번은 11가지 중 10가지를 답할 수 있게 설정. 59번 장수는 예외 없는 개인적 약속으로 해석하지 않음."
+  ]
+}
