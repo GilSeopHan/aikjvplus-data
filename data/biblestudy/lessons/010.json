@@ -1,0 +1,1763 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-010",
+  "lesson_no": 10,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 신성(2)",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "images": [
+      "26481.webp",
+      "26482.webp",
+      "26483.webp",
+      "26484.webp",
+      "26485.webp",
+      "26486.webp",
+      "26487.webp",
+      "26488.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "74",
+      "text": "본 과제는 예수 그리스도의 신성에 관하여 다루었던 제9과를 보충하는 것이다. 이 귀중한 교리는 세상에서 무자비할 정도로 공격을 받고 있다. 따라서 우리는 그러한 반대자들이 공격의 근거로 삼고 있는 성경 구절과 이론을 아는 것이 필요하다. 본 과목의 자료는 애프렌 알비어(Efren Alvier)의 저서 “그리스도의 신성”에서 인용한 것이다. 여기에 그들이 주장하는 21가지의 논쟁 내용과 그에 대한 간단한 답변을 실었다. 더 상세히 알기를 원하면 이 책자를 구하여 참고하기 바란다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1",
+      "title": "1. 살과 뼈를 지니신 그리스도",
+      "pages": "74–75",
+      "text": "반대론: 하나님은 영이시므로 살과 뼈를 가지고 있지 않으신다(요한복음 4:24; 누가복음 24:39). 그러나 그리스도는 살과 뼈를 가지고 계시기 때문에 그는 하나님이 아니시다.\n\n교재의 답변: 인간으로서의 예수 그리스도는 살과 뼈를 가지셨지만 하나님으로서의 그 분은 영이시다. 이러한 반대론은 구세주의 이원성(二元性)의 문제에서 야기되었다. 보이지 않는 하나님께서 보이는 하나님이 되기 위해서 살과 뼈를 지니셔야 했다. 디모데전서 2:5에서 보는 바와 같이 예수님은 두 가지 속성을 지닌 분이시다. 『{{q01}}』 또 디모데전서 3:16은 예수 그리스도 안에서 『{{q02}}』라고 말씀하고 있다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 4:24",
+          "start": 34,
+          "end": 43,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 4,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "누가복음 24:39",
+          "start": 45,
+          "end": 55,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 24,
+          "start_verse": 39,
+          "end_verse": 39
+        },
+        {
+          "display_text": "디모데전서 2:5",
+          "start": 236,
+          "end": 245,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "디모데전서 3:16",
+          "start": 292,
+          "end": 302,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 그리스도의 시작과 영원성",
+      "pages": "75",
+      "text": "반대론: 예수 그리스도에게는 시작이 있었지만 하나님께는 시작이 없으므로 그리스도는 하나님이 아니다(요한복음 8:42; 시편 90:2).\n\n교재의 답변: 예수님께서 성령으로 잉태되셨을 때 한 인간으로서의 시작은 있었다. 그러나 예수님은 하나님이시므로 시작과 끝이 없다(요한복음 8:56-59; 골로새서 1:17; 요한복음 1:18; 이사야 9:6).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 8:42",
+          "start": 55,
+          "end": 64,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 42,
+          "end_verse": 42
+        },
+        {
+          "display_text": "시편 90:2",
+          "start": 66,
+          "end": 73,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 90,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "요한복음 8:56-59",
+          "start": 149,
+          "end": 161,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 56,
+          "end_verse": 59
+        },
+        {
+          "display_text": "골로새서 1:17",
+          "start": 163,
+          "end": 172,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 1,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "요한복음 1:18",
+          "start": 174,
+          "end": 183,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "이사야 9:6",
+          "start": 185,
+          "end": 192,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 9,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 창조의 시작이신 그리스도",
+      "pages": "75",
+      "text": "반대론: 예수님은 창조되셨으나 하나님은 시작이 없으시다. 따라서 그리스도는 하나님이 아니다(골로새서 1:15; 요한계시록 3:14).\n\n교재의 답변: 요한계시록 3:14의 올바른 해석은 “그 분은 하나님의 창조시 그 시작의 증인이었다”라는 것이다. 그 분은 창조물이 아니라 창조의 증인이셨다. 잠언 8:22-23은 그리스도가 사람으로 인격화되었던 그 지혜를 다음과 같이 말하고 있다. 『그리스도는 영원부터, 태초부터, 아니 땅이 생기기 전부터 세움을 받았나니』.",
+      "scripture_links": [
+        {
+          "display_text": "골로새서 1:15",
+          "start": 51,
+          "end": 60,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 1,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "요한계시록 3:14",
+          "start": 62,
+          "end": 72,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한계시록 3:14",
+          "start": 84,
+          "end": 94,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "잠언 8:22-23",
+          "start": 164,
+          "end": 174,
+          "book": "잠언",
+          "book_no": 20,
+          "chapter": 8,
+          "start_verse": 22,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 하나님은 사람이 아니시다",
+      "pages": "75",
+      "text": "반대론: 호세아 11:9에 기록되기를 하나님은 사람이 아니라고 하며 에스겔 28:2에서는 사람은 하나님이 아니라고 하므로 그리스도는 하나님이 아니다.\n\n교재의 답변: 호세아가 말하는 것은 하나님께서 몸과 육으로 구성된 인간의 형체를 지닐 수 없다는 것이 아니다. 예레미야 32:17-18에서와 같이 하나님께 불가능한 일이란 없다. 그 분은 육신으로도 나타나실 수 있다.",
+      "scripture_links": [
+        {
+          "display_text": "호세아 11:9",
+          "start": 5,
+          "end": 13,
+          "book": "호세아",
+          "book_no": 28,
+          "chapter": 11,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "에스겔 28:2",
+          "start": 38,
+          "end": 46,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 28,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "예레미야 32:17-18",
+          "start": 147,
+          "end": 160,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 32,
+          "start_verse": 17,
+          "end_verse": 18
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 하나님을 아버지라 부르신 그리스도",
+      "pages": "75–76",
+      "text": "반대론: 요한복음 20:17에서 예수님은 하나님을 아버지라고 불렀기 때문에 그 분은 하나님이 아니다.\n\n교재의 답변: 인간으로서의 예수님은 하나님을 자신의 아버지라고 불렀다. 히브리서 1:8에서 예수님을 “하나님”이라고 불렀지만, 그것은 삼위일체에 있어서 아버지의 위치를 지칭하는 것은 아니다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 20:17",
+          "start": 5,
+          "end": 15,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 20,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "히브리서 1:8",
+          "start": 98,
+          "end": 106,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 1,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 아버지께서 보내신 그리스도",
+      "pages": "76",
+      "text": "반대론: 아버지께서 그 분을 세상에 보내셨으므로 그리스도는 하나님이 아니다(요한복음 8:42).\n\n교재의 답변: 아버지께서 아들을 세상에 보내셨다는 사실이(예수님은 솔선하여 오셨다) 전능하신 하나님으로서의 그 분의 우월한 위치를 말해 주는 것은 아니다(누가복음 19:10; 디모데전서 1:15; 갈라디아서 5:5).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 8:42",
+          "start": 42,
+          "end": 51,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 42,
+          "end_verse": 42
+        },
+        {
+          "display_text": "누가복음 19:10",
+          "start": 141,
+          "end": 151,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 19,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "디모데전서 1:15",
+          "start": 153,
+          "end": 163,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 1,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "갈라디아서 5:5",
+          "start": 165,
+          "end": 174,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 5,
+          "end_verse": 5
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 육신으로 오신 그리스도",
+      "pages": "76",
+      "text": "반대론: 그리스도는 육신으로 오셨으므로 하나님이 아니다. 그 분은 살과 뼈와 피가 있는 한 인간일 뿐이지 그 이상은 될 수 없다.\n\n교재의 답변: 예수님은 단지 성육신(Incarnation)하실 목적으로 살과 뼈와 피를 지니셨다. 하나님으로서 그 분은 영원한 영이시지만 우리의 구속자가 되시기 위해서는 인간을 입는 것이 필요하였다(요한일서 4:2-3; 요한이서 1:7을 참고하라).",
+      "scripture_links": [
+        {
+          "display_text": "요한일서 4:2-3",
+          "start": 185,
+          "end": 195,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 4,
+          "start_verse": 2,
+          "end_verse": 3
+        },
+        {
+          "display_text": "요한이서 1:7",
+          "start": 197,
+          "end": 205,
+          "book": "요한이서",
+          "book_no": 63,
+          "chapter": 1,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "8. 그리스도의 머리이신 하나님",
+      "pages": "76",
+      "text": "반대론: 고린도전서 11:3에 기록되기를 “{{q03}}”고 한 사실에 따라 하나님은 그 분의 머리시기 때문에 그리스도는 하나님이 아니다.\n\n교재의 답변: 삼두정치(三頭政治)에 있어서 한 사람이 의장이 되어야 함은 필요 불가결한 일이다. 그러나 그것은 의장이 다른 두 사람 보다 더 훌륭하다는 것은 결코 아니다. 아버지와 아들과 성령은 동등하시다. 그러나 관리상의 목적을 위하여 아버지는 최고 집행자로서 일하시는 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "고린도전서 11:3",
+          "start": 5,
+          "end": 15,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 11,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "9. 참 하나님이시며 참 사람이신 그리스도",
+      "pages": "76–77",
+      "text": "반대론: 그리스도는 요한복음 8:40과 디모데전서 2:5에서 사람으로 언급되고 있으므로 그 분은 하나님이 아니다.\n\n교재의 답변: 예수님은 두 가지 성품이 함께 섞임이 없이, 한 인격 속에 참 하나님이시며 참 인간이셨다. 임마누엘은 “하나님이 우리와 함께 계신다”는 말이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 8:40",
+          "start": 11,
+          "end": 20,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 8,
+          "start_verse": 40,
+          "end_verse": 40
+        },
+        {
+          "display_text": "디모데전서 2:5",
+          "start": 22,
+          "end": 31,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 5
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "10. 홀로 나신 하나님의 아들",
+      "pages": "77",
+      "text": "반대론: 우리가 하나님의 아들들이듯이 예수님은 하나님의 아들이므로 그 분은 하나님이 아니다.\n\n교재의 답변: 우리는 거듭남으로써 하나님의 아들들이 되었으나(요한복음 1:12), 그리스도께서는 “홀로 나신(독생자) 하나님의 아들”이시다(요한복음 3:16). 이는 유일하며 매우 특수한 위치이다. 하나님의 아들은 아버지와 동등하시다(빌립보서 2:6). 성도들은 그리스도와 함께 상속자가 된다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 1:12",
+          "start": 87,
+          "end": 96,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "요한복음 3:16",
+          "start": 131,
+          "end": 140,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "빌립보서 2:6",
+          "start": 184,
+          "end": 192,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 2,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "11. 아버지께서 주신 권세",
+      "pages": "77",
+      "text": "반대론: 마태복음 28:18에 의하면 아버지께서 예수님에게 권세를 주셨으므로 그리스도는 하나님이 아니다.\n\n교재의 답변: 빌립보서 2:5-8에서 아들은 이 권세를 포기하였으나, 아버지께서는 아들이 부활한 후에 다시 이 권세를 회복시켜 주셨다. 이 권세는 언제나 예수님의 것이었지만 자발적으로 양보하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 28:18",
+          "start": 5,
+          "end": 15,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 28,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "빌립보서 2:5-8",
+          "start": 68,
+          "end": 78,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 2,
+          "start_verse": 5,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "12. 주와 그리스도로 선포되신 예수님",
+      "pages": "77",
+      "text": "반대론: 사도행전 2:36에 기록되기를 『{{q04}}』고 했기 때문에 그리스도는 하나님이 아니다.\n\n교재의 답변: 이 말씀은 그리스도의 위상이 높아졌다는 의미가 아니다. 그 분은 본래 하나님이시다. 아버지께서는 단지 이 기회를 통하여 전 인류에게 이러한 사실을 선포하신 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "사도행전 2:36",
+          "start": 5,
+          "end": 14,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 36,
+          "end_verse": 36
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "13. 아버지께 복종하시는 아들",
+      "pages": "77–78",
+      "text": "반대론: 고린도전서 15:28에는 아들이 아버지에게 복종케 된다는 말씀이 있다. 따라서 그리스도는 하나님이 아니다.\n\n교재의 답변: 그것은 그리스도의 원래적 본질(Nature)에 관한 언급이 아니라 그 분의 위치에 대하여 말하는 것이다. 그리스도께서는 자원하여 복종을 하신 것이지 그 분의 뜻에 상반되게 강요된 것이 아니다.",
+      "scripture_links": [
+        {
+          "display_text": "고린도전서 15:28",
+          "start": 5,
+          "end": 16,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 15,
+          "start_verse": 28,
+          "end_verse": 28
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "14. 그리스도의 죽음과 영원성",
+      "pages": "78",
+      "text": "반대론: 하나님은 영원하시나 그리스도는 죽었다. 그러므로 그리스도는 하나님이 될 수 없다(디모데전서 1:17; 누가복음 23:46; 사도행전 2:32).\n\n교재의 답변: 인간으로서의 예수님은 죽었지만 하나님으로서 그 분은 죽을 수도, 죽지도 않으셨다(히브리서 2:9, 히브리서 2:14). 죽은 것은 육신이었으며 영은 죽지 않고 하나님께로 돌아갔다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데전서 1:17",
+          "start": 50,
+          "end": 60,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 1,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "누가복음 23:46",
+          "start": 62,
+          "end": 72,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 23,
+          "start_verse": 46,
+          "end_verse": 46
+        },
+        {
+          "display_text": "사도행전 2:32",
+          "start": 74,
+          "end": 83,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 32,
+          "end_verse": 32
+        },
+        {
+          "display_text": "히브리서 2:9",
+          "start": 140,
+          "end": 148,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "히브리서 2:14",
+          "start": 150,
+          "end": 159,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 14,
+          "end_verse": 14
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "15. 성령으로 잉태되신 그리스도",
+      "pages": "78",
+      "text": "반대론: 그리스도는 성령으로 잉태되었으므로 하나님이 아니다(마태복음 1:18-20). 그 분은 성령의 피조물이므로 하나님도 아니며 창조주도 될 수 없다.\n\n교재의 답변: 예수 그리스도는 성령으로 잉태되었다. 그러나 그리스도의 신성은 영원히 존재하는 것이다(요한복음 1:1-2). 예수님은 동정녀 마리아 보다도 훨씬 전에 계셨다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 1:18-20",
+          "start": 33,
+          "end": 45,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 20
+        },
+        {
+          "display_text": "요한복음 1:1-2",
+          "start": 143,
+          "end": 153,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 2
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "16. 성부와 성자의 위격 구별",
+      "pages": "78",
+      "text": "반대론: 예수님께서는 요한복음 20:17에서 『{{q05}}』고 말씀하셨다. 따라서 두 분이 서로 다름이 분명하게 드러났다.\n\n교재의 답변: 아버지와 아들은 두 인격체이며 동시에 한 하나님이시다. 『{{q06}}』(요한복음 10:30). 요한복음 17:11, 요한복음 17:21-22를 참고하라.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 20:17",
+          "start": 12,
+          "end": 22,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 20,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "요한복음 10:30",
+          "start": 120,
+          "end": 130,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "요한복음 17:11",
+          "start": 133,
+          "end": 143,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한복음 17:21-22",
+          "start": 145,
+          "end": 158,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 21,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "17. 참 하나님이신 아버지와 아들",
+      "pages": "78–79",
+      "text": "반대론: 그리스도께서는 아버지께 기도하였으며 “참 하나님”(요한복음 17:3; 고린도전서 8:6)으로 불렀기 때문에 그 자신은 하나님이 아니다.\n\n교재의 답변: 이 주장은 아들이 아버지와 공존한다는 사실을 무시한 것이다. 아버지와 아들은 하나이다. 성품은 하나이나(영원한 성령) 업무와 책임은 구별되어 있다. 아버지와 아들은 분리할 수 없도록 서로 관련되어 있다(마태복음 11:27; 누가복음 10:22; 요한복음 12:45).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 17:3",
+          "start": 33,
+          "end": 42,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "고린도전서 8:6",
+          "start": 44,
+          "end": 53,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 8,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "마태복음 11:27",
+          "start": 203,
+          "end": 213,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 11,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "누가복음 10:22",
+          "start": 215,
+          "end": 225,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 10,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "요한복음 12:45",
+          "start": 227,
+          "end": 237,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 12,
+          "start_verse": 45,
+          "end_verse": 45
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "title": "18. 한 하나님과 삼위일체",
+      "pages": "79",
+      "text": "반대론: 만일 예수님이 하나님이었다면 한 분의 하나님 외에 더 많은 하나님이 있었을 것이다.\n\n교재의 답변: 본 문제는 제4과 삼위일체에서 이미 다루었다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s19",
+      "title": "19. 실재하시는 말씀이신 예수님",
+      "pages": "79",
+      "text": "반대론: 예수님은 다만 하나님의 “구상”과 “의지”와 “목적”이었을 뿐 태초에 어떤 실질적인 존재나 형태는 없었다.\n\n교재의 답변: 이러한 반론은 요한복음 1:1-2의 말씀에 대한 하나의 유희에 지나지 않는다. 그러나 하나님께서는 1절에서 단정적으로 그리고 권위 있게 대답하신다. 『그 말씀(예수)은 하나님이시라』.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 1:1-2",
+          "start": 82,
+          "end": 92,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 2
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "title": "20. 아버지의 위대하심과 그리스도의 위치",
+      "pages": "79",
+      "text": "반대론: 요한복음 14:28에서 예수님은 『{{q07}}』고 말씀하고 있으므로 그 분은 하나님이 아니다.\n\n교재의 답변: 이것은 결코 하나님의 존재와 성품에 대한 표현이 아닌 그 위상에 대한 언급이다. 위치적인 면에서 예수님은 그의 아버지께 복종할 것을 선택하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 14:28",
+          "start": 5,
+          "end": 15,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 28,
+          "end_verse": 28
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "title": "21. 하나님과 함께하신 그리스도",
+      "pages": "79",
+      "text": "반대론: 예수님이 ‘하나님과 함께 하신 분’이라는 것은 단지 사역하고 가르치고 심판하는데 국한된 것이지 신성(Godhead)에 참여하는 분은 아니다.\n\n교재의 답변: 아버지와 아들은 한 하나님(두 인격)이시며 한 주 하나님으로 공존하신다. 아버지는 구약의 주이시다(시편 23:1). 그러나 예수님은 신약에 계시는 주이시다(요한복음 10:11; 히브리서 13:20; 베드로전서 2:25; 요한계시록 7:17).",
+      "scripture_links": [
+        {
+          "display_text": "시편 23:1",
+          "start": 148,
+          "end": 155,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 23,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "요한복음 10:11",
+          "start": 180,
+          "end": 190,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "히브리서 13:20",
+          "start": 192,
+          "end": 202,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 13,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "베드로전서 2:25",
+          "start": 204,
+          "end": 214,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "요한계시록 7:17",
+          "start": 216,
+          "end": 226,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 7,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "79–80",
+      "text": "예수 그리스도는 하나님이시다. 그 분은 주이시다. 주 예수 그리스도는 전능하신 하나님이시다. 우리가 비록 모든 질문들에 대하여 만족하게 답변할 수 없다 하더라도 예수 그리스도는 하나님이시며 우리는 그 사실을 믿는다.",
+      "scripture_links": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "디모데전서",
+      "book_no": 54,
+      "chapter": 2,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "partial",
+      "source_quote": "하나님은 한 분이시요… 곧 사람이신 그리스도 예수시라.",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q02",
+      "book": "디모데전서",
+      "book_no": 54,
+      "chapter": 3,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "하나님은 육신으로 나타나신 바 되셨고…",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q03",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 11,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "그리스도의 머리는 하나님이시니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q04",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 2,
+      "verse": 36,
+      "end_verse": 36,
+      "scope": "partial",
+      "source_quote": "…너희가 십자가에 처형한 이 예수를 하나님께서 주와 그리스도가 되게 하신 것이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q05",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 20,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "내가 나의 아버지, 곧 너희 아버지이시며, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q06",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 10,
+      "verse": 30,
+      "end_verse": 30,
+      "scope": "full",
+      "source_quote": "나와 내 아버지는 하나이니라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    },
+    {
+      "id": "q07",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 28,
+      "end_verse": 28,
+      "scope": "partial",
+      "source_quote": "내 아버지께서 나보다 위대하심이라",
+      "verification": "pending_app_db",
+      "render": "app_hkjv2"
+    }
+  ],
+  "review": [
+    {
+      "number": 91,
+      "question_id": "010-91",
+      "lesson_question_no": 1,
+      "question": "예수님이 어떻게 하나님이 되실 수 있으며 또 살과 뼈도 지니실 수 있는가?(요한복음 2:24; 누가복음 24:39).",
+      "answer": "영원하신 아들 하나님께서 성육신하셔서 참 사람이 되셨기 때문이다. 그분은 신성을 잃지 않으시면서 사람의 육신을 입으셨다.",
+      "explanation": "교재 1항의 요한복음 4:24는 하나님이 영이심을, 누가복음 24:39는 부활하신 예수님의 살과 뼈를 보여 준다. 디모데전서 3:16은 하나님께서 육신으로 나타나셨음을 말한다. 복습의 요한복음 2:24는 원문 주소를 유지하되 4:24가 문맥상 직접 관련 성구임을 밝힌다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "요한복음 4:24",
+        "누가복음 24:39",
+        "디모데전서 3:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "인간으로서의 예수 그리스도는 살과 뼈를 가지셨지만 하나님으로서의 그 분은 영이시다. 이러한 반대론은 구세주의 이원성(二元性)의 문제에서 야기되었다. 보이지 않는 하나님께서 보이는 하나님이 되기 위해서 살과 뼈를 지니셔야 했다. 디모데전서 2:5에서 보는 바와 같이 예수님은 두 가지 속성을 지닌 분이시다. 『{{q01}}』 또 디모데전서 3:16은 예수 그리스도 안에서 『{{q02}}』라고 말씀하고 있다.",
+          "evidence_start": 109,
+          "evidence_end": 336,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "성육신",
+        "참 하나님",
+        "참 사람",
+        "육신"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성육신(4), 신성 유지(3), 참된 육신(3). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 2:24",
+            "start": 42,
+            "end": 51,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 2,
+            "start_verse": 24,
+            "end_verse": 24
+          },
+          {
+            "display_text": "누가복음 24:39",
+            "start": 53,
+            "end": 63,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 24,
+            "start_verse": 39,
+            "end_verse": 39
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 4:24",
+            "start": 7,
+            "end": 16,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 4,
+            "start_verse": 24,
+            "end_verse": 24
+          },
+          {
+            "display_text": "누가복음 24:39",
+            "start": 29,
+            "end": 39,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 24,
+            "start_verse": 39,
+            "end_verse": 39
+          },
+          {
+            "display_text": "디모데전서 3:16",
+            "start": 64,
+            "end": 74,
+            "book": "디모데전서",
+            "book_no": 54,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "요한복음 2:24",
+            "start": 103,
+            "end": 112,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 2,
+            "start_verse": 24,
+            "end_verse": 24
+          }
+        ]
+      }
+    },
+    {
+      "number": 92,
+      "question_id": "010-92",
+      "lesson_question_no": 2,
+      "question": "예수님은 홀로 태어나신 확실한 날짜가 있는데 어떻게 그 분이 하나님이 될 수 있는가?(시편 2:7, 시편 90:2)",
+      "answer": "예수님의 인간으로서의 탄생에는 시작이 있었으나 아들 하나님으로서는 영원부터 계셨다.",
+      "explanation": "시편 2:7의 낳으심을 신성의 시작으로 해석하지 않는다. 사도행전 13:33에서도 이 구절을 인용한다. 요한복음 8:58과 골로새서 1:17은 그리스도의 선재성을 보여 준다. 성경이 예수님의 정확한 달력상 출생 날짜를 밝혔다는 뜻은 아니다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "시편 2:7",
+        "시편 90:2",
+        "요한복음 8:56-59",
+        "골로새서 1:17",
+        "사도행전 13:33"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "예수님께서 성령으로 잉태되셨을 때 한 인간으로서의 시작은 있었다. 그러나 예수님은 하나님이시므로 시작과 끝이 없다(요한복음 8:56-59; 골로새서 1:17; 요한복음 1:18; 이사야 9:6).",
+          "evidence_start": 85,
+          "evidence_end": 194,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "인간의 탄생",
+        "영원",
+        "선재",
+        "신성"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "인간으로서의 탄생 구별(5), 신성의 영원성(5). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "시편 2:7",
+            "start": 48,
+            "end": 54,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 2,
+            "start_verse": 7,
+            "end_verse": 7
+          },
+          {
+            "display_text": "시편 90:2",
+            "start": 56,
+            "end": 63,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 90,
+            "start_verse": 2,
+            "end_verse": 2
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "시편 2:7",
+            "start": 0,
+            "end": 6,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 2,
+            "start_verse": 7,
+            "end_verse": 7
+          },
+          {
+            "display_text": "사도행전 13:33",
+            "start": 32,
+            "end": 42,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 13,
+            "start_verse": 33,
+            "end_verse": 33
+          },
+          {
+            "display_text": "요한복음 8:58",
+            "start": 58,
+            "end": 67,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 8,
+            "start_verse": 58,
+            "end_verse": 58
+          },
+          {
+            "display_text": "골로새서 1:17",
+            "start": 69,
+            "end": 78,
+            "book": "골로새서",
+            "book_no": 51,
+            "chapter": 1,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ]
+      }
+    },
+    {
+      "number": 93,
+      "question_id": "010-93",
+      "lesson_question_no": 3,
+      "question": "예수님이 어떻게 창조의 시작이신 하나님이 될 수 있는지 요한계시록 3:14을 설명하라.",
+      "answer": "그리스도는 최초로 만들어진 피조물이 아니라 창조 이전부터 계셨던 창조주이시며 하나님의 창조의 시작과 관련된 분이시다.",
+      "explanation": "교재는 창조의 시작의 증인이라고 설명한다. 요한복음 1:1-3 및 골로새서 1:15-17에 비추어 그리스도 자신을 피조물로 보는 해석을 배제한다. 요한계시록 3:14의 표현은 실제 한킹2 본문을 그대로 읽고 교재의 해석과 구별한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한계시록 3:14",
+        "골로새서 1:15-17",
+        "요한복음 1:1-3",
+        "잠언 8:22-23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "요한계시록 3:14의 올바른 해석은 “그 분은 하나님의 창조시 그 시작의 증인이었다”라는 것이다. 그 분은 창조물이 아니라 창조의 증인이셨다. 잠언 8:22-23은 그리스도가 사람으로 인격화되었던 그 지혜를 다음과 같이 말하고 있다. 『그리스도는 영원부터, 태초부터, 아니 땅이 생기기 전부터 세움을 받았나니』.",
+          "evidence_start": 84,
+          "evidence_end": 258,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "창조주",
+        "피조물 아님",
+        "창조 이전",
+        "창조의 시작"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "피조물이 아님(4), 창조주/창조 이전에 계심(6). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한계시록 3:14",
+            "start": 31,
+            "end": 41,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 3,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 1:1-3",
+            "start": 24,
+            "end": 34,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 3
+          },
+          {
+            "display_text": "골로새서 1:15-17",
+            "start": 37,
+            "end": 49,
+            "book": "골로새서",
+            "book_no": 51,
+            "chapter": 1,
+            "start_verse": 15,
+            "end_verse": 17
+          },
+          {
+            "display_text": "요한계시록 3:14",
+            "start": 82,
+            "end": 92,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 3,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 94,
+      "question_id": "010-94",
+      "lesson_question_no": 4,
+      "question": "호세아 11:9에서 보듯이 하나님은 사람이 아니다. 그러면 예수님은 어떻게 하나님이 될 수 있는가?",
+      "answer": "하나님은 타락한 인간과 같지 않으시지만, 아들 하나님께서 죄 없이 참 사람으로 성육신하시는 것은 가능하다.",
+      "explanation": "호세아 11:9는 하나님의 성품을 인간과 대비한다. 이 말씀이 하나님의 성육신을 불가능하게 한다는 뜻은 아니다. 디모데전서 3:16 및 요한복음 1:14를 함께 살핀다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "호세아 11:9",
+        "에스겔 28:2",
+        "예레미야 32:17-18",
+        "디모데전서 3:16",
+        "요한복음 1:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "호세아가 말하는 것은 하나님께서 몸과 육으로 구성된 인간의 형체를 지닐 수 없다는 것이 아니다. 예레미야 32:17-18에서와 같이 하나님께 불가능한 일이란 없다. 그 분은 육신으로도 나타나실 수 있다.",
+          "evidence_start": 93,
+          "evidence_end": 206,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "하나님과 인간의 차이",
+        "성육신",
+        "죄 없으심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님과 인간의 성품 구별(4), 하나님이 육신으로 나타나심(6). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "호세아 11:9",
+            "start": 0,
+            "end": 8,
+            "book": "호세아",
+            "book_no": 28,
+            "chapter": 11,
+            "start_verse": 9,
+            "end_verse": 9
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "호세아 11:9",
+            "start": 0,
+            "end": 8,
+            "book": "호세아",
+            "book_no": 28,
+            "chapter": 11,
+            "start_verse": 9,
+            "end_verse": 9
+          },
+          {
+            "display_text": "디모데전서 3:16",
+            "start": 63,
+            "end": 73,
+            "book": "디모데전서",
+            "book_no": 54,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "요한복음 1:14",
+            "start": 76,
+            "end": 85,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 95,
+      "question_id": "010-95",
+      "lesson_question_no": 5,
+      "question": "고린도전서 11:3에서 ‘하나님은 그리스도의 머리’라고 분명히 밝히고 있다. 그렇다면 어떻게 그리스도께서 스스로 하나님인 동시에 하나님께 복종하는 위치에 있을 수 있는가?",
+      "answer": "아버지와 아들은 신성에 있어 동등하시며 위격과 사역은 구별된다. 아들께서 자발적으로 아버지께 복종하시는 위치는 신성의 열등함을 뜻하지 않는다.",
+      "explanation": "고린도전서 11:3의 머리라는 관계와 빌립보서 2:6-8의 자발적인 낮아지심을 함께 읽는다. 교재의 삼두정치 비유는 역할을 설명하기 위한 제한된 비유이지 세 하나님을 뜻하지 않는다.",
+      "section_id": "s8",
+      "scripture_refs": [
+        "고린도전서 11:3",
+        "빌립보서 2:6-8",
+        "고린도전서 15:28"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s8",
+          "evidence_text": "삼두정치(三頭政治)에 있어서 한 사람이 의장이 되어야 함은 필요 불가결한 일이다. 그러나 그것은 의장이 다른 두 사람 보다 더 훌륭하다는 것은 결코 아니다. 아버지와 아들과 성령은 동등하시다. 그러나 관리상의 목적을 위하여 아버지는 최고 집행자로서 일하시는 것이다.",
+          "evidence_start": 87,
+          "evidence_end": 235,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "동등",
+        "위격 구별",
+        "역할",
+        "자발적 복종"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "신성의 동등성(5), 역할에 따른 자발적 복종(5). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "고린도전서 11:3",
+            "start": 0,
+            "end": 10,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 11,
+            "start_verse": 3,
+            "end_verse": 3
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "고린도전서 11:3",
+            "start": 0,
+            "end": 10,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 11,
+            "start_verse": 3,
+            "end_verse": 3
+          },
+          {
+            "display_text": "빌립보서 2:6-8",
+            "start": 21,
+            "end": 31,
+            "book": "빌립보서",
+            "book_no": 50,
+            "chapter": 2,
+            "start_verse": 6,
+            "end_verse": 8
+          }
+        ]
+      }
+    },
+    {
+      "number": 96,
+      "question_id": "010-96",
+      "lesson_question_no": 6,
+      "question": "우리는 모두 다 거듭남으로써 하나님의 자녀가 된다. 그러나 그것은 우리를 신이 되게 하지는 않는다. 그렇다면 예수님은 하나님의 아들로서 어떻게 하나님이 될 수 있는가?",
+      "answer": "성도는 그리스도를 믿고 거듭나 하나님의 자녀가 되지만, 예수 그리스도는 본래 영원히 존재하신 홀로 나신 하나님의 아들이시며 아버지와 동등하시다.",
+      "explanation": "요한복음 1:12와 요한복음 3:16은 성도의 자녀 됨과 그리스도의 독특한 아들 되심을 구별하는 근거이다. 거듭난 성도는 하나님의 본질을 가진 신이 되는 것이 아니다.",
+      "section_id": "s10",
+      "scripture_refs": [
+        "요한복음 1:12",
+        "요한복음 3:16",
+        "빌립보서 2:6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s10",
+          "evidence_text": "우리는 거듭남으로써 하나님의 아들들이 되었으나(요한복음 1:12), 그리스도께서는 “홀로 나신(독생자) 하나님의 아들”이시다(요한복음 3:16). 이는 유일하며 매우 특수한 위치이다. 하나님의 아들은 아버지와 동등하시다(빌립보서 2:6). 성도들은 그리스도와 함께 상속자가 된다.",
+          "evidence_start": 61,
+          "evidence_end": 217,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "거듭남",
+        "홀로 나신 아들",
+        "동등",
+        "영원"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성도가 거듭남으로 자녀 됨(4), 그리스도의 유일한 아들 되심과 신성(6). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 1:12",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 12,
+            "end_verse": 12
+          },
+          {
+            "display_text": "요한복음 3:16",
+            "start": 11,
+            "end": 20,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          }
+        ]
+      }
+    },
+    {
+      "number": 97,
+      "question_id": "010-97",
+      "lesson_question_no": 7,
+      "question": "예수님께서 “주”(Lord)가 되신 날이 명백히 있는데(사도행전 2:36), 어떻게 그 분이 하나님이 될 수 있는가?",
+      "answer": "예수님은 본래 주 하나님이시며 부활 후 하나님께서 십자가에 못박히신 예수님을 주와 그리스도로 선포하셨다. 이 사건은 신성이 처음 생겼음을 뜻하지 않는다.",
+      "explanation": "사도행전 2:36은 부활하시고 높임받으신 메시아의 주권을 공적으로 선언한다. 그리스도의 영원한 신성과 그분의 사역에서 나타난 지위 및 권세를 구별한다.",
+      "section_id": "s12",
+      "scripture_refs": [
+        "사도행전 2:36",
+        "마태복음 28:18",
+        "빌립보서 2:5-8"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s12",
+          "evidence_text": "이 말씀은 그리스도의 위상이 높아졌다는 의미가 아니다. 그 분은 본래 하나님이시다. 아버지께서는 단지 이 기회를 통하여 전 인류에게 이러한 사실을 선포하신 것이다.",
+          "evidence_start": 65,
+          "evidence_end": 156,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "본래 하나님",
+        "부활",
+        "주와 그리스도",
+        "선포"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "영원한 신성(5), 부활 후 선포의 의미(5). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "사도행전 2:36",
+            "start": 31,
+            "end": 40,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 2,
+            "start_verse": 36,
+            "end_verse": 36
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "사도행전 2:36",
+            "start": 0,
+            "end": 9,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 2,
+            "start_verse": 36,
+            "end_verse": 36
+          }
+        ]
+      }
+    },
+    {
+      "number": 98,
+      "question_id": "010-98",
+      "lesson_question_no": 8,
+      "question": "하나님은 영원불멸하시나 예수님은 십자가 위에서 돌아가셨다. 그렇다면 어떻게 그가 하나님이 될 수 있는가?(디모데전서 1:17; 누가복음 23:46).",
+      "answer": "예수 그리스도께서 참 사람으로서 실제로 육신의 죽음을 당하셨지만 그분의 영원한 신성이 소멸된 것은 아니다.",
+      "explanation": "히브리서 2:9, 히브리서 2:14는 그리스도께서 죽음을 맛보시고 혈과 육에 참여하셨음을 설명한다. 누가복음 23:46에서 예수님은 자신의 영을 아버지께 맡기셨다.",
+      "section_id": "s14",
+      "scripture_refs": [
+        "디모데전서 1:17",
+        "누가복음 23:46",
+        "히브리서 2:9",
+        "히브리서 2:14",
+        "사도행전 2:32"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s14",
+          "evidence_text": "인간으로서의 예수님은 죽었지만 하나님으로서 그 분은 죽을 수도, 죽지도 않으셨다(히브리서 2:9, 히브리서 2:14). 죽은 것은 육신이었으며 영은 죽지 않고 하나님께로 돌아갔다.",
+          "evidence_start": 95,
+          "evidence_end": 195,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "육신의 죽음",
+        "신성 불멸",
+        "영원",
+        "영"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "실제 육신의 죽음(5), 영원한 신성의 소멸이 아님(5). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "디모데전서 1:17",
+            "start": 59,
+            "end": 69,
+            "book": "디모데전서",
+            "book_no": 54,
+            "chapter": 1,
+            "start_verse": 17,
+            "end_verse": 17
+          },
+          {
+            "display_text": "누가복음 23:46",
+            "start": 71,
+            "end": 81,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 23,
+            "start_verse": 46,
+            "end_verse": 46
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 2:9",
+            "start": 0,
+            "end": 8,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 2,
+            "start_verse": 9,
+            "end_verse": 9
+          },
+          {
+            "display_text": "히브리서 2:14",
+            "start": 10,
+            "end": 19,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 2,
+            "start_verse": 14,
+            "end_verse": 14
+          },
+          {
+            "display_text": "누가복음 23:46",
+            "start": 56,
+            "end": 66,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 23,
+            "start_verse": 46,
+            "end_verse": 46
+          }
+        ]
+      }
+    },
+    {
+      "number": 99,
+      "question_id": "010-99",
+      "lesson_question_no": 9,
+      "question": "요한복음 17:3과 고린도전서 8:6은 하나님 아버지는 한 분이시며 참 하나님이심을 어떻게 증명하는가?",
+      "answer": "두 구절은 한 분이신 참 하나님 아버지를 밝힌다. 동시에 아버지와 아들은 위격이 구별되며 한 하나님이시므로 그리스도의 신성을 부인하는 근거가 되지 않는다.",
+      "explanation": "고린도전서 8:6은 한 하나님 아버지와 한 주 예수 그리스도를 함께 언급한다. 요한복음 10:30 및 요한복음 1:1을 함께 참고하여 성부와 성자의 구별 및 한 하나님의 신성을 이해한다.",
+      "section_id": "s17",
+      "scripture_refs": [
+        "요한복음 17:3",
+        "고린도전서 8:6",
+        "요한복음 10:30",
+        "요한복음 1:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s17",
+          "evidence_text": "이 주장은 아들이 아버지와 공존한다는 사실을 무시한 것이다. 아버지와 아들은 하나이다. 성품은 하나이나(영원한 성령) 업무와 책임은 구별되어 있다. 아버지와 아들은 분리할 수 없도록 서로 관련되어 있다(마태복음 11:27; 누가복음 10:22; 요한복음 12:45).",
+          "evidence_start": 90,
+          "evidence_end": 239,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "한 하나님",
+        "아버지",
+        "한 주 예수",
+        "위격 구별"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "한 분의 참 하나님 아버지(4), 성부·성자 구별 및 신성의 일치(6). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 17:3",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 17,
+            "start_verse": 3,
+            "end_verse": 3
+          },
+          {
+            "display_text": "고린도전서 8:6",
+            "start": 11,
+            "end": 20,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 8,
+            "start_verse": 6,
+            "end_verse": 6
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "고린도전서 8:6",
+            "start": 0,
+            "end": 9,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 8,
+            "start_verse": 6,
+            "end_verse": 6
+          },
+          {
+            "display_text": "요한복음 10:30",
+            "start": 44,
+            "end": 54,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 10,
+            "start_verse": 30,
+            "end_verse": 30
+          },
+          {
+            "display_text": "요한복음 1:1",
+            "start": 57,
+            "end": 65,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ]
+      }
+    },
+    {
+      "number": 100,
+      "question_id": "010-100",
+      "lesson_question_no": 10,
+      "question": "만일 예수님이 요한복음 1:1과 같이 단순한 “말씀”이라면 생명이 없는 관념적인 것이 어떻게 하나님이 될 수 있는가?",
+      "answer": "요한복음의 말씀은 단순한 생각이나 관념이 아니라 태초부터 하나님과 함께 계시고 하나님이신 살아 계신 예수 그리스도이시다.",
+      "explanation": "요한복음 1:1-4는 말씀의 선재성과 창조 및 생명을, 요한복음 1:14는 말씀이 육신이 되심을 보여 준다. 따라서 말씀을 생명 없는 추상적 관념으로 볼 수 없다.",
+      "section_id": "s19",
+      "scripture_refs": [
+        "요한복음 1:1-4",
+        "요한복음 1:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s19",
+          "evidence_text": "이러한 반론은 요한복음 1:1-2의 말씀에 대한 하나의 유희에 지나지 않는다. 그러나 하나님께서는 1절에서 단정적으로 그리고 권위 있게 대답하신다. 『그 말씀(예수)은 하나님이시라』.",
+          "evidence_start": 74,
+          "evidence_end": 176,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text"
+        }
+      ],
+      "grading_keywords": [
+        "말씀",
+        "태초",
+        "하나님",
+        "살아 계심",
+        "육신"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "말씀이 관념이 아닌 실재하시는 분(5), 태초부터 하나님이심(5). 모순된 답은 단순 키워드 일치로 정답 처리하지 않음."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 1:1",
+            "start": 8,
+            "end": 16,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 1:1-4",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 1,
+            "end_verse": 4
+          },
+          {
+            "display_text": "요한복음 1:14",
+            "start": 31,
+            "end": 40,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 80,
+  "review_pages": [
+    80,
+    81
+  ],
+  "notes": [
+    "사진 74–81쪽 육안 전사. 페이지 간 이어지는 문장 연결, 뒷면 비침 제외. 21가지 부정 명제는 저자의 결론이 아니므로 '반대론'과 '교재의 답변'으로 명시하고 제목은 식별하기 쉬운 중립적 소제목을 사용했다. 반대론 본문은 보존.",
+    "직접 인용은 app_hkjv2 슬롯 연결; source_quote는 교재 구판 대조용. 한킹2 실제 앱 DB 본문과 부분 인용 범위, 특수기호 서식 최종 확인 필요. 디모데전서 2:5는 중략을 포함한 부분 인용으로 원문 중략 위치 확인 필요.",
+    "75쪽 잠언 8:22-23의 '그리스도는 영원부터'는 교재의 인격화 해석이 포함된 표현이며 79쪽 '그 말씀(예수)은 하나님이시라'도 설명 삽입된 표현이다. 성경의 축자 인용으로 대체하지 않고 교재 표현을 유지한다.",
+    "91번 교재 '요 2:24'를 그대로 보존. 본문 1항의 요한복음 4:24가 문맥상 직접 관련 구절이며 해설에 연결했다. 76쪽 갈라디아서 5:5는 원문 주소 유지, 문맥 관련성 검수 필요.",
+    "77쪽 빌립보서 2:5-8 설명의 권세 포기는 신성 자체의 포기라는 의미가 아님. 78쪽 성령의 잉태 역사는 성자의 영원한 존재와 구별. 79쪽 17항의 '(영원한 성령)' 및 21항의 구약/신약 주 구분은 교재 원문 유지하되 성령과 성부·성자의 위격을 동일시하거나 구약의 주가 성자가 아니라고 단정하지 않는다.",
+    "92번 날짜 표현은 교재 그대로 유지하며 정확한 예수님 출생 날짜가 성경에 기록되었다는 뜻이 아님을 설명. 93번 요한계시록 3:14의 창조 관련 교재 해석과 성구 본문 구별.",
+    "evidence 오프셋은 sections.text 기준 UTF-16. 슬롯 렌더링 후 재매핑 필요. 해답·설명·채점 기준은 AI 초안. 98번 페이지 연결 완료."
+  ]
+}
