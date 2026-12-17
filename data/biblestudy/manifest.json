@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "biblestudy",
   "title": "가정성경공부 100과",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "expected_lessons": 100,
-  "registered_lessons": 5,
+  "registered_lessons": 6,
   "bible_version": "한글킹제임스2",
   "categories": [
     {
@@ -102,6 +102,19 @@
       "source_pages": [
         34,
         41
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    },
+    {
+      "id": "BIBLESTUDY-006",
+      "lesson_no": 6,
+      "category_id": 1,
+      "title": "하나님을 경외함",
+      "path": "lessons/006.json",
+      "source_pages": [
+        42,
+        49
       ],
       "review_count": 10,
       "status": "transcribed_pending_hkjv2_verification"
