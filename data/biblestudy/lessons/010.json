@@ -801,9 +801,23 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "partial",
-      "source_quote": "하나님은 한 분이시요… 곧 사람이신 그리스도 예수시라.",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님은 한 분이시요…곧 사람이신 그리스도 예수시라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님은 한 분이시요… 곧 사람이신 그리스도 예수시라.",
+      "hkjv2_quote": "[하나님]은 한 분이시요…곧 사람이신 [그리스도] [예수]시라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          13
+        ],
+        [
+          42,
+          62
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -813,9 +827,19 @@
       "verse": 16,
       "end_verse": 16,
       "scope": "partial",
-      "source_quote": "하나님은 육신으로 나타나신 바 되셨고…",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서는 육신으로 나타나셨고…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님은 육신으로 나타나신 바 되셨고…",
+      "hkjv2_quote": "*[하나님]께서는* 육신으로 나타나셨고…",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          24,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -826,8 +850,18 @@
       "end_verse": 3,
       "scope": "partial",
       "source_quote": "그리스도의 머리는 하나님이시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그리스도의 머리는 하나님이시니라",
+      "hkjv2_quote": "[그리스도]의 머리는 [하나님]이시니라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          55,
+          76
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -837,9 +871,19 @@
       "verse": 36,
       "end_verse": 36,
       "scope": "partial",
-      "source_quote": "…너희가 십자가에 처형한 이 예수를 하나님께서 주와 그리스도가 되게 하신 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "…너희가 십자가에 못박은 이 예수를 하나님께서 주와 그리스도가 되게 하신 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "…너희가 십자가에 처형한 이 예수를 하나님께서 주와 그리스도가 되게 하신 것이라",
+      "hkjv2_quote": "…너희가 십자가에 못박은 이 [예수]를 [하나님]께서 [주]와 [그리스도]가 되게 하신 것이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -849,9 +893,19 @@
       "verse": 17,
       "end_verse": 17,
       "scope": "partial",
-      "source_quote": "내가 나의 아버지, 곧 너희 아버지이시며, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "내가 나의 아버지, 곧 너희 아버지, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내가 나의 아버지, 곧 너희 아버지이시며, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
+      "hkjv2_quote": "내가 나의 [아버지], 곧 너희 [아버지], 또 나의 [하나님], 곧 너희 [하나님]께로 올라간다고 말하라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          76,
+          135
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -861,9 +915,19 @@
       "verse": 30,
       "end_verse": 30,
       "scope": "full",
-      "source_quote": "나와 내 아버지는 하나이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나와 나의 아버지는 하나니라.\"고 하시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나와 내 아버지는 하나이니라",
+      "hkjv2_quote": "나와 나의 [아버지]는 하나니라.\"고 하시니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -873,9 +937,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "partial",
-      "source_quote": "내 아버지께서 나보다 위대하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나의 아버지께서 나보다 위대하심이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내 아버지께서 나보다 위대하심이라",
+      "hkjv2_quote": "나의 [아버지]께서 나보다 위대하심이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          84,
+          105
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1758,6 +1832,7 @@
     "91번 교재 '요 2:24'를 그대로 보존. 본문 1항의 요한복음 4:24가 문맥상 직접 관련 구절이며 해설에 연결했다. 76쪽 갈라디아서 5:5는 원문 주소 유지, 문맥 관련성 검수 필요.",
     "77쪽 빌립보서 2:5-8 설명의 권세 포기는 신성 자체의 포기라는 의미가 아님. 78쪽 성령의 잉태 역사는 성자의 영원한 존재와 구별. 79쪽 17항의 '(영원한 성령)' 및 21항의 구약/신약 주 구분은 교재 원문 유지하되 성령과 성부·성자의 위격을 동일시하거나 구약의 주가 성자가 아니라고 단정하지 않는다.",
     "92번 날짜 표현은 교재 그대로 유지하며 정확한 예수님 출생 날짜가 성경에 기록되었다는 뜻이 아님을 설명. 93번 요한계시록 3:14의 창조 관련 교재 해석과 성구 본문 구별.",
-    "evidence 오프셋은 sections.text 기준 UTF-16. 슬롯 렌더링 후 재매핑 필요. 해답·설명·채점 기준은 AI 초안. 98번 페이지 연결 완료."
+    "evidence 오프셋은 sections.text 기준 UTF-16. 슬롯 렌더링 후 재매핑 필요. 해답·설명·채점 기준은 AI 초안. 98번 페이지 연결 완료.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

@@ -470,8 +470,18 @@
       "end_verse": 9,
       "scope": "partial",
       "source_quote": "하늘에 계신 우리 아버지",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하늘에 계신 우리 아버지",
+      "hkjv2_quote": "하늘에 계신 우리 [아버지]",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          20,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -481,9 +491,19 @@
       "verse": 12,
       "end_verse": 12,
       "scope": "partial",
-      "source_quote": "그러나 누구든지 그를 영접하는 사람들에게는 하나님의 아들들이 되는 권세를 주셨으니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 누구든지 그를 영접한 사람들에게는 하나님의 아들들이 되는 권세를 주셨으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러나 누구든지 그를 영접하는 사람들에게는 하나님의 아들들이 되는 권세를 주셨으니",
+      "hkjv2_quote": "그러나 누구든지 그를 영접한 사람들에게는 [하나님]의 아들들이 되는 권세를 주셨으니",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          46
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -493,9 +513,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "그의 거룩한 처소에 계신 하나님은 아비없는 자들의 아버지이시며 과부들의 재판장이시라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그의 거룩한 처소에 계신 하나님은 아비 없는 자들의 아버지시며 과부들의 재판관이시라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그의 거룩한 처소에 계신 하나님은 아비없는 자들의 아버지이시며 과부들의 재판장이시라",
+      "hkjv2_quote": "그의 거룩한 처소에 계신 [하나님]은 아비 없는 자들의 아버지시며 과부들의 재판관이시라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -505,9 +535,19 @@
       "verse": 22,
       "end_verse": 22,
       "scope": "full",
-      "source_quote": "그러면 네가 바로에게 말할지니 주께서 이렇게 말씀하셨느니라. 이스라엘은 내 아들이요 내 맏아들이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너는 파라오에게 말하기를 ‘주가 이같이 말하노라. 이스라엘은 내 아들이요, 내 첫태생이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러면 네가 바로에게 말할지니 주께서 이렇게 말씀하셨느니라. 이스라엘은 내 아들이요 내 맏아들이니라",
+      "hkjv2_quote": "너는 파라오에게 말하기를 ‘{주}가 이같이 말하노라. 이스라엘은 내 아들이요, 내 첫태생이니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -517,9 +557,19 @@
       "verse": 44,
       "end_verse": 44,
       "scope": "partial",
-      "source_quote": "너희는 너희 아비 마귀에게서 나서 너희 아비의 정욕을 행하고자 하는도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 너희 아비 마귀에게서 나와서 너희 아비의 정욕을 행하고자 하는도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희는 너희 아비 마귀에게서 나서 너희 아비의 정욕을 행하고자 하는도다",
+      "hkjv2_quote": "너희는 너희 아비 마귀에게서 나와서 너희 아비의 정욕을 행하고자 하는도다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          40
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -529,9 +579,19 @@
       "verse": 17,
       "end_verse": 18,
       "scope": "full",
-      "source_quote": "그러므로 주께서 말씀하기를 “너희는 그들에게서 나와 따로 있고 더러운 것을 만지지 말라. 그리하면 내가 너희를 영접할 것이며 또 나는 너희에게 아버지가 되고 너희는 내 아들들과 딸들이 되리라. 전능하신 주께서 말씀하시니라.”",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러므로 주가 말하노라. 너희는 `그들에게서 나와 따로 있고 더러운 것을 만지지 말라. 그리하면 내가 너희를 영접할 것이며 또 나는 너희에게 아버지가 되고 너희는 내 아들들과 딸들이 되리라. 전능하신 주가 말하노라.\"고 하셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러므로 주께서 말씀하기를 “너희는 그들에게서 나와 따로 있고 더러운 것을 만지지 말라. 그리하면 내가 너희를 영접할 것이며 또 나는 너희에게 아버지가 되고 너희는 내 아들들과 딸들이 되리라. 전능하신 주께서 말씀하시니라.”",
+      "hkjv2_quote": "그러므로 [주]가 말하노라. 너희는 `그들에게서 나와 따로 있고 더러운 것을 만지지 말라. 그리하면 내가 너희를 영접할 것이며 또 나는 너희에게 [아버지]가 되고 너희는 내 아들들과 딸들이 되리라. [전능하신] [주]가 말하노라.\"고 하셨느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          137
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -541,9 +601,19 @@
       "verse": 3,
       "end_verse": 4,
       "scope": "full",
-      "source_quote": "아 내가 어찌해야 하나님을 찾을 곳을 알까! 그리하여 그의 보좌로 나아갈까! 내가 그 분 앞에 나의 송사를 고하고 항변으로 내 입을 채우기 원하노라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오, 내가 어찌해야 그분을 찾을 곳을 알까! 그리하여 그의 자리로 나아갈까! 내가 그분 앞에 나의 송사를 고하고 항변으로 내 입을 채우기 원하노라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "아 내가 어찌해야 하나님을 찾을 곳을 알까! 그리하여 그의 보좌로 나아갈까! 내가 그 분 앞에 나의 송사를 고하고 항변으로 내 입을 채우기 원하노라",
+      "hkjv2_quote": "오, 내가 어찌해야 그분을 찾을 곳을 알까! 그리하여 그의 자리로 나아갈까! 내가 그분 앞에 나의 송사를 고하고 항변으로 내 입을 채우기 원하노라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -553,9 +623,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "오, 주 나의 반석이시여 내가 주께 부르짖으오니 내게 잠잠하지 마소서. 그렇지 않고 만일 주께서 잠잠하시면 나는 무덤으로 내려가는 자들과 같을까 하나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "다윗의 시.\n오 주 나의 반석이시여, 내가 주께 부르짖으리니 내게 잠잠하지 마소서. 주께서 내게 잠잠하시면 나는 구덩이로 내려가는 자들과 같이 될까 하나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "오, 주 나의 반석이시여 내가 주께 부르짖으오니 내게 잠잠하지 마소서. 그렇지 않고 만일 주께서 잠잠하시면 나는 무덤으로 내려가는 자들과 같을까 하나이다",
+      "hkjv2_quote": "[다윗의 시.]\n오 {주} 나의 반석이시여, 내가 주께 부르짖으리니 내게 잠잠하지 마소서. 주께서 내게 잠잠하시면 나는 구덩이로 내려가는 자들과 같이 될까 하나이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          92
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -566,8 +646,18 @@
       "end_verse": 46,
       "scope": "partial",
       "source_quote": "나의 하나님, 나의 하나님",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나의 하나님, 나의 하나님",
+      "hkjv2_quote": "나의 [하나님], 나의 [하나님]",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          64,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -577,9 +667,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "partial",
-      "source_quote": "사람이 무엇으로 심든지 그대로 거둘 것이기 때문이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람이 무엇을 심든지 그대로 거둘 것이기 때문이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람이 무엇으로 심든지 그대로 거둘 것이기 때문이라",
+      "hkjv2_quote": "사람이 무엇을 심든지 그대로 거둘 것이기 때문이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          32,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -589,9 +689,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "partial",
-      "source_quote": "나 주 너의 하나님은 질투하는 하나님이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나 주 너의 하나님은 질투하는 하나님임이니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나 주 너의 하나님은 질투하는 하나님이라",
+      "hkjv2_quote": "나 {주} 너의 [하나님]은 질투하는 [하나님]임이니",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          34,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -601,9 +711,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "full",
-      "source_quote": "예수께서 대답하여 그에게 말씀하시기를 “내가 하고 있는 일을 네가 지금은 몰라도 이 후에는 알게 되리라.”",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "예수께서 대답하여 그에게 말씀하시기를 \"내가 하고 있는 일을 네가 지금은 몰라도 이후에는 알게 되리라.\"고 하시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수께서 대답하여 그에게 말씀하시기를 “내가 하고 있는 일을 네가 지금은 몰라도 이 후에는 알게 되리라.”",
+      "hkjv2_quote": "[예수]께서 대답하여 그에게 말씀하시기를 \"내가 하고 있는 일을 네가 지금은 몰라도 이후에는 알게 되리라.\"고 하시니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          65
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -613,9 +733,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "full",
-      "source_quote": "너희 믿음의 시련은 불로써 단련되어도 없어질 금보다 훨씬 더 귀하여 예수 그리스도께서 나타나실 때에 칭찬과 존귀와 영광을 받게 하려 함이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희 믿음의 시련이, 불로써 단련될지라도 없어져 버리는 금보다 훨씬 더 귀하게 되어 예수 그리스도께서 나타나실 때에 칭찬과 존귀와 영광을 받게 하려 함이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희 믿음의 시련은 불로써 단련되어도 없어질 금보다 훨씬 더 귀하여 예수 그리스도께서 나타나실 때에 칭찬과 존귀와 영광을 받게 하려 함이니라",
+      "hkjv2_quote": "너희 믿음의 시련이, 불로써 단련될지라도 없어져 버리는 금보다 훨씬 더 귀하게 되어 [예수 그리스도]께서 나타나실 때에 칭찬과 존귀와 영광을 받게 하려 함이니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          90
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -625,9 +755,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "partial",
-      "source_quote": "이 사람이나 그의 부모가 죄를 지은 것이 아니요 오직 그 사람 안에서 하나님의 일을 나타내고자 함이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이 사람이나 그의 부모가 죄를 지은 것이 아니요, 오직 그 사람 안에서 하나님의 일들을 나타내고자 함이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이 사람이나 그의 부모가 죄를 지은 것이 아니요 오직 그 사람 안에서 하나님의 일을 나타내고자 함이라",
+      "hkjv2_quote": "이 사람이나 그의 부모가 죄를 지은 것이 아니요, 오직 그 사람 안에서 [하나님]의 일들을 나타내고자 함이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          15,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -638,8 +778,18 @@
       "end_verse": 21,
       "scope": "partial",
       "source_quote": "하나님을 알되 하나님께 합당한 영광을 돌리지 아니하고…",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님을 알되 하나님께 합당한 영광을 돌리지 아니하고…",
+      "hkjv2_quote": "[하나님]을 알되 [하나님]께 합당한 영광을 돌리지 아니하고…",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          36
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -649,9 +799,19 @@
       "verse": 10,
       "end_verse": 10,
       "scope": "partial",
-      "source_quote": "조용히 하라. 내가 하나님인 것을 알라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "가만 있으라. 그리고 내가 하나님인 것을 알라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "조용히 하라. 내가 하나님인 것을 알라",
+      "hkjv2_quote": "가만 있으라. 그리고 내가 [하나님]인 것을 알라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          27
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1078,6 +1238,7 @@
     "evidence 오프셋은 sections.text 기준이며 슬롯 렌더링 시 재매핑 필요. 해답·설명·채점 기준은 AI 초안.",
     "35쪽 여호와 닛시의 '치료하시는 주'는 원문 유지하되 출애굽기 17:15의 깃발/기치 의미 및 출애굽기 15:26과 대조 검수 필요.",
     "39쪽 원문 출애굽기 20:15는 인용 내용상 20:5로 연결하도록 교정 후보 표시. 40쪽 로마서 1:33은 존재하지 않는 절이므로 24-32로 연결하며 원문 기록 보존. 마태복음 27:46은 교재에 주소 없이 인용되어 편집자가 보완.",
-    "43번 해설에서 거듭남과 자녀의 교제를 구별. 46번 해답은 문항이 모호하므로 대안도 인정. 고통을 개별 죄의 결과로 단정하지 않음."
+    "43번 해설에서 거듭남과 자녀의 교제를 구별. 46번 해답은 문항이 모호하므로 대안도 인정. 고통을 개별 죄의 결과로 단정하지 않음.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

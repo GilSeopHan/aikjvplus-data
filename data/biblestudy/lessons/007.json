@@ -698,9 +698,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "partial",
-      "source_quote": "때가 찼으므로",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그 때가 차니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "때가 찼으므로",
+      "hkjv2_quote": "그 때가 차니",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          7
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -710,9 +720,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "partial",
-      "source_quote": "나의 주님, 나의 주님",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나의 주, 나의 하나님이여",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나의 주님, 나의 주님",
+      "hkjv2_quote": "나의 주, 나의 [하나님]이여",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          38
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -722,9 +742,19 @@
       "verse": 17,
       "end_verse": 17,
       "scope": "partial",
-      "source_quote": "한 별이 야곱에게서 나올 것이며 한 왕권이 이스라엘에서 나와서",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "한 별이 야곱에게서 나올 것이며 한 홀이 이스라엘에서 일어나서",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "한 별이 야곱에게서 나올 것이며 한 왕권이 이스라엘에서 나와서",
+      "hkjv2_quote": "한 별이 야곱에게서 나올 것이며 한 홀이 이스라엘에서 일어나서",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          43,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -734,9 +764,19 @@
       "verse": 10,
       "end_verse": 10,
       "scope": "full",
-      "source_quote": "왕권이 유다에게서 떠나지 않을 것이며 실로가 올 때까지 치리자가 그의 발 사이에서 떠나지 아니하리니 그에게 백성의 모임이 있을지어다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "홀이 유다에게서 떠나지 않을 것이며 실로가 오실 때까지 입법자가 그의 발 사이에서 떠나지 아니하리니, 그에게 백성의 모임이 있을지어다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "왕권이 유다에게서 떠나지 않을 것이며 실로가 올 때까지 치리자가 그의 발 사이에서 떠나지 아니하리니 그에게 백성의 모임이 있을지어다",
+      "hkjv2_quote": "홀이 유다에게서 떠나지 않을 것이며 [실로]가 오실 때까지 *입법자가* 그의 발 사이에서 떠나지 아니하리니, 그에게 백성의 모임이 있을지어다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          79
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -746,9 +786,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "이새의 줄기에서 한 싹이 나며 그의 뿌리에서 한 가지가 자랄 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이새의 줄기에서 한 막대기가 나오며 그의 뿌리들에서 한 가지가 자랄 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이새의 줄기에서 한 싹이 나며 그의 뿌리에서 한 가지가 자랄 것이라",
+      "hkjv2_quote": "이새의 줄기에서 한 막대기가 나오며 그의 뿌리들에서 한 가지가 자랄 것이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          42
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -758,9 +808,19 @@
       "verse": 2,
       "end_verse": 2,
       "scope": "full",
-      "source_quote": "그러나 베들레헴 에브라다야 비록 네가 유다의 수천 가운데서 작을 지라도 그가 네게서 내게로 나와 이스라엘의 통치자가 되리라. 그의 나오심은 옛부터 영원부터였느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 너 베들레헴 에프라타야, 네가 비록 유다의 수천 가운데서 작을지라도 이스라엘을 통치할 자가 너로부터 내게로 나오리라. 그의 나오심은 예로부터요, 영원부터였느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러나 베들레헴 에브라다야 비록 네가 유다의 수천 가운데서 작을 지라도 그가 네게서 내게로 나와 이스라엘의 통치자가 되리라. 그의 나오심은 옛부터 영원부터였느니라",
+      "hkjv2_quote": "그러나 너 베들레헴 에프라타야, 네가 비록 유다의 수천 가운데서 작을지라도 이스라엘을 통치할 자가 너로부터 내게로 나오리라. 그의 나오심은 예로부터요, 영원부터였느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -770,9 +830,19 @@
       "verse": 14,
       "end_verse": 14,
       "scope": "partial",
-      "source_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "hkjv2_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -782,9 +852,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "full",
-      "source_quote": "네 백성과 네 거룩한 성을 위하여 칠십 이레로 기한을 정하였나니 허물이 마치며 죄가 끝나며 죄악이 영속되며 영원한 의가 드러나며 이상과 예언이 응하며 또 지극히 거룩한 성읍이 기름부음을 받으리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "칠십 주가 네 백성과 네 거룩한 도성에 정해졌나니, 허물을 끝내고 죄들을 종결시키며 죄악에 화해를 이루고 영원한 의를 가져오며 그 환상과 예언을 봉인하고 지극히 거룩한 이에게 기름부으려 함이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "네 백성과 네 거룩한 성을 위하여 칠십 이레로 기한을 정하였나니 허물이 마치며 죄가 끝나며 죄악이 영속되며 영원한 의가 드러나며 이상과 예언이 응하며 또 지극히 거룩한 성읍이 기름부음을 받으리라",
+      "hkjv2_quote": "칠십 주가 네 백성과 네 거룩한 도성에 정해졌나니, 허물을 끝내고 죄들을 종결시키며 죄악에 화해를 이루고 영원한 의를 가져오며 그 환상과 예언을 봉인하고 지극히 거룩한 이에게 기름부으려 함이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          108
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -794,9 +874,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "full",
-      "source_quote": "외치는 자의 소리여 가로되 너희는 광야에서 주의 길을 예비하라. 사막에서 우리 하나님의 대로를 평탄케 하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "광야에서 외치는 자의 음성이 있어 \"너희는 주의 길을 예비하라. 사막에서 우리 하나님의 대로를 곧게 하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "외치는 자의 소리여 가로되 너희는 광야에서 주의 길을 예비하라. 사막에서 우리 하나님의 대로를 평탄케 하라",
+      "hkjv2_quote": "광야에서 외치는 자의 음성이 있어 \"너희는 {주}의 길을 예비하라. 사막에서 우리 [하나님]의 대로를 곧게 하라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -806,9 +896,19 @@
       "verse": 6,
       "end_verse": 6,
       "scope": "full",
-      "source_quote": "이는 우리에게 한 아기가 태어났고 우리에게 한 아들이 주어졌으니 정부가 그의 어깨 위에 있을 것이요 그의 이름은 놀라운 이라, 의논자라, 전능하신 하나님이라, 영원하신 아버지라, 평강의 왕이라 불리우리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 우리에게 한 아이가 태어났고 우리에게 한 아들이 주어졌음이니, 정부가 그의 어깨 위에 있을 것이요, 그의 이름은 경이로운 분이라, 상담자라, 능하신 하나님이라, 영원하신 아버지라, 화평의 통치자라 불리리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이는 우리에게 한 아기가 태어났고 우리에게 한 아들이 주어졌으니 정부가 그의 어깨 위에 있을 것이요 그의 이름은 놀라운 이라, 의논자라, 전능하신 하나님이라, 영원하신 아버지라, 평강의 왕이라 불리우리라",
+      "hkjv2_quote": "이는 우리에게 한 아이가 태어났고 우리에게 한 아들이 주어졌음이니, 정부가 그의 어깨 위에 있을 것이요, 그의 이름은 [경이로운 분]이라, [상담자]라, 능하신 [하나님]이라, 영원하신 [아버지]라, [화평의 통치자]라 불리리라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          128
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -818,9 +918,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "이스라엘이 어렸을 때에 내가 사랑하여 내 아들을 애굽에서 불러 내었거늘",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이스라엘이 아이였을 때 내가 그를 사랑하여 내 아들을 이집트에서 불러내었도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이스라엘이 어렸을 때에 내가 사랑하여 내 아들을 애굽에서 불러 내었거늘",
+      "hkjv2_quote": "이스라엘이 아이였을 때 내가 그를 사랑하여 내 아들을 이집트에서 불러내었도다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -830,9 +940,19 @@
       "verse": 4,
       "end_verse": 6,
       "scope": "full",
-      "source_quote": "실로 그는 우리의 질고를 지고 우리의 슬픔을 메었도다. 우리는 그는 징벌을 받아 하나님께 맞으며 고난을 당한줄로 생각하였도다. 그러나 그는 우리의 허물로 인하여 찔림을 받았고 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위하여 징계가 그에게 내려졌고 그가 맞은 채찍으로 우리가 치유되었도다. 우리는 모두 양 같이 길을 벗어나 각자 자기의 길로 돌이켰으나 주께서는 우리 모두의 죄악을 그에게 지우셨도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "실로 그가 우리의 질고를 지고 우리의 슬픔을 지었는데도 우리는 그가 형벌을 받아 하나님께 맞으며 고난당한 줄로 생각하였도다. 그러나 그는 우리의 허물로 인하여 상처를 입었고, 그는 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위한 징계가 그에게 내려졌고, 그가 맞은 채찍으로 우리가 치유되었도다. 우리는 모두 양같이 길을 잃어 각자 자기의 길로 돌이켰으나 주께서는 우리 모두의 죄악을 그에게 지우셨도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "실로 그는 우리의 질고를 지고 우리의 슬픔을 메었도다. 우리는 그는 징벌을 받아 하나님께 맞으며 고난을 당한줄로 생각하였도다. 그러나 그는 우리의 허물로 인하여 찔림을 받았고 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위하여 징계가 그에게 내려졌고 그가 맞은 채찍으로 우리가 치유되었도다. 우리는 모두 양 같이 길을 벗어나 각자 자기의 길로 돌이켰으나 주께서는 우리 모두의 죄악을 그에게 지우셨도다",
+      "hkjv2_quote": "실로 그가 우리의 질고를 지고 우리의 슬픔을 지었는데도 우리는 그가 형벌을 받아 [하나님]께 맞으며 고난당한 줄로 생각하였도다. 그러나 그는 우리의 허물로 인하여 상처를 입었고, 그는 우리의 죄악으로 인하여 상하였도다. 우리의 화평을 위한 징계가 그에게 내려졌고, 그가 맞은 채찍으로 우리가 치유되었도다. 우리는 모두 양같이 길을 잃어 각자 자기의 길로 돌이켰으나 {주}께서는 우리 모두의 죄악을 그에게 지우셨도다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          232
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -842,9 +962,19 @@
       "verse": 21,
       "end_verse": 21,
       "scope": "full",
-      "source_quote": "하나님께서 죄를 알지도 못하는 그 분을 우리를 위하여 죄로 삼으신 것은 우리로 하여금 그 분 안에서 하나님의 의가 되게 하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서 죄를 알지도 못하는 그를 우리를 위하여 죄로 삼으신 것은 우리로 하여금 그 안에서 하나님의 의가 되게 하려 하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님께서 죄를 알지도 못하는 그 분을 우리를 위하여 죄로 삼으신 것은 우리로 하여금 그 분 안에서 하나님의 의가 되게 하심이라",
+      "hkjv2_quote": "하나님께서 죄를 알지도 못하는 그를 우리를 위하여 죄로 삼으신 것은 우리로 하여금 그 안에서 [하나님]의 의가 되게 하려 하심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          73
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -854,9 +984,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "보라, 네 왕이 네게 임하나니 그는 공의로우며 구원을 베풀며 겸손하여서 나귀를 타나니 나귀의 작은 것, 곧 나귀 새끼니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "보라, 네 왕이 네게 오시나니 그는 공의로우시며 구원을 지니셨고, 겸손하시며 나귀를 타시리니 나귀의 새끼인 어린 나귀니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보라, 네 왕이 네게 임하나니 그는 공의로우며 구원을 베풀며 겸손하여서 나귀를 타나니 나귀의 작은 것, 곧 나귀 새끼니라",
+      "hkjv2_quote": "보라, 네 [왕]이 네게 오시나니 그는 공의로우시며 구원을 지니셨고, 겸손하시며 나귀를 타시리니 나귀의 새끼인 어린 나귀니라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          38,
+          107
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -866,9 +1006,19 @@
       "verse": 21,
       "end_verse": 21,
       "scope": "full",
-      "source_quote": "그들은 또한 쓸개를 나의 음식물로 내게 주었으며 내 갈증에는 식초를 주어 마시게 했나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그들이 또 쓸개즙을 나의 음식물로 내게 주었으며 내 갈증에 나로 식초를 마시도록 주었나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그들은 또한 쓸개를 나의 음식물로 내게 주었으며 내 갈증에는 식초를 주어 마시게 했나이다",
+      "hkjv2_quote": "그들이 또 쓸개즙을 나의 음식물로 내게 주었으며 내 갈증에 나로 식초를 마시도록 주었나이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          51
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -878,9 +1028,19 @@
       "verse": 20,
       "end_verse": 20,
       "scope": "full",
-      "source_quote": "그는 모든 그의 뼈를 간수하시사 그 중에 하나도 부러지지 않게 하시느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주께서 그의 모든 뼈를 간수하사, 그 중에 하나도 부러지지 않게 하시는도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그는 모든 그의 뼈를 간수하시사 그 중에 하나도 부러지지 않게 하시느니라",
+      "hkjv2_quote": "주께서 그의 모든 뼈를 간수하사, 그 중에 하나도 부러지지 않게 하시는도다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          42
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -890,9 +1050,19 @@
       "verse": 18,
       "end_verse": 18,
       "scope": "full",
-      "source_quote": "그들이 자기들끼리 겉옷을 나누고 내 속옷을 제비 뽑나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그들이 그들 가운데서 내 겉옷을 나누고 내 속옷을 제비뽑나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그들이 자기들끼리 겉옷을 나누고 내 속옷을 제비 뽑나이다",
+      "hkjv2_quote": "그들이 그들 가운데서 내 겉옷을 나누고 내 속옷을 제비뽑나이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -902,9 +1072,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "나의 하나님 나의 하나님 어찌하여 나를 버리셨나이까? 어찌하여 멀리 계시어 나를 돕지 않으셨나이까? 내 신음하는 말을 듣지 못하셨나이까?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "아엘렛 샤할로 악장에게, 다윗의 시.\n나의 하나님, 나의 하나님, 어찌하여 주께서는 나를 버리셨나이까? 어찌하여 나를 돕지 아니하시며 나의 신음하는 말들을 멀리하시나이까?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나의 하나님 나의 하나님 어찌하여 나를 버리셨나이까? 어찌하여 멀리 계시어 나를 돕지 않으셨나이까? 내 신음하는 말을 듣지 못하셨나이까?",
+      "hkjv2_quote": "[아엘렛 샤할로 악장에게, 다윗의 시.]\n나의 [하나님], 나의 [하나님], 어찌하여 주께서는 나를 버리셨나이까? 어찌하여 나를 돕지 아니하시며 나의 신음하는 말들을 멀리하시나이까?",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          101
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q19",
@@ -914,9 +1094,19 @@
       "verse": 10,
       "end_verse": 10,
       "scope": "full",
-      "source_quote": "주께서는 내 혼을 음부에다 버려두지 아니하시리니 이는 주께서 주의 거룩한 이가 썩어짐을 보게 하지 않을 것임이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 주께서 내 혼을 지옥에 버려 두지 아니하시며 주의 거룩하신 분으로 썩어짐을 보지 않게 하실 것임이니이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주께서는 내 혼을 음부에다 버려두지 아니하시리니 이는 주께서 주의 거룩한 이가 썩어짐을 보게 하지 않을 것임이라",
+      "hkjv2_quote": "이는 주께서 내 혼을 지옥에 버려 두지 아니하시며 주의 [거룩하신 분]으로 썩어짐을 보지 않게 하실 것임이니이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q20",
@@ -926,9 +1116,19 @@
       "verse": 38,
       "end_verse": 38,
       "scope": "full",
-      "source_quote": "하나님께서 이 나사렛 사람 예수께 성령과 능력으로 기름부어 주셔서, 그가 두루 다니시면서 선한 일을 행하시며 마귀에게 억압받는 모든 자들을 치유하셨으니, 이는 하나님께서 그와 함께 계심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서 나사렛 예수께 성령과 능력으로 기름부어 주셔서 그분이 두루 다니시면서 선한 일을 행하시며 마귀에게 억압받는 모든 자를 치유하셨으니 이는 하나님께서 그분과 함께 계심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님께서 이 나사렛 사람 예수께 성령과 능력으로 기름부어 주셔서, 그가 두루 다니시면서 선한 일을 행하시며 마귀에게 억압받는 모든 자들을 치유하셨으니, 이는 하나님께서 그와 함께 계심이라",
+      "hkjv2_quote": "[하나님]께서 나사렛 [예수]께 [성령]과 능력으로 기름부어 주셔서 그분이 두루 다니시면서 선한 일을 행하시며 마귀에게 억압받는 모든 자를 치유하셨으니 이는 [하나님]께서 그분과 함께 계심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          108
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q21",
@@ -938,9 +1138,19 @@
       "verse": 21,
       "end_verse": 21,
       "scope": "full",
-      "source_quote": "이를 위하여 너희가 부르심을 받았으니 그리스도도 우리를 위하여 고난을 받으시고 우리에게 한 본을 남겨 놓으시어 그의 발자취를 따르게 하셨느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이를 위하여 너희가 부르심을 받았으니, 그리스도도 우리를 위하여 고난을 받으시고, 우리에게 한 본을 남겨 놓으시어, 너희로 그의 발자취를 따르게 하셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이를 위하여 너희가 부르심을 받았으니 그리스도도 우리를 위하여 고난을 받으시고 우리에게 한 본을 남겨 놓으시어 그의 발자취를 따르게 하셨느니라",
+      "hkjv2_quote": "이를 위하여 너희가 부르심을 받았으니, [그리스도]도 우리를 위하여 고난을 받으시고, 우리에게 한 본을 남겨 놓으시어, 너희로 그의 발자취를 따르게 하셨느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          89
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1639,6 +1849,7 @@
     "54쪽 다리를 꺾은 목적에 대한 역사 설명과 물과 피의 순서 관련 교재 서술은 검수 필요. 요한복음 19:31-37은 이미 죽으셨으므로 다리를 꺾지 않은 뒤 옆구리를 찌른 것으로 설명.",
     "55쪽 교재 사도행전 2:3은 부활 예언 성취 문맥 사도행전 2:30-32로 연결, 원문 주소 보존. 두 번째 이적은 예수님이 가나에 계시고 병자는 카퍼나움에 있었음을 해설에 구분.",
     "교재의 사역 단계별 기간, 종려 주일 명칭 등은 교재 서술 유지, 별도 연대 검수 필요.",
-    "61–70 복습의 해답은 교재 기반 AI 초안이며 관련 성구를 참조. 64번 질문은 페이지를 이어 원문 그대로 보존."
+    "61–70 복습의 해답은 교재 기반 AI 초안이며 관련 성구를 참조. 64번 질문은 페이지를 이어 원문 그대로 보존.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

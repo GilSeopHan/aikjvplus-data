@@ -642,9 +642,19 @@
       "verse": 18,
       "end_verse": 18,
       "scope": "full",
-      "source_quote": "그러므로 유대인들이 그를 더욱 죽이려고 하니, 이는 그가 안식일을 범했을 뿐만 아니라 하나님을 자기의 아버지라고 부름으로써 자신을 하나님과 동등하게 여겼기 때문이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러므로 유대인들이 그를 더욱 죽이려고 하니, 이는 그가 안식일을 범했을 뿐만 아니라 하나님을 자기의 아버지라고 말함으로써 자신을 하나님과 동등하게 여겼기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러므로 유대인들이 그를 더욱 죽이려고 하니, 이는 그가 안식일을 범했을 뿐만 아니라 하나님을 자기의 아버지라고 부름으로써 자신을 하나님과 동등하게 여겼기 때문이라",
+      "hkjv2_quote": "그러므로 유대인들이 그를 더욱 죽이려고 하니, 이는 그가 안식일을 범했을 뿐만 아니라 [하나님]을 자기의 [아버지]라고 말함으로써 자신을 [하나님]과 동등하게 여겼기 때문이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          98
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -654,9 +664,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "partial",
-      "source_quote": "우리 하나님 주는 오직 한 분인 주시니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주 우리 하나님은 한 분 주시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "우리 하나님 주는 오직 한 분인 주시니",
+      "hkjv2_quote": "{주} 우리 [하나님]은 한 분 {주}시니",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          14,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -666,9 +686,19 @@
       "verse": 30,
       "end_verse": 30,
       "scope": "full",
-      "source_quote": "나와 내 아버지는 하나이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나와 나의 아버지는 하나니라.\"고 하시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나와 내 아버지는 하나이니라",
+      "hkjv2_quote": "나와 나의 [아버지]는 하나니라.\"고 하시니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -678,9 +708,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "나를 본 자는 아버지를 보았느니라. 그런데 어찌하여 ‘아버지를 보여 달라.’고 말하느냐?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나를 본 자는 아버지를 보았느니라. 그런데 어찌하여 ‘아버지를 보여 주소서.’라고 말하느냐",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나를 본 자는 아버지를 보았느니라. 그런데 어찌하여 ‘아버지를 보여 달라.’고 말하느냐?",
+      "hkjv2_quote": "나를 본 자는 [아버지]를 보았느니라. 그런데 어찌하여 ‘[아버지]를 보여 주소서.’라고 말하느냐",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          64,
+          118
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -691,8 +731,18 @@
       "end_verse": 15,
       "scope": "partial",
       "source_quote": "그는 보이지 않는 하나님의 형상이시며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그는 보이지 않는 하나님의 형상이시며",
+      "hkjv2_quote": "그는 보이지 않는 [하나님]의 형상이시며",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -703,8 +753,18 @@
       "end_verse": 33,
       "scope": "partial",
       "source_quote": "선한 일로 인하여 너를 돌로 치려는 것이 아니고 하나님을 모독하기 때문이라. 이는 네가 사람이면서 하나님으로 자처하기 때문이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "선한 일로 인하여 너를 돌로 치려는 것이 아니고 하나님을 모독하기 때문이라. 이는 네가 사람이면서 하나님으로 자처하기 때문이라",
+      "hkjv2_quote": "선한 일로 인하여 너를 돌로 치려는 것이 아니고 하나님을 모독하기 때문이라. 이는 네가 사람이면서 [하나님]으로 자처하기 때문이라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          21,
+          93
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -714,9 +774,19 @@
       "verse": 5,
       "end_verse": 6,
       "scope": "full",
-      "source_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라. 그는 하나님의 본체이시면서도 하나님과 동등하게 되는 것을 취하리라 생각지 아니하시며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라. 그는 하나님의 형체로 계시므로 하나님과 동등하게 되는 것을 탈취라 생각지 아니하셨으나",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라. 그는 하나님의 본체이시면서도 하나님과 동등하게 되는 것을 취하리라 생각지 아니하시며",
+      "hkjv2_quote": "너희 안에 이 생각을 품으라. 곧 [그리스도 예수] 안에도 있는 생각이라. 그는 하나님의 형체로 계시므로 [하나님]과 동등하게 되는 것을 탈취라 생각지 아니하셨으나",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -726,9 +796,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "이제 아버지시여, 세상이 있기 전에 내가 아버지와 함께 누리던 그 영광으로 친히 나를 영화롭게 하여 주옵소서",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오 아버지시여, 세상이 있기 전에 내가 아버지와 함께 갖고 있던 그 영광으로 이제 나를 아버지와 함께 영화롭게 하여 주옵소서.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이제 아버지시여, 세상이 있기 전에 내가 아버지와 함께 누리던 그 영광으로 친히 나를 영화롭게 하여 주옵소서",
+      "hkjv2_quote": "오 [아버지]시여, 세상이 있기 전에 내가 아버지와 함께 갖고 있던 그 영광으로 이제 나를 아버지와 함께 영화롭게 하여 주옵소서.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          72
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -738,9 +818,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "태초에 말씀이 계셨고, 그 말씀이 하나님과 함께 계셨으니, 그 말씀은 하나님이시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "태초에 말씀이 계셨고, 그 말씀이 하나님과 함께 계셨으니, 그 말씀은 하나님이셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "태초에 말씀이 계셨고, 그 말씀이 하나님과 함께 계셨으니, 그 말씀은 하나님이시니라",
+      "hkjv2_quote": "태초에 [말씀]이 계셨고, 그 [말씀]이 [하나님]과 함께 계셨으니, 그 [말씀]은 [하나님]이셨느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          58
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -750,9 +840,19 @@
       "verse": 20,
       "end_verse": 20,
       "scope": "full",
-      "source_quote": "또 우리가 아는 것은 하나님의 아들이 오셔서 우리에게 지각을 주시어 우리로 그 참된 분을 알게 하신다는 것과 우리가 그 참된 분, 곧 그 분의 아들 예수 그리스도 안에 있다는 것이라. 그는 참 하나님이시며 영생이시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "또 우리가 아는 것은 하나님의 아들이 오셔서 우리에게 지각을 주셨다는 것이니, 이는 우리로 참되신 그분을 알게 하려는 것이라. 우리는 참되신 그분, 곧 그분의 아들 예수 그리스도 안에 있노라. 이분은 참 하나님이시며 영원한 생명이시니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "또 우리가 아는 것은 하나님의 아들이 오셔서 우리에게 지각을 주시어 우리로 그 참된 분을 알게 하신다는 것과 우리가 그 참된 분, 곧 그 분의 아들 예수 그리스도 안에 있다는 것이라. 그는 참 하나님이시며 영생이시니라",
+      "hkjv2_quote": "또 우리가 아는 것은 [하나님]의 [아들]이 오셔서 우리에게 지각을 주셨다는 것이니, 이는 우리로 참되신 그분을 알게 하려는 것이라. 우리는 참되신 그분, 곧 그분의 [아들 예수 그리스도] 안에 있노라. 이분은 참 [하나님]이시며 영원한 생명이시니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          140
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -762,9 +862,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "복된 소망과 위대하신 하나님이시며 우리 구주 예수 그리스도의 영광스러운 나타나심을 기다리게 하셨으니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그 복된 소망, 곧 위대한 하나님이신 우리 구주 예수 그리스도의 영광스러운 나타나심을 기다리게 하셨음이니,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "복된 소망과 위대하신 하나님이시며 우리 구주 예수 그리스도의 영광스러운 나타나심을 기다리게 하셨으니",
+      "hkjv2_quote": "그 복된 소망, 곧 위대한 [하나님]이신 우리 [구주] [예수] [그리스도]의 영광스러운 나타나심을 기다리게 하셨음이니,",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -774,9 +884,19 @@
       "verse": 8,
       "end_verse": 8,
       "scope": "partial",
-      "source_quote": "오 하나님이시여, 주의 보좌는 영원 무궁하며 주의 나라의 왕권은 의의 왕권이니이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오 하나님이여, 주의 보좌는 영원무궁하며 주의 왕국의 홀은 의의 홀이니이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "오 하나님이시여, 주의 보좌는 영원 무궁하며 주의 나라의 왕권은 의의 왕권이니이다",
+      "hkjv2_quote": "오 [하나님]이여, 주의 보좌는 영원무궁하며 주의 왕국의 홀은 의의 홀이니이다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          21,
+          64
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -786,9 +906,19 @@
       "verse": 25,
       "end_verse": 25,
       "scope": "full",
-      "source_quote": "곧 홀로 지혜로우신 하나님 우리 구주께 영광과 위엄과 다스림과 권세가 지금으로부터 세계토록 있을지어다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "곧 홀로 지혜로우신 하나님 우리 구주께 영광과 위엄과 다스림과 권세가 지금과 또한 영원토록 있을지어다. 아멘.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "곧 홀로 지혜로우신 하나님 우리 구주께 영광과 위엄과 다스림과 권세가 지금으로부터 세계토록 있을지어다",
+      "hkjv2_quote": "곧 홀로 *지혜로우신* [하나님] 우리 [구주]께 영광과 위엄과 다스림과 권세가 지금과 또한 영원토록 있을지어다. 아멘.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -798,9 +928,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "full",
-      "source_quote": "그의 안에는 신성의 모든 충만함이 몸의 형태로 거하시나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그분 안에는 신격의 모든 충만함이 몸의 형태로 거하시나니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그의 안에는 신성의 모든 충만함이 몸의 형태로 거하시나니",
+      "hkjv2_quote": "그분 안에는 [신격]의 모든 충만함이 몸의 형태로 거하시나니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          33
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -811,8 +951,18 @@
       "end_verse": 2,
       "scope": "partial",
       "source_quote": "그의 얼굴은 해처럼 빛나고…",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그의 얼굴은 해처럼 빛나고…",
+      "hkjv2_quote": "그의 얼굴은 해처럼 빛나고…",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          13,
+          27
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -822,9 +972,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "full",
-      "source_quote": "너희는 내가 갔다가 너희에게 다시 온다고 한 말을 들었느니라. 너희가 나를 사랑하였으면 ‘내가 아버지께로 간노라.’ 한 말을 기뻐하였으리라. 이는 내 아버지께서 나보다 위대하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 내가 갔다가 너희에게 다시 온다고 한 말을 들었느니라. 너희가 나를 사랑하였으면 ‘내가 아버지께로 가노라.’ 한 말을 기뻐하였으리라. 이는 나의 아버지께서 나보다 위대하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희는 내가 갔다가 너희에게 다시 온다고 한 말을 들었느니라. 너희가 나를 사랑하였으면 ‘내가 아버지께로 간노라.’ 한 말을 기뻐하였으리라. 이는 내 아버지께서 나보다 위대하심이라",
+      "hkjv2_quote": "너희는 내가 갔다가 너희에게 다시 온다고 한 말을 들었느니라. 너희가 나를 사랑하였으면 ‘내가 [아버지]께로 가노라.’ 한 말을 기뻐하였으리라. 이는 나의 [아버지]께서 나보다 위대하심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          106
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -834,9 +994,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "하나님께서 어느 때에 천사들 중 누구에게 “너는 내 아들이라. 오늘 내가 너를 낳았노라.”고 말씀하신 적이 있으며, 또 다시 “나는 그에게 아버지가 되고 그는 나에게 아들이 되리라.”고 하신 적이 있느뇨?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서 어느 때에 천사들 중 어느 누구에게 \"너는 내 아들이라, 오늘 내가 너를 낳았노라.\"고 말씀하신 적이 있으며, 또다시 \"나는 그에게 아버지가 되고 그는 나에게 아들이 되리라.\"고 하신 적이 있느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님께서 어느 때에 천사들 중 누구에게 “너는 내 아들이라. 오늘 내가 너를 낳았노라.”고 말씀하신 적이 있으며, 또 다시 “나는 그에게 아버지가 되고 그는 나에게 아들이 되리라.”고 하신 적이 있느뇨?",
+      "hkjv2_quote": "하나님께서 어느 때에 천사들 중 어느 누구에게 \"너는 내 [아들]이라, 오늘 내가 너를 낳았노라.\"고 말씀하신 적이 있으며, 또다시 \"나는 그에게 [아버지]가 되고 그는 나에게 [아들]이 되리라.\"고 하신 적이 있느냐?",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          122
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -847,8 +1017,18 @@
       "end_verse": 57,
       "scope": "partial",
       "source_quote": "살아 계신 아버지께서 나를 보내셨고 내가 아버지로 말미암아 사는 것같이…",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "살아 계신 아버지께서 나를 보내셨고 내가 아버지로 말미암아 사는 것같이…",
+      "hkjv2_quote": "살아 계신 [아버지]께서 나를 보내셨고 내가 [아버지]로 말미암아 사는 것같이…",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q19",
@@ -858,9 +1038,19 @@
       "verse": 19,
       "end_verse": 19,
       "scope": "partial",
-      "source_quote": "아들은 스스로 아무것도 할 수 없으나 아버지께서 하시는 일을 본 것은 할 수 있나니 아버지께서 하시는 일은 무엇이나 아들도 그와 같이 행하느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "아들은 스스로 아무것도 할 수 없으나 아버지께서 하시는 일을 본 것은 할 수 있나니, 아버지께서 하시는 일은 무엇이나 아들도 그와 같이 행하느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "아들은 스스로 아무것도 할 수 없으나 아버지께서 하시는 일을 본 것은 할 수 있나니 아버지께서 하시는 일은 무엇이나 아들도 그와 같이 행하느니라",
+      "hkjv2_quote": "[아들]은 스스로 아무것도 할 수 없으나 [아버지]께서 하시는 일을 본 것은 할 수 있나니, 아버지께서 하시는 일은 무엇이나 [아들]도 그와 같이 행하느니라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          51,
+          138
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q20",
@@ -870,9 +1060,19 @@
       "verse": 29,
       "end_verse": 29,
       "scope": "partial",
-      "source_quote": "이것이 하나님의 일이니, 즉 그 분이 보내신 이를 너희가 믿는 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이것이 하나님의 일이니, 즉 그분이 보내신 이를 너희가 믿는 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이것이 하나님의 일이니, 즉 그 분이 보내신 이를 너희가 믿는 것이라",
+      "hkjv2_quote": "이것이 [하나님]의 일이니, 즉 그분이 보내신 이를 너희가 믿는 것이라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          25,
+          64
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q21",
@@ -882,9 +1082,19 @@
       "verse": 18,
       "end_verse": 18,
       "scope": "full",
-      "source_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어놓느니라. 나에게는 생명을 내어놓을 권세도 있고, 또 그것을 다시 얻을 권세도 있노라. 이 명령은 내가 내 아버지로부터 받은 것이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어 놓느니라. 나에게는 생명을 내어 놓을 권세도 있고, 또 그것을 다시 얻을 권세도 있노라. 이 계명은 내가 나의 아버지께로부터 받은 것이니라.\"고 하시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어놓느니라. 나에게는 생명을 내어놓을 권세도 있고, 또 그것을 다시 얻을 권세도 있노라. 이 명령은 내가 내 아버지로부터 받은 것이니라",
+      "hkjv2_quote": "아무도 생명을 내게서 빼앗을 자가 없으나 내 스스로 그것을 내어 놓느니라. 나에게는 생명을 내어 놓을 권세도 있고, 또 그것을 다시 얻을 권세도 있노라. 이 계명은 내가 나의 [아버지]께로부터 받은 것이니라.\"고 하시더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          124
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q22",
@@ -894,9 +1104,19 @@
       "verse": 26,
       "end_verse": 26,
       "scope": "partial",
-      "source_quote": "…내가 그 분으로부터 들은 것을 세상에 말하노라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "…내가 그분으로부터 들은 것을 세상에 말하노라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "…내가 그 분으로부터 들은 것을 세상에 말하노라",
+      "hkjv2_quote": "…내가 그분으로부터 들은 것을 세상에 말하노라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          50,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q23",
@@ -906,9 +1126,19 @@
       "verse": 36,
       "end_verse": 36,
       "scope": "partial",
-      "source_quote": "아버지께서 내게 주셔서 완수하게 하신 과업들이라. 내가 행하는 그 과업 자체가 아버지께서 나를 보내신 것을 나를 위해 증거하느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "아버지께서 내게 주셔서 완수하게 하신 일들이라. 내가 행하는 바로 그 일들이 나에 관한 증거니 곧 아버지께서 나를 보내셨다는 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "아버지께서 내게 주셔서 완수하게 하신 과업들이라. 내가 행하는 그 과업 자체가 아버지께서 나를 보내신 것을 나를 위해 증거하느니라",
+      "hkjv2_quote": "[아버지]께서 내게 주셔서 완수하게 하신 일들이라. 내가 행하는 바로 그 일들이 나에 관한 증거니 곧 [아버지]께서 나를 보내셨다는 것이라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          34,
+          111
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q24",
@@ -918,9 +1148,19 @@
       "verse": 29,
       "end_verse": 29,
       "scope": "full",
-      "source_quote": "내 아버지께서 나에게 나라를 맡기신 것같이 나도 너희에게 맡겨",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나의 아버지께서 나에게 왕국을 맡기신 것같이 나도 너희에게 맡겨",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내 아버지께서 나에게 나라를 맡기신 것같이 나도 너희에게 맡겨",
+      "hkjv2_quote": "나의 [아버지]께서 나에게 왕국을 맡기신 것같이 나도 너희에게 맡겨",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q25",
@@ -931,8 +1171,18 @@
       "end_verse": 3,
       "scope": "partial",
       "source_quote": "각 남자의 머리는 그리스도시요, 여자의 머리는 남자요, 그리스도의 머리는 하나님이시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "각 남자의 머리는 그리스도시요, 여자의 머리는 남자요, 그리스도의 머리는 하나님이시니라",
+      "hkjv2_quote": "각 남자의 머리는 [그리스도]시요, 여자의 머리는 남자요, [그리스도]의 머리는 [하나님]이시니라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          76
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q26",
@@ -942,9 +1192,19 @@
       "verse": 25,
       "end_verse": 25,
       "scope": "full",
-      "source_quote": "이러므로 그는 자기를 통하여 하나님께 나아오는 사람들은 누구나 온전히 구원하실 수 있으니, 이는 그가 항상 살아계셔서 그들을 위하여 중보하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러므로 그는 또한 자기를 통하여 하나님께 나아오는 자들을 끝까지 구원하실 수 있으니, 이는 그가 항상 살아 계셔 그들을 위하여 중보하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이러므로 그는 자기를 통하여 하나님께 나아오는 사람들은 누구나 온전히 구원하실 수 있으니, 이는 그가 항상 살아계셔서 그들을 위하여 중보하심이라",
+      "hkjv2_quote": "그러므로 그는 또한 자기를 통하여 [하나님]께 나아오는 자들을 끝까지 구원하실 수 있으니, 이는 그가 항상 살아 계셔 그들을 위하여 중보하심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          81
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q27",
@@ -954,9 +1214,19 @@
       "verse": 6,
       "end_verse": 6,
       "scope": "partial",
-      "source_quote": "나는 길이요 진리요 생명이라. 나를 통하지 않고서 아버지께로 올 사람은 아무도 없느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나는 길이요 진리요 생명이라. 나로 말미암지 않고는 아버지께로 올 사람이 아무도 없느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나는 길이요 진리요 생명이라. 나를 통하지 않고서 아버지께로 올 사람은 아무도 없느니라",
+      "hkjv2_quote": "나는 길이요 진리요 생명이라. 나로 말미암지 않고는 [아버지]께로 올 사람이 아무도 없느니라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          19,
+          70
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q28",
@@ -966,9 +1236,19 @@
       "verse": 17,
       "end_verse": 17,
       "scope": "partial",
-      "source_quote": "나의 아버지, 곧 너희 아버지시며, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나의 아버지, 곧 너희 아버지, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나의 아버지, 곧 너희 아버지시며, 또 나의 하나님, 곧 너희 하나님께로 올라간다고 말하라",
+      "hkjv2_quote": "나의 [아버지], 곧 너희 [아버지], 또 나의 [하나님], 곧 너희 [하나님]께로 올라간다고 말하라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          79,
+          135
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q29",
@@ -978,9 +1258,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "full",
-      "source_quote": "그 후에는 끝이 오리니, 주께서 모든 정사와 모든 권세와 능력을 폐하시고 그 나라를 하나님, 곧 아버지께 바칠 때라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그후에는 끝이 오리니 주께서 모든 정사와 모든 권세와 능력을 폐하시고 그 왕국을 하나님, 곧 아버지께 바칠 때라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그 후에는 끝이 오리니, 주께서 모든 정사와 모든 권세와 능력을 폐하시고 그 나라를 하나님, 곧 아버지께 바칠 때라",
+      "hkjv2_quote": "그후에는 끝이 오리니 주께서 모든 정사와 모든 권세와 능력을 폐하시고 그 왕국을 [하나님], 곧 [아버지]께 바칠 때라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q30",
@@ -990,9 +1280,19 @@
       "verse": 27,
       "end_verse": 28,
       "scope": "full",
-      "source_quote": "만물을 그의 발 아래 복종시켰다고 하셨으니, 만물이 그의 아래 복종되었다고 말씀하셨을 때 만물을 자기 아래 복종시켰던 그 분은 제외된 것이 분명하도다. 만물이 그 분에게 복종되어질 때에 아들 자신도 만물을 자기에게 복종케 하신 그 분에게 복종하시리니, 이는 하나님께서 만물 안에서 모든 것이 되려하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "만물을 그의 발 아래 복종시켰다고 하셨으니 만물이 그의 아래 복종하였다고 말씀하실 때 만물을 그의 아래 복종시켰던 그분은 제외된 것이 분명하도다. 만물이 그분께 복종할 때에 그때 아들 자신도 만물을 자기에게 복종케 하신 그분께 복종하시리니 이는 하나님께서 만물 안에서 모든 것이 되시려 하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "만물을 그의 발 아래 복종시켰다고 하셨으니, 만물이 그의 아래 복종되었다고 말씀하셨을 때 만물을 자기 아래 복종시켰던 그 분은 제외된 것이 분명하도다. 만물이 그 분에게 복종되어질 때에 아들 자신도 만물을 자기에게 복종케 하신 그 분에게 복종하시리니, 이는 하나님께서 만물 안에서 모든 것이 되려하심이라",
+      "hkjv2_quote": "만물을 그의 발 아래 복종시켰다고 하셨으니 만물이 그의 아래 복종하였다고 말씀하실 때 만물을 그의 아래 복종시켰던 그분은 제외된 것이 분명하도다. 만물이 그분께 복종할 때에 그때 [아들] 자신도 만물을 자기에게 복종케 하신 그분께 복종하시리니 이는 [하나님]께서 만물 안에서 모든 것이 되시려 하심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          169
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1901,6 +2201,7 @@
     "101번은 5–7절에서 다섯 단계라는 문항과 5–8절 일곱 가지라는 결론의 차이가 있음. 해설 및 복수 채점 방식으로 보완.",
     "105번 디도서 저자 표기는 교재 원문을 보존하되 해설에서 디도서 1:1–4 및 베드로후서 1:1을 참조하여 보완. 히브리서의 바울 저작은 교재 견해로 구분.",
     "84쪽 신성의 의복을 벗으셨다는 표현은 교재 원문 유지. 신성 자체를 포기했다는 뜻으로 채점하지 않는다. 110번 큰 흰 보좌 심판 이후라는 시간 설명은 교재 해석으로 구분.",
-    "evidence는 각 문항별 원문 구간을 UTF-16 반개구간으로 지정. source_pages는 해당 근거 원문 페이지 배열. {{qNN}} 슬롯의 한킹2 렌더링 이후 글자 범위 재매핑 필요. 힌트 클릭 때만 해당 문장 강조, 본문 위치로 이동, 답안 보존,점수 차감 없음은 앱 구현 필요. 해답·해설·채점 기준은 AI 초안."
+    "evidence는 각 문항별 원문 구간을 UTF-16 반개구간으로 지정. source_pages는 해당 근거 원문 페이지 배열. {{qNN}} 슬롯의 한킹2 렌더링 이후 글자 범위 재매핑 필요. 힌트 클릭 때만 해당 문장 강조, 본문 위치로 이동, 답안 보존,점수 차감 없음은 앱 구현 필요. 해답·해설·채점 기준은 AI 초안.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

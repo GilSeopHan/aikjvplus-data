@@ -770,9 +770,19 @@
       "verse": 14,
       "end_verse": 14,
       "scope": "partial",
-      "source_quote": "거룩하고 의로운 분",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "거룩하신 분이며 의로우신 분",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "거룩하고 의로운 분",
+      "hkjv2_quote": "[거룩하신 분]이며 [의로우신 분]",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          23
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -782,9 +792,19 @@
       "verse": 31,
       "end_verse": 31,
       "scope": "partial",
-      "source_quote": "내가 아버지를 사랑하는 것과 아버지께서 내게 명령하신 대로 내가 행하는 것을 세상으로 알게 하려는 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "내가 아버지를 사랑하는 것과 아버지께서 내게 명령하신 대로 내가 행하는 것을, 세상으로 알게 하려는 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내가 아버지를 사랑하는 것과 아버지께서 내게 명령하신 대로 내가 행하는 것을 세상으로 알게 하려는 것이라",
+      "hkjv2_quote": "내가 [아버지]를 사랑하는 것과 [아버지]께서 내게 명령하신 대로 내가 행하는 것을, 세상으로 알게 하려는 것이라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -794,9 +814,19 @@
       "verse": 38,
       "end_verse": 38,
       "scope": "full",
-      "source_quote": "내가 하늘에서 내려온 것은 내 자신의 뜻을 행하려는 것이 아니요, 나를 보내신 분의 뜻을 행하려 함이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 내가 하늘에서 내려온 것은 내 자신의 뜻을 행하려는 것이 아니요, 나를 보내신 분의 뜻을 행하려는 것임이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내가 하늘에서 내려온 것은 내 자신의 뜻을 행하려는 것이 아니요, 나를 보내신 분의 뜻을 행하려 함이라",
+      "hkjv2_quote": "이는 내가 하늘에서 내려온 것은 내 자신의 뜻을 행하려는 것이 아니요, 나를 보내신 분의 뜻을 행하려는 것임이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -807,8 +837,18 @@
       "end_verse": 25,
       "scope": "partial",
       "source_quote": "그리스도께서 교회를 사랑하셔서",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그리스도께서 교회를 사랑하셔서",
+      "hkjv2_quote": "[그리스도]께서 교회를 사랑하셔서",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          40
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -819,8 +859,18 @@
       "end_verse": 1,
       "scope": "partial",
       "source_quote": "자기 사람들을 사랑하시되",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "자기 사람들을 사랑하시되",
+      "hkjv2_quote": "자기 사람들을 사랑하시되",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          61,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -830,9 +880,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "full",
-      "source_quote": "너희가 우리 주 예수 그리스도의 은혜를 알거니와 부요하신 분이 너희를 위하여 가난하게 되신 것은 그 가난함으로 인하여 너희를 부요하게 되도록 하심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희가 우리 주 예수 그리스도의 은혜를 알거니와 부요하신 분이 너희를 위하여 가난하게 되신 것은 그의 가난함으로 인하여 너희를 부요하게 되도록 하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희가 우리 주 예수 그리스도의 은혜를 알거니와 부요하신 분이 너희를 위하여 가난하게 되신 것은 그 가난함으로 인하여 너희를 부요하게 되도록 하심이라",
+      "hkjv2_quote": "너희가 우리 [주 예수 그리스도]의 은혜를 알거니와 부요하신 분이 너희를 위하여 가난하게 되신 것은 그의 가난함으로 인하여 너희를 부요하게 되도록 하심이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          87
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -842,9 +902,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "사람이 친구들을 위하여 자기 생명을 내어놓는 것보다 더 위대한 사랑은 없나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람이 친구들을 위하여 자기 생명을 내어 놓는 것보다 더 위대한 사랑은 없나니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람이 친구들을 위하여 자기 생명을 내어놓는 것보다 더 위대한 사랑은 없나니",
+      "hkjv2_quote": "사람이 친구들을 위하여 자기 생명을 내어 놓는 것보다 더 위대한 사랑은 없나니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -855,8 +925,18 @@
       "end_verse": 16,
       "scope": "partial",
       "source_quote": "또 나에게 이 양우리에 들지 아니한 다른 양들이 있어 내가 그들도 데려와야 하리니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "또 나에게 이 양우리에 들지 아니한 다른 양들이 있어 내가 그들도 데려와야 하리니",
+      "hkjv2_quote": "또 나에게 이 양우리에 들지 아니한 다른 양들이 있어 내가 그들도 데려와야 하리니",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -866,9 +946,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "full",
-      "source_quote": "너희 가운데 어떤 사람에게 양 일백 마리가 있는데, 그 중 한 마리를 잃었다면 아흔아홉 마리를 광야에 두고 그 잃어 버린 양을 찾을 때까지 찾아 다니지 아니하겠느냐?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "\"너희 가운데 누가 양 일백 마리를 가졌는데, 그 중 한 마리를 잃었다면 아흔아홉 마리를 광야에 두고 그 잃어버린 양을 찾을 때까지 찾아다니지 아니하겠느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희 가운데 어떤 사람에게 양 일백 마리가 있는데, 그 중 한 마리를 잃었다면 아흔아홉 마리를 광야에 두고 그 잃어 버린 양을 찾을 때까지 찾아 다니지 아니하겠느냐?",
+      "hkjv2_quote": "\"너희 가운데 누가 양 일백 마리를 가졌는데, 그 중 한 마리를 잃었다면 아흔아홉 마리를 광야에 두고 그 잃어버린 양을 찾을 때까지 찾아다니지 아니하겠느냐?",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          87
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -878,9 +968,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "partial",
-      "source_quote": "그들이 기뻐하더라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그들이 즐거워하기 시작하더라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그들이 기뻐하더라",
+      "hkjv2_quote": "그들이 즐거워하기 시작하더라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          47,
+          62
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -890,9 +990,19 @@
       "verse": 35,
       "end_verse": 35,
       "scope": "full",
-      "source_quote": "예수께서 우시더라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "예수께서 우시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수께서 우시더라",
+      "hkjv2_quote": "[예수]께서 우시더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          12
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -903,8 +1013,22 @@
       "end_verse": 34,
       "scope": "partial",
       "source_quote": "예수께서 나오셔서 많은 무리를 보시고 가엾게 여기시니…그리하여 그들에게 많은 것을 가르치기 시작하시더라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수께서 나오셔서 많은 무리를 보시고 가엾게 여기시니…그리하여 그들에게 많은 것을 가르치기 시작하시더라",
+      "hkjv2_quote": "[예수]께서 나오셔서 많은 무리를 보시고 가엾게 여기시니…그리하여 그들에게 많은 것을 가르치기 시작하시더라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          34
+        ],
+        [
+          62,
+          89
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -914,9 +1038,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "full",
-      "source_quote": "그는 육체로 계시는 동안 자기를 죽음에서 능히 구원하실 수 있는 분께 심한 통곡과 눈물로 기도와 간구를 드렸고 하나님께서는 그의 경외하심을 인하여 들으셨느니라.",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그는 육체로 계시는 날들 동안 자기를 사망에서 구원하실 수 있는 분께 심한 통곡과 눈물로 기도와 간구를 드렸고 하나님께서는 그의 두려워하심을 인하여 들으셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그는 육체로 계시는 동안 자기를 죽음에서 능히 구원하실 수 있는 분께 심한 통곡과 눈물로 기도와 간구를 드렸고 하나님께서는 그의 경외하심을 인하여 들으셨느니라.",
+      "hkjv2_quote": "그는 육체로 계시는 날들 동안 자기를 사망에서 구원하실 수 있는 분께 심한 통곡과 눈물로 기도와 간구를 드렸고 하나님께서는 그의 두려워하심을 인하여 들으셨느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          90
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -926,9 +1060,19 @@
       "verse": 29,
       "end_verse": 29,
       "scope": "full",
-      "source_quote": "나는 마음이 온유하고 겸손하니 내 멍에를 메고 나에게서 배우라. 그리하면 너희가 너희 혼들에 쉼을 얻으리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나는 마음이 온유하고 겸손하니, 내 멍에를 메고 나에게서 배우라. 그리하면 너희가 너희 혼에 쉼을 얻으리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나는 마음이 온유하고 겸손하니 내 멍에를 메고 나에게서 배우라. 그리하면 너희가 너희 혼들에 쉼을 얻으리라",
+      "hkjv2_quote": "나는 마음이 온유하고 겸손하니, 내 멍에를 메고 나에게서 배우라. 그리하면 너희가 너희 혼에 쉼을 얻으리라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          60
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -939,8 +1083,18 @@
       "end_verse": 21,
       "scope": "full",
       "source_quote": "너희가 무엇을 원하느냐? 내가 매를 가지고 너희에게 나아가랴? 아니면 사랑과 온유의 영으로 나아가랴?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희가 무엇을 원하느냐? 내가 매를 가지고 너희에게 나아가랴? 아니면 사랑과 온유의 영으로 나아가랴?",
+      "hkjv2_quote": "너희가 무엇을 원하느냐? 내가 매를 가지고 너희에게 나아가랴? 아니면 사랑과 온유의 영으로 나아가랴?",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -950,9 +1104,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "형제들아, 어떤 사람이 무슨 잘못을 범하였으면 영에 속한 너희는 온유의 영으로 그런 자를 바로잡고 네 자신을 돌아보아 너도 시험을 받지 아니하도록 하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "형제들아, 어떤 사람이 무슨 잘못을 범하였으면 영적인 너희는 온유의 영으로 그런 자를 바로잡고 네 자신을 돌아보아 너도 시험을 받지 아니하도록 하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "형제들아, 어떤 사람이 무슨 잘못을 범하였으면 영에 속한 너희는 온유의 영으로 그런 자를 바로잡고 네 자신을 돌아보아 너도 시험을 받지 아니하도록 하라",
+      "hkjv2_quote": "형제들아, 어떤 사람이 무슨 잘못을 범하였으면 영적인 너희는 온유의 영으로 그런 자를 바로잡고 네 자신을 돌아보아 너도 시험을 받지 아니하도록 하라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          83
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -962,9 +1126,19 @@
       "verse": 8,
       "end_verse": 8,
       "scope": "full",
-      "source_quote": "사람과 같은 모습으로 나타나셔서 자신을 낮추시고 죽음에까지 순종하셨으니, 십자가의 죽음에까지라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그리하여 사람과 같은 모양으로 나타나셔서 자신을 낮추시고 죽음에까지 순종하셨으니 십자가의 죽음에까지라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람과 같은 모습으로 나타나셔서 자신을 낮추시고 죽음에까지 순종하셨으니, 십자가의 죽음에까지라",
+      "hkjv2_quote": "그리하여 사람과 같은 모양으로 나타나셔서 자신을 낮추시고 죽음에까지 순종하셨으니 십자가의 죽음에까지라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -974,9 +1148,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희 안에 이 생각을 품으라. 곧 그리스도 예수 안에도 있는 생각이라",
+      "hkjv2_quote": "너희 안에 이 생각을 품으라. 곧 [그리스도 예수] 안에도 있는 생각이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q19",
@@ -986,9 +1170,19 @@
       "verse": 19,
       "end_verse": 19,
       "scope": "partial",
-      "source_quote": "이제는 너희 지체를 의에게 종으로 드려 거룩함에 이르라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이제는 너희 지체를 의의 종으로 드려 거룩함에 이르라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이제는 너희 지체를 의에게 종으로 드려 거룩함에 이르라",
+      "hkjv2_quote": "이제는 너희 지체를 의의 종으로 드려 거룩함에 이르라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          74,
+          103
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1596,6 +1790,7 @@
   "notes": [
     "103–109쪽 사진을 육안 전사. 페이지 간 문장 연결 및 성구 주소 정규화. 105쪽 요한복음 1장 연속 절 주소 확장. 장 단위 참조는 장 번호 그대로 표시.",
     "인용 source_quote는 교재 원문이며 앱 한킹2 실제 본문 대조는 미완료. 부분 인용은 원문 범위를 유지. 106쪽 기도 관련 참조 및 107쪽 죄수 표기는 인쇄 원문 보존, 실제 DB 대조 시 검토 필요.",
-    "정답·해설·부분점수는 교재 근거 AI 작성. evidence는 원문 텍스트 UTF16 반개구간; 앱 렌더링 후 위치 변환 필요. 힌트는 입력 보존 및 무감점, 보라색 강조."
+    "정답·해설·부분점수는 교재 근거 AI 작성. evidence는 원문 텍스트 UTF16 반개구간; 앱 렌더링 후 위치 변환 필요. 힌트는 입력 보존 및 무감점, 보라색 강조.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

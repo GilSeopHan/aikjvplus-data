@@ -929,11 +929,21 @@
       "verse": 28,
       "end_verse": 29,
       "scope": "full",
-      "source_quote": "예수께서 이 말씀을 마치시니 무리가 그의 가르치심에 놀라더라. 이는 예수께서 가르치시는 것이 권세 있는 이 같고 서기관들과 같지 아니하기 때문이라",
-      "verification": "pending_app_db",
+      "source_quote": "예수께서 이 말씀들을 마치시니 주의 교리에 백성들이 놀라더라. 이는 주께서 가르치시는 것이 권위 있는 분 같고 서기관들과 같지 아니하였기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "예수께서 이 말씀들을 마치시니 주의 교리에 백성들이 놀라더라. 이는 주께서 가르치시는 것이 권위 있는 분 같고 서기관들과 같지 아니하였기 때문이라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "예수께서 이 말씀을 마치시니 무리가 그의 가르치심에 놀라더라. 이는 예수께서 가르치시는 것이 권세 있는 이 같고 서기관들과 같지 아니하기 때문이라",
+      "hkjv2_quote": "예수께서 이 말씀들을 마치시니 주의 교리에 백성들이 놀라더라. 이는 주께서 가르치시는 것이 권위 있는 분 같고 서기관들과 같지 아니하였기 때문이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -943,11 +953,21 @@
       "verse": 32,
       "end_verse": 32,
       "scope": "full",
-      "source_quote": "사람들이 주의 가르치심에 놀라니 이는 주의 말씀에 권위가 있기 때문이더라",
-      "verification": "pending_app_db",
+      "source_quote": "사람들이 주의 교리에 놀라니 이는 주의 말씀에 능력이 있기 때문이더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "사람들이 주의 교리에 놀라니 이는 주의 말씀에 능력이 있기 때문이더라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "사람들이 주의 가르치심에 놀라니 이는 주의 말씀에 권위가 있기 때문이더라",
+      "hkjv2_quote": "사람들이 주의 교리에 놀라니 이는 주의 말씀에 능력이 있기 때문이더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          39
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -957,11 +977,21 @@
       "verse": 22,
       "end_verse": 22,
       "scope": "partial",
-      "source_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜의 말씀을 이상히 여기고…",
-      "verification": "pending_app_db",
+      "source_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜로운 말씀들을 이상히 여기고…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜로운 말씀들을 이상히 여기고…",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜의 말씀을 이상히 여기고…",
+      "hkjv2_quote": "모두가 주의 증거를 인정하면서도 주의 입에서 나오는 은혜로운 말씀들을 이상히 여기고…",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          46
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -971,11 +1001,21 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "partial",
-      "source_quote": "이 위선자인 서기관들과 바리새인들아, 너희에게 화 있으리라",
-      "verification": "pending_app_db",
+      "source_quote": "그러나 위선자인 서기관들과 바리새인들아, 너희에게 화가 있으리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "그러나 위선자인 서기관들과 바리새인들아, 너희에게 화가 있으리라!",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "이 위선자인 서기관들과 바리새인들아, 너희에게 화 있으리라",
+      "hkjv2_quote": "그러나 위선자인 서기관들과 바리새인들아, 너희에게 화가 있으리라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -985,11 +1025,21 @@
       "verse": 15,
       "end_verse": 15,
       "scope": "partial",
-      "source_quote": "두 배나 더 악한 지옥의 자식으로 만들게 한다",
-      "verification": "pending_app_db",
+      "source_quote": "두 배나 더 악한 지옥의 자식으로 만들기 때문이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "두 배나 더 악한 지옥의 자식으로 만들기 때문이라",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "두 배나 더 악한 지옥의 자식으로 만들게 한다",
+      "hkjv2_quote": "두 배나 더 악한 지옥의 자식으로 만들기 때문이라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          85,
+          112
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -1000,10 +1050,20 @@
       "end_verse": 13,
       "scope": "partial",
       "source_quote": "내가 올 때까지 장사하라",
-      "verification": "pending_app_db",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "내가 올 때까지 장사하라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "내가 올 때까지 장사하라",
+      "hkjv2_quote": "내가 올 때까지 장사하라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          39,
+          52
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -1013,11 +1073,21 @@
       "verse": 41,
       "end_verse": 41,
       "scope": "partial",
-      "source_quote": "이 저주받을 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
-      "verification": "pending_app_db",
+      "source_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "이 저주받을 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
+      "hkjv2_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          80
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -1028,10 +1098,20 @@
       "end_verse": 43,
       "scope": "partial",
       "source_quote": "오늘 네가 나와 함께 낙원에 있으리라",
-      "verification": "pending_app_db",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "오늘 네가 나와 함께 낙원에 있으리라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "오늘 네가 나와 함께 낙원에 있으리라",
+      "hkjv2_quote": "오늘 네가 나와 함께 낙원에 있으리라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          36,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -1042,10 +1122,20 @@
       "end_verse": 16,
       "scope": "partial",
       "source_quote": "그들의 열매로 그들을 알게 되리니",
-      "verification": "pending_app_db",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "그들의 열매로 그들을 알게 되리니",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "그들의 열매로 그들을 알게 되리니",
+      "hkjv2_quote": "그들의 열매로 그들을 알게 되리니",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          22
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -1055,11 +1145,21 @@
       "verse": 35,
       "end_verse": 35,
       "scope": "partial",
-      "source_quote": "만일 너희가 서로 사랑하면 이것으로 너희가 나의 제자인 줄 모두가 알리라",
-      "verification": "pending_app_db",
+      "source_quote": "너희가 서로 사랑하면 이것으로 모든 사람이 너희가 나의 제자인 줄 알리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
       "render": "app_hkjv2",
       "reference_hkjv2_quote": "너희가 서로 사랑하면 이것으로 모든 사람이 너희가 나의 제자인 줄 알리라.",
-      "reference_verification": "xlsx_column_checked_pending_app_db"
+      "reference_verification": "xlsx_column_checked_pending_app_db",
+      "textbook_quote": "만일 너희가 서로 사랑하면 이것으로 너희가 나의 제자인 줄 모두가 알리라",
+      "hkjv2_quote": "너희가 서로 사랑하면 이것으로 모든 사람이 너희가 나의 제자인 줄 알리라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          40
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1655,6 +1755,7 @@
     "110쪽 중복 촬영 1장 제외. 110~115쪽 육안 전사, 페이지간 문장 연결, 성구 주소 정규화. 115쪽 43~49로 인쇄된 문항 번호는 연속번호 143~149로 정정.",
     "한킹2 대역 엑셀의 실제 열 대조를 시행했으나 실제 앱 DB 동일 여부 미확인. source_quote는 교재 원문, reference_hkjv2_quote는 엑셀 대조 참고 문구. 기호와 앞뒤 문장 연결은 앱 렌더링 검증 필요.",
     "원문 의심 참조: 마태복음 16:16-18(금식, 6:16-18 가능), 마태복음 25:48(절 없음, 링크 제외), 누가복음 11:20(하늘 아버지, 11:2 가능), 마태복음 23장 여덟 경고에서 29절 누락. 마태복음 13:1-18은 열매 수확량 설명 23절까지도 참고. 원문 유지, 최종 교정 보류.",
-    "정답·해설·부분점수는 교재 근거 AI 작성. 원문에 대한 교리적 해석은 교재와 별개로 검토 필요(열매 없는 나무 및 지옥 언급을 교회 시대 성도의 구원 상실로 연결하지 않음). 힌트 오프셋 UTF16 원문 기준; 표시문 변환 시 재매핑 필요."
+    "정답·해설·부분점수는 교재 근거 AI 작성. 원문에 대한 교리적 해석은 교재와 별개로 검토 필요(열매 없는 나무 및 지옥 언급을 교회 시대 성도의 구원 상실로 연결하지 않음). 힌트 오프셋 UTF16 원문 기준; 표시문 변환 시 재매핑 필요.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

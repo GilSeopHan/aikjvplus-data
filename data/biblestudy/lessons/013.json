@@ -326,9 +326,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "partial",
-      "source_quote": "보시옵소서, 두루마리 책에 나를 가리켜 기록한 것과 같이 하나님이여, 주의 뜻을 행하려고 내가 왔나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오 하나님이여, 보소서, (두루마리 책에 나에 관하여 기록한 것과 같이) 주의 뜻을 행하려고 내가 왔나이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보시옵소서, 두루마리 책에 나를 가리켜 기록한 것과 같이 하나님이여, 주의 뜻을 행하려고 내가 왔나이다",
+      "hkjv2_quote": "오 [하나님]이여, 보소서, (두루마리 책에 나에 관하여 기록한 것과 같이) 주의 뜻을 행하려고 내가 왔나이다",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          14,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -339,8 +349,18 @@
       "end_verse": 4,
       "scope": "partial",
       "source_quote": "…내게 하라고 주신 그 일을 완성하였나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "…내게 하라고 주신 그 일을 완성하였나이다",
+      "hkjv2_quote": "…내게 하라고 주신 그 일을 완성하였나이다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          28,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -351,8 +371,18 @@
       "end_verse": 26,
       "scope": "partial",
       "source_quote": "거룩하고 악이 없으며, 더러움이 없고 죄인들에게서 성별되시며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "거룩하고 악이 없으며, 더러움이 없고 죄인들에게서 성별되시며",
+      "hkjv2_quote": "거룩하고 악이 없으며, 더러움이 없고 죄인들에게서 성별되시며",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          21,
+          54
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -362,9 +392,19 @@
       "verse": 19,
       "end_verse": 19,
       "scope": "partial",
-      "source_quote": "오직 흠도 없고 점도 없는 어린 양 같은",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "흠도 없고 점도 없는 어린양 같은",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "오직 흠도 없고 점도 없는 어린 양 같은",
+      "hkjv2_quote": "흠도 없고 점도 없는 어린양 같은",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          18
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -375,8 +415,18 @@
       "end_verse": 30,
       "scope": "partial",
       "source_quote": "거룩하신 아들 예수",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "거룩하신 아들 예수",
+      "hkjv2_quote": "거룩하신 [아들 예수]",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          16,
+          28
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -387,8 +437,18 @@
       "end_verse": 24,
       "scope": "partial",
       "source_quote": "하나님의 거룩한 분",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님의 거룩한 분",
+      "hkjv2_quote": "[하나님]의 [거룩한 분]",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          89,
+          103
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -399,8 +459,18 @@
       "end_verse": 34,
       "scope": "partial",
       "source_quote": "나는 당신이 누구신 줄 아나이다. 하나님의 거룩한 분이시니이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나는 당신이 누구신 줄 아나이다. 하나님의 거룩한 분이시니이다",
+      "hkjv2_quote": "나는 당신이 누구신 줄 아나이다. [하나님]의 [거룩한 분]이시니이다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          70,
+          108
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -410,9 +480,19 @@
       "verse": 22,
       "end_verse": 22,
       "scope": "full",
-      "source_quote": "그는 죄를 짓지도 아니하셨고 입에는 속임수도 없으셨으며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그는 죄를 짓지도 아니하셨고 그의 입에는 간사함도 없으셨으며,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그는 죄를 짓지도 아니하셨고 입에는 속임수도 없으셨으며",
+      "hkjv2_quote": "그는 죄를 짓지도 아니하셨고 그의 입에는 간사함도 없으셨으며,",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          34
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -422,9 +502,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "그 분이 우리의 죄들을 없애려고 나타나신 것을 너희가 아나니 그에게는 죄가 없느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그분이 우리의 죄들을 없애려고 나타나신 것을 너희가 아나니 그분 안에는 죄가 없느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그 분이 우리의 죄들을 없애려고 나타나신 것을 너희가 아나니 그에게는 죄가 없느니라",
+      "hkjv2_quote": "그분이 우리의 죄들을 없애려고 나타나신 것을 너희가 아나니 그분 안에는 죄가 없느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          48
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -434,9 +524,19 @@
       "verse": 21,
       "end_verse": 21,
       "scope": "partial",
-      "source_quote": "하나님께서 죄를 알지도 못하는 그 분을 우리를 위하여 죄로 삼으신 것은…",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서 죄를 알지도 못하는 그를 우리를 위하여 죄로 삼으신 것은…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님께서 죄를 알지도 못하는 그 분을 우리를 위하여 죄로 삼으신 것은…",
+      "hkjv2_quote": "하나님께서 죄를 알지도 못하는 그를 우리를 위하여 죄로 삼으신 것은…",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -446,9 +546,19 @@
       "verse": 15,
       "end_verse": 15,
       "scope": "full",
-      "source_quote": "우리의 대제사장은 우리의 연약함을 동정할 수 없는 분이 아니요, 모든 일에 우리와 같은 모양으로 시험을 받으신 분이지만 죄는 없으시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 우리의 대제사장은 우리의 연약함을 동정할 수 없는 분이 아니요, 모든 점에서 우리와 마찬가지로 시험을 받으셨지만 죄는 없으신 분이기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "우리의 대제사장은 우리의 연약함을 동정할 수 없는 분이 아니요, 모든 일에 우리와 같은 모양으로 시험을 받으신 분이지만 죄는 없으시니라",
+      "hkjv2_quote": "이는 우리의 대제사장은 우리의 연약함을 동정할 수 없는 분이 아니요, 모든 점에서 우리와 마찬가지로 시험을 받으셨지만 죄는 없으신 분이기 때문이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -458,9 +568,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "partial",
-      "source_quote": "누구나 그 분이 정결하신 것처럼 자신을 정결케 하느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "누구나 그분이 정결하신 것처럼 자신을 정결케 하느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "누구나 그 분이 정결하신 것처럼 자신을 정결케 하느니라",
+      "hkjv2_quote": "누구나 그분이 정결하신 것처럼 자신을 정결케 하느니라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          21,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -470,9 +590,19 @@
       "verse": 46,
       "end_verse": 46,
       "scope": "partial",
-      "source_quote": "너희 중에 누가 나를 죄에 대해서 책망하겠느냐?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희 중에 누가 나를 죄에 대해서 힐책하겠느냐",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희 중에 누가 나를 죄에 대해서 책망하겠느냐?",
+      "hkjv2_quote": "너희 중에 누가 나를 죄에 대해서 힐책하겠느냐",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          25
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -483,8 +613,18 @@
       "end_verse": 38,
       "scope": "partial",
       "source_quote": "나는 이 사람에게서 아무런 잘못도 찾지 못하였노라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나는 이 사람에게서 아무런 잘못도 찾지 못하였노라",
+      "hkjv2_quote": "나는 이 사람에게서 아무런 잘못도 찾지 못하였노라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          64,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -495,8 +635,18 @@
       "end_verse": 19,
       "scope": "partial",
       "source_quote": "당신과 그 의로운 사람 사이에 아무 일도 없게 하소서",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "당신과 그 의로운 사람 사이에 아무 일도 없게 하소서",
+      "hkjv2_quote": "당신과 그 의로운 사람 사이에 아무 일도 없게 하소서",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          41,
+          70
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -506,9 +656,19 @@
       "verse": 41,
       "end_verse": 41,
       "scope": "partial",
-      "source_quote": "이 분은 아무 잘못을 행한 것이 없도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이분은 아무 잘못을 행한 것이 없도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이 분은 아무 잘못을 행한 것이 없도다",
+      "hkjv2_quote": "이분은 아무 잘못을 행한 것이 없도다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          34,
+          54
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -518,9 +678,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "partial",
-      "source_quote": "내가 무죄한 피를 배반한 죄를 지었다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "내가 그 무죄한 피를 배반한 죄를 지었다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내가 무죄한 피를 배반한 죄를 지었다",
+      "hkjv2_quote": "내가 그 무죄한 피를 배반한 죄를 지었다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          6,
+          28
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -531,8 +701,18 @@
       "end_verse": 47,
       "scope": "partial",
       "source_quote": "참으로 이 사람은 의인이었도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "참으로 이 사람은 의인이었도다",
+      "hkjv2_quote": "참으로 이 사람은 의인이었도다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          37,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1364,6 +1544,7 @@
     "직접 인용은 구판 교재 source_quote 보존 및 app_hkjv2 슬롯 연결. 한킹2 앱 DB 실제 본문·부분 인용 범위 검증 미완료. 사도행전 4:27-30의 반복된 표현은 27절과 30절의 동일 표현을 가리키는 부분 인용으로 범위 렌더링 점검 필요.",
     "96쪽 두 본성의 분리라는 교재 표현은 원문 보존하되 해설에서는 한 인격 안에서 구별되는 두 본성으로 설명한다. 100쪽 범죄 가능성은 교재 저자의 가정이며 성경이 직접 확증한 무죄성·시험의 현실성과 구분한다. 125번 합리적인 신학적 이견을 감점하지 않고 필요 시 검토.",
     "124번 여섯 증인 중 다섯 명, 129번 다섯 결과 가운데 세 항목으로 만점 인정.",
-    "evidence는 sections.text의 UTF-16 반개구간, source_pages는 근거 페이지. 인용 슬롯 한킹2 렌더링 뒤 위치 재매핑 필요. 힌트 클릭 시 보라색 강조와 본문 이동, 입력 유지, 무감점은 앱 구현 필요. 해답·해설·채점 기준은 AI 초안."
+    "evidence는 sections.text의 UTF-16 반개구간, source_pages는 근거 페이지. 인용 슬롯 한킹2 렌더링 뒤 위치 재매핑 필요. 힌트 클릭 시 보라색 강조와 본문 이동, 입력 유지, 무감점은 앱 구현 필요. 해답·해설·채점 기준은 AI 초안.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

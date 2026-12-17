@@ -1,0 +1,1586 @@
+{
+  "scope": "1–17",
+  "date": "2026-12-17",
+  "source": "6종대역성경_최종20260921_흠정역교체OK_한글 이텔릭체 수정중2(7).xlsx / 5kjvheidsql0613csv / 한글킹제임스2",
+  "source_sha256": "b17e29fc9bc8412ef95844ab1f9b60f11dce4236e4edc6fd86865237ede32519",
+  "quote_count": 390,
+  "changed_display_count": 318,
+  "alignment_counts": {
+    "full_verse": 176,
+    "aligned_excerpt": 83,
+    "exact_excerpt": 93,
+    "manual_excerpt": 35,
+    "full_verse_fallback": 3
+  },
+  "workbook_range_verification": "390/390 extracted from referenced range",
+  "app_database_identity_verified": false,
+  "app_display_tested": false,
+  "source_proofreading_final": false,
+  "notes": [
+    "교재 문구 및 기존 학습 ID 보존. 부분 인용의 범위 정렬은 자동+수동 조합, 독립 최종 검수 필요.",
+    "03-q09의 한킹2 엑셀 원문 서식 표지 '['가 닫히지 않은 상태로 원본 보존; 표시용에는 제거함.",
+    "기존 질문·링크 오프셋은 변경하지 않음. 앱에서 렌더링된 위치는 별도 시험 필요."
+  ],
+  "items": [
+    {
+      "key": "01-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "01-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "01-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "01-q08",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "01-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "01-q11",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "01-q12",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "01-q13",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "01-q14",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q02",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "02-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q07",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "02-q08",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q09",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "02-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q14",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q17",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q18",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q19",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q20",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q21",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q22",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q23",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q24",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q25",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "02-q26",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q27",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q28",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q29",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q30",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q31",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q32",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q33",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "02-q34",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q35",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "02-q36",
+      "state": "full_verse"
+    },
+    {
+      "key": "02-q37",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "03-q01",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "03-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "03-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q09",
+      "state": "full_verse_fallback"
+    },
+    {
+      "key": "03-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q14",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q17",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q18",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q19",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q20",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q21",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q22",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q23",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q24",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q25",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q26",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q27",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "03-q28",
+      "state": "full_verse"
+    },
+    {
+      "key": "03-q29",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q02",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q04",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "04-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "04-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "04-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "04-q10",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "05-q01",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "05-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "05-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q05",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "05-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q09",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "05-q10",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "05-q11",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "05-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "05-q14",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "05-q15",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "05-q16",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q01",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q02",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q03",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q04",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q05",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q09",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q11",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q13",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "06-q14",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q16",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q17",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "06-q18",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q19",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q20",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q21",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q22",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q23",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q24",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q25",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q26",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q27",
+      "state": "full_verse_fallback"
+    },
+    {
+      "key": "06-q28",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q29",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q30",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q31",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q32",
+      "state": "full_verse_fallback"
+    },
+    {
+      "key": "06-q33",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q34",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q35",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q36",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q37",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q38",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q39",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q40",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q41",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q42",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q43",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q44",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q45",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q46",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q47",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q48",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q49",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q50",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q51",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "06-q52",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "06-q53",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q54",
+      "state": "full_verse"
+    },
+    {
+      "key": "06-q55",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q01",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "07-q02",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "07-q03",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "07-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "07-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q14",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "07-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q17",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q18",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q19",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q20",
+      "state": "full_verse"
+    },
+    {
+      "key": "07-q21",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q02",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q03",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "08-q04",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "08-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "08-q08",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "09-q01",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "09-q02",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q03",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "09-q04",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q05",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q11",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "09-q12",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "09-q13",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "09-q14",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "09-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q16",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "09-q17",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q18",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "09-q19",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q20",
+      "state": "full_verse"
+    },
+    {
+      "key": "09-q21",
+      "state": "full_verse"
+    },
+    {
+      "key": "10-q01",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "10-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "10-q03",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "10-q04",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "10-q05",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "10-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "10-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "11-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q02",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "11-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q04",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "11-q05",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q10",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q12",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "11-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q14",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q15",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q17",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q18",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q19",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q20",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q21",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q22",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q23",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "11-q24",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q25",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "11-q26",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q27",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "11-q28",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "11-q29",
+      "state": "full_verse"
+    },
+    {
+      "key": "11-q30",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "12-q03",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q04",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "12-q05",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q08",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q09",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "12-q10",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q12",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q13",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q14",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q17",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q18",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q19",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q20",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q21",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q22",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q23",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q24",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q25",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q26",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q27",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "12-q28",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "12-q29",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q30",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q31",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q32",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "12-q33",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "12-q34",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q35",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q36",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "12-q37",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q38",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q39",
+      "state": "full_verse"
+    },
+    {
+      "key": "12-q40",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q01",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "13-q02",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q03",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q04",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "13-q05",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q07",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q08",
+      "state": "full_verse"
+    },
+    {
+      "key": "13-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "13-q10",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "13-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "13-q12",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q13",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "13-q14",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q15",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q16",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "13-q17",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "13-q18",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q01",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "14-q02",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q03",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q04",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q05",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q06",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q07",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q08",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q09",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q10",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "14-q11",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q12",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "14-q13",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q14",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q15",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q16",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q17",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q18",
+      "state": "full_verse"
+    },
+    {
+      "key": "14-q19",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "15-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "15-q02",
+      "state": "full_verse"
+    },
+    {
+      "key": "15-q03",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "15-q04",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "15-q05",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "15-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "15-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "15-q08",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "15-q09",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "15-q10",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q01",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q02",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q03",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q04",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q05",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q06",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q07",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q08",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q09",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q10",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q11",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q12",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q13",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q14",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q15",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q16",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q17",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q18",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "16-q19",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q20",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q21",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q22",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q23",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q24",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q25",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q26",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q27",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "16-q28",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q29",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q30",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q31",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q32",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q33",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "16-q34",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q35",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q36",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q37",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q38",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q39",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q40",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "16-q41",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q42",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q43",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q44",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q45",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q46",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q47",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q48",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q49",
+      "state": "manual_excerpt"
+    },
+    {
+      "key": "16-q50",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q51",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "16-q52",
+      "state": "exact_excerpt"
+    },
+    {
+      "key": "16-q53",
+      "state": "aligned_excerpt"
+    },
+    {
+      "key": "17-q01",
+      "state": "full_verse"
+    },
+    {
+      "key": "17-q02",
+      "state": "aligned_excerpt"
+    }
+  ]
+}

@@ -439,9 +439,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "보소서 내가 죄악 중에서 태어났고 죄 중에서 내 어머니가 나를 배었나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "보소서, 내가 죄악 중에서 조성되었고 죄 중에서 내 어머니가 나를 배었나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보소서 내가 죄악 중에서 태어났고 죄 중에서 내 어머니가 나를 배었나이다",
+      "hkjv2_quote": "보소서, 내가 죄악 중에서 조성되었고 죄 중에서 내 어머니가 나를 배었나이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -451,9 +461,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "full",
-      "source_quote": "악인들은 모태에서부터 사이가 멀어졌으며, 그들은 태어나면서부터 거짓말을 하며 곁길로 나갔도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "악인들은 모태로부터 벗어났으며 그들은 태어나면서부터 거짓을 말하며 곁길로 나가는도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "악인들은 모태에서부터 사이가 멀어졌으며, 그들은 태어나면서부터 거짓말을 하며 곁길로 나갔도다",
+      "hkjv2_quote": "악인들은 모태로부터 벗어났으며 그들은 태어나면서부터 거짓을 말하며 곁길로 나가는도다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          47
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -463,9 +483,19 @@
       "verse": 14,
       "end_verse": 14,
       "scope": "partial",
-      "source_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "hkjv2_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -475,9 +505,19 @@
       "verse": 34,
       "end_verse": 34,
       "scope": "partial",
-      "source_quote": "내가 남자를 모르는데 어찌 이런 일이 있을 수 있겠나이까?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "내가 남자를 모르는데, 어찌 이런 일이 있을 수 있겠나이까",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내가 남자를 모르는데 어찌 이런 일이 있을 수 있겠나이까?",
+      "hkjv2_quote": "내가 남자를 모르는데, 어찌 이런 일이 있을 수 있겠나이까",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          18,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -487,9 +527,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "하나님은 한 분이시요, 하나님과 사람 사이에 중보자도 한 분이시니, 곧 사람이신 그리스도 예수시라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님은 한 분이시요, 하나님과 사람 사이에 중보자도 한 분이시니, 곧 사람이신 그리스도 예수시라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님은 한 분이시요, 하나님과 사람 사이에 중보자도 한 분이시니, 곧 사람이신 그리스도 예수시라",
+      "hkjv2_quote": "[하나님]은 한 분이시요, [하나님]과 사람 사이에 중보자도 한 분이시니, 곧 사람이신 [그리스도] [예수]시라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -499,9 +549,19 @@
       "verse": 19,
       "end_verse": 19,
       "scope": "full",
-      "source_quote": "피조물이 간절한 기대를 가지고 하나님의 아들들이 나타날 것을 기다리고 있나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "피조물이 간절한 기대를 가지고 하나님의 아들들이 나타날 것을 기다리고 있으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "피조물이 간절한 기대를 가지고 하나님의 아들들이 나타날 것을 기다리고 있나니",
+      "hkjv2_quote": "피조물이 간절한 기대를 가지고 [하나님]의 아들들이 나타날 것을 기다리고 있으니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          44
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -511,9 +571,19 @@
       "verse": 22,
       "end_verse": 22,
       "scope": "full",
-      "source_quote": "모든 피조물이 이제까지 함께 신음하며 고통받는 것을 우리가 아노니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "모든 창조물이 이제까지 함께 신음하며 고통받는 것을 우리가 아노니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "모든 피조물이 이제까지 함께 신음하며 고통받는 것을 우리가 아노니",
+      "hkjv2_quote": "모든 창조물이 이제까지 함께 신음하며 고통받는 것을 우리가 아노니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          36
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -524,8 +594,18 @@
       "end_verse": 1,
       "scope": "partial",
       "source_quote": "하나님의 신비들",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님의 신비들",
+      "hkjv2_quote": "[하나님]의 신비들",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          27,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1180,6 +1260,7 @@
     "59·61쪽 교재의 '성령이 아버지셨다' 표현은 원문 보존. 성령으로 잉태되셨으나 성령과 성부는 구별되는 위격임을 해설에서 설명. 죄성의 부계 전용 전달에 관한 교재 추론은 성경이 명시한 기전 또는 유전학적 사실로 간주하지 않음.",
     "61쪽 740년은 교재의 연대 진술로 보존하며 별도 검증 필요. 고린도전서 15:8은 부활 증언, 요한복음 6:51은 하늘에서 내려오심에 관한 말씀으로 동정녀 탄생의 직접 진술과 구별.",
     "62쪽 로마서 8:19-22는 피조세계 회복의 문맥이며 보편구원과 구별. 63–64쪽 그리스도의 신성은 잉태 때 시작된 것이 아니라 영원하심을 해설에 명시.",
-    "71–80번 복습 원문 및 AI 기반 해답·해설·부분점수 초안. 교재의 관점과 추가 설명 구별."
+    "71–80번 복습 원문 및 AI 기반 해답·해설·부분점수 초안. 교재의 관점과 추가 설명 구별.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

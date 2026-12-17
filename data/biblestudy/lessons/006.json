@@ -772,9 +772,19 @@
       "verse": 20,
       "end_verse": 20,
       "scope": "partial",
-      "source_quote": "내니 놀라지 말라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나니, 두려워 말라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "내니 놀라지 말라",
+      "hkjv2_quote": "나니, 두려워 말라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          16,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -784,9 +794,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "full",
-      "source_quote": "또 인간에게 말씀하시기를 보라, 주를 경외함이 곧 지혜요 악에서 떠나는 것이 명철이라 하셨느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "또 사람에게 말씀하시기를 ‘보라, 주를 두려워함이 곧 지혜요, 악에서 떠나는 것이 명철이니라.’ 하셨느니라.\" 하더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "또 인간에게 말씀하시기를 보라, 주를 경외함이 곧 지혜요 악에서 떠나는 것이 명철이라 하셨느니라",
+      "hkjv2_quote": "또 사람에게 말씀하시기를 ‘보라, [주]를 두려워함이 곧 지혜요, 악에서 떠나는 것이 명철이니라.’ 하셨느니라.\" 하더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          68
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -796,9 +816,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "주를 경외함은 순결하여 영원히 지속하고",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함은 순결하여 영원히 지속되고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함은 순결하여 영원히 지속하고",
+      "hkjv2_quote": "{주}를 두려워함은 순결하여 영원히 지속되고",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -808,9 +838,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "partial",
-      "source_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 자여",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람을 다스리는 자는 공의로워야 하며 하나님을 두려워함으로 다스려야 하는도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 자여",
+      "hkjv2_quote": "사람을 다스리는 자는 공의로워야 하며 [하나님]을 두려워함으로 다스려야 하는도다",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          45,
+          89
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -820,9 +860,19 @@
       "verse": 11,
       "end_verse": 11,
       "scope": "partial",
-      "source_quote": "참으로 하나님을 경외함이 이 곳에는 없었기에",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "참으로 이곳에는 하나님을 두려워함이 없기에",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "참으로 하나님을 경외함이 이 곳에는 없었기에",
+      "hkjv2_quote": "참으로 이곳에는 [하나님]을 두려워함이 없기에",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          12,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -832,9 +882,19 @@
       "verse": 18,
       "end_verse": 18,
       "scope": "full",
-      "source_quote": "그들의 눈 앞에는 하나님을 두려워함이 없도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그들의 눈 앞에는 하나님을 두려워함이 없도다.\"라고 하였느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그들의 눈 앞에는 하나님을 두려워함이 없도다",
+      "hkjv2_quote": "그들의 눈 앞에는 [하나님]을 두려워함이 없도다.\"라고 하였느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -844,9 +904,19 @@
       "verse": 10,
       "end_verse": 10,
       "scope": "partial",
-      "source_quote": "백성들을 함께 내게 모으라. 그리하면 내가 그들에게 내 말을 들려주어 그들로 세상에 사는 모든 날 동안 나를 경외함을 배우게 하고 또 그들의 자녀들을 가르치게 하려는 것이라 하시니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "백성들을 함께 내게 모으라. 내가 그들에게 내 말들을 들려 주어 그들로 세상에 사는 모든 날 동안 나를 두려워함을 배우게 하고, 또 그들로 그들의 자녀들을 가르치게 하리라.\" 하셨느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "백성들을 함께 내게 모으라. 그리하면 내가 그들에게 내 말을 들려주어 그들로 세상에 사는 모든 날 동안 나를 경외함을 배우게 하고 또 그들의 자녀들을 가르치게 하려는 것이라 하시니",
+      "hkjv2_quote": "백성들을 함께 내게 모으라. 내가 그들에게 내 말들을 들려 주어 그들로 세상에 사는 모든 날 동안 나를 두려워함을 배우게 하고, 또 그들로 그들의 자녀들을 가르치게 하리라.\" 하셨느니라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          50,
+          153
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -856,9 +926,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "너는 네 하나님 주를 경외하고 섬기며 그의 이름으로 맹세할지니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너는 주 너의 하나님을 두려워하고 섬기며 그의 이름으로 맹세할지니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너는 네 하나님 주를 경외하고 섬기며 그의 이름으로 맹세할지니라",
+      "hkjv2_quote": "너는 {주} 너의 [하나님]을 두려워하고 섬기며 그의 이름으로 맹세할지니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          42
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -868,9 +948,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "partial",
-      "source_quote": "하나님을 경외하고 그의 계명을 지키라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님을 두려워하고, 그의 계명들을 지키라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님을 경외하고 그의 계명을 지키라",
+      "hkjv2_quote": "[하나님]을 두려워하고, 그의 계명들을 지키라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          16,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -880,9 +970,19 @@
       "verse": 38,
       "end_verse": 38,
       "scope": "full",
-      "source_quote": "또 내가 너희와 세운 언약을 잊지 말며 다른 신들을 경외하지 말며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "또 너희는 내가 너희와 맺은 그 언약을 잊지 말며 다른 신들을 두려워하지도 말라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "또 내가 너희와 세운 언약을 잊지 말며 다른 신들을 경외하지 말며",
+      "hkjv2_quote": "또 너희는 내가 너희와 맺은 그 언약을 잊지 말며 다른 신들을 두려워하지도 말라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -892,9 +992,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "partial",
-      "source_quote": "나는 백성을 두려워하여",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "내가 백성을 두려워하고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나는 백성을 두려워하여",
+      "hkjv2_quote": "내가 백성을 두려워하고",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          58,
+          70
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -904,9 +1014,19 @@
       "verse": 25,
       "end_verse": 25,
       "scope": "full",
-      "source_quote": "사람을 두려워하면 덫에 걸리나 주를 의지하는 자는 안전하리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람을 두려워하면 덫에 걸리나, 주를 신뢰하는 자는 누구나 안전하리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람을 두려워하면 덫에 걸리나 주를 의지하는 자는 안전하리라",
+      "hkjv2_quote": "사람을 두려워하면 덫에 걸리나, {주}를 신뢰하는 자는 누구나 안전하리라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -917,8 +1037,18 @@
       "end_verse": 26,
       "scope": "partial",
       "source_quote": "이 땅에 앞으로 무슨 일이 일어날 것인가를 생각하면, 사람들의 마음은 두려움으로 인하여 실신할 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이 땅에 앞으로 무슨 일이 일어날 것인가를 생각하면, 사람들의 마음은 두려움으로 인하여 실신할 것이라",
+      "hkjv2_quote": "이 땅에 앞으로 무슨 일이 일어날 것인가를 생각하면, 사람들의 마음은 두려움으로 인하여 실신할 것이라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -928,9 +1058,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "partial",
-      "source_quote": "그러나 이런 일이 일어나기 시작하면 일어나서 너희의 머리를 들라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 이런 일이 일어나기 시작하면 위를 보고 너희의 머리를 들라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러나 이런 일이 일어나기 시작하면 일어나서 너희의 머리를 들라",
+      "hkjv2_quote": "그러나 이런 일이 일어나기 시작하면 위를 보고 너희의 머리를 들라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          36
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -940,9 +1080,19 @@
       "verse": 27,
       "end_verse": 27,
       "scope": "full",
-      "source_quote": "다만 두려운 마음으로 심판을 기다리는 것과 대적하는 자들을 집어 삼킬 맹렬한 분노만 있느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "다만 대적하는 자들을 집어삼킬 심판과 맹렬한 분노를 두려운 마음으로 기다리는 것만 남아 있기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "다만 두려운 마음으로 심판을 기다리는 것과 대적하는 자들을 집어 삼킬 맹렬한 분노만 있느니라",
+      "hkjv2_quote": "다만 대적하는 자들을 집어삼킬 심판과 맹렬한 분노를 두려운 마음으로 기다리는 것만 남아 있기 때문이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -952,9 +1102,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "partial",
-      "source_quote": "환난과 고통이 그를 두렵게 하며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "고난과 고통이 그를 두렵게 하며",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "환난과 고통이 그를 두렵게 하며",
+      "hkjv2_quote": "고난과 고통이 그를 두렵게 하며",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          17
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -965,8 +1125,18 @@
       "end_verse": 7,
       "scope": "partial",
       "source_quote": "너희의 염려를 다 하나님께 맡기라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희의 염려를 다 하나님께 맡기라",
+      "hkjv2_quote": "너희의 염려를 다 [하나님]께 맡기라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          20
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -976,9 +1146,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "full",
-      "source_quote": "너희는 너희 하나님 주를 따르며 그를 경외하고 그의 명령을 지키며 그의 음성에 복종하고 또 너희는 그를 섬기며 그에게 밀착할지니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 주 너희 하나님을 따르며 그분을 두려워하고, 그분의 계명들을 지키며 그분의 음성에 복종하고, 또 너희는 그분을 섬기며 그분께 밀착할지니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희는 너희 하나님 주를 따르며 그를 경외하고 그의 명령을 지키며 그의 음성에 복종하고 또 너희는 그를 섬기며 그에게 밀착할지니라",
+      "hkjv2_quote": "너희는 {주} 너희 [하나님]을 따르며 그분을 두려워하고, 그분의 계명들을 지키며 그분의 음성에 복종하고, 또 너희는 그분을 섬기며 그분께 밀착할지니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          85
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q19",
@@ -988,9 +1168,19 @@
       "verse": 17,
       "end_verse": 17,
       "scope": "full",
-      "source_quote": "모든 사람을 존경하고 형제를 사랑하며 하나님을 경외하고 왕을 존경하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "모든 사람을 존경하고 형제를 사랑하며, 하나님을 두려워하고 왕을 존경하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "모든 사람을 존경하고 형제를 사랑하며 하나님을 경외하고 왕을 존경하라",
+      "hkjv2_quote": "모든 사람을 존경하고 형제를 사랑하며, [하나님]을 두려워하고 왕을 존경하라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q20",
@@ -1000,9 +1190,27 @@
       "verse": 23,
       "end_verse": 23,
       "scope": "partial",
-      "source_quote": "주를 두려워하는 너희여 그를 찬양하라…그를 영화롭게 할지어다…그를 경외할 지어다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워하는 너희여, 그를 찬양하라…그를 영화롭게 하라…그를 두려워할지어다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 두려워하는 너희여 그를 찬양하라…그를 영화롭게 할지어다…그를 경외할 지어다",
+      "hkjv2_quote": "{주}를 두려워하는 너희여, 그를 찬양하라…그를 영화롭게 하라…그를 두려워할지어다",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          23
+        ],
+        [
+          40,
+          50
+        ],
+        [
+          69,
+          79
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q21",
@@ -1012,9 +1220,19 @@
       "verse": 31,
       "end_verse": 31,
       "scope": "partial",
-      "source_quote": "…주를 경외함과 성령의 위로 가운데서 행하여 그 수가 늘어가더라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "…주를 두려워함과 성령의 위로 가운데서 행하니 그 수가 늘어 가더라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "…주를 경외함과 성령의 위로 가운데서 행하여 그 수가 늘어가더라",
+      "hkjv2_quote": "…[주]를 두려워함과 [성령]의 위로 가운데서 행하니 그 수가 늘어 가더라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          45,
+          85
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q22",
@@ -1024,9 +1242,19 @@
       "verse": 2,
       "end_verse": 2,
       "scope": "partial",
-      "source_quote": "그는 경건한 사람으로 온 집안과 더불어 하나님을 경외하고",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그는 경건한 사람으로 온 집안과 더불어 하나님을 두려워하고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그는 경건한 사람으로 온 집안과 더불어 하나님을 경외하고",
+      "hkjv2_quote": "그는 경건한 사람으로 온 집안과 더불어 [하나님]을 두려워하고",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          34
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q23",
@@ -1036,9 +1264,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "partial",
-      "source_quote": "주를 경외함은 악을 미워하는 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워하는 것은 악을 미워하는 것이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함은 악을 미워하는 것이라",
+      "hkjv2_quote": "{주}를 두려워하는 것은 악을 미워하는 것이라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          25
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q24",
@@ -1048,9 +1286,19 @@
       "verse": 10,
       "end_verse": 10,
       "scope": "partial",
-      "source_quote": "주를 경외함이 지혜의 시작이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함이 지혜의 시작이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함이 지혜의 시작이라",
+      "hkjv2_quote": "{주}를 두려워함이 지혜의 시작이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          19
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q25",
@@ -1060,9 +1308,19 @@
       "verse": 16,
       "end_verse": 16,
       "scope": "full",
-      "source_quote": "적은 소유로 주를 경외하는 것이 큰 재물로 인하여 고뇌하는 것보다 더 좋으니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "소유가 적어도 주를 두려워하는 것이 큰 재물로 인하여 고뇌하는 것보다 나으니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "적은 소유로 주를 경외하는 것이 큰 재물로 인하여 고뇌하는 것보다 더 좋으니라",
+      "hkjv2_quote": "소유가 적어도 {주}를 두려워하는 것이 큰 재물로 인하여 고뇌하는 것보다 나으니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          46
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q26",
@@ -1072,9 +1330,19 @@
       "verse": 6,
       "end_verse": 6,
       "scope": "partial",
-      "source_quote": "주를 경외함이 너의 보배니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함은 그의 보배로다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함이 너의 보배니라",
+      "hkjv2_quote": "{주}를 두려워함은 그의 보배로다",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q27",
@@ -1084,9 +1352,19 @@
       "verse": 27,
       "end_verse": 27,
       "scope": "partial",
-      "source_quote": "주를 경외하는 것은 생명의 샘이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워하는 것은 사망의 덫에서 벗어나게 하는 생명의 샘이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외하는 것은 생명의 샘이라",
+      "hkjv2_quote": "{주}를 두려워하는 것은 사망의 덫에서 벗어나게 하는 생명의 샘이니라.",
+      "hkjv2_alignment": "full_verse_fallback",
+      "hkjv2_ranges": [
+        [
+          0,
+          39
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q28",
@@ -1096,9 +1374,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "주를 경외함은 순결하여",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함은 순결하여",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함은 순결하여",
+      "hkjv2_quote": "{주}를 두려워함은 순결하여",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          15
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q29",
@@ -1108,9 +1396,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "영원히 지속하고",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "영원히 지속되고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "영원히 지속하고",
+      "hkjv2_quote": "영원히 지속되고",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          16,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q30",
@@ -1120,9 +1418,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "partial",
-      "source_quote": "은혜를 소유하자. 우리가 이 은혜로써 하나님을 기쁘게 섬기되, 경건한 마음과 두려움으로 할지니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "은혜를 소유하자. 우리가 이 은혜로써 하나님을 기쁘게 섬기되, 경외함과 경건한 두려움으로 할지니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "은혜를 소유하자. 우리가 이 은혜로써 하나님을 기쁘게 섬기되, 경건한 마음과 두려움으로 할지니",
+      "hkjv2_quote": "은혜를 소유하자. 우리가 이 은혜로써 [하나님]을 기쁘게 섬기되, 경외함과 경건한 두려움으로 할지니",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          28,
+          83
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q31",
@@ -1132,9 +1440,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "partial",
-      "source_quote": "오, 주여! 누가 주를 경외하지 아니하며 주의 이름을 영화롭게 하지 아니하리이까? 오직 주만 거룩하시나이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오 주여, 누가 주를 두려워하지 아니하며 주의 이름을 영화롭게 하지 아니하리이까? 오직 주만 거룩하시나이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "오, 주여! 누가 주를 경외하지 아니하며 주의 이름을 영화롭게 하지 아니하리이까? 오직 주만 거룩하시나이다",
+      "hkjv2_quote": "오 주여, 누가 주를 두려워하지 아니하며 주의 이름을 영화롭게 하지 아니하리이까? 오직 주만 거룩하시나이다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q32",
@@ -1144,9 +1462,19 @@
       "verse": 12,
       "end_verse": 12,
       "scope": "partial",
-      "source_quote": "이제, 이스라엘아 네 하나님 주께서 네게 무엇을 요구하시느냐 다만 네 하나님 주를 경외하고 그의 모든 서원을 행하고 그를 사랑하며 네 모든 마음과 네 모든 생명으로 네 하나님 주를 섬기며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이제 이스라엘아, 주 너의 하나님께서 네게 무엇을 요구하시느냐? 오직 주 너의 하나님을 두려워하고 그분의 모든 길로 행하고 그분을 사랑하며 네 마음을 다하고 네 혼을 다하여 주 너의 하나님을 섬기며,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이제, 이스라엘아 네 하나님 주께서 네게 무엇을 요구하시느냐 다만 네 하나님 주를 경외하고 그의 모든 서원을 행하고 그를 사랑하며 네 모든 마음과 네 모든 생명으로 네 하나님 주를 섬기며",
+      "hkjv2_quote": "이제 이스라엘아, {주} 너의 [하나님]께서 네게 무엇을 요구하시느냐? 오직 {주} 너의 [하나님]을 두려워하고 그분의 모든 길로 행하고 그분을 사랑하며 네 마음을 다하고 네 혼을 다하여 {주} 너의 [하나님]을 섬기며,",
+      "hkjv2_alignment": "full_verse_fallback",
+      "hkjv2_ranges": [
+        [
+          0,
+          123
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q33",
@@ -1156,9 +1484,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "full",
-      "source_quote": "너희는 주께서 너희를 위하여 행하신 그 큰 일을 생각하고 오직 그를 경외하며, 너희 마음을 다하여 진리로 그 분을 섬기라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 주께서 너희를 위하여 얼마나 큰 일을 행하셨는지를 생각하고, 오직 주를 두려워하고 너희 마음을 다하여 진리로 그분을 섬기라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희는 주께서 너희를 위하여 행하신 그 큰 일을 생각하고 오직 그를 경외하며, 너희 마음을 다하여 진리로 그 분을 섬기라",
+      "hkjv2_quote": "너희는 {주}께서 너희를 위하여 얼마나 큰 일을 행하셨는지를 생각하고, 오직 주를 두려워하고 너희 마음을 다하여 진리로 그분을 섬기라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q34",
@@ -1168,9 +1506,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "full",
-      "source_quote": "주와 더불어 용서하심이 있으니 주는 경외함을 받으심이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 용서하심이 주께 있으니 주께서는 두려워함을 받으시리이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주와 더불어 용서하심이 있으니 주는 경외함을 받으심이라",
+      "hkjv2_quote": "그러나 용서하심이 주께 있으니 주께서는 두려워함을 받으시리이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q35",
@@ -1180,9 +1528,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "full",
-      "source_quote": "이는 땅의 모든 백성으로 주의 손이 능력있으심을 알게 하려는 것이며 너희로 너희 하나님 주를 영원히 경외하게 하려 함이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 땅의 모든 백성으로 주의 손이 강력하심을 알게 하려는 것이며 너희로 주 너희 하나님을 영원히 두려워하게 하려 함이라.\" 하더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이는 땅의 모든 백성으로 주의 손이 능력있으심을 알게 하려는 것이며 너희로 너희 하나님 주를 영원히 경외하게 하려 함이라",
+      "hkjv2_quote": "이는 땅의 모든 백성으로 {주}의 손이 강력하심을 알게 하려는 것이며 너희로 {주} 너희 [하나님]을 영원히 두려워하게 하려 함이라.\" 하더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          80
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q36",
@@ -1192,9 +1550,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "partial",
-      "source_quote": "큰 음성으로 말하기를 “하나님을 경외하며 그 분께 영광을 돌리라. 이는 그 분의 심판의 때가 이르렀음이라”",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "큰 음성으로 말하기를 \"하나님을 두려워하며 그분께 영광을 돌리라. 이는 그분의 심판의 때가 이르렀음이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "큰 음성으로 말하기를 “하나님을 경외하며 그 분께 영광을 돌리라. 이는 그 분의 심판의 때가 이르렀음이라”",
+      "hkjv2_quote": "큰 음성으로 말하기를 \"[하나님]을 두려워하며 그분께 영광을 돌리라. 이는 그분의 심판의 때가 이르렀음이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q37",
@@ -1204,9 +1572,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "partial",
-      "source_quote": "주의 경외함 속에서 주의 거룩한 성전을 향하여 내가 경배하리이다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함으로 주의 거룩한 성전을 향하여 경배하리이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주의 경외함 속에서 주의 거룩한 성전을 향하여 내가 경배하리이다",
+      "hkjv2_quote": "주를 두려워함으로 주의 거룩한 성전을 향하여 경배하리이다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q38",
@@ -1216,9 +1594,19 @@
       "verse": 11,
       "end_verse": 11,
       "scope": "full",
-      "source_quote": "경외함으로 주를 섬기고 떨림으로 즐거워하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "두려움으로 주를 섬기고 떨림으로 즐거워하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "경외함으로 주를 섬기고 떨림으로 즐거워하라",
+      "hkjv2_quote": "두려움으로 {주}를 섬기고 떨림으로 즐거워하라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q39",
@@ -1228,9 +1616,19 @@
       "verse": 20,
       "end_verse": 20,
       "scope": "partial",
-      "source_quote": "두려워 말라. 하나님께서 강림하심은 너희를 시험하고 그의 경외함이 너희 앞에 있게 하여 너희로 범죄하지 않게 하려 하심이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "두려워 말라. 하나님께서 내려오심은 너희를 시험하시고 그를 두려워함이 너희 얼굴 앞에 있게 하여 너희로 죄를 짓지 않게 하려 하심이라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "두려워 말라. 하나님께서 강림하심은 너희를 시험하고 그의 경외함이 너희 앞에 있게 하여 너희로 범죄하지 않게 하려 하심이니라",
+      "hkjv2_quote": "두려워 말라. [하나님]께서 내려오심은 너희를 시험하시고 그를 두려워함이 너희 얼굴 앞에 있게 하여 너희로 죄를 짓지 않게 하려 하심이라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          15,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q40",
@@ -1240,9 +1638,19 @@
       "verse": 3,
       "end_verse": 3,
       "scope": "partial",
-      "source_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 이여",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람을 다스리는 자는 공의로워야 하며 하나님을 두려워함으로 다스려야 하는도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람을 공의로 다스리는 이 하나님을 경외함으로 다스리는 이여",
+      "hkjv2_quote": "사람을 다스리는 자는 공의로워야 하며 [하나님]을 두려워함으로 다스려야 하는도다",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          45,
+          89
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q41",
@@ -1252,9 +1660,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "너희는 주를 경외하고 충의와 성심으로 이 일을 행하라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 주를 두려워함으로, 신실하게 또 온전한 마음으로 그같이 행하라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "너희는 주를 경외하고 충의와 성심으로 이 일을 행하라",
+      "hkjv2_quote": "너희는 {주}를 두려워함으로, 신실하게 또 온전한 마음으로 그같이 행하라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          18,
+          58
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q42",
@@ -1264,9 +1682,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "partial",
-      "source_quote": "하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗이 하자",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗이 하자",
+      "hkjv2_quote": "[하나님]을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          37,
+          93
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q43",
@@ -1276,9 +1704,19 @@
       "verse": 11,
       "end_verse": 11,
       "scope": "partial",
-      "source_quote": "자기를 경외하는 자들에게서와 그의 자비를 바라는 자들에게서 기쁨을 취하시도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "자기를 두려워하는 자들과 그의 자비를 바라는 자들에게서 기쁨을 취하시는도다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "자기를 경외하는 자들에게서와 그의 자비를 바라는 자들에게서 기쁨을 취하시도다",
+      "hkjv2_quote": "자기를 두려워하는 자들과 그의 자비를 바라는 자들에게서 기쁨을 취하시는도다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          7,
+          48
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q44",
@@ -1288,9 +1726,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "마치 아비가 자식을 불쌍히 여김같이 주께서도 자기를 경외하는 자들을 불쌍히 여기시나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "아버지가 자식을 불쌍히 여김같이 주께서도 자기를 두려워하는 자들을 불쌍히 여기시나니,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "마치 아비가 자식을 불쌍히 여김같이 주께서도 자기를 경외하는 자들을 불쌍히 여기시나니",
+      "hkjv2_quote": "아버지가 자식을 불쌍히 여김같이 {주}께서도 자기를 두려워하는 자들을 불쌍히 여기시나니,",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q45",
@@ -1300,9 +1748,19 @@
       "verse": 35,
       "end_verse": 35,
       "scope": "full",
-      "source_quote": "어느 나라에서나 자기를 경외하고 의를 행하는 사람을 받아 주신다는 것이라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "어느 민족에서나 자기를 두려워하고 의를 행하는 사람은 받아 주신다는 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "어느 나라에서나 자기를 경외하고 의를 행하는 사람을 받아 주신다는 것이라",
+      "hkjv2_quote": "어느 민족에서나 자기를 두려워하고 의를 행하는 사람은 받아 주신다는 것이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          42
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q46",
@@ -1312,9 +1770,19 @@
       "verse": 17,
       "end_verse": 17,
       "scope": "partial",
-      "source_quote": "그러나 주의 자비는 자기를 경외하는 자들 위에 영원부터 영원까지 이르며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 주의 자비는 그를 두려워하는 자들 위에 영원부터 영원까지 이르며",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러나 주의 자비는 자기를 경외하는 자들 위에 영원부터 영원까지 이르며",
+      "hkjv2_quote": "그러나 {주}의 자비는 그를 두려워하는 자들 위에 영원부터 영원까지 이르며",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q47",
@@ -1324,9 +1792,19 @@
       "verse": 50,
       "end_verse": 50,
       "scope": "full",
-      "source_quote": "주의 자비가 주를 경외하는 자들에게 대대로 있도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주의 자비가 주를 두려워하는 자들에게 대대로 있도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주의 자비가 주를 경외하는 자들에게 대대로 있도다",
+      "hkjv2_quote": "주의 자비가 주를 두려워하는 자들에게 대대로 있도다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          29
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q48",
@@ -1336,9 +1814,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "주를 찬양하라. 주를 경외하는 사람과 그의 계명을 크게 기뻐하는 사람은 복이 있도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 주를 찬양하라. 주를 두려워하고 그의 계명들을 크게 기뻐하는 사람은 복이 있나니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 찬양하라. 주를 경외하는 사람과 그의 계명을 크게 기뻐하는 사람은 복이 있도다",
+      "hkjv2_quote": "너희는 {주}를 찬양하라. {주}를 두려워하고 그의 계명들을 크게 기뻐하는 사람은 복이 있나니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          52
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q49",
@@ -1348,9 +1836,19 @@
       "verse": 26,
       "end_verse": 26,
       "scope": "partial",
-      "source_quote": "주를 경외함에는 견고한 신뢰가 있나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워하는 것에는 견고한 신뢰가 있으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함에는 견고한 신뢰가 있나니",
+      "hkjv2_quote": "{주}를 두려워하는 것에는 견고한 신뢰가 있으니",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q50",
@@ -1360,9 +1858,19 @@
       "verse": 6,
       "end_verse": 6,
       "scope": "partial",
-      "source_quote": "주를 경외함으로 악에서 떠나게 되느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워함으로 악에서 떠나게 되느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주를 경외함으로 악에서 떠나게 되느니라",
+      "hkjv2_quote": "{주}를 두려워함으로 악에서 떠나게 되느니라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q51",
@@ -1372,9 +1880,19 @@
       "verse": 16,
       "end_verse": 16,
       "scope": "partial",
-      "source_quote": "그 때에 주를 경외하는 자들이 종종 서로 말하나니 주께서는 경청하시며 그것을 들으시며",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그때에 주를 두려워하는 자들이 종종 서로 말하니 주께서 경청하시고 그것을 들으셨으며",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그 때에 주를 경외하는 자들이 종종 서로 말하나니 주께서는 경청하시며 그것을 들으시며",
+      "hkjv2_quote": "그때에 {주}를 두려워하는 자들이 종종 서로 말하니 {주}께서 경청하시고 그것을 들으셨으며",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q52",
@@ -1384,9 +1902,23 @@
       "verse": 12,
       "end_verse": 13,
       "scope": "partial",
-      "source_quote": "그들의 두려워하는 것을 너희는 두려워하지 말며 만군의 주 그를 너희가 거룩하다 하고, 그로 너희의 두려워하며 놀랄 자를 삼으라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "너희는 그들의 두려워하는 것을 두려워 말며 무서워 말라…만군의 주 그분을 거룩하게 하고 그로 너희의 두려움이 되게 하며, 그로 너희의 무서움이 되게 하라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그들의 두려워하는 것을 너희는 두려워하지 말며 만군의 주 그를 너희가 거룩하다 하고, 그로 너희의 두려워하며 놀랄 자를 삼으라",
+      "hkjv2_quote": "너희는 그들의 두려워하는 것을 두려워 말며 무서워 말라…만군의 {주} 그분을 거룩하게 하고 그로 너희의 두려움이 되게 하며, 그로 너희의 무서움이 되게 하라",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          42,
+          72
+        ],
+        [
+          82,
+          138
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q53",
@@ -1396,9 +1928,19 @@
       "verse": 19,
       "end_verse": 19,
       "scope": "full",
-      "source_quote": "주께서는 자기를 경외하는 자들의 욕구를 이루어 주시며 그는 또한 그들의 부르짖음을 들으시고 그들을 구원하시리로다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그가 자기를 두려워하는 자들의 소원을 이루실 것이요, 그가 또 그들의 부르짖음을 들으시고 그들을 구원하시리로다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주께서는 자기를 경외하는 자들의 욕구를 이루어 주시며 그는 또한 그들의 부르짖음을 들으시고 그들을 구원하시리로다",
+      "hkjv2_quote": "그가 자기를 두려워하는 자들의 소원을 이루실 것이요, 그가 또 그들의 부르짖음을 들으시고 그들을 구원하시리로다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          62
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q54",
@@ -1408,9 +1950,19 @@
       "verse": 27,
       "end_verse": 27,
       "scope": "full",
-      "source_quote": "주의 경외는 날들을 늘려주나 악인의 연수는 짧아 지느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주를 두려워하면 장수하려니와, 악인의 연수는 짧아지리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주의 경외는 날들을 늘려주나 악인의 연수는 짧아 지느니라",
+      "hkjv2_quote": "{주}를 두려워하면 장수하려니와, 악인의 연수는 짧아지리라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          33
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q55",
@@ -1420,9 +1972,19 @@
       "verse": 11,
       "end_verse": 11,
       "scope": "full",
-      "source_quote": "오 주여, 주의 길을 내게 가르쳐 주소서. 내가 주의 진리 안에서 행하리니 내 마음이 하나되어 주를 경외하게 하소서",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "오 주여, 주의 길을 내게 가르치소서. 내가 주의 진리 안에서 행하리니 내 마음을 모으사 주의 이름을 두려워하게 하소서.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "오 주여, 주의 길을 내게 가르쳐 주소서. 내가 주의 진리 안에서 행하리니 내 마음이 하나되어 주를 경외하게 하소서",
+      "hkjv2_quote": "오 {주}여, 주의 길을 내게 가르치소서. 내가 주의 진리 안에서 행하리니 내 마음을 모으사 주의 이름을 두려워하게 하소서.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          69
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -2204,6 +2766,7 @@
     "43쪽 사무엘상 15:24의 발언자 '사무엘'은 교재 원문 유지. 발언자는 사울인 것으로 검수 표시.",
     "47쪽의 사무엘하 23:4 인용은 본문 내용상 23:3으로 연결하고 교재 표기를 보존. 46쪽 신명기 10:12-17 중 직접 인용은 12절 일부로 지정하고 '서원' 표현은 원문 유지 후 한킹2 대조 필요.",
     "42쪽 '두려워 말라' 약 50회는 교재의 서술이며 실제 한킹2 빈도 미검증.",
-    "57번은 6가지 중 5가지, 59번은 11가지 중 10가지를 답할 수 있게 설정. 59번 장수는 예외 없는 개인적 약속으로 해석하지 않음."
+    "57번은 6가지 중 5가지, 59번은 11가지 중 10가지를 답할 수 있게 설정. 59번 장수는 예외 없는 개인적 약속으로 해석하지 않음.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }

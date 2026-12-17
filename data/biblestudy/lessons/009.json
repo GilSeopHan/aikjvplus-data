@@ -788,9 +788,19 @@
       "verse": 9,
       "end_verse": 9,
       "scope": "partial",
-      "source_quote": "네가 네 입으로 주 예수를 고백하고",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "네가 네 입으로 주 예수를 시인하고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "네가 네 입으로 주 예수를 고백하고",
+      "hkjv2_quote": "네가 네 입으로 [주 예수]를 시인하고",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          21
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q02",
@@ -800,9 +810,19 @@
       "verse": 1,
       "end_verse": 1,
       "scope": "full",
-      "source_quote": "주께서 내 주께 말씀하시기를 내가 네 원수들을 네 발등상으로 만들 때까지 너는 내 오른편에 앉으라 하셨도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "다윗의 시.\n주께서 내 주께 말씀하시기를 \"내가 네 원수들을 네 발판으로 삼을 때까지 너는 나의 오른편에 앉아 있으라.\" 하셨나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주께서 내 주께 말씀하시기를 내가 네 원수들을 네 발등상으로 만들 때까지 너는 내 오른편에 앉으라 하셨도다",
+      "hkjv2_quote": "[다윗의 시.]\n{주}께서 내 [주]께 말씀하시기를 \"내가 네 원수들을 네 발판으로 삼을 때까지 너는 나의 오른편에 앉아 있으라.\" 하셨나이다.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          80
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q03",
@@ -812,9 +832,19 @@
       "verse": 14,
       "end_verse": 14,
       "scope": "partial",
-      "source_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그 이름을 임마누엘이라 하리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "보라, 한 처녀가 임신하여 아들을 낳으리니 그 이름을 임마누엘이라 하리라",
+      "hkjv2_quote": "보라, 한 처녀가 임신하여 한 아들을 낳으리니 그의 이름을 임마누엘이라 하리라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q04",
@@ -824,9 +854,19 @@
       "verse": 6,
       "end_verse": 7,
       "scope": "full",
-      "source_quote": "이는 우리에게 한 아기가 태어났고 우리에게 한 아들이 주어졌으니 정부가 그의 어깨 위에 있을 것이요 그의 이름은 놀라운 이라, 의논자라, 전능하신 하나님이라, 영원하신 아버지라, 평강의 왕이라 불리울 것이라. 그의 정부와 평강의 증가함이 다윗의 보좌 위에서 된 그의 나라에서 바르게 세우고 지금부터 영원까지 공의와 정의로 그것을 굳게 세우는데 끝이 없으리라. 만군의 주의 열성이 이것을 이행하시리라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "이는 우리에게 한 아이가 태어났고 우리에게 한 아들이 주어졌음이니, 정부가 그의 어깨 위에 있을 것이요, 그의 이름은 경이로운 분이라, 상담자라, 능하신 하나님이라, 영원하신 아버지라, 화평의 통치자라 불리리라. 그의 정부와 화평의 증가함이 다윗의 보좌와 그의 왕국 위에 바르게 세워지고, 지금부터 영원까지 공의와 정의로 그것을 굳게 세우는 데 끝이 없으리라. 만군의 주의 열성이 이것을 실행하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "이는 우리에게 한 아기가 태어났고 우리에게 한 아들이 주어졌으니 정부가 그의 어깨 위에 있을 것이요 그의 이름은 놀라운 이라, 의논자라, 전능하신 하나님이라, 영원하신 아버지라, 평강의 왕이라 불리울 것이라. 그의 정부와 평강의 증가함이 다윗의 보좌 위에서 된 그의 나라에서 바르게 세우고 지금부터 영원까지 공의와 정의로 그것을 굳게 세우는데 끝이 없으리라. 만군의 주의 열성이 이것을 이행하시리라",
+      "hkjv2_quote": "이는 우리에게 한 아이가 태어났고 우리에게 한 아들이 주어졌음이니, 정부가 그의 어깨 위에 있을 것이요, 그의 이름은 [경이로운 분]이라, [상담자]라, 능하신 [하나님]이라, 영원하신 [아버지]라, [화평의 통치자]라 불리리라. 그의 정부와 화평의 증가함이 다윗의 보좌와 그의 왕국 위에 바르게 세워지고, 지금부터 영원까지 공의와 정의로 그것을 굳게 세우는 데 끝이 없으리라. 만군의 {주}의 열성이 이것을 실행하시리라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          236
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q05",
@@ -836,9 +876,19 @@
       "verse": 30,
       "end_verse": 30,
       "scope": "full",
-      "source_quote": "나와 아버지는 하나이니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나와 나의 아버지는 하나니라.\"고 하시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나와 아버지는 하나이니라",
+      "hkjv2_quote": "나와 나의 [아버지]는 하나니라.\"고 하시니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q06",
@@ -848,9 +898,19 @@
       "verse": 2,
       "end_verse": 2,
       "scope": "full",
-      "source_quote": "그러나 베들레헴 에브라타야 네가 비록 유다의 수천 가운데서 작을지라도 그가 네게서 내게로 나와 이스라엘의 통치자가 되리라. 그의 나오심은 옛부터 영원부터였느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그러나 너 베들레헴 에프라타야, 네가 비록 유다의 수천 가운데서 작을지라도 이스라엘을 통치할 자가 너로부터 내게로 나오리라. 그의 나오심은 예로부터요, 영원부터였느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그러나 베들레헴 에브라타야 네가 비록 유다의 수천 가운데서 작을지라도 그가 네게서 내게로 나와 이스라엘의 통치자가 되리라. 그의 나오심은 옛부터 영원부터였느니라",
+      "hkjv2_quote": "그러나 너 베들레헴 에프라타야, 네가 비록 유다의 수천 가운데서 작을지라도 이스라엘을 통치할 자가 너로부터 내게로 나오리라. 그의 나오심은 예로부터요, 영원부터였느니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q07",
@@ -860,9 +920,19 @@
       "verse": 14,
       "end_verse": 14,
       "scope": "full",
-      "source_quote": "하나님이 모세에게 말씀하시기를 “나는 곧 나니라.” 하시고 또 말씀하시기를 “너는 이스라엘의 자손들에게 이같이 말하라. 스스로 계신 분이 나를 너희에게 보내셨다 하라” 하시고",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님께서 모세에게 말씀하시기를 \"나는 곧 나니라.\" 하시고, 또 말씀하시기를 \"너는 이스라엘 자손들에게 이같이 말할지니 ‘나이신 분께서 나를 너희에게 보내셨다.’하라.\" 하시니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님이 모세에게 말씀하시기를 “나는 곧 나니라.” 하시고 또 말씀하시기를 “너는 이스라엘의 자손들에게 이같이 말하라. 스스로 계신 분이 나를 너희에게 보내셨다 하라” 하시고",
+      "hkjv2_quote": "[하나님]께서 모세에게 말씀하시기를 *\"{나는 곧 나니라}.\"* 하시고, 또 말씀하시기를 \"너는 이스라엘 자손들에게 이같이 말할지니 ‘{나이신 분}께서 나를 너희에게 보내셨다.’하라.\" 하시니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          109
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q08",
@@ -872,9 +942,19 @@
       "verse": 58,
       "end_verse": 58,
       "scope": "full",
-      "source_quote": "예수께서 그들에게 말씀하시기를 “진실로 진실로 내가 너희에게 말하노니, 아브라함이 나기 전부터 나는 있느니라”",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "예수께서 그들에게 말씀하시기를 \"진실로 진실로 내가 너희에게 말하노니, 아브라함이 나기 전부터 나는 있느니라.\"고 하시니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수께서 그들에게 말씀하시기를 “진실로 진실로 내가 너희에게 말하노니, 아브라함이 나기 전부터 나는 있느니라”",
+      "hkjv2_quote": "[예수]께서 그들에게 말씀하시기를 \"진실로 진실로 내가 너희에게 말하노니, 아브라함이 나기 전부터 나는 있느니라.\"고 하시니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          71
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q09",
@@ -884,9 +964,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "예수께서 그들의 믿음을 보시고 그 중풍병자에게 말씀하시기를 “아이야, 네 죄들이 용서 받았느니라”",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "예수께서 그들의 믿음을 보시고 그 중풍병자에게 말씀하시기를 \"아들아, 네 죄들이 용서받았느니라.\"고 하시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수께서 그들의 믿음을 보시고 그 중풍병자에게 말씀하시기를 “아이야, 네 죄들이 용서 받았느니라”",
+      "hkjv2_quote": "[예수]께서 그들의 믿음을 보시고 그 중풍병자에게 말씀하시기를 \"아들아, 네 죄들이 용서받았느니라.\"고 하시더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          63
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q10",
@@ -896,9 +986,19 @@
       "verse": 7,
       "end_verse": 7,
       "scope": "full",
-      "source_quote": "어찌하여 이 사람이 그처럼 하나님을 모독하는 말을 하는가? 하나님 한 분외에 누가 죄들을 용서할 수 있단 말인가?",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "\"어찌하여 이 사람이 그처럼 하나님을 모독하는 말을 하는가? 하나님 한 분 외에 누가 죄들을 용서할 수 있단 말인가?\"라고 하더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "어찌하여 이 사람이 그처럼 하나님을 모독하는 말을 하는가? 하나님 한 분외에 누가 죄들을 용서할 수 있단 말인가?",
+      "hkjv2_quote": "\"어찌하여 이 사람이 그처럼 하나님을 모독하는 말을 하는가? [하나님] 한 분 외에 누가 죄들을 용서할 수 있단 말인가?\"라고 하더라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q11",
@@ -909,8 +1009,18 @@
       "end_verse": 18,
       "scope": "partial",
       "source_quote": "하늘과 땅에 있는 모든 권세를 나에게 주셨도다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하늘과 땅에 있는 모든 권세를 나에게 주셨도다",
+      "hkjv2_quote": "하늘과 땅에 있는 모든 권세를 나에게 주셨도다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q12",
@@ -920,9 +1030,19 @@
       "verse": 38,
       "end_verse": 38,
       "scope": "partial",
-      "source_quote": "주여, 내가 믿나이다.",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "주여, 내가 믿나이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "주여, 내가 믿나이다.",
+      "hkjv2_quote": "[주]여, 내가 믿나이다",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          16,
+          29
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q13",
@@ -932,9 +1052,19 @@
       "verse": 8,
       "end_verse": 8,
       "scope": "partial",
-      "source_quote": "사탄아, 내 뒤로 물러가라. 기록되었으되 ‘너는 주 너의 하나님께 경배하고 오직 그 분만을 섬기라.’고 하였느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사탄아, 내 뒤로 물러가라. 기록되었으되 ‘너는 주 너의 하나님께 경배하고 오직 그분만을 섬기라.’고 하였느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사탄아, 내 뒤로 물러가라. 기록되었으되 ‘너는 주 너의 하나님께 경배하고 오직 그 분만을 섬기라.’고 하였느니라",
+      "hkjv2_quote": "*사탄아, 내 뒤로 물러가라.* 기록되었으되 ‘너는 [주] 너의 [하나님]께 경배하고 오직 그분만을 섬기라.’고 하였느니라",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          24,
+          92
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q14",
@@ -944,9 +1074,19 @@
       "verse": 28,
       "end_verse": 28,
       "scope": "partial",
-      "source_quote": "나의 주님이시며 나의 하나님이시니이다.",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "나의 주, 나의 하나님이여",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "나의 주님이시며 나의 하나님이시니이다.",
+      "hkjv2_quote": "나의 주, 나의 [하나님]이여",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          38
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q15",
@@ -956,9 +1096,19 @@
       "verse": 4,
       "end_verse": 4,
       "scope": "full",
-      "source_quote": "거룩의 영으로는 죽은 자 가운데서 부활하여 능력으로 하나님의 아들로 공포되셨으니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "거룩의 영으로는 죽은 자들로부터 부활하여 능력으로 하나님의 아들로 선포되셨으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "거룩의 영으로는 죽은 자 가운데서 부활하여 능력으로 하나님의 아들로 공포되셨으니",
+      "hkjv2_quote": "거룩의 영으로는 죽은 자들로부터 부활하여 능력으로 [하나님]의 [아들]로 선포되셨으니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          47
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q16",
@@ -968,9 +1118,19 @@
       "verse": 2,
       "end_verse": 2,
       "scope": "partial",
-      "source_quote": "그의 나오심은 옛부터 영원부터였느니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "그의 나오심은 예로부터요, 영원부터였느니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "그의 나오심은 옛부터 영원부터였느니라",
+      "hkjv2_quote": "그의 나오심은 예로부터요, 영원부터였느니라",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          70,
+          93
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q17",
@@ -980,9 +1140,19 @@
       "verse": 8,
       "end_verse": 8,
       "scope": "full",
-      "source_quote": "예수 그리스도는 어제나 오늘이나 영원토록 동일하시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "예수 그리스도는 어제나 오늘이나 영원토록 동일하시니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "예수 그리스도는 어제나 오늘이나 영원토록 동일하시니라",
+      "hkjv2_quote": "[예수 그리스도]는 어제나 오늘이나 영원토록 동일하시니라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          32
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q18",
@@ -992,9 +1162,19 @@
       "verse": 24,
       "end_verse": 24,
       "scope": "partial",
-      "source_quote": "하나님의 거룩한 분이시니라",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "하나님의 거룩한 분이시니이다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "하나님의 거룩한 분이시니라",
+      "hkjv2_quote": "[하나님]의 [거룩한 분]이시니이다",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          89,
+          108
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q19",
@@ -1004,9 +1184,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "사람이 친구들을 위하여 자기 생명을 내어놓는 것보다 더 위대한 사랑은 없나니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "사람이 친구들을 위하여 자기 생명을 내어 놓는 것보다 더 위대한 사랑은 없나니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "사람이 친구들을 위하여 자기 생명을 내어놓는 것보다 더 위대한 사랑은 없나니",
+      "hkjv2_quote": "사람이 친구들을 위하여 자기 생명을 내어 놓는 것보다 더 위대한 사랑은 없나니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q20",
@@ -1016,9 +1206,19 @@
       "verse": 5,
       "end_verse": 5,
       "scope": "full",
-      "source_quote": "우리가 행한 의로운 행위에 의하지 않고 그의 자비하심에 따라 우리를 구원하시되, 중생의 씻음과 성령의 새롭게 하심으로 하셨으니",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "우리가 행한 의로운 행위에 의하지 않고 그의 자비하심에 따라 중생의 씻음과 성령의 새롭게 하심으로 우리를 구원하셨으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "우리가 행한 의로운 행위에 의하지 않고 그의 자비하심에 따라 우리를 구원하시되, 중생의 씻음과 성령의 새롭게 하심으로 하셨으니",
+      "hkjv2_quote": "우리가 행한 의로운 행위에 의하지 않고 그의 자비하심에 따라 중생의 씻음과 [성령]의 새롭게 하심으로 우리를 구원하셨으니",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     },
     {
       "id": "q21",
@@ -1028,9 +1228,19 @@
       "verse": 13,
       "end_verse": 13,
       "scope": "full",
-      "source_quote": "우리는 신실하지 못하여도 그는 항상 신실하시니, 그는 스스로를 부인하실 수 없으리로다",
-      "verification": "pending_app_db",
-      "render": "app_hkjv2"
+      "source_quote": "우리가 믿지 아니하여도 그는 항상 신실하시니, 그는 스스로를 부인하실 수 없음이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "textbook_quote": "우리는 신실하지 못하여도 그는 항상 신실하시니, 그는 스스로를 부인하실 수 없으리로다",
+      "hkjv2_quote": "우리가 믿지 아니하여도 그는 항상 신실하시니, 그는 스스로를 부인하실 수 없음이라.",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          46
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
     }
   ],
   "review": [
@@ -1752,6 +1962,7 @@
     "72쪽 전능하심 참조 마태복음 28:19는 원문대로 보존. 해당 권세 선언의 직접 구절은 마태복음 28:18(본문 10항)임.",
     "67쪽 다섯 명칭 중 평강의 왕은 인용문에 있으나 개별 항목은 A–D까지만 있음. 원문 구조 유지. 영원하신 아버지 칭호를 성부와 성자의 위격 동일시로 해석하지 않음.",
     "출애굽기 3:14, 시편 110:1 및 이사야 9:6-7 구판 인용 표현은 원문 대조용이며 앱 한킹2 최종 본문으로 교체.",
-    "81–90번 복습 문제 및 해답은 원문 기반 AI 초안. 86번 연속 성구는 범위 표기로 정규화."
+    "81–90번 복습 문제 및 해답은 원문 기반 AI 초안. 86번 연속 성구는 범위 표기로 정규화.",
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
   ]
 }
