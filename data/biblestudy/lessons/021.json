@@ -1,0 +1,1509 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-021",
+  "lesson_no": 21,
+  "category_id": 2,
+  "category": "그리스도",
+  "title": "그리스도의 중보사역",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157
+    ],
+    "images": [
+      "26660.webp",
+      "26661.webp",
+      "26662.webp",
+      "26663.webp",
+      "26664.webp",
+      "26665.webp",
+      "26666.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "151-152",
+      "text": "그리스도께서는 오늘날 무엇을 하고 계신가? 그리스도는 가장 중요한 과업의 하나인 죄사함 받은 자들을 위한 처소 준비에 자신의 시간을 쓰고 계신다. 『{{q01}}』(요한복음 14:2).\n그 사역과 더불어 예수님은 실제로 중보의 사역을 하고 계신다. 『{{q02}}』(히브리서 7:25). 『{{q03}}』(히브리서 9:24).\n제사장은 중보자이다. 범죄한 죄인들을 대신하여 반드시 하나님 한 분과만 중보를 하시는 분이다. 레위기 4:16-18에 보면 제사장은 희생의 피를 가지고 하나님 앞에 속죄제를 드려야 했다. 욥의 간구는 중보자, 즉 자기의 날에 판결자를 얻는 것이었다. 『{{q04}}』(욥기 9:33).\n우리는 베들레헴과 갈보리에 대하여 하나님께 감사해야 하며 또한 하나님의 우편에서 우리를 대신하여 지금도 변호하시는 주님께 감사해야 한다. 우리의 대제사장께서는 날마다 우리를 대신하여 아버지 하나님께 서원하고 계신 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 14:2",
+          "start": 92,
+          "end": 101,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "히브리서 7:25",
+          "start": 149,
+          "end": 158,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 7,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "히브리서 9:24",
+          "start": 171,
+          "end": 180,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "레위기 4:16-18",
+          "start": 236,
+          "end": 247,
+          "book": "레위기",
+          "book_no": 3,
+          "chapter": 4,
+          "start_verse": 16,
+          "end_verse": 18
+        },
+        {
+          "display_text": "욥기 9:33",
+          "start": 333,
+          "end": 340,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 9,
+          "start_verse": 33,
+          "end_verse": 33
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 그리스도의 구속사역은 지상에서 완수하셨다.",
+      "pages": "152",
+      "text": "십자가 위에서 예수님은 『{{q05}}』고 말씀하셨다(요한복음 19:30). 구원은 완전히 이루어진 것이다. 죄는 십자가에서 온전하게 처리되었다. 예수님은 죄로 인하여서는 다시는 죽으실 필요가 없다. 히브리서 9:24-28은 날마다 미사를 드리는 카톨릭의 죄와 과오를 보여 주고 있다. 카톨릭 신자들은 미사를 드릴 때마다 갈보리를 재현하고 있는 것이다. 우리는 그러한 행위가 성경에 대한 모독이기에 참람으로 알고 깊이 숙고해야 할 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 19:30",
+          "start": 30,
+          "end": 40,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 19,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "히브리서 9:24-28",
+          "start": 112,
+          "end": 124,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 24,
+          "end_verse": 28
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 그리스도께서는 제사장이 되는 조건을 갖추셨다.",
+      "pages": "152-153",
+      "text": "A. 그 분은 사람 가운데서 택함을 받으셨다. 『{{q06}}』(히브리서 5:1).\nB. 그 분은 기름부음을 받았고 그 과업을 위하여 택함을 받았다. 『{{q07}}』(히브리서 3:2).\nC. 그 과업을 위하여 하나님의 부르심을 받았다. 『{{q08}}』(히브리서 5:4-5).\nD. 그 분은 하나님의 일에 성실하셨다. 『{{q09}}』(히브리서 2:17).\nE. 그 분은 죄를 위하여 예물과 속죄하는 제사로 자신을 드렸다(히브리서 5:1).",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 5:1",
+          "start": 36,
+          "end": 44,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "히브리서 3:2",
+          "start": 94,
+          "end": 102,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 3,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "히브리서 5:4-5",
+          "start": 143,
+          "end": 153,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 4,
+          "end_verse": 5
+        },
+        {
+          "display_text": "히브리서 2:17",
+          "start": 189,
+          "end": 198,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "히브리서 5:1",
+          "start": 237,
+          "end": 245,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 1
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 그리스도는 아론의 계열을 좇아 대제사장이 되셨다.",
+      "pages": "153",
+      "text": "예수님께서는 지상에서는 결코 제사장으로 일을 하지 않으셨으며 지성소에 들어가시지 않으셨다.\nA. 두 분 (모두) 사람들 앞에서 속죄제를 드렸다. 예수님은 갈보리에서 공개적으로 자신을 제물로 드렸다.\nB. 두 분 다 인간을 위하여 하나님의 임재 가운데서 나타나셨다.\nC. 두 분은 인간들을 축복하기 위하여 오셨다. 그러나 아론은 인간으로서 죽었고 예수님은 하나님으로서 우리를 위하여 중보하시기 위하여 영원히 살아 계신다. 이런 점에서는 예수님은 영원한 제사장으로서 멜키세덱을 좇은 것이다(히브리서 5:6).",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 5:6",
+          "start": 272,
+          "end": 280,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 그리스도께서는 갈보리에서 자신을 희생제물로 드렸다.",
+      "pages": "153-154",
+      "text": "우리가 아직 죄인이었을 때 주님은 우리를 위하여 돌아가셨다. 그 분은 수치의 십자가를 가려주는 것도 없는 예루살렘에서 돌아가셨다.\n그 분의 희생은\nA. 자발적으로 목숨을 내놓으셨다(히브리서 10:5-10).\nB. 대속하여(히브리서 7:24-28) 나를 위하여 돌아가셨다.\nC. 그 분은 흠없고 전혀 죄 없는 어린 양이었다(히브리서 9:14).\nD. 피로써(히브리서 9:12) 자신의 피, 하나님의 피로써 드렸다(사도행전 20:28).\nE. 하나님 아버지께서 기쁨으로 받아들이셨다(히브리서 13:20-21). 아버지의 의가 충족되었다.\nF. 최종적인 것이었다(히브리서 7:27). 갈보리의 재현은 더 이상 불필요했다.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 10:5-10",
+          "start": 101,
+          "end": 113,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 10,
+          "start_verse": 5,
+          "end_verse": 10
+        },
+        {
+          "display_text": "히브리서 7:24-28",
+          "start": 124,
+          "end": 136,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 7,
+          "start_verse": 24,
+          "end_verse": 28
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 180,
+          "end": 189,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "히브리서 9:12",
+          "start": 199,
+          "end": 208,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "사도행전 20:28",
+          "start": 230,
+          "end": 240,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 20,
+          "start_verse": 28,
+          "end_verse": 28
+        },
+        {
+          "display_text": "히브리서 13:20-21",
+          "start": 268,
+          "end": 281,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 13,
+          "start_verse": 20,
+          "end_verse": 21
+        },
+        {
+          "display_text": "히브리서 7:27",
+          "start": 312,
+          "end": 321,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 7,
+          "start_verse": 27,
+          "end_verse": 27
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 그리스도께서는 지금도 우리를 위하여 하나님의 임재하신 곳에 함께 하신다.",
+      "pages": "154-155",
+      "text": "A. 장소－하늘\n히브리서 9:1-8은 제사장의 책무에 대하여 말하고 있다. 『{{q10}}』(히브리서 9:11-12). 『{{q11}}』(히브리서 9:24)(사도행전 7:55 참조)\nB. 누구를 위함인가?\n『{{q12}}』(히브리서 9:24). 히브리서 7:24-25에는 『{{q13}}』라고 했다.\nC. 우리를 위한 그 분의 변호의 근거는 그 분의 피이다.\n『{{q14}}』(히브리서 9:12). 요한복음 17:1-26에서 예수님은 성취하신 일에 대하여 말씀하고 계신다(대제사장다운 기도).\nD. 실제적인 변호\n1) 필요에 따라 성도들에게 주신 은혜를 위하여(고린도후서 12:9).\n2) 위약한 자들에게 강건을 주시기 위하여(요한복음 17:11).\n3) 우리를 죄와 시험에서 보존하여 주시도록(요한복음 17:11).\n4) 우리가 우리 죄를 자백하면 용서해 주시도록(요한일서 1:1-9).\n5) 그리스도를 증거할 수 있는 권능을 주시도록(사도행전 1:8).\n6) 우리로 하여금 그리스도의 형상을 본받게 하도록(로마서 8:29).\nE. 변호의 목적\n1) 우리의 생명을 지속시키기 위하여(히브리서 9:24).\n2) 우리 죄를 깨끗게 해 주시려고(요한일서 2:1).\n3) 은혜와 도움을 주시기 위하여(히브리서 4:15-16).\n4) 승리를 지키기 위하여(히브리서 2:17-18).",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 9:1-8",
+          "start": 9,
+          "end": 19,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 1,
+          "end_verse": 8
+        },
+        {
+          "display_text": "히브리서 9:11-12",
+          "start": 52,
+          "end": 64,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 11,
+          "end_verse": 12
+        },
+        {
+          "display_text": "히브리서 9:24",
+          "start": 77,
+          "end": 86,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "사도행전 7:55",
+          "start": 88,
+          "end": 97,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 7,
+          "start_verse": 55,
+          "end_verse": 55
+        },
+        {
+          "display_text": "히브리서 9:24",
+          "start": 125,
+          "end": 134,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "히브리서 7:24-25",
+          "start": 137,
+          "end": 149,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 7,
+          "start_verse": 24,
+          "end_verse": 25
+        },
+        {
+          "display_text": "히브리서 9:12",
+          "start": 211,
+          "end": 220,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "요한복음 17:1-26",
+          "start": 223,
+          "end": 235,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 1,
+          "end_verse": 26
+        },
+        {
+          "display_text": "고린도후서 12:9",
+          "start": 314,
+          "end": 324,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 12,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 17:11",
+          "start": 351,
+          "end": 361,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한복음 17:11",
+          "start": 389,
+          "end": 399,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한일서 1:1-9",
+          "start": 429,
+          "end": 439,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 9
+        },
+        {
+          "display_text": "사도행전 1:8",
+          "start": 469,
+          "end": 477,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 1,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "로마서 8:29",
+          "start": 509,
+          "end": 517,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "히브리서 9:24",
+          "start": 551,
+          "end": 560,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "요한일서 2:1",
+          "start": 583,
+          "end": 591,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 2,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "히브리서 4:15-16",
+          "start": 613,
+          "end": 625,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 4,
+          "start_verse": 15,
+          "end_verse": 16
+        },
+        {
+          "display_text": "히브리서 2:17-18",
+          "start": 643,
+          "end": 655,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 2,
+          "start_verse": 17,
+          "end_verse": 18
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 그리스도는 지금도 우리의 변호인이시다.",
+      "pages": "155",
+      "text": "사탄은 하나님의 보좌에 있는 형제들을 비난하는 자이다(욥기 1:6-12). 사탄의 비난을 반박하기 위해서 우리는 하늘의 심판대에 변호인을 두었다. 우리의 변호인은 주 예수 그리스도이시다. 요한일서 2:1에 『{{q15}}』고 기록되어 있다. 희생자가 변호인이 되었다. 우리가 범죄하면 그가 갈보리에서 이루신 역사를 근거로 우리를 위하여 서원하신다. 그러면 성도는 구세주로 말미암아 아버지의 용서하심을 받게 된다(요한일서 1:9).",
+      "scripture_links": [
+        {
+          "display_text": "욥기 1:6-12",
+          "start": 30,
+          "end": 39,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 1,
+          "start_verse": 6,
+          "end_verse": 12
+        },
+        {
+          "display_text": "요한일서 2:1",
+          "start": 105,
+          "end": 113,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 2,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "요한일서 1:9",
+          "start": 230,
+          "end": 238,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 1,
+          "start_verse": 9,
+          "end_verse": 9
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 오늘날도 주님은 여러분을 위한 중보자가 되실 것을 원하신다. 만일 우리가 용서를 구하지 않으면 용서받지 못한다.",
+      "pages": "155-156",
+      "text": "A. 가혹한 재판을 위한 법정에 친한 친구가 있다는 것은 기쁜 일이 아닐 수 없다.\nB. 주님께서는 우리를 돕기 위하여 하늘 법정에서 준비하고 계신다.\nC. 그 분은 아버지 앞에서 우리의 개인적인 대변인이 되시기를 원하고 계신다.\nD. 우리는 기도로 우리의 문제를 그 분의 손에 맡김으로써 하나님께서 우리의 길을 인도하시기를 의뢰한다.\nE. 그 분은 죄가 전혀 없으셨음에도 참 인간으로서 우리와 같이 여러가지로 시험을 받으셨다. 그러나 죄를 이기셨고 이제는 우리에게 승리하는 힘을 주신다.\nF. 사탄이 우리를 대적하여 하나님께 끊임없이 참소하던 고소가 어떤 것인지 우리는 잘 모른다. 어떤 것은 사실도 있겠지만 대부분은 거짓말일 것이다. 『{{q16}}』(요한계시록 12:10).\nG. 우리보다 앞서 간 사랑하는 사람들도 사도들이나 마리아는 우리의 변호인이 될 수 없다.",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 12:10",
+          "start": 367,
+          "end": 378,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 12,
+          "start_verse": 10,
+          "end_verse": 10
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "156-157",
+      "text": "누가복음 22:31-32에 『{{q17}}』라는 말씀이 있다. 바로 이것이 우리를 위한 그리스도의 현재의 중보사역이다. 시험이 오기 전에 모든 것을 아시고 시험이 닥칠 때 기도로 의뢰할 수 있는 분이 계시다. 일상 생활에서 은혜와 강건과 능력을 받을 수 있도록 당신의 문제를 주님께 맡겨보라. 당신의 문제를 그 분께 맡겨서 그 분의 축복받은 형상을 닮도록 해보라(로마서 8:29). 그리스도의 중보사역은 일관성이 있고 성도의 생활에 힘찬 활력을 불어 넣어 주신다. 믿음의 군병들은 같은 전장에서 싸우지만 더 높은 곳에서 싸우는 즉 하늘나라의 싸움을 싸우는 예수를 대장으로 삼는다(에베소서 6:12).",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 22:31-32",
+          "start": 0,
+          "end": 13,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 22,
+          "start_verse": 31,
+          "end_verse": 32
+        },
+        {
+          "display_text": "로마서 8:29",
+          "start": 203,
+          "end": 211,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "에베소서 6:12",
+          "start": 324,
+          "end": 333,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 6,
+          "start_verse": 12,
+          "end_verse": 12
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "나의 아버지 집에는 많은 저택들이 있느니라. 그렇지 아니하면 내가 너희에게 말하였으리라. 나는 너희를 위하여 처소를 마련하러 가노라.",
+      "textbook_quote": "내 아버지 집에는 많은 처소가 있도다. 그렇지 아니하면 내가 너희에게 말하였으리라. 나는 너희를 위하여 처소를 마련하러 가노라",
+      "hkjv2_quote": "나의 [아버지] 집에는 많은 저택들이 있느니라. 그렇지 아니하면 내가 너희에게 말하였으리라. 나는 너희를 위하여 처소를 마련하러 가노라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          76
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 7,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "full",
+      "source_quote": "그러므로 그는 또한 자기를 통하여 하나님께 나아오는 자들을 끝까지 구원하실 수 있으니, 이는 그가 항상 살아 계셔 그들을 위하여 중보하심이라.",
+      "textbook_quote": "이러므로 그는 자기를 통하여 하나님께 나아오는 사람들은 누구나 온전히 구원하실 수 있으니, 이는 그가 항상 살아계셔 그들을 위하여 중보하심이라",
+      "hkjv2_quote": "그러므로 그는 또한 자기를 통하여 [하나님]께 나아오는 자들을 끝까지 구원하실 수 있으니, 이는 그가 항상 살아 계셔 그들을 위하여 중보하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          81
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "이는 그리스도께서 실물의 모형인 손으로 만든 성소들에 들어가지 아니하시고, 바로 그 하늘 자체에 들어가셔서 우리를 위하여 하나님의 면전에 지금 나타나 계시기 때문이라.",
+      "textbook_quote": "그리스도께서는 실물의 모형인 손으로 만든 성소에 들어가지 아니하시고 바로 그 하늘 자체에 들어가셔서 우리를 위하여 하나님 앞에 지금 나타나 계시니라",
+      "hkjv2_quote": "이는 [그리스도]께서 실물의 모형인 손으로 만든 성소들에 들어가지 아니하시고, 바로 그 하늘 자체에 들어가셔서 우리를 위하여 [하나님]의 면전에 지금 나타나 계시기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          97
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 9,
+      "verse": 33,
+      "end_verse": 33,
+      "scope": "full",
+      "source_quote": "우리 사이에 중재인도 없으니 우리 둘에 손을 얹을 자도 없도다.",
+      "textbook_quote": "우리 사이에 중보인도 없으니 우리 양쪽에 손을 얹을 자도 없도다",
+      "hkjv2_quote": "우리 사이에 중재인도 없으니 우리 둘에 손을 얹을 자도 없도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 19,
+      "verse": 30,
+      "end_verse": 30,
+      "scope": "partial",
+      "source_quote": "다 이루었다",
+      "textbook_quote": "다 이루었다",
+      "hkjv2_quote": "다 이루었다",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          29,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 5,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "사람들 중에서 택함을 받은 대제사장마다 사람들을 위하여 임명을 받아 하나님께 속한 일들을 하게 되나니, 이는 그로 예물과 속죄를 위한 희생제물을 드리게 하려는 것이라.",
+      "textbook_quote": "사람들 중에서 택함을 받은 대제사장마다 사람들을 위하여 임명을 받아 하나님에 관한 일들을 하게 되나니, 이는 그가 죄들로 인하여 예물과 제물을 드리게 하려는 것이라",
+      "hkjv2_quote": "사람들 중에서 택함을 받은 대제사장마다 사람들을 위하여 임명을 받아 하나님께 속한 일들을 하게 되나니, 이는 그로 예물과 속죄를 위한 희생제물을 드리게 하려는 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          93
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 3,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "그는 자기를 세우신 분께 신실하기를, 마치 모세가 그분의 온 집에서 한 것과 같이 하셨으니,",
+      "textbook_quote": "그는 자기를 세우신 분에게 충성하기를 마치 모세가 하나님의 온 집에서 한 것과 같으니",
+      "hkjv2_quote": "그는 자기를 세우신 분께 신실하기를, 마치 모세가 그분의 온 집에서 한 것과 같이 하셨으니,",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          51
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 5,
+      "verse": 4,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "이런 존귀는 아무나 스스로 취하는 것이 아니라 아론과 같이 하나님께 부르심을 입은 자라야 하느니라. 이와 같이 그리스도께서도 대제사장이 되시려고 스스로 영화롭게 하지 않으셨고, 오직 그에게 \"너는 내 아들이라, 오늘 내가 너를 낳았도다.\"라고 말씀하신 분께서 하셨느니라.",
+      "textbook_quote": "이런 존귀는 아무나 스스로 취하는 것이 아니라 아론과 같이 하나님께 부르심을 입은 자라야 하느니라. 이와 같이 그리스도께서도 대제사장이 되려고 스스로 영화롭게 하지 않으셨고, 오직 그에게 말씀하신 분께서 ‘너는 내 아들이라, 오늘 내가 너를 낳았도다’",
+      "hkjv2_quote": "이런 존귀는 아무나 스스로 취하는 것이 아니라 아론과 같이 [하나님]께 부르심을 입은 자라야 하느니라. 이와 같이 [그리스도]께서도 대제사장이 되시려고 스스로 영화롭게 하지 않으셨고, 오직 그에게 \"너는 내 [아들]이라, 오늘 내가 너를 낳았도다.\"라고 말씀하신 분께서 하셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          157
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 2,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "full",
+      "source_quote": "그러므로 그가 모든 일에 마땅히 자기 형제들과 같이 되셔야 했으니, 이는 하나님과 관련된 일들에 자비롭고 신실한 대제사장이 되셔서 백성의 죄들을 위해 화해를 이루려 하심이라.",
+      "textbook_quote": "그러므로 그가 모든 일에 마땅히 자기 형제들과 같이 되셔야 했으니, 이는 하나님과 관련된 일들에 자비롭고 신실한 대제사장이 되셔서 백성의 죄들을 대속하려 하심이라",
+      "hkjv2_quote": "그러므로 그가 모든 일에 마땅히 자기 형제들과 같이 되셔야 했으니, 이는 [하나님]과 관련된 일들에 자비롭고 신실한 대제사장이 되셔서 백성의 죄들을 위해 화해를 이루려 하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          99
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 11,
+      "end_verse": 12,
+      "scope": "full",
+      "source_quote": "그러나 그리스도께서는 다가올 선한 것들의 대제사장으로 오셔서, 손으로 짓지 아니한, 곧 이러한 건물이 아닌 더 크고 더 온전한 성막을 통하여 염소와 송아지의 피로 아니하고 오직 자신의 피로 한 번 성소에 들어가셔서 우리를 위하여 영원한 구속을 이루셨느니라.",
+      "textbook_quote": "그러나 그리스도는 다가올 선한 것들의 대제사장으로 오셔서 손으로 짓지 아니한, 곧 이 창조에 속하지 아니하며 더 크고 더 온전한 성막으로 인하여 염소와 송아지의 피로 아니하고 오직 우리를 위하여 자신의 피로 영원한 구속을 이루시어 단번에 성소에 들어가셨느니라",
+      "hkjv2_quote": "그러나 [그리스도]께서는 다가올 선한 것들의 대제사장으로 오셔서, 손으로 짓지 아니한, 곧 이러한 건물이 아닌 더 크고 더 온전한 성막을 통하여 염소와 송아지의 피로 아니하고 오직 자신의 피로 한 번 성소에 들어가셔서 *우리를 위하여* 영원한 구속을 이루셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          147
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "그리스도께서…손으로 만든 성소들에 들어가지 아니하시고, 바로 그 하늘 자체에 들어가셔서 우리를 위하여 하나님의 면전에 지금 나타나 계시기 때문이라.",
+      "textbook_quote": "그리스도께서는…손으로 만든 성소에 들어가지 아니하시고 바로 그 하늘 자체에 들어가셔서 우리를 위하여 하나님 앞에 지금 나타나 계시니라",
+      "hkjv2_quote": "[그리스도]께서…손으로 만든 성소들에 들어가지 아니하시고, 바로 그 하늘 자체에 들어가셔서 우리를 위하여 [하나님]의 면전에 지금 나타나 계시기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          11
+        ],
+        [
+          20,
+          97
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "partial",
+      "source_quote": "그리스도께서…우리를 위하여 하나님의 면전에 지금 나타나 계시기 때문이라.",
+      "textbook_quote": "그리스도께서는…우리를 위하여 하나님 앞에 지금 나타나 계시니라",
+      "hkjv2_quote": "[그리스도]께서…우리를 위하여 [하나님]의 면전에 지금 나타나 계시기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          11
+        ],
+        [
+          62,
+          97
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 7,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "partial",
+      "source_quote": "…그는 또한 자기를 통하여 하나님께 나아오는 자들을 끝까지 구원하실 수 있으니…",
+      "textbook_quote": "…그는 자기를 통하여 하나님께 나아오는 사람들은 누구나 온전히 구원하실 수 있으니…",
+      "hkjv2_quote": "…그는 또한 자기를 통하여 [하나님]께 나아오는 자들을 끝까지 구원하실 수 있으니…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          5,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "full",
+      "source_quote": "염소와 송아지의 피로 아니하고 오직 자신의 피로 한 번 성소에 들어가셔서 우리를 위하여 영원한 구속을 이루셨느니라.",
+      "textbook_quote": "염소와 송아지의 피로 아니하고 오직 우리를 위하여 자신의 피로 영원한 구속을 이루시어 단번에 성소에 들어가셨느니라",
+      "hkjv2_quote": "염소와 송아지의 피로 아니하고 오직 자신의 피로 한 번 성소에 들어가셔서 *우리를 위하여* 영원한 구속을 이루셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          66
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "요한일서",
+      "book_no": 62,
+      "chapter": 2,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "그러나 만일 누가 죄를 지으면 우리에게 아버지와 함께 있는 한 변호인이 있으니, 곧 의인이신 예수 그리스도시라",
+      "textbook_quote": "그러나 만일 누가 범죄하면 우리에게 아버지와 함께 있는 한 변호인이 있으니, 곧 의로우신 예수 그리스도시라",
+      "hkjv2_quote": "그러나 만일 누가 죄를 지으면 우리에게 [아버지]와 함께 있는 한 변호인이 있으니, 곧 의인이신 [예수 그리스도]시라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          55,
+          120
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "요한계시록",
+      "book_no": 66,
+      "chapter": 12,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "partial",
+      "source_quote": "이는 우리 형제들을 우리 하나님 앞에서 밤낮 고소하던 그 고소자가 쫓겨났기 때문이니라",
+      "textbook_quote": "이는 우리 형제들을 우리 하나님 앞에서 밤낮 고소하던 그 고소자가 쫓겨났기 때문이니라",
+      "hkjv2_quote": "이는 우리 형제들을 우리 [하나님] 앞에서 밤낮 고소하던 그 고소자가 쫓겨났기 때문이니라",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "exact_excerpt",
+      "hkjv2_ranges": [
+        [
+          76,
+          125
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q17",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 22,
+      "verse": 31,
+      "end_verse": 32,
+      "scope": "partial",
+      "source_quote": "시몬아, 시몬아, 보라, 사탄이 너희를 밀처럼 키질하려고 찾았느니라. 그러나 네 믿음이 약해지지 않도록 내가 너를 위하여 기도하였으니…",
+      "textbook_quote": "시몬아, 시몬아, 보라, 사탄이 너를 밀처럼 키질하려고 찾았느니라. 그러나 네 믿음이 약해지지 않도록 내가 너를 위하여 기도하였으니…",
+      "hkjv2_quote": "시몬아, 시몬아, 보라, 사탄이 너희를 밀처럼 키질하려고 찾았느니라. 그러나 네 믿음이 약해지지 않도록 내가 너를 위하여 기도하였으니…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "aligned_excerpt",
+      "hkjv2_ranges": [
+        [
+          18,
+          92
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 201,
+      "question_id": "021-201",
+      "lesson_question_no": 1,
+      "question": "주님은 현재 무슨 일을 하고 계신가?",
+      "answer": "구원받은 자들의 처소를 준비하며 하나님 앞에서 그들을 위해 중보하고 변호하신다.",
+      "explanation": "요한복음 14:2, 히브리서 7:25, 히브리서 9:24.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "요한복음 14:2",
+        "히브리서 7:25",
+        "히브리서 9:24"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "그리스도께서는 오늘날 무엇을 하고 계신가? 그리스도는 가장 중요한 과업의 하나인 죄사함 받은 자들을 위한 처소 준비에 자신의 시간을 쓰고 계신다. 『{{q01}}』(요한복음 14:2).\n그 사역과 더불어 예수님은 실제로 중보의 사역을 하고 계신다. 『{{q02}}』(히브리서 7:25). 『{{q03}}』(히브리서 9:24).\n제사장은 중보자이다. 범죄한 죄인들을 대신하여 반드시 하나님 한 분과만 중보를 하시는 분이다. 레위기 4:16-18에 보면 제사장은 희생의 피를 가지고 하나님 앞에 속죄제를 드려야 했다. 욥의 간구는 중보자, 즉 자기의 날에 판결자를 얻는 것이었다. 『{{q04}}』(욥기 9:33).\n우리는 베들레헴과 갈보리에 대하여 하나님께 감사해야 하며 또한 하나님의 우편에서 우리를 대신하여 지금도 변호하시는 주님께 감사해야 한다. 우리의 대제사장께서는 날마다 우리를 대신하여 아버지 하나님께 서원하고 계신 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 466,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            151,
+            152
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "처소 준비",
+        "중보",
+        "변호"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 14:2",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 14,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "히브리서 7:25",
+            "start": 11,
+            "end": 20,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 7,
+            "start_verse": 25,
+            "end_verse": 25
+          },
+          {
+            "display_text": "히브리서 9:24",
+            "start": 22,
+            "end": 31,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 24,
+            "end_verse": 24
+          }
+        ]
+      }
+    },
+    {
+      "number": 202,
+      "question_id": "021-202",
+      "lesson_question_no": 2,
+      "question": "그리스도께서는 아직도 구원을 완수하시는 일에 관계하고 계신지 설명하라.",
+      "answer": "십자가의 구속은 이미 완성되었고 다시 죽으실 필요가 없다. 현재는 완성된 구속을 바탕으로 대제사장과 변호인의 사역을 하신다.",
+      "explanation": "히브리서 9:24-28에서 단번의 희생과 현재 사역을 구분한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "히브리서 9:24-28"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "십자가 위에서 예수님은 『{{q05}}』고 말씀하셨다(요한복음 19:30). 구원은 완전히 이루어진 것이다. 죄는 십자가에서 온전하게 처리되었다. 예수님은 죄로 인하여서는 다시는 죽으실 필요가 없다. 히브리서 9:24-28은 날마다 미사를 드리는 카톨릭의 죄와 과오를 보여 주고 있다. 카톨릭 신자들은 미사를 드릴 때마다 갈보리를 재현하고 있는 것이다. 우리는 그러한 행위가 성경에 대한 모독이기에 참람으로 알고 깊이 숙고해야 할 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 245,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            152
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "완성",
+        "단번",
+        "중보"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 9:24-28",
+            "start": 0,
+            "end": 12,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 24,
+            "end_verse": 28
+          }
+        ]
+      }
+    },
+    {
+      "number": 203,
+      "question_id": "021-203",
+      "lesson_question_no": 3,
+      "question": "제사장이 되기 위하여 필요한 5가지 조건은 무엇인가?",
+      "answer": "사람 가운데 택함, 기름부음과 임명, 하나님의 부르심, 하나님 일에 충성, 죄를 위해 예물과 희생을 드림.",
+      "explanation": "교재의 2절 A~E에 해당한다.",
+      "section_id": "s2",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 그 분은 사람 가운데서 택함을 받으셨다. 『{{q06}}』(히브리서 5:1).\nB. 그 분은 기름부음을 받았고 그 과업을 위하여 택함을 받았다. 『{{q07}}』(히브리서 3:2).\nC. 그 과업을 위하여 하나님의 부르심을 받았다. 『{{q08}}』(히브리서 5:4-5).\nD. 그 분은 하나님의 일에 성실하셨다. 『{{q09}}』(히브리서 2:17).\nE. 그 분은 죄를 위하여 예물과 속죄하는 제사로 자신을 드렸다(히브리서 5:1).",
+          "evidence_start": 0,
+          "evidence_end": 247,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            152,
+            153
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "택함",
+        "기름부음",
+        "부르심",
+        "충성",
+        "희생"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 204,
+      "question_id": "021-204",
+      "lesson_question_no": 4,
+      "question": "제사장으로서 예수님은 어떤 계열을 따라야 했는가?",
+      "answer": "영원한 제사장으로서는 멜키세덱의 계열을 따르신다. 아론의 제사장 사역과 비교되는 점은 있으나 실제 아론 계열의 제사장은 아니다.",
+      "explanation": "히브리서 5:6. 교재 3절 제목과 본문 결론을 구분하여 채점한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "히브리서 5:6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "예수님께서는 지상에서는 결코 제사장으로 일을 하지 않으셨으며 지성소에 들어가시지 않으셨다.\nA. 두 분 (모두) 사람들 앞에서 속죄제를 드렸다. 예수님은 갈보리에서 공개적으로 자신을 제물로 드렸다.\nB. 두 분 다 인간을 위하여 하나님의 임재 가운데서 나타나셨다.\nC. 두 분은 인간들을 축복하기 위하여 오셨다. 그러나 아론은 인간으로서 죽었고 예수님은 하나님으로서 우리를 위하여 중보하시기 위하여 영원히 살아 계신다. 이런 점에서는 예수님은 영원한 제사장으로서 멜키세덱을 좇은 것이다(히브리서 5:6).",
+          "evidence_start": 0,
+          "evidence_end": 282,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            153
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "멜키세덱",
+        "영원",
+        "아론 비교"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 5:6",
+            "start": 0,
+            "end": 8,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 5,
+            "start_verse": 6,
+            "end_verse": 6
+          }
+        ]
+      }
+    },
+    {
+      "number": 205,
+      "question_id": "021-205",
+      "lesson_question_no": 5,
+      "question": "갈보리의 예수님의 희생에 대하여 상술하라.",
+      "answer": "자발적이고 대속적이며 죄 없으신 분의 피로 드린 희생으로, 아버지께 받아들여진 최종적인 단번의 희생이다.",
+      "explanation": "교재 4절 A~F.",
+      "section_id": "s4",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "우리가 아직 죄인이었을 때 주님은 우리를 위하여 돌아가셨다. 그 분은 수치의 십자가를 가려주는 것도 없는 예루살렘에서 돌아가셨다.\n그 분의 희생은\nA. 자발적으로 목숨을 내놓으셨다(히브리서 10:5-10).\nB. 대속하여(히브리서 7:24-28) 나를 위하여 돌아가셨다.\nC. 그 분은 흠없고 전혀 죄 없는 어린 양이었다(히브리서 9:14).\nD. 피로써(히브리서 9:12) 자신의 피, 하나님의 피로써 드렸다(사도행전 20:28).\nE. 하나님 아버지께서 기쁨으로 받아들이셨다(히브리서 13:20-21). 아버지의 의가 충족되었다.\nF. 최종적인 것이었다(히브리서 7:27). 갈보리의 재현은 더 이상 불필요했다.",
+          "evidence_start": 0,
+          "evidence_end": 344,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            153,
+            154
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "자발적",
+        "대속",
+        "죄 없음",
+        "피",
+        "받아들임",
+        "단번"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 206,
+      "question_id": "021-206",
+      "lesson_question_no": 6,
+      "question": "예수님은 어디에서 그 분의 대제사장 직분을 수행하셨는가?",
+      "answer": "손으로 만든 지상 성소가 아닌 하늘 자체, 하나님 앞에서 수행하신다.",
+      "explanation": "히브리서 9:11-12, 히브리서 9:24.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "히브리서 9:11-12",
+        "히브리서 9:24"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 장소－하늘\n히브리서 9:1-8은 제사장의 책무에 대하여 말하고 있다. 『{{q10}}』(히브리서 9:11-12). 『{{q11}}』(히브리서 9:24)(사도행전 7:55 참조)\nB. 누구를 위함인가?\n『{{q12}}』(히브리서 9:24). 히브리서 7:24-25에는 『{{q13}}』라고 했다.\nC. 우리를 위한 그 분의 변호의 근거는 그 분의 피이다.\n『{{q14}}』(히브리서 9:12). 요한복음 17:1-26에서 예수님은 성취하신 일에 대하여 말씀하고 계신다(대제사장다운 기도).\nD. 실제적인 변호\n1) 필요에 따라 성도들에게 주신 은혜를 위하여(고린도후서 12:9).\n2) 위약한 자들에게 강건을 주시기 위하여(요한복음 17:11).\n3) 우리를 죄와 시험에서 보존하여 주시도록(요한복음 17:11).\n4) 우리가 우리 죄를 자백하면 용서해 주시도록(요한일서 1:1-9).\n5) 그리스도를 증거할 수 있는 권능을 주시도록(사도행전 1:8).\n6) 우리로 하여금 그리스도의 형상을 본받게 하도록(로마서 8:29).\nE. 변호의 목적\n1) 우리의 생명을 지속시키기 위하여(히브리서 9:24).\n2) 우리 죄를 깨끗게 해 주시려고(요한일서 2:1).\n3) 은혜와 도움을 주시기 위하여(히브리서 4:15-16).\n4) 승리를 지키기 위하여(히브리서 2:17-18).",
+          "evidence_start": 0,
+          "evidence_end": 657,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            154,
+            155
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하늘",
+        "하나님 앞"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 9:11-12",
+            "start": 0,
+            "end": 12,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 11,
+            "end_verse": 12
+          },
+          {
+            "display_text": "히브리서 9:24",
+            "start": 14,
+            "end": 23,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 24,
+            "end_verse": 24
+          }
+        ]
+      }
+    },
+    {
+      "number": 207,
+      "question_id": "021-207",
+      "lesson_question_no": 7,
+      "question": "대제사장으로서 가능한 서원(변호) 5가지를 들라.",
+      "answer": "필요한 은혜, 연약함 가운데 강건함, 죄와 시험에서 보존, 자백한 죄 용서, 증거할 권능. 그리스도의 형상을 본받는 것도 인정.",
+      "explanation": "5절 D의 여섯 가지 중 다섯 개.",
+      "section_id": "s5",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 장소－하늘\n히브리서 9:1-8은 제사장의 책무에 대하여 말하고 있다. 『{{q10}}』(히브리서 9:11-12). 『{{q11}}』(히브리서 9:24)(사도행전 7:55 참조)\nB. 누구를 위함인가?\n『{{q12}}』(히브리서 9:24). 히브리서 7:24-25에는 『{{q13}}』라고 했다.\nC. 우리를 위한 그 분의 변호의 근거는 그 분의 피이다.\n『{{q14}}』(히브리서 9:12). 요한복음 17:1-26에서 예수님은 성취하신 일에 대하여 말씀하고 계신다(대제사장다운 기도).\nD. 실제적인 변호\n1) 필요에 따라 성도들에게 주신 은혜를 위하여(고린도후서 12:9).\n2) 위약한 자들에게 강건을 주시기 위하여(요한복음 17:11).\n3) 우리를 죄와 시험에서 보존하여 주시도록(요한복음 17:11).\n4) 우리가 우리 죄를 자백하면 용서해 주시도록(요한일서 1:1-9).\n5) 그리스도를 증거할 수 있는 권능을 주시도록(사도행전 1:8).\n6) 우리로 하여금 그리스도의 형상을 본받게 하도록(로마서 8:29).\nE. 변호의 목적\n1) 우리의 생명을 지속시키기 위하여(히브리서 9:24).\n2) 우리 죄를 깨끗게 해 주시려고(요한일서 2:1).\n3) 은혜와 도움을 주시기 위하여(히브리서 4:15-16).\n4) 승리를 지키기 위하여(히브리서 2:17-18).",
+          "evidence_start": 0,
+          "evidence_end": 657,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            154,
+            155
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "은혜",
+        "강건",
+        "보존",
+        "용서",
+        "증거",
+        "형상"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 208,
+      "question_id": "021-208",
+      "lesson_question_no": 8,
+      "question": "왜 천국에는 대제사장이 필요한가?",
+      "answer": "우리를 위해 하나님 앞에 나타나시고 죄와 시험 가운데 은혜와 도움을 주시며 변호하시기 위해서이다.",
+      "explanation": "그리스도의 희생을 다시 드리기 위한 것이 아니다.",
+      "section_id": "s5",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 장소－하늘\n히브리서 9:1-8은 제사장의 책무에 대하여 말하고 있다. 『{{q10}}』(히브리서 9:11-12). 『{{q11}}』(히브리서 9:24)(사도행전 7:55 참조)\nB. 누구를 위함인가?\n『{{q12}}』(히브리서 9:24). 히브리서 7:24-25에는 『{{q13}}』라고 했다.\nC. 우리를 위한 그 분의 변호의 근거는 그 분의 피이다.\n『{{q14}}』(히브리서 9:12). 요한복음 17:1-26에서 예수님은 성취하신 일에 대하여 말씀하고 계신다(대제사장다운 기도).\nD. 실제적인 변호\n1) 필요에 따라 성도들에게 주신 은혜를 위하여(고린도후서 12:9).\n2) 위약한 자들에게 강건을 주시기 위하여(요한복음 17:11).\n3) 우리를 죄와 시험에서 보존하여 주시도록(요한복음 17:11).\n4) 우리가 우리 죄를 자백하면 용서해 주시도록(요한일서 1:1-9).\n5) 그리스도를 증거할 수 있는 권능을 주시도록(사도행전 1:8).\n6) 우리로 하여금 그리스도의 형상을 본받게 하도록(로마서 8:29).\nE. 변호의 목적\n1) 우리의 생명을 지속시키기 위하여(히브리서 9:24).\n2) 우리 죄를 깨끗게 해 주시려고(요한일서 2:1).\n3) 은혜와 도움을 주시기 위하여(히브리서 4:15-16).\n4) 승리를 지키기 위하여(히브리서 2:17-18).",
+          "evidence_start": 0,
+          "evidence_end": 657,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            154,
+            155
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "중보",
+        "은혜",
+        "도움",
+        "변호"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 209,
+      "question_id": "021-209",
+      "lesson_question_no": 9,
+      "question": "요한계시록 12:10에서 우리는 어떤 위로를 받을 수 있는가?",
+      "answer": "형제들을 밤낮 고소하던 사탄이 쫓겨난다는 말씀을 통해 고소자의 패배를 확신할 수 있다.",
+      "explanation": "현재 그리스도께서 변호하시며 사탄의 참소를 이기는 위로를 준다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "요한계시록 12:10"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 가혹한 재판을 위한 법정에 친한 친구가 있다는 것은 기쁜 일이 아닐 수 없다.\nB. 주님께서는 우리를 돕기 위하여 하늘 법정에서 준비하고 계신다.\nC. 그 분은 아버지 앞에서 우리의 개인적인 대변인이 되시기를 원하고 계신다.\nD. 우리는 기도로 우리의 문제를 그 분의 손에 맡김으로써 하나님께서 우리의 길을 인도하시기를 의뢰한다.\nE. 그 분은 죄가 전혀 없으셨음에도 참 인간으로서 우리와 같이 여러가지로 시험을 받으셨다. 그러나 죄를 이기셨고 이제는 우리에게 승리하는 힘을 주신다.\nF. 사탄이 우리를 대적하여 하나님께 끊임없이 참소하던 고소가 어떤 것인지 우리는 잘 모른다. 어떤 것은 사실도 있겠지만 대부분은 거짓말일 것이다. 『{{q16}}』(요한계시록 12:10).\nG. 우리보다 앞서 간 사랑하는 사람들도 사도들이나 마리아는 우리의 변호인이 될 수 없다.",
+          "evidence_start": 0,
+          "evidence_end": 431,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            155,
+            156
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "사탄",
+        "고소",
+        "쫓겨남"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한계시록 12:10",
+            "start": 0,
+            "end": 11,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 12,
+            "start_verse": 10,
+            "end_verse": 10
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 210,
+      "question_id": "021-210",
+      "lesson_question_no": 10,
+      "question": "누가복음 22:31에 있는 주님의 기도는 어떤 특별한 의미가 있는가? 그 이유는?",
+      "answer": "예수님께서 시험에 처할 시몬의 믿음이 약해지지 않도록 미리 기도하셨다.",
+      "explanation": "누가복음 22:31-32는 주님의 중보를 보여 준다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "누가복음 22:31",
+        "누가복음 22:31-32"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "누가복음 22:31-32에 『{{q17}}』라는 말씀이 있다. 바로 이것이 우리를 위한 그리스도의 현재의 중보사역이다. 시험이 오기 전에 모든 것을 아시고 시험이 닥칠 때 기도로 의뢰할 수 있는 분이 계시다. 일상 생활에서 은혜와 강건과 능력을 받을 수 있도록 당신의 문제를 주님께 맡겨보라. 당신의 문제를 그 분께 맡겨서 그 분의 축복받은 형상을 닮도록 해보라(로마서 8:29). 그리스도의 중보사역은 일관성이 있고 성도의 생활에 힘찬 활력을 불어 넣어 주신다. 믿음의 군병들은 같은 전장에서 싸우지만 더 높은 곳에서 싸우는 즉 하늘나라의 싸움을 싸우는 예수를 대장으로 삼는다(에베소서 6:12).",
+          "evidence_start": 0,
+          "evidence_end": 335,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            156,
+            157
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "시몬",
+        "시험",
+        "믿음",
+        "중보"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "요구된 의미와 항목 수를 기준으로 10점 배분. 동의어 및 다른 유효 성구 인정."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "누가복음 22:31",
+            "start": 0,
+            "end": 10,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 22,
+            "start_verse": 31,
+            "end_verse": 31
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "누가복음 22:31-32",
+            "start": 0,
+            "end": 13,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 22,
+            "start_verse": 31,
+            "end_verse": 32
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 157,
+  "review_pages": [
+    157
+  ],
+  "notes": [
+    "151~157쪽 육안 전사. 155쪽 5.D.4 원문 '요 1:1-9'는 죄 자백과 용서 문맥에 해당하는 요한일서 1:1-9로 정정.",
+    "153쪽 대제사장 아론 계열 제목은 교재 원문 보존. 히브리서 5:6에 따른 실제 멜키세덱 계열과 유사성 비교를 정답에서 구분. 7절 제목의 용서 표현은 성도의 교제 회복과 영원한 구원의 구별 필요. 해답은 공식 해답지 미대조 AI 초안.",
+    "한킹2 대역 엑셀 직접 대조. 실제 앱 DB 및 화면 렌더링은 미검증. 힌트는 단락 단위 연결 초안."
+  ]
+}

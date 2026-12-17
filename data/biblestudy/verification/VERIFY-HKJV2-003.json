@@ -1,0 +1,13 @@
+{
+  "id": "VERIFY-HKJV2-003",
+  "date": "2026-12-17",
+  "source": "사용자 첨부 한킹2 대역 엑셀",
+  "source_sha256": "b17e29fc9bc8412ef95844ab1f9b60f11dce4236e4edc6fd86865237ede32519",
+  "new_lessons": [
+    21
+  ],
+  "new_quote_count": 17,
+  "total_quote_count": 476,
+  "new_review_count": 10,
+  "verification": "Excel extraction, placeholder and review count checked; source proofreading, official answers, app DB and rendering pending"
+}
