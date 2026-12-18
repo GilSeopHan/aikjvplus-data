@@ -1,0 +1,2459 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-025",
+  "lesson_no": 25,
+  "category_id": 3,
+  "category": "성령",
+  "title": "성령의 신성과 칭호",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ],
+    "images": [
+      "26946.webp",
+      "26947.webp",
+      "26948.webp",
+      "26949.webp",
+      "26950.webp",
+      "26951.webp",
+      "26952.webp",
+      "26953.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "180",
+      "text": "지난 과목에서 우리는 성령님께서 인격자이신 사실을 정립했다. 그러나 그 분은 인간(Human person)은 아니다. 왜냐하면 그는 우리와 같은 인간적인 육신을 소유하지 않으셨기 때문이다. 성령님은 인격자일 뿐 아니라 그 분은 또한 신적 인격자(Divine person)이심을 우리는 믿는다. 성령님은 모든 면에서 아버지와 아들과 동등하신 전능하신 하나님이시다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1",
+      "title": "1. 성령의 신성",
+      "pages": "180-183",
+      "text": "우리는 성령님이 신성하심을 믿는다. 그 이유는\nA. 성령님은 하나님의 속성을 소유하고 계신다.\n1) 영원성\n『{{q01}}』(히브리서 9:14).\n2) 무소부재하심\n『{{q02}}』(시편 139:7-8).\n3) 전능하심\n『{{q03}}』(누가복음 1:35). 『{{q04}}』(창세기 1:2). 『{{q05}}』(욥기 26:13).\n4) 전지하심\n『{{q06}}』(고린도전서 2:10-11). 『{{q07}}』(요한복음 14:26). 『{{q08}}』(요한복음 16:13).\n5) 거룩하심\n『{{q09}}』(누가복음 11:13). 이 “Holy”라는 단어는 명사가 아니고 그의 인격을 묘사하는 형용사이다.\n6) 진리이심\n『{{q10}}』(요한일서 5:6).\n7) 자비하심\n『{{q11}}』(느헤미야 9:20).\n8) 영교하심\n『{{q12}}』(고린도후서 13:14).\n\nB. 하나님만이 하실 수 있는 것을 성령님이 하신다.\n1) 창조\n『{{q13}}』(욥기 33:4). 『{{q14}}』(시편 104:30).\n2) 구원\n『{{q15}}』(고린도전서 6:11). 『{{q16}}』(에베소서 1:13).\n3) 주는 생명\n『{{q17}}』(요한복음 6:63).\n4) 새 생명의 창시자\n『{{q18}}』(요한복음 3:5-6).\n5) 예언\n『{{q19}}』(베드로후서 1:21).\n6) 다가올 의와 심판에 대하여 인간들을 깨우쳐 준다(요한복음 16:8-11).\n\nC. 성경이 강력하게 뒷받침해 준다.\n1) 이사야 6:8-10에 『{{q20}}』이라고 기록되어 있으며 바울은 사도행전 28:25-27에서 이에 관하여 말하기를 『{{q21}}』라고 했으며 이것은 하나님과 성령님을 동일시 하는 것이다.\n2) 사도행전 5:3-5에서는 성령이 하나님으로 호칭되고 있다. 『{{q22}}』.\n\nD. 하나님의 신성의 연계\n1) 마태복음 28:19의 침례식에 『{{q23}}』\n2) 고린도후서 13:14의 축도에서 『{{q24}}』\n3) 요한복음 14:16에 『{{q25}}』라고 기록되어 있다.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 9:14",
+          "start": 70,
+          "end": 79,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "시편 139:7-8",
+          "start": 102,
+          "end": 112,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 139,
+          "start_verse": 7,
+          "end_verse": 8
+        },
+        {
+          "display_text": "누가복음 1:35",
+          "start": 133,
+          "end": 142,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "창세기 1:2",
+          "start": 155,
+          "end": 162,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "욥기 26:13",
+          "start": 175,
+          "end": 183,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 26,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "고린도전서 2:10-11",
+          "start": 204,
+          "end": 217,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 10,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한복음 14:26",
+          "start": 230,
+          "end": 240,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 16:13",
+          "start": 253,
+          "end": 263,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "누가복음 11:13",
+          "start": 284,
+          "end": 294,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 11,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한일서 5:6",
+          "start": 357,
+          "end": 365,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 5,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "느헤미야 9:20",
+          "start": 386,
+          "end": 395,
+          "book": "느헤미야",
+          "book_no": 16,
+          "chapter": 9,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "고린도후서 13:14",
+          "start": 416,
+          "end": 427,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 13,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "욥기 33:4",
+          "start": 477,
+          "end": 484,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 33,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "시편 104:30",
+          "start": 497,
+          "end": 506,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 104,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "고린도전서 6:11",
+          "start": 525,
+          "end": 535,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 6,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "에베소서 1:13",
+          "start": 548,
+          "end": 557,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 1,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 6:63",
+          "start": 579,
+          "end": 588,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 6,
+          "start_verse": 63,
+          "end_verse": 63
+        },
+        {
+          "display_text": "요한복음 3:5-6",
+          "start": 614,
+          "end": 624,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 5,
+          "end_verse": 6
+        },
+        {
+          "display_text": "베드로후서 1:21",
+          "start": 643,
+          "end": 653,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "요한복음 16:8-11",
+          "start": 686,
+          "end": 698,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 8,
+          "end_verse": 11
+        },
+        {
+          "display_text": "이사야 6:8-10",
+          "start": 726,
+          "end": 736,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 6,
+          "start_verse": 8,
+          "end_verse": 10
+        },
+        {
+          "display_text": "사도행전 28:25-27",
+          "start": 764,
+          "end": 777,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 28,
+          "start_verse": 25,
+          "end_verse": 27
+        },
+        {
+          "display_text": "사도행전 5:3-5",
+          "start": 837,
+          "end": 847,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 5,
+          "start_verse": 3,
+          "end_verse": 5
+        },
+        {
+          "display_text": "마태복음 28:19",
+          "start": 900,
+          "end": 910,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 28,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "고린도후서 13:14",
+          "start": 930,
+          "end": 941,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 13,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 14:16",
+          "start": 961,
+          "end": 971,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 성령은 아버지와 아들과 다르다.",
+      "pages": "183",
+      "text": "어떤 사람은 분리된 별개의 인격체가 아닌 “아버지의 영”이나 “아들의 영”으로 간주하려 한다. 누가복음 3:21-22의 예수님의 침례시에 삼위의 각각 다른 인격체가 눈에 띄게 나타나 있다.\nA. 아버지 하나님께서 말씀하시기를 『{{q26}}』고 하셨다.\nB. 아들 하나님은 요단강에서 침례인 요한에게 침례를 받았다.\nC. 성령 하나님께서는 비둘기 같은 형태로 그 위에 강림하셨다.\n마태복음 28:19의 침례식에서도 삼위관계를 분명히 구분짓고 계시다. 요한복음 14:16에서 예수님은 기도하시기를 아버지가 보내신 성령께서 오셔서 함께 있게 하신다고 했다. 사도행전 2:33에서는 『{{q27}}』고 했다.",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 3:21-22",
+          "start": 53,
+          "end": 65,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 3,
+          "start_verse": 21,
+          "end_verse": 22
+        },
+        {
+          "display_text": "마태복음 28:19",
+          "start": 213,
+          "end": 223,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 28,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "요한복음 14:16",
+          "start": 252,
+          "end": 262,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "사도행전 2:33",
+          "start": 310,
+          "end": 319,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 33,
+          "end_verse": 33
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 아버지와 아들에 대한 성령의 종속성",
+      "pages": "183-184",
+      "text": "A. 요한복음 14:26—아버지께서 성령을 세상에 보내셨고 성령님은 그 명령에 복종했다.\nB. 요한복음 15:26—아들은 성령을 성도와 교회에 보냈다.\nC. 사도행전 16:7—성령을 예수의 영이라고 불렀다.\nD. 로마서 8:9—성령을 하나님의 영이라고 불렀다.\n성령께서는 스스로 말하지 않고 들은 것을 말씀하신다. 『{{q28}}』(요한복음 16:13). 이것이야말로 참다운 겸손이다. 성령은 그리스도를 영화롭게 하신다. 『{{q29}}』(요한복음 16:14).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 14:26",
+          "start": 3,
+          "end": 13,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 15:26",
+          "start": 53,
+          "end": 63,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "사도행전 16:7",
+          "start": 88,
+          "end": 97,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 16,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "로마서 8:9",
+          "start": 119,
+          "end": 126,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 16:13",
+          "start": 186,
+          "end": 196,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 16:14",
+          "start": 246,
+          "end": 256,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 성령의 명칭",
+      "pages": "184-186",
+      "text": "A. 성령(Holy Spirit)\n『{{q30}}』(누가복음 11:13).\nB. 성령(Spirit)\n『{{q31}}』(요한복음 3:6).\nC. 주의 영(the spirit of the LORD)\n『{{q32}}』(이사야 11:2).\nD. 주 하나님의 영(The Spirit of Lord GOD)\n『{{q33}}』(이사야 61:1).\nE. 살아 계신 하나님의 영(The Spirit of the living God)\n『{{q34}}』(고린도후서 3:3).\nF. 그리스도의 영(the Spirit of Christ)\n『{{q35}}』(로마서 8:9).\nG. 아들의 영(the Spirit of His Son)\n『{{q36}}』(갈라디아서 4:6).\nH. 예수 그리스도의 영(His Spirit of Jesus Christ)\n『{{q37}}』(빌립보서 1:19).\nI. 예수의 영(the Spirit of Jesus)\n『{{q38}}』(사도행전 16:7).\nJ. 불타는 영(the Spirit of Burning)\n『{{q39}}』(이사야 4:4)(찌꺼기를 거르심).\nK. 거룩의 영(the Spirit Holiness)\n『{{q40}}』(로마서 1:4).\nL. 약속의 성령(Holy Spirit of Promise)\n『{{q41}}』(에베소서 1:13).\nM. 진리의 영(Spirit of Truth)\n『{{q42}}』(요한복음 14:17, 요한복음 15:26, 요한복음 16:13).\nN. 생명의 성령(Spirit of life)\n『{{q43}}』(로마서 8:2).\nO. 지혜와 총명의 영, 계략과 능력의 영, 지식과 주를 경외하는 영(Spirit of Wisdom and understanding; Spirit of counsel and might; the Spirit of knowledge)(이사야 11:2).\nP. 은혜의 성령(Spirit of grace)\n『{{q44}}』(히브리서 10:29).\nQ. 영광의 영(Spirit of glory)\n『{{q45}}』(베드로전서 4:14).\nR. 영원하신 성령(the eternal Spirit)\n『{{q46}}』(히브리서 9:14).\nS. 위로자(the Comforter)(요한복음 14:26, 요한복음 15:26).\nT. 환희의 기름(the oil of gladness)\n『{{q47}}』(히브리서 1:9).",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 11:13",
+          "start": 29,
+          "end": 39,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 11,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 3:6",
+          "start": 66,
+          "end": 74,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "이사야 11:2",
+          "start": 119,
+          "end": 127,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 11,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "이사야 61:1",
+          "start": 176,
+          "end": 184,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 61,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "고린도후서 3:3",
+          "start": 243,
+          "end": 252,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 3,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "로마서 8:9",
+          "start": 298,
+          "end": 305,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "갈라디아서 4:6",
+          "start": 350,
+          "end": 359,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 4,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "빌립보서 1:19",
+          "start": 414,
+          "end": 423,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 1,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "사도행전 16:7",
+          "start": 466,
+          "end": 475,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 16,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "이사야 4:4",
+          "start": 520,
+          "end": 527,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 4,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "로마서 1:4",
+          "start": 580,
+          "end": 587,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 1,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "에베소서 1:13",
+          "start": 634,
+          "end": 643,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 1,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 14:17",
+          "start": 682,
+          "end": 692,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "요한복음 15:26",
+          "start": 694,
+          "end": 704,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 16:13",
+          "start": 706,
+          "end": 716,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "로마서 8:2",
+          "start": 755,
+          "end": 762,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "이사야 11:2",
+          "start": 894,
+          "end": 902,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 11,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "히브리서 10:29",
+          "start": 942,
+          "end": 952,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 10,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "베드로전서 4:14",
+          "start": 991,
+          "end": 1001,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 4,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 1045,
+          "end": 1054,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 14:26",
+          "start": 1079,
+          "end": 1089,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 15:26",
+          "start": 1091,
+          "end": 1101,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "히브리서 1:9",
+          "start": 1145,
+          "end": 1153,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 1,
+          "start_verse": 9,
+          "end_verse": 9
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "186",
+      "text": "성령은 또한 순진하고 얌전한 비둘기와 또 바람이나(요한복음 3:1-9) 거듭남에 있어서 보이지 않는 신비로운 힘으로도 비유된다. 또 성령은 성화에 있어서 정결케 하는 힘을 가진 솟아나는 샘물과 같으며(요한복음 4:14) 또 믿는 자에게 주는 넘쳐 흐르는 축복의 강과 같으며(요한복음 7:38-39) 위로자로서 성도의 생활에 위로를 주며, 인도하신다(요한복음 14:16).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 3:1-9",
+          "start": 28,
+          "end": 38,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 1,
+          "end_verse": 9
+        },
+        {
+          "display_text": "요한복음 4:14",
+          "start": 112,
+          "end": 121,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 4,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 7:38-39",
+          "start": 153,
+          "end": 165,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 7,
+          "start_verse": 38,
+          "end_verse": 39
+        },
+        {
+          "display_text": "요한복음 14:16",
+          "start": 195,
+          "end": 205,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "하물며 영원하신 성령을 통하여 흠 없는 자신을 하나님께 드린 그리스도의 피가 어찌 죽은 행실에서 너희 양심을 정결케 하여 살아 계신 하나님을 섬기게 하지 못하겠느냐?",
+      "textbook_quote": "하물며 영원하신 성령을 통하여 흠 없는 자신을 하나님께 드린 그리스도의 피가 어찌 죽은 행실에서 너희 양심을 정결케 하여 살아 계신 하나님을 섬기게 하지 못하겠느뇨!",
+      "hkjv2_quote": "하물며 영원하신 [성령]을 통하여 흠 없는 자신을 [하나님]께 드린 [그리스도]의 피가 어찌 죽은 행실에서 너희 양심을 정결케 하여 살아 계신 [하나님]을 섬기게 하지 못하겠느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          100
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 139,
+      "verse": 7,
+      "end_verse": 8,
+      "scope": "full",
+      "source_quote": "내가 주의 영으로부터 벗어나 어디로 가며 주의 면전에서 벗어나 어디로 피하리이까? 내가 하늘로 올라갈지라도 주께서는 거기 계시며 내가 지옥에 잠자리를 마련한다 하여도, 보소서, 주께서는 거기 계시나이다.",
+      "textbook_quote": "내가 주의 영에서 벗어나 어디로 가며 주의 임재에서 벗어나 어디로 피하리이까? 내가 하늘로 올라갈지라도 주는 거기 계시며 내가 음부에다 잠자리를 마련한다 해도 보소서 주께서는 거기 계시나이다",
+      "hkjv2_quote": "내가 주의 영으로부터 벗어나 어디로 가며 주의 면전에서 벗어나 어디로 피하리이까? 내가 하늘로 올라갈지라도 주께서는 거기 계시며 내가 지옥에 잠자리를 마련한다 하여도, 보소서, 주께서는 거기 계시나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          113
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 1,
+      "verse": 35,
+      "end_verse": 35,
+      "scope": "partial",
+      "source_quote": "…성령께서 너에게 임하실 것이며, 가장 높으신 분의 능력이 너를 덮으리니, 그러므로 너에게서 탄생하실 그 거룩한 이는 하나님의 아들이라 불리리라.",
+      "textbook_quote": "…성령께서 너에게 임하실 것이며 지극히 높으신 분의 능력이 너를 덮으리니, 그러므로 너에게서 탄생하실 거룩한 이는 하나님의 아들이라 불리우리라",
+      "hkjv2_quote": "…[성령]께서 너에게 임하실 것이며, 가장 높으신 분의 능력이 너를 덮으리니, 그러므로 너에게서 탄생하실 그 거룩한 이는 [하나님]의 [아들]이라 불리리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          22,
+          108
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 1,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "…어두움이 깊음의 표면에 있으며 하나님의 영은 물들의 표면에서 거니시더라.",
+      "textbook_quote": "…어두움이 깊은 표면에 깔렸고 하나님의 성령께서 물의 표면에서 거니셨더라",
+      "hkjv2_quote": "…어두움이 깊음의 표면에 있으며 [하나님]의 [영]은 물들의 표면에서 거니시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          15,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 26,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "그의 영으로 하늘들을 단장하셨고",
+      "textbook_quote": "그의 성령으로 하늘들을 단장하셨고",
+      "hkjv2_quote": "그의 영으로 하늘들을 단장하셨고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          3,
+          20
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 2,
+      "verse": 10,
+      "end_verse": 11,
+      "scope": "partial",
+      "source_quote": "…이는 성령께서는 모든 것, 심지어 하나님의 깊은 것들까지도 통찰하시기 때문이라. 사람의 일을 그 사람 안에 있는 사람의 영이 아니면 누가 알리요? 이와 같이 하나님의 일도 하나님의 영이 아니면 아무도 모르느니라.",
+      "textbook_quote": "…이는 성령께서는 모든 것 심지어 하나님의 깊은 것들까지도 통찰하시기 때문이라. 사람의 일을 그 사람 안에 있는 사람의 영이 아니면 누가 알리요? 이와 같이 하나님의 일도 하나님의 영이 아니면 아무도 모르느니라",
+      "hkjv2_quote": "…이는 성령께서는 모든 것, 심지어 [하나님]의 깊은 것들까지도 통찰하시기 때문이라. 사람의 일을 그 사람 안에 있는 사람의 [영]이 아니면 누가 알리요? 이와 같이 [하나님]의 일도 [하나님]의 [영]이 아니면 아무도 모르느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          38,
+          166
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "partial",
+      "source_quote": "그러나 위로자이신 성령을 아버지께서 내 이름으로 보내시리니, 그가 너희에게 모든 것들을 가르치시며…",
+      "textbook_quote": "그러나 위로자이신 성령을 아버지께서 내 이름으로 보내시리니, 그가 너희에게 모든 것을 가르치시며…",
+      "hkjv2_quote": "그러나 [위로자]이신 [성령]을 [아버지]께서 내 이름으로 보내시리니, 그가 너희에게 모든 것들을 가르치시며…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          60
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 16,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "그러나 진리의 영이신 그분이 오시면 너희를 모든 진리로 인도하시리라.…",
+      "textbook_quote": "그러나 진리의 영이신 그 분이 오시면 너희를 모든 진리로 인도하시리라…",
+      "hkjv2_quote": "그러나 진리의 [영]이신 그분이 오시면 너희를 모든 진리로 인도하시리라.…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          40
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 11,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "…성령을 주시지 않겠느냐?",
+      "textbook_quote": "…성령(Holy Spirit)을 주시지 않겠느냐?",
+      "hkjv2_quote": "…성령을 주시지 않겠느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          69,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "요한일서",
+      "book_no": 62,
+      "chapter": 5,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "…증거하시는 이는 성령이시니, 성령은 진리이시기 때문이라.",
+      "textbook_quote": "…증거하시는 이는 성령이시니 성령은 진리이심이라",
+      "hkjv2_quote": "…증거하시는 이는 [성령]이시니, [성령]은 진리이시기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          49,
+          84
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "느헤미야",
+      "book_no": 16,
+      "chapter": 9,
+      "verse": 20,
+      "end_verse": 20,
+      "scope": "partial",
+      "source_quote": "주의 선하신 영을 주사 그들을 가르치시고",
+      "textbook_quote": "주의 선한 영을 주사 저희를 가르치시며",
+      "hkjv2_quote": "주의 선하신 영을 주사 그들을 가르치시고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          7,
+          29
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 13,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "…성령의 교제가…",
+      "textbook_quote": "…성령의 교제가…",
+      "hkjv2_quote": "…[성령]의 교제가…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          28,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 33,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "하나님의 영이 나를 지으셨고",
+      "textbook_quote": "하나님의 영이 나를 지으셨고",
+      "hkjv2_quote": "[하나님]의 [영]이 나를 지으셨고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          19
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 104,
+      "verse": 30,
+      "end_verse": 30,
+      "scope": "partial",
+      "source_quote": "…주의 영을 보내시어 그들이 창조되었으니…",
+      "textbook_quote": "…주의 영을 보내시어 저들이 창조 되었으니…",
+      "hkjv2_quote": "…주의 영을 보내시어 그들이 창조되었으니…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          25
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 6,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "partial",
+      "source_quote": "…너희가 주 예수의 이름과 우리 하나님의 영으로 씻음을 받았고 거룩하게 되었으며 의롭게 되었느니라.",
+      "textbook_quote": "…너희가 주 예수의 이름과 우리 하나님의 영으로 씻음을 받았고, 또 거룩하게 되었으며 또 의롭게 되었느니라",
+      "hkjv2_quote": "…너희가 [주 예수]의 이름과 우리 [하나님]의 [영]으로 씻음을 받았고 거룩하게 되었으며 의롭게 되었느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "에베소서",
+      "book_no": 49,
+      "chapter": 1,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "…구원의 복음을 듣고서 그분을 신뢰하였으니 또 너희가 그분을 믿고서 약속의 그 성령으로 인침을 받은 것이니라.",
+      "textbook_quote": "…구원의 복음을 듣고 그 안에서 또한 믿었으니 너희는 약속의 성령으로 인친 것이니라",
+      "hkjv2_quote": "…구원의 복음을 듣고서 그분을 신뢰하였으니 또 너희가 그분을 믿고서 약속의 그 성령으로 인침을 받은 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          17,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q17",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 6,
+      "verse": 63,
+      "end_verse": 63,
+      "scope": "full",
+      "source_quote": "살리는 것은 영이니, 육은 전혀 무익하니라. 내가 너희에게 한 말들은 영이요, 생명이라.",
+      "textbook_quote": "살리는 것은 영이니, 육은 전혀 무익하니라. 내가 너희에게 한 말들은 영이요, 생명이라",
+      "hkjv2_quote": "살리는 것은 영이니, 육은 전혀 무익하니라. 내가 너희에게 한 말들은 영이요, 생명이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          49
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q18",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 3,
+      "verse": 5,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "…물과 성령으로 태어나지 아니하면 하나님의 나라에 들어갈 수 없느니라. 육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라.",
+      "textbook_quote": "…물과 성령으로 태어나지 아니하면 하나님의 나라에 들어갈 수 없느니라. 육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라",
+      "hkjv2_quote": "…물과 성령으로 태어나지 아니하면 [하나님]의 나라에 들어갈 수 없느니라. 육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          40,
+          113
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q19",
+      "book": "베드로후서",
+      "book_no": 61,
+      "chapter": 1,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라.",
+      "textbook_quote": "예언은 언제나 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라",
+      "hkjv2_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 *거룩한 사람들이* [성령]으로 감동을 받아 말한 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q20",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 6,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "partial",
+      "source_quote": "또 내가 주의 음성을 들은즉 말씀하시기를",
+      "textbook_quote": "또 내가 주의 음성을 들었는데 말씀하시기를",
+      "hkjv2_quote": "또 내가 [주]의 음성을 들은즉 말씀하시기를",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q21",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 28,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "partial",
+      "source_quote": "성령께서 선지자 이사야를 통하여 우리 조상에게 잘 말씀하셨도다.…",
+      "textbook_quote": "성령께서 선지자 이사야를 통하여 우리 조상에게 잘 말씀하셨도다…",
+      "hkjv2_quote": "[성령]께서 선지자 이사야를 통하여 우리 조상에게 잘 말씀하셨도다.…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          37,
+          74
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q22",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 5,
+      "verse": 3,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "…사탄이 너의 마음을 가득 채워 성령께 거짓말하게 하며…사람에게 거짓말을 한 것이 아니라 하나님께 하였느니라.",
+      "textbook_quote": "…사탄이 너의 마음에 가득차서 성령께 거짓말하며…사람에게 거짓말을 한 것이 아니라 하나님께 하였느니라",
+      "hkjv2_quote": "…사탄이 너의 마음을 가득 채워 [성령]께 거짓말하게 하며…사람에게 거짓말을 한 것이 아니라 [하나님]께 하였느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          27,
+          58
+        ],
+        [
+          155,
+          187
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q23",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 28,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "partial",
+      "source_quote": "…아버지와 아들과 성령의 이름으로 침례를 주며…",
+      "textbook_quote": "…아버지와 아들과 성령의 이름으로 침례를 주고…",
+      "hkjv2_quote": "…[아버지]와 [아들]과 [성령]의 이름으로 침례를 주며…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          29,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q24",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 13,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 교제가 너희 모두와 함께 있을지어다. 아멘",
+      "textbook_quote": "주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 교제가 너희 모두와 함께 있을지어다. 아멘.",
+      "hkjv2_quote": "[주 예수 그리스도]의 은혜와 [하나님]의 사랑과 [성령]의 교제가 너희 모두와 함께 있을지어다. *아멘*",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q25",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "또 내가 아버지께 기도하겠고, 그분께서 또 다른 위로자를 너희에게 주시리니…",
+      "textbook_quote": "또 내가(예수님) 아버지(하나님)께 구하겠고, 그 분께서 다른 위로자를 너희에게 주시리니…",
+      "hkjv2_quote": "또 내가 [아버지]께 기도하겠고, 그분께서 또 다른 [위로자]를 너희에게 주시리니…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q26",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 3,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "partial",
+      "source_quote": "너는 내 사랑하는 아들이요, 네 안에서 내가 매우 기뻐하노라.",
+      "textbook_quote": "너는 내 사랑하는 아들이요, 네 안에서 내가 기뻐하노라",
+      "hkjv2_quote": "너는 내 사랑하는 [아들]이요, 네 안에서 내가 매우 기뻐하노라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          50,
+          86
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q27",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 2,
+      "verse": 33,
+      "end_verse": 33,
+      "scope": "partial",
+      "source_quote": "하나님의 오른손으로 높임을 받고, 또 아버지로부터 성령의 약속을 받아서, 지금 너희가 보고 듣는 이것을 부어 주셨느니라.",
+      "textbook_quote": "하나님의 오른손으로 높임을 받고, 또 아버지로부터 성령의 약속을 받아서 지금 너희가 보고 듣는 이것을 부어 주셨느니라",
+      "hkjv2_quote": "[하나님]의 오른손으로 높임을 받고, 또 [아버지]로부터 [성령]의 약속을 받아서, 지금 너희가 보고 듣는 이것을 부어 주셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          8,
+          81
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q28",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 16,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "…그분은 자신에 관하여 말씀하지 아니하시며, 무엇이나 들은 것을 말씀하실 것이요,…",
+      "textbook_quote": "…그 분은 스스로 말씀하지 아니하시며, 무엇이나 들은 것을 말씀하실 것이며…",
+      "hkjv2_quote": "…그분은 자신에 관하여 말씀하지 아니하시며, 무엇이나 들은 것을 말씀하실 것이요,…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          41,
+          85
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q29",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 16,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "그분이 나를 영화롭게 하시리니, 이는 그분이 내 것을 받아서 너희에게 알려 주실 것임이라.",
+      "textbook_quote": "그 분이 나를 영화롭게 하시리니, 이는 그 분이 내 것을 받아서 너희에게 알려 주실 것임이라",
+      "hkjv2_quote": "그분이 나를 영화롭게 하시리니, 이는 그분이 내 것을 받아서 너희에게 알려 주실 것임이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          50
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q30",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 11,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "너희 아버지께서 구하는 자들에게 성령을 주시지 않겠느냐?",
+      "textbook_quote": "너희 아버지께서 구하는 자들에게 성령을 주시지 않겠느냐?",
+      "hkjv2_quote": "너희 [아버지]께서 구하는 자들에게 성령을 주시지 않겠느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          49,
+          82
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q31",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 3,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "full",
+      "source_quote": "육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라.",
+      "textbook_quote": "육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라",
+      "hkjv2_quote": "육신으로 난 것은 육이요, 또 성령으로 난 것은 영이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          32
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q32",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 11,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "주의 영이 그의 위에 머물리니",
+      "textbook_quote": "주의 영이 그 분 위에 쉬시리니",
+      "hkjv2_quote": "{주}의 영이 그의 위에 머물리니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          18
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q33",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 61,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "주 하나님의 영이 내게 임하셨으니",
+      "textbook_quote": "주 하나님의 영께서 내게 임하셨으니",
+      "hkjv2_quote": "[주] {하나님}의 [영]이 내게 임하셨으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q34",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 3,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "…살아 계신 하나님의 영으로 쓴 것이며…",
+      "textbook_quote": "…살아 계신 하나님의 영으로 쓴 것이며…",
+      "hkjv2_quote": "…살아 계신 [하나님]의 [영]으로 쓴 것이며…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          52,
+          76
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q35",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 8,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "…누구든지 그리스도의 영이 없으면 그의 사람이 아니니라.",
+      "textbook_quote": "…누구든지 그리스도의 영이 없으면 그리스도의 사람이 아니니라",
+      "hkjv2_quote": "…누구든지 [그리스도]의 [영]이 없으면 그의 사람이 아니니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          60,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q36",
+      "book": "갈라디아서",
+      "book_no": 48,
+      "chapter": 4,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "full",
+      "source_quote": "너희가 아들들이므로 하나님께서 자기 아들의 영을 너희 마음속에 보내시어 아바, 아버지라 부르짖게 하셨느니라.",
+      "textbook_quote": "너희가 아들이므로 하나님께서 자기 아들의 영을 너희 마음 속에 보내시어 아바, 아버지라 부르짖게 하셨느니라",
+      "hkjv2_quote": "너희가 아들들이므로 [하나님]께서 자기 [아]들의 [영]을 너희 마음속에 보내시어 [아바, 아버지]라 부르짖게 하셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          68
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q37",
+      "book": "빌립보서",
+      "book_no": 50,
+      "chapter": 1,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "이는 내가 이것이 너희의 기도와 예수 그리스도의 영의 공급으로 나를 구원에 이르게 할 줄 알기 때문이라.",
+      "textbook_quote": "나는 이것이 너희의 간구와 예수 그리스도의 영의 공급으로 나를 구원에 이르게 할 줄 알기 때문이라",
+      "hkjv2_quote": "이는 내가 이것이 너희의 기도와 [예수 그리스도]의 영의 공급으로 나를 구원에 이르게 할 줄 알기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          60
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q38",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 16,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "성령께서 허락하지 아니하시므로",
+      "textbook_quote": "성령께서 허락하지 아니하시더라",
+      "hkjv2_quote": "[성령]께서 허락하지 아니하시므로",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          24,
+          42
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q39",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 4,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "주께서 심판의 영과 불타는 영으로",
+      "textbook_quote": "주께서 심판의 영과 불타는 영으로",
+      "hkjv2_quote": "[주]께서 심판의 영과 불타는 영으로",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          2,
+          22
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q40",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 1,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "거룩의 영으로는 죽은 자들로부터 부활하여…",
+      "textbook_quote": "거룩의 영으로는 죽은 자 가운데서 부활하여…",
+      "hkjv2_quote": "거룩의 영으로는 죽은 자들로부터 부활하여…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q41",
+      "book": "에베소서",
+      "book_no": 49,
+      "chapter": 1,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "…약속의 그 성령으로 인침을 받은 것이니라.",
+      "textbook_quote": "…약속의 성령으로 인친 것이니라",
+      "hkjv2_quote": "…약속의 그 성령으로 인침을 받은 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          54,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q42",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "진리의 영인 그를…",
+      "textbook_quote": "진리의 영인 그를…",
+      "hkjv2_quote": "진리의 [영]인 그를…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          11
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q43",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 8,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "이는 그리스도 예수 안에 있는 생명의 성령의 법이…",
+      "textbook_quote": "이는 그리스도 예수 안에 있는 생명의 성령의 법이…",
+      "hkjv2_quote": "이는 [그리스도 예수] 안에 있는 생명의 [성령]의 법이…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          31
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q44",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 10,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "partial",
+      "source_quote": "은혜의 영을 모욕하는 자가…",
+      "textbook_quote": "은혜의 성령을 모욕하는 자가…",
+      "hkjv2_quote": "은혜의 [영]을 모욕하는 자가…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          70,
+          86
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q45",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 4,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "…이는 영광의 영 곧 하나님의 영께서 너희 위에서 안식하고 계시기 때문이니라.…",
+      "textbook_quote": "…이는 영광의 영, 하나님의 영께서 너희 위에서 안식하고 계시기 때문이니라…",
+      "hkjv2_quote": "…이는 영광의 영 곧 [하나님]의 영께서 너희 위에서 안식하고 계시기 때문이니라.…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          36,
+          80
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q46",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 9,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "하물며 영원하신 성령을 통하여 흠 없는 자신을 하나님께 드린…",
+      "textbook_quote": "하물며 영원하신 성령을 통하여 흠 없는 자신을 하나님께 드린…",
+      "hkjv2_quote": "하물며 영원하신 [성령]을 통하여 흠 없는 자신을 [하나님]께 드린…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q47",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 1,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "…주의 하나님께서 주께 기쁨의 기름을 부어…",
+      "textbook_quote": "…너의 하나님께서 너에게 환희의 기름을 부어…",
+      "hkjv2_quote": "…주의 [하나님]께서 주께 기쁨의 기름을 부어…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          40,
+          64
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 241,
+      "question_id": "025-241",
+      "lesson_question_no": 1,
+      "question": "만일 성령님과 우리가 다 인격자라면 그 차이점은 무엇인가?",
+      "answer": "우리는 육신을 가진 인간적 인격자이고 성령님은 인간적 육신이 없는 신적 인격자이시며 아버지와 아들과 동등하신 하나님이시다.",
+      "explanation": "인격을 가지셨다는 사실은 성령님을 인간으로 만드는 것이 아니다.",
+      "section_id": "intro",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "지난 과목에서 우리는 성령님께서 인격자이신 사실을 정립했다. 그러나 그 분은 인간(Human person)은 아니다. 왜냐하면 그는 우리와 같은 인간적인 육신을 소유하지 않으셨기 때문이다. 성령님은 인격자일 뿐 아니라 그 분은 또한 신적 인격자(Divine person)이심을 우리는 믿는다. 성령님은 모든 면에서 아버지와 아들과 동등하신 전능하신 하나님이시다.",
+          "evidence_start": 0,
+          "evidence_end": 202,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "인간적 인격",
+        "육신",
+        "신적 인격",
+        "하나님"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "인간과 성령의 차이 및 신성을 각각 5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 242,
+      "question_id": "025-242",
+      "lesson_question_no": 2,
+      "question": "성령의 하나님 되심을 증명하라.",
+      "answer": "성령님은 영원성, 무소부재, 전능, 전지, 거룩함 등 하나님의 속성을 갖고 계시며 창조와 구원 등의 사역을 행하시고 성경은 그분을 하나님으로 부른다.",
+      "explanation": "사도행전 5:3-4에서 성령께 거짓말한 것이 하나님께 거짓말한 것이라고 한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "히브리서 9:14",
+        "시편 139:7-8",
+        "사도행전 5:3-5"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "A. 성령님은 하나님의 속성을 소유하고 계신다.\n1) 영원성\n『{{q01}}』(히브리서 9:14).\n2) 무소부재하심\n『{{q02}}』(시편 139:7-8).\n3) 전능하심\n『{{q03}}』(누가복음 1:35). 『{{q04}}』(창세기 1:2). 『{{q05}}』(욥기 26:13).\n4) 전지하심\n『{{q06}}』(고린도전서 2:10-11). 『{{q07}}』(요한복음 14:26). 『{{q08}}』(요한복음 16:13).\n5) 거룩하심\n『{{q09}}』(누가복음 11:13). 이 “Holy”라는 단어는 명사가 아니고 그의 인격을 묘사하는 형용사이다.\n6) 진리이심\n『{{q10}}』(요한일서 5:6).\n7) 자비하심\n『{{q11}}』(느헤미야 9:20).\n8) 영교하심\n『{{q12}}』(고린도후서 13:14).\n\nB. 하나님만이 하실 수 있는 것을 성령님이 하신다.\n1) 창조\n『{{q13}}』(욥기 33:4). 『{{q14}}』(시편 104:30).\n2) 구원\n『{{q15}}』(고린도전서 6:11). 『{{q16}}』(에베소서 1:13).\n3) 주는 생명\n『{{q17}}』(요한복음 6:63).\n4) 새 생명의 창시자\n『{{q18}}』(요한복음 3:5-6).\n5) 예언\n『{{q19}}』(베드로후서 1:21).\n6) 다가올 의와 심판에 대하여 인간들을 깨우쳐 준다(요한복음 16:8-11).\n\nC. 성경이 강력하게 뒷받침해 준다.\n1) 이사야 6:8-10에 『{{q20}}』이라고 기록되어 있으며 바울은 사도행전 28:25-27에서 이에 관하여 말하기를 『{{q21}}』라고 했으며 이것은 하나님과 성령님을 동일시 하는 것이다.\n2) 사도행전 5:3-5에서는 성령이 하나님으로 호칭되고 있다. 『{{q22}}』.",
+          "evidence_start": 26,
+          "evidence_end": 880,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 속성",
+        "창조",
+        "구원",
+        "하나님",
+        "사도행전 5:3-4"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "신적 속성 3점, 신적 사역 3점, 성경의 직접 증거 4점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "사도행전 5:3-4",
+            "start": 0,
+            "end": 10,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 5,
+            "start_verse": 3,
+            "end_verse": 4
+          }
+        ]
+      }
+    },
+    {
+      "number": 243,
+      "question_id": "025-243",
+      "lesson_question_no": 3,
+      "question": "성령의 전지하심을 나타내는 성경 구절을 들라.",
+      "answer": "고린도전서 2:10-11, 요한복음 14:26, 요한복음 16:13.",
+      "explanation": "성령님은 하나님의 깊은 것까지 통찰하시며 모든 것을 가르치시고 모든 진리로 인도하신다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "고린도전서 2:10-11",
+        "요한복음 14:26",
+        "요한복음 16:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "4) 전지하심\n『{{q06}}』(고린도전서 2:10-11). 『{{q07}}』(요한복음 14:26). 『{{q08}}』(요한복음 16:13).",
+          "evidence_start": 186,
+          "evidence_end": 265,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "고린도전서 2:10-11",
+        "요한복음 14:26",
+        "요한복음 16:13"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "대표 성구 3개에 비례하여 점수 부여. 다른 적절한 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "고린도전서 2:10-11",
+            "start": 0,
+            "end": 13,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 2,
+            "start_verse": 10,
+            "end_verse": 11
+          },
+          {
+            "display_text": "요한복음 14:26",
+            "start": 15,
+            "end": 25,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 14,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "요한복음 16:13",
+            "start": 27,
+            "end": 37,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 16,
+            "start_verse": 13,
+            "end_verse": 13
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 244,
+      "question_id": "025-244",
+      "lesson_question_no": 4,
+      "question": "이사야 6:8-10과 사도행전 28:25-27을 비교함에 있어 우리가 배울 것은 무엇인가?",
+      "answer": "이사야에게 말씀하신 주를 바울은 성령님으로 밝히고 있으므로 성령님은 하나님이시다.",
+      "explanation": "구약에서 주께서 말씀하신 내용을 사도행전에서는 성령께서 말씀하셨다고 증거한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "이사야 6:8-10",
+        "사도행전 28:25-27"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "1) 이사야 6:8-10에 『{{q20}}』이라고 기록되어 있으며 바울은 사도행전 28:25-27에서 이에 관하여 말하기를 『{{q21}}』라고 했으며 이것은 하나님과 성령님을 동일시 하는 것이다.",
+          "evidence_start": 723,
+          "evidence_end": 833,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "주의 음성",
+        "성령",
+        "하나님",
+        "동일한 말씀"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 구절의 연결 5점, 성령의 신성 5점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "이사야 6:8-10",
+            "start": 0,
+            "end": 10,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 6,
+            "start_verse": 8,
+            "end_verse": 10
+          },
+          {
+            "display_text": "사도행전 28:25-27",
+            "start": 12,
+            "end": 25,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 28,
+            "start_verse": 25,
+            "end_verse": 27
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 245,
+      "question_id": "025-245",
+      "lesson_question_no": 5,
+      "question": "교의와 관련하여 사도행전 5:3-5의 의미는 무엇인가?",
+      "answer": "아나니아가 성령께 거짓말한 것은 하나님께 거짓말한 것이다. 따라서 성령님은 하나님이시다.",
+      "explanation": "3절에서 성령께 거짓말했다고 하고 4절에서 하나님께 거짓말했다고 한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "사도행전 5:3-5"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "2) 사도행전 5:3-5에서는 성령이 하나님으로 호칭되고 있다. 『{{q22}}』.",
+          "evidence_start": 834,
+          "evidence_end": 880,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아나니아",
+        "성령께 거짓말",
+        "하나님께 거짓말",
+        "신성"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성구의 내용 5점, 신성의 결론 5점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "사도행전 5:3-5",
+            "start": 9,
+            "end": 19,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 5,
+            "start_verse": 3,
+            "end_verse": 5
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 246,
+      "question_id": "025-246",
+      "lesson_question_no": 6,
+      "question": "왜 성령의 명칭이 마태복음 28:19과 고린도후서 13:14에 들어있는가?",
+      "answer": "성령님은 아버지와 아들과 동등하신 하나님이시므로 침례와 축도에서 세 위격이 함께 언급된다.",
+      "explanation": "마태복음 28:19은 아버지와 아들과 성령의 이름을, 고린도후서 13:14는 주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 교제를 언급한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "마태복음 28:19",
+        "고린도후서 13:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "D. 하나님의 신성의 연계\n1) 마태복음 28:19의 침례식에 『{{q23}}』\n2) 고린도후서 13:14의 축도에서 『{{q24}}』\n3) 요한복음 14:16에 『{{q25}}』라고 기록되어 있다.",
+          "evidence_start": 882,
+          "evidence_end": 993,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            180,
+            181,
+            182,
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "삼위일체",
+        "동등",
+        "침례",
+        "축도"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "동등하신 신성 6점, 두 성구의 관계 4점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "마태복음 28:19",
+            "start": 10,
+            "end": 20,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 28,
+            "start_verse": 19,
+            "end_verse": 19
+          },
+          {
+            "display_text": "고린도후서 13:14",
+            "start": 22,
+            "end": 33,
+            "book": "고린도후서",
+            "book_no": 47,
+            "chapter": 13,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 28:19",
+            "start": 0,
+            "end": 10,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 28,
+            "start_verse": 19,
+            "end_verse": 19
+          },
+          {
+            "display_text": "고린도후서 13:14",
+            "start": 30,
+            "end": 41,
+            "book": "고린도후서",
+            "book_no": 47,
+            "chapter": 13,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 247,
+      "question_id": "025-247",
+      "lesson_question_no": 7,
+      "question": "누가복음 3:21-22에서 성령에 대하여 배울 수 있는 것은 무엇인가?",
+      "answer": "아들께서는 침례를 받으시고 성령님은 비둘기 같은 형체로 내려오시며 아버지께서는 하늘에서 말씀하신다. 성령님은 아버지와 아들과 구별되는 인격자이시다.",
+      "explanation": "예수님의 침례 때 세 위격이 동시에 나타난다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "누가복음 3:21-22"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "어떤 사람은 분리된 별개의 인격체가 아닌 “아버지의 영”이나 “아들의 영”으로 간주하려 한다. 누가복음 3:21-22의 예수님의 침례시에 삼위의 각각 다른 인격체가 눈에 띄게 나타나 있다.\nA. 아버지 하나님께서 말씀하시기를 『{{q26}}』고 하셨다.\nB. 아들 하나님은 요단강에서 침례인 요한에게 침례를 받았다.\nC. 성령 하나님께서는 비둘기 같은 형태로 그 위에 강림하셨다.\n마태복음 28:19의 침례식에서도 삼위관계를 분명히 구분짓고 계시다. 요한복음 14:16에서 예수님은 기도하시기를 아버지가 보내신 성령께서 오셔서 함께 있게 하신다고 했다. 사도행전 2:33에서는 『{{q27}}』고 했다.",
+          "evidence_start": 0,
+          "evidence_end": 337,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            183
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아버지의 음성",
+        "아들의 침례",
+        "비둘기",
+        "구별되는 인격"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "세 위격의 행위 각 2점, 구별되는 인격 4점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "누가복음 3:21-22",
+            "start": 0,
+            "end": 12,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 3,
+            "start_verse": 21,
+            "end_verse": 22
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 248,
+      "question_id": "025-248",
+      "lesson_question_no": 8,
+      "question": "아버지와 아들에 대한 성령의 종속성을 나타내는 3귀절을 적으라.",
+      "answer": "요한복음 14:26, 요한복음 15:26, 요한복음 16:13-14.",
+      "explanation": "아버지와 아들께서 성령님을 보내시며 성령님은 들은 것을 말씀하시고 그리스도를 영화롭게 하신다. 이는 사역상의 관계이지 신성의 열등함이 아니다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 14:26",
+        "요한복음 15:26",
+        "요한복음 16:13-14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 요한복음 14:26—아버지께서 성령을 세상에 보내셨고 성령님은 그 명령에 복종했다.\nB. 요한복음 15:26—아들은 성령을 성도와 교회에 보냈다.\nC. 사도행전 16:7—성령을 예수의 영이라고 불렀다.\nD. 로마서 8:9—성령을 하나님의 영이라고 불렀다.\n성령께서는 스스로 말하지 않고 들은 것을 말씀하신다. 『{{q28}}』(요한복음 16:13). 이것이야말로 참다운 겸손이다. 성령은 그리스도를 영화롭게 하신다. 『{{q29}}』(요한복음 16:14).",
+          "evidence_start": 0,
+          "evidence_end": 258,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            183,
+            184
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "요한복음 14:26",
+        "요한복음 15:26",
+        "요한복음 16:13-14"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "타당한 세 성구에 비례하여 점수 배분."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "요한복음 14:26",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 14,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "요한복음 15:26",
+            "start": 12,
+            "end": 22,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 15,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "요한복음 16:13-14",
+            "start": 24,
+            "end": 37,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 16,
+            "start_verse": 13,
+            "end_verse": 14
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 249,
+      "question_id": "025-249",
+      "lesson_question_no": 9,
+      "question": "성령의 이름 7가지를 쓰라.",
+      "answer": "성령, 주의 영, 주 하나님의 영, 그리스도의 영, 아들의 영, 진리의 영, 위로자.",
+      "explanation": "이 명칭들은 성령님의 신성과 사역을 보여 준다. 교재의 다른 성경적으로 검증된 명칭도 인정한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "누가복음 11:13",
+        "이사야 11:2",
+        "이사야 61:1",
+        "로마서 8:9",
+        "갈라디아서 4:6",
+        "요한복음 14:17",
+        "요한복음 14:26"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 성령(Holy Spirit)\n『{{q30}}』(누가복음 11:13).\nB. 성령(Spirit)\n『{{q31}}』(요한복음 3:6).\nC. 주의 영(the spirit of the LORD)\n『{{q32}}』(이사야 11:2).\nD. 주 하나님의 영(The Spirit of Lord GOD)\n『{{q33}}』(이사야 61:1).\nE. 살아 계신 하나님의 영(The Spirit of the living God)\n『{{q34}}』(고린도후서 3:3).\nF. 그리스도의 영(the Spirit of Christ)\n『{{q35}}』(로마서 8:9).\nG. 아들의 영(the Spirit of His Son)\n『{{q36}}』(갈라디아서 4:6).\nH. 예수 그리스도의 영(His Spirit of Jesus Christ)\n『{{q37}}』(빌립보서 1:19).\nI. 예수의 영(the Spirit of Jesus)\n『{{q38}}』(사도행전 16:7).\nJ. 불타는 영(the Spirit of Burning)\n『{{q39}}』(이사야 4:4)(찌꺼기를 거르심).\nK. 거룩의 영(the Spirit Holiness)\n『{{q40}}』(로마서 1:4).\nL. 약속의 성령(Holy Spirit of Promise)\n『{{q41}}』(에베소서 1:13).\nM. 진리의 영(Spirit of Truth)\n『{{q42}}』(요한복음 14:17, 요한복음 15:26, 요한복음 16:13).\nN. 생명의 성령(Spirit of life)\n『{{q43}}』(로마서 8:2).\nO. 지혜와 총명의 영, 계략과 능력의 영, 지식과 주를 경외하는 영(Spirit of Wisdom and understanding; Spirit of counsel and might; the Spirit of knowledge)(이사야 11:2).\nP. 은혜의 성령(Spirit of grace)\n『{{q44}}』(히브리서 10:29).\nQ. 영광의 영(Spirit of glory)\n『{{q45}}』(베드로전서 4:14).\nR. 영원하신 성령(the eternal Spirit)\n『{{q46}}』(히브리서 9:14).\nS. 위로자(the Comforter)(요한복음 14:26, 요한복음 15:26).\nT. 환희의 기름(the oil of gladness)\n『{{q47}}』(히브리서 1:9).",
+          "evidence_start": 0,
+          "evidence_end": 1155,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            184,
+            185,
+            186
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성령",
+        "주의 영",
+        "주 하나님의 영",
+        "그리스도의 영",
+        "아들의 영",
+        "진리의 영",
+        "위로자",
+        "영광의 영",
+        "영원하신 성령",
+        "약속의 성령",
+        "생명의 성령",
+        "예수 그리스도의 영",
+        "불타는 영",
+        "은혜의 영",
+        "거룩의 영",
+        "살아 계신 하나님의 영",
+        "지혜와 명철의 영",
+        "계획과 능력의 영"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "정확한 명칭 7개에 비례하여 채점. 중복 명칭은 1개로 인정. 행 16:7은 예수의 영이라는 표현이 없고 기쁨의 기름은 비유이므로 별도 검토."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 250,
+      "question_id": "025-250",
+      "lesson_question_no": 10,
+      "question": "성령을 비유하는 4가지 이름을 쓰라.",
+      "answer": "비둘기, 바람, 솟아나는 샘물, 생수의 강.",
+      "explanation": "비둘기는 누가복음 3:22, 바람은 요한복음 3:8, 샘물은 요한복음 4:14, 강은 요한복음 7:38-39를 근거로 한다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "누가복음 3:22",
+        "요한복음 3:8",
+        "요한복음 4:14",
+        "요한복음 7:38-39"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "성령은 또한 순진하고 얌전한 비둘기와 또 바람이나(요한복음 3:1-9) 거듭남에 있어서 보이지 않는 신비로운 힘으로도 비유된다. 또 성령은 성화에 있어서 정결케 하는 힘을 가진 솟아나는 샘물과 같으며(요한복음 4:14) 또 믿는 자에게 주는 넘쳐 흐르는 축복의 강과 같으며(요한복음 7:38-39) 위로자로서 성도의 생활에 위로를 주며, 인도하신다(요한복음 14:16).",
+          "evidence_start": 0,
+          "evidence_end": 207,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            186
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "비둘기",
+        "바람",
+        "샘물",
+        "강"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "4가지 각각 2.5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "누가복음 3:22",
+            "start": 5,
+            "end": 14,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 3,
+            "start_verse": 22,
+            "end_verse": 22
+          },
+          {
+            "display_text": "요한복음 3:8",
+            "start": 20,
+            "end": 28,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 3,
+            "start_verse": 8,
+            "end_verse": 8
+          },
+          {
+            "display_text": "요한복음 4:14",
+            "start": 34,
+            "end": 43,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 4,
+            "start_verse": 14,
+            "end_verse": 14
+          },
+          {
+            "display_text": "요한복음 7:38-39",
+            "start": 48,
+            "end": 60,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 7,
+            "start_verse": 38,
+            "end_verse": 39
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 186,
+  "review_pages": [
+    186,
+    187
+  ],
+  "notes": [
+    "180~187쪽 사진 육안 전사. 원교재 인용 표현은 textbook_quote에 보존하고 한킹2 엑셀 본문으로 교체.",
+    "182쪽 B6 원문 요한복음 6:8-11은 내용과 대조하여 요한복음 16:8-11로 정정. 187쪽 복습 246 원문 고린도후서 13:13은 축도 구절인 13:14로 정정.",
+    "183쪽 3C 및 185쪽 4I 원교재는 예수의 영과 사도행전 16:7을 연결하지만 한킹2와 KJV 해당 구절은 성령(the Spirit)으로 기록한다. 원교재 설명 보존, 채점에서 별도 구분. 186쪽 환희의 기름은 한킹2 기쁨의 기름이며 성령의 직접 칭호가 아닌 비유적 연결임.",
+    "해답·해설·채점 기준은 공식 해답지 미대조 AI 초안. 앱 DB 및 실제 화면 검증 미완료."
+  ]
+}
