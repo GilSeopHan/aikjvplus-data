@@ -751,8 +751,8 @@
       "hkjv2_alignment": "exact_excerpt",
       "hkjv2_ranges": [
         [
-          32,
-          50
+          34,
+          52
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -773,8 +773,8 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          1,
-          60
+          3,
+          62
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -971,8 +971,8 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          0,
-          78
+          2,
+          80
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1015,8 +1015,8 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          18,
-          64
+          20,
+          66
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1059,8 +1059,8 @@
       "hkjv2_alignment": "exact_excerpt",
       "hkjv2_ranges": [
         [
-          63,
-          70
+          65,
+          72
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1235,8 +1235,8 @@
       "hkjv2_alignment": "exact_excerpt",
       "hkjv2_ranges": [
         [
-          0,
-          8
+          2,
+          10
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1499,8 +1499,8 @@
       "hkjv2_alignment": "exact_excerpt",
       "hkjv2_ranges": [
         [
-          0,
-          27
+          2,
+          29
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1763,8 +1763,8 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          52,
-          71
+          54,
+          73
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1785,8 +1785,8 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          0,
-          40
+          2,
+          42
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -1851,16 +1851,16 @@
       "hkjv2_alignment": "aligned_excerpt",
       "hkjv2_ranges": [
         [
-          158,
-          169
+          160,
+          171
         ],
         [
-          318,
-          327
+          320,
+          329
         ],
         [
-          517,
-          526
+          519,
+          528
         ]
       ],
       "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
@@ -2464,6 +2464,7 @@
     "116~122쪽 육안 전사. 본문 20개 명령. 151번의 잡지 147개와 복음서 20개 주제는 구별, 서신서·요한계시록의 정확한 명령 개수는 교재가 명시하지 않아 공식 해답지 확인 전 수동 검토 필수.",
     "source_quote는 교재 원문이며 실제 앱 한킹2 DB 대조 미완료. 첨부 엑셀 한킹2 열의 절 존재 여부 검사는 별도 기록.",
     "정답·해설·부분점수는 교재 근거 AI 작성. 세대주의적 적용 구분과 구원 보장 관련 보충은 해설로만 제공. 힌트는 UTF16 원문 위치; 앱 표기 변환 후 위치 재매핑 필요.",
-    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장."
+    "2026-12-17: 인용문 전부 사용자 제공 한킹2 엑셀에서 직접 추출·교체. 원래 교재 문구는 textbook_quote 필드에 보존. hkjv2_quote는 원문 서식 표지 포함, source_quote는 표시용 표지 제거. 기존 본문 위치 및 문제 ID 유지. 실제 앱 DB 및 팝업/서식 테스트는 미완료. 일부 부분 인용은 절 전체로 확장.",
+    "BIBLESTUDY-VERIFY-FINAL-001 (2026-12-18): q01 한킹2 원시 본문 발췌 범위 [[32, 50]] → [[34, 52]] / q02 한킹2 원시 본문 발췌 범위 [[1, 60]] → [[3, 62]] / q11 한킹2 원시 본문 발췌 범위 [[0, 78]] → [[2, 80]] / q13 한킹2 원시 본문 발췌 범위 [[18, 64]] → [[20, 66]] / q15 한킹2 원시 본문 발췌 범위 [[63, 70]] → [[65, 72]] / q23 한킹2 원시 본문 발췌 범위 [[0, 8]] → [[2, 10]] / q35 한킹2 원시 본문 발췌 범위 [[0, 27]] → [[2, 29]] / q47 한킹2 원시 본문 발췌 범위 [[52, 71]] → [[54, 73]] / q48 한킹2 원시 본문 발췌 범위 [[0, 40]] → [[2, 42]] / q51 한킹2 원시 본문 발췌 범위 [[158, 169], [318, 327], [517, 526]] → [[160, 171], [320, 329], [519, 528]]"
   ]
 }
