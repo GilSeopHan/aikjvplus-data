@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "biblestudy",
   "title": "가정성경공부",
-  "version": "1.8.6",
+  "version": "1.8.8",
   "expected_lessons": 50,
-  "registered_lessons": 45,
+  "registered_lessons": 47,
   "bible_version": "한글킹제임스2",
   "categories": [
     {
@@ -622,6 +622,32 @@
       "source_pages": [
         323,
         329
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    },
+    {
+      "id": "BIBLESTUDY-046",
+      "lesson_no": 46,
+      "category_id": 7,
+      "title": "거듭남과 회심",
+      "path": "lessons/046.json",
+      "source_pages": [
+        330,
+        335
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    },
+    {
+      "id": "BIBLESTUDY-047",
+      "lesson_no": 47,
+      "category_id": 7,
+      "title": "칭의(의롭게 됨)",
+      "path": "lessons/047.json",
+      "source_pages": [
+        336,
+        341
       ],
       "review_count": 10,
       "status": "transcribed_pending_hkjv2_verification"
