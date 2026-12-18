@@ -1,0 +1,1714 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-047",
+  "lesson_no": 47,
+  "category_id": 7,
+  "category": "구원",
+  "title": "칭의(의롭게 됨)",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      336,
+      337,
+      338,
+      339,
+      340,
+      341
+    ],
+    "images": [
+      "27346.webp",
+      "27347.webp",
+      "27348.webp",
+      "27350.webp",
+      "27351.webp",
+      "27352.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "336-337",
+      "text": "오늘날 시대적 과오 중의 하나는 의롭게 되는 것을 용서와 동일시하는 것이다. 의롭게 되는 것은 용서보다 더 높은 차원이다. 의롭게 되는 것은 하나님께서 의롭게 되었다고 그 의를 선포하시는 것이다. 인간을 구속함에 있어서 하나님의 문제는 죄에 따라 관용을 베풀거나 구실을 붙이지 않으시고 죄인을 정당화 시켜주시는 것이었다. 하나님의 심판에 타협이 있을 수 없으며 죄를 경하게 다루실 수도 없는 것이다.\n율법과 의는 모든 죄에 대하여 사형을 요구했다. 에스겔 18:4에는 『{{q01}}』고 기록되어 있다(참조―에스겔 18:20). 하나님의 자비는 사랑을 위하여 죄인을 구해 주시기를 바라셨다. 세상의 법정에서는 판사가 의인을 정당화하고 악인을 정죄하는 것이다. 『{{q02}}』(신명기 25:1). 하나님께서는 악인을 정당화시키는 것을 거절하셨다. 『{{q03}}』(출애굽기 23:7). 하나님께서는 심판을 오용하는 세상 판사들에 대한 심판을 단언하셨다. 『{{q04}}』(이사야 5:22-23). 누가복음 16:15에서 예수님께서는 하나님 앞에서 자신들을 정당화하려는 바리새인들을 꾸짖으셨다. 율법에 대하여서도 로마서 2:13에서 말씀하시기를 『{{q05}}』 그러나 삼위일체의 하나님과 직면한 질문은 “어떻게 인간이 율법을 완전히 지킬 수 있겠는가?”였다. 로마서 3:23에서 『{{q06}}』라고 했다. 문제가 그렇게 난해함으로 한정된 지혜와 하나님의 은혜가 그 문제를 푸는데 충분할 수는 없다는 것이다. 하나님의 해결책은 예수님으로 하여금 인간이 되는 것을 자원케 하셔서 율법에 따라서 온전한 삶을 살게 하시고 그 의를 얻어서 그를 믿는 자들에게 선물로 나누어 주시는 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "에스겔 18:4",
+          "start": 251,
+          "end": 259,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 18,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "에스겔 18:20",
+          "start": 284,
+          "end": 293,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 18,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "신명기 25:1",
+          "start": 379,
+          "end": 387,
+          "book": "신명기",
+          "book_no": 5,
+          "chapter": 25,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "출애굽기 23:7",
+          "start": 428,
+          "end": 437,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 23,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "이사야 5:22-23",
+          "start": 488,
+          "end": 499,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 5,
+          "start_verse": 22,
+          "end_verse": 23
+        },
+        {
+          "display_text": "누가복음 16:15",
+          "start": 502,
+          "end": 512,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 16,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "로마서 2:13",
+          "start": 566,
+          "end": 574,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "로마서 3:23",
+          "start": 649,
+          "end": 657,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 3,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 의롭게 된다는 것은 무엇을 뜻하는가?",
+      "pages": "337",
+      "text": "의롭게 된다는 것은 하나님 앞에서 의롭다고 설명될 수는 있는 것이다. 죄인도 예수 그리스도의 의로 옷 입으면 하나님께서는 그를 그리스도의 의 속에서 완전하게 보시는 것이다. 그 후부터 하나님께서는 죄인을 구세주, 즉 숨겨진 그 분의 놀라운 인격 속에서 의롭게 보는 것이다. 의롭게 된다는 것은 하나님의 법칙이다. 그러므로 그리스도 안에서 믿음을 가진 자는 그것이 하나님께 의로 여겨져 의롭다고 선포되며 죄와 벌로부터 자유케 되는 것이다.\n『{{q07}}』(로마서 4:3). 『{{q08}}』(로마서 4:5).",
+      "scripture_links": [
+        {
+          "display_text": "로마서 4:3",
+          "start": 255,
+          "end": 262,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 4,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "로마서 4:5",
+          "start": 275,
+          "end": 282,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 4,
+          "start_verse": 5,
+          "end_verse": 5
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 칭의(의롭게 됨)의 의미",
+      "pages": "337-338",
+      "text": "A. 죄의 용서와 그에 따른 죄와 형벌의 제거\n거룩하시고 의로우신 하나님께서 죄를 용서하시는 것은 작은 일이 아니다. 그러나 진리란 하나님께서 죄를 용서하시고 정결케 하시는 것을 즐거워 하신다는 것이다. 『{{q09}}』(미카 7:18-19). 의롭게 됨으로 인하여 우리의 모든 죄는 용서함을 받았고 그에 따른 죄가와 형벌은 면제된 것이다. 『{{q10}}』(사도행전 13:38-39).\nB. 그리스도의 의를 우리에게로 넘겨주심(Imputation)\n용서받은 죄인은 형기를 마치고 감옥에서 나온 죄수와 같지 않다. 죄수는 더 받아야 할 형벌은 없다 하더라도 시민권은 없는 것이다. 그러나 그리스도 안에 있는 죄인은 시민으로서의 모든 권리를 받게 되는 것이다. 『{{q11}}』(로마서 3:22). 예수 그리스도의 완전하고 거룩한 의가 죄인에게로 넘겨진 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "미카 7:18-19",
+          "start": 124,
+          "end": 134,
+          "book": "미카",
+          "book_no": 33,
+          "chapter": 7,
+          "start_verse": 18,
+          "end_verse": 19
+        },
+        {
+          "display_text": "사도행전 13:38-39",
+          "start": 201,
+          "end": 214,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 13,
+          "start_verse": 38,
+          "end_verse": 39
+        },
+        {
+          "display_text": "로마서 3:22",
+          "start": 379,
+          "end": 387,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 3,
+          "start_verse": 22,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 용사의 조건―믿음",
+      "pages": "338",
+      "text": "죄인이 “어떻게 해야 내가 이 의의 선물을 받을 수 있습니까?”라고 부르짖을 때 주 예수 그리스도를 구세주와 주로 “믿으면”이라고 대답한다. 『{{q12}}』(갈라디아서 2:16). 『{{q13}}』(로마서 3:26). 인간으로서 최상의 것은 예수 그리스도 안에서 믿음으로 구원받아야 하는 것이며 사악한 죄인도 똑같은 방법으로 의롭게 될 수 있다.",
+      "scripture_links": [
+        {
+          "display_text": "갈라디아서 2:16",
+          "start": 89,
+          "end": 99,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 2,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "로마서 3:26",
+          "start": 112,
+          "end": 120,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 3,
+          "start_verse": 26,
+          "end_verse": 26
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 의롭게 되는 수단",
+      "pages": "338-339",
+      "text": "A. 하나님\n하나님은 의를 창안하신 분이시며 또 기증자이시기도 하다. 『{{q14}}』(로마서 8:33). 의롭게 하시는 것은 전능하신 아버지 하나님이 행하시는 사법권이다.\nB. 은혜\n은혜는 의롭게 하는 근간이고 원천이다. 『{{q15}}』(로마서 3:24). 『{{q16}}』(디도서 3:7).\nC. 보혈\n보혈은 의롭게 하는 근원이고 기반이다. 『{{q17}}』(로마서 5:9).\nD. 부활하심\n부활은 의롭게 되었음을 시인이고 선포하는 것이다. 『{{q18}}』(로마서 4:25).",
+      "scripture_links": [
+        {
+          "display_text": "로마서 8:33",
+          "start": 49,
+          "end": 57,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 33,
+          "end_verse": 33
+        },
+        {
+          "display_text": "로마서 3:24",
+          "start": 135,
+          "end": 143,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 3,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "디도서 3:7",
+          "start": 156,
+          "end": 163,
+          "book": "디도서",
+          "book_no": 56,
+          "chapter": 3,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "로마서 5:9",
+          "start": 204,
+          "end": 211,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "로마서 4:25",
+          "start": 260,
+          "end": 268,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 4,
+          "start_verse": 25,
+          "end_verse": 25
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 의롭게 된 증거―행함(Works)",
+      "pages": "339",
+      "text": "참으로 의롭게 된 사람은 이 사실을 선을 행함으로 나타낼 것이다. 『{{q19}}』(야고보서 2:21-23). 이 말씀은 믿음과 행함 사이의 적절한 관계를 보여준다. 믿음으로 말미암아 우리가 의롭게 되었지만 그 후에는 선행을 나타내는 의로운 삶을 살아야 할 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "야고보서 2:21-23",
+          "start": 47,
+          "end": 59,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 2,
+          "start_verse": 21,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 의롭게 되는 결과",
+      "pages": "339-340",
+      "text": "A. 화평\n『{{q20}}』(로마서 5:1).\n1) 하나님의 자비를 통한 양심의 화평\n2) 하나님의 사랑을 통한 심령의 화평\n3) 하나님의 진리를 통한 마음의 화평\n4) 하나님의 임재를 통한 영혼의 화평\nB. 경배와 찬양과 간구를 위하여 하나님의 임재 속으로 가까이 나아감\n『{{q21}}』(로마서 5:2). 하나님의 은혜에 들어가 의롭게 되어 새로이 산다.\nC. 환난\n인도 마드라스에 있는 사무엘 마테 목사는 그가 생각한 의롭게 되는 결과 두 가지를 매우 조심스럽게 지적하였다. 첫째는 하나님과의 화평이고 다음은 이 세상에서의 환난이다. 『{{q22}}』(디모데후서 3:12)(참조―로마서 5:3).",
+      "scripture_links": [
+        {
+          "display_text": "로마서 5:1",
+          "start": 16,
+          "end": 23,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "로마서 5:2",
+          "start": 163,
+          "end": 170,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "디모데후서 3:12",
+          "start": 312,
+          "end": 322,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "로마서 5:3",
+          "start": 327,
+          "end": 334,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "340-341",
+      "text": "우리는 하나님에 의하여 정정당당하게 의롭게 되었다. 의롭게 하신 분은 하나님이시기 때문에 우리는 그리스도로 인하여 값없게 의롭게 되었다. 『{{q23}}』(이사야 53:11). 우리는 믿음으로 인하여 중재로 의롭게 되었다(로마서 5:1). 우리는 행함으로 인하여 분명히 의롭게 되었다. 『{{q24}}』(야고보서 2:14). 누가복음 18:13-14에서 죄인이 기도하기를 『{{q25}}』라고 했다. 이 사람이 의롭다함을 받고 집으로 돌아갔다고 예수님께서는 말씀하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 53:11",
+          "start": 87,
+          "end": 96,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 53,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "로마서 5:1",
+          "start": 124,
+          "end": 131,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "야고보서 2:14",
+          "start": 170,
+          "end": 179,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 2,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "누가복음 18:13-14",
+          "start": 182,
+          "end": 195,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 18,
+          "start_verse": 13,
+          "end_verse": 14
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "에스겔",
+      "book_no": 26,
+      "chapter": 18,
+      "verse": 4,
+      "end_verse": 4,
+      "scope": "partial",
+      "source_quote": "범죄하는 혼은 죽으리라.",
+      "textbook_quote": "범죄하는 혼은 죽으리라",
+      "hkjv2_quote": "범죄하는 혼은 죽으리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          44,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "신명기",
+      "book_no": 5,
+      "chapter": 25,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "partial",
+      "source_quote": "재판관들은 그들을 재판하여 의로운 사람들은 의롭다 하고 악한 사람들은 정죄할지니라.",
+      "textbook_quote": "재판관들은 그들을 재판하여 의로운 사람들은 의롭게 하고 악한 사람들은 정죄할지니라",
+      "hkjv2_quote": "재판관들은 그들을 재판하여 의로운 사람들은 의롭다 하고 악한 사람들은 정죄할지니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          31,
+          77
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 23,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "partial",
+      "source_quote": "이는 내가 악인을 의롭다 하지 않을 것임이라.",
+      "textbook_quote": "나는 악한 사람을 의롭다 하지 않겠노라",
+      "hkjv2_quote": "이는 내가 악인을 의롭다 하지 않을 것임이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          34,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 5,
+      "verse": 22,
+      "end_verse": 23,
+      "scope": "partial",
+      "source_quote": "힘있는 사람들에게 화 있으리니 그들은 뇌물로 인하여 악인을 의롭게 만들며, 의인에게서 그의 의를 빼앗아 버리는도다!",
+      "textbook_quote": "힘있는 사람들에게 화로다. 그들은 뇌물로 인하여 악인을 의롭게 만들며 그에게서 의인의 의를 빼앗는도다",
+      "hkjv2_quote": "힘있는 사람들에게 화 있으리니 그들은 뇌물로 인하여 악인을 의롭게 만들며, 의인에게서 그의 의를 빼앗아 버리는도다!",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          27,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 2,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "율법을 행하는 자들만이 의롭게 될 것임이라.",
+      "textbook_quote": "율법을 행하는 자들만이 의롭다 하심을 받으리라",
+      "hkjv2_quote": "율법을 행하는 자들만이 의롭게 될 것임이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          32,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 3,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "full",
+      "source_quote": "이는 모든 사람이 죄를 지었으므로 하나님의 영광에 이르지 못하다가",
+      "textbook_quote": "이는 모든 사람이 범죄하여 하나님의 영광에 이르지 못하다가",
+      "hkjv2_quote": "이는 모든 사람이 죄를 지었으므로 [하나님]의 영광에 이르지 못하다가",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          38
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 4,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "아브라함이 하나님을 믿었더니 그것이 그에게 의로 여겨졌느니라.",
+      "textbook_quote": "아브라함이 하나님을 믿었더니 그것이 그에게 의로 여겨졌느니라.",
+      "hkjv2_quote": "아브라함이 [하나님]을 믿었더니 그것이 그에게 의로 여겨졌느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          19,
+          55
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 4,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "행함이 없어도 불경건한 자를 의롭다 하시는 그분을 믿는 사람에게는 그의 믿음이 의로 여겨지느니라.",
+      "textbook_quote": "행함이 없어도 불경건한 자를 의롭게 하시는 그 분을 믿는 사람에게는 그의 믿음이 의로 여겨지느니라",
+      "hkjv2_quote": "행함이 없어도 불경건한 자를 의롭다 하시는 그분을 믿는 사람에게는 그의 믿음이 의로 여겨지느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          54
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "미카",
+      "book_no": 33,
+      "chapter": 7,
+      "verse": 18,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "죄악을 용서하고 그의 유업의 남은 자의 죄과를 간과하시는 주와 같은 하나님이 누구니이까? 주는 자비를 기뻐하시니, 그의 분노를 영원토록 품지 아니하시나이다. 주께서는 다시 돌이키시어 우리에게 긍휼을 베푸시리니, 주께서는 우리의 죄악들을 정복하실 것이요, 주께서는 그들의 모든 죄들을 바다 깊은 곳에 던지시리이다.",
+      "textbook_quote": "죄악을 용서하시고 그의 기업의 남은 자의 허물을 봐주시는 주와 같은 하나님이 누구시나이까? 주는 자비를 기뻐하시므로 그의 분노를 영원토록 품지 아니하시나이다. 그가 다시 돌이키시어 우리를 가엾게 여기시리라. 그가 우리의 죄악들을 가라 앉히시리니 주께서는 그들의 모든 죄들을 바다 깊숙히 던지시리라",
+      "hkjv2_quote": "죄악을 용서하고 그의 유업의 남은 자의 죄과를 간과하시는 주와 같은 하나님이 누구니이까? 주는 자비를 기뻐하시니, 그의 분노를 영원토록 품지 아니하시나이다. 주께서는 다시 돌이키시어 우리에게 긍휼을 베푸시리니, 주께서는 우리의 죄악들을 정복하실 것이요, 주께서는 그들의 모든 죄들을 바다 깊은 곳에 던지시리이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          174
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 13,
+      "verse": 38,
+      "end_verse": 39,
+      "scope": "full",
+      "source_quote": "그러므로 형제들아, 너희가 알 것은 이분을 통하여 너희에게 죄들의 사함이 선포되었으며 너희가 모세의 율법으로는 의롭게 되지 못하였던 그 모든 일에 있어서도 믿는 자는 모두 그분을 통하여 의롭게 된다는 것이니라.",
+      "textbook_quote": "그러므로 형제들아, 너희가 알 것은 이 분을 통하여 너희에게 죄사함이 선포되었으며 너희가 모세의 율법으로는 의롭게 되지 못하였던 그 모든 일에 있어서도 그 분을 믿기만 하면 누구든지 의롭게 되느니라",
+      "hkjv2_quote": "○ 그러므로 형제들아, 너희가 알 것은 이분을 통하여 너희에게 죄들의 사함이 선포되었으며 너희가 모세의 율법으로는 의롭게 되지 못하였던 그 모든 일에 있어서도 믿는 자는 모두 그분을 통하여 의롭게 된다는 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          119
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 3,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "full",
+      "source_quote": "곧 하나님의 의는 예수 그리스도를 믿음으로 인한 것으로 모든 자와 믿는 모든 자에게 미치나니 차별이 없느니라.",
+      "textbook_quote": "곧 예수 그리스도의 믿음을 통하여 믿는 모든 자에게 미치는 하나님의 의니 차별이 없느니라",
+      "hkjv2_quote": "곧 [하나님]의 의는 [예수 그리스도]를 믿음으로 인한 것으로 *모든 자와* 믿는 모든 자에게 미치나니 차별이 없느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "갈라디아서",
+      "book_no": 48,
+      "chapter": 2,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "사람이 율법의 행위로 의롭게 되는 것이 아니요, 예수 그리스도를 믿음으로 인하여 되는 줄 알고 우리도 예수 그리스도를 믿었나니, 이는 우리가 율법의 행위로써가 아니라 그리스도를 믿음으로 인하여 의로워지고자 함이라.",
+      "textbook_quote": "사람이 율법의 행위로 의롭게 되는 것이 아니요, 예수 그리스도를 믿음으로 인하여 되는 줄 알고 우리도 그리스도 예수를 믿었나니, 이는 우리가 율법의 행위로써가 아니라 그리스도를 믿음으로 인하여 의롭고자 함이라",
+      "hkjv2_quote": "사람이 율법의 행위로 의롭게 되는 것이 아니요, [예수 그리스도]를 믿음으로 인하여 되는 줄 알고 우리도 [예수 그리스도]를 믿었나니, 이는 우리가 율법의 행위로써가 아니라 [그리스도]를 믿음으로 인하여 의로워지고자 함이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          125
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 3,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "full",
+      "source_quote": "곧 이때에 자기의 의를 선포하심은 자신도 의롭게 되시고 또한 예수를 믿는 자도 의롭다 하려 하심이니라.",
+      "textbook_quote": "곧 이때에 자기의 의를 나타내심으로써 자신도 의로우시고 또한 예수를 믿는 자를 의롭다 하려 하심이니라",
+      "hkjv2_quote": "곧 이때에 자기의 의를 선포하심은 자신도 의롭게 되시고 또한 예수를 믿는 자도 의롭다 하려 하심이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 8,
+      "verse": 33,
+      "end_verse": 33,
+      "scope": "full",
+      "source_quote": "하나님께서 택하신 자들에게 누가 혐의를 씌우리요? 의롭다 하시는 분은 하나님이시니라.",
+      "textbook_quote": "하나님이 택하신 자들을 누가 고소하리요? 의롭다 하시는 분은 하나님이시니",
+      "hkjv2_quote": "[하나님]께서 택하신 자들에게 누가 혐의를 씌우리요? 의롭다 하시는 분은 [하나님]이시니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          51
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 3,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "그리스도 예수 안에 있는 구속을 통하여 그의 은혜로 값없이 의롭게 되었음이라.",
+      "textbook_quote": "그리스도 예수 안에 있는 구속을 통하여 그의 은혜로 값없이 의롭게 되었음이라",
+      "hkjv2_quote": "[그리스도 예수] 안에 있는 구속을 통하여 그의 은혜로 값없이 의롭게 되었음이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "디도서",
+      "book_no": 56,
+      "chapter": 3,
+      "verse": 7,
+      "end_verse": 7,
+      "scope": "full",
+      "source_quote": "이는 우리가 그의 은혜로 인하여 의롭게 되어 영원한 생명의 소망을 따라 상속자들이 되게 하려 하심이라.",
+      "textbook_quote": "이는 우리가 그의 은혜로 인하여 의롭게 되어 영생의 소망을 따라 상속자들이 되게 하려 하심이라",
+      "hkjv2_quote": "이는 우리가 그의 은혜로 인하여 의롭게 되어 영원한 생명의 소망을 따라 상속자들이 되게 하려 하심이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q17",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 5,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "full",
+      "source_quote": "그러므로 이제 그의 피로 의롭게 되었으니 더욱더 우리가 그를 통하여 진노로부터 구원받게 되리라.",
+      "textbook_quote": "그러므로 이제 그의 피로 의롭게 되었으니, 하물며 우리가 그를 통하여 진노로부터 구원받지 아니하겠느뇨",
+      "hkjv2_quote": "그러므로 이제 그의 피로 의롭게 되었으니 더욱더 우리가 그를 통하여 진노로부터 구원받게 되리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q18",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 4,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "full",
+      "source_quote": "예수께서는 우리의 범죄함을 인하여 드려지셨고 우리의 의롭게 하심을 위하여 다시 일으켜지셨느니라.",
+      "textbook_quote": "예수께서는 우리의 범죄함을 위하여 드려졌고, 우리의 의롭다 하심을 위하여 살아나셨느니라",
+      "hkjv2_quote": "예수께서는 우리의 범죄함을 인하여 드려지셨고 우리의 의롭게 하심을 위하여 다시 일으켜지셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q19",
+      "book": "야고보서",
+      "book_no": 59,
+      "chapter": 2,
+      "verse": 21,
+      "end_verse": 23,
+      "scope": "full",
+      "source_quote": "우리의 조상 아브라함이 자기 아들 이삭을 제단에 드렸을 때, 그가 행함으로 말미암아 의롭게 되지 아니하였느냐? 믿음이 어떻게 그 행함과 더불어 작용하였으며, 믿음이 행함으로 온전케 되었음을 네가 보느냐? 그리하여 \"아브라함이 하나님을 믿으니 그것이 그에게 의로 여겨졌느니라.\"는 성경이 이루어졌고, 그는 하나님의 친구라 불렸느니라.",
+      "textbook_quote": "우리의 조상 아브라함이 자기 아들 이삭을 제단에 드리는 행함으로 말미암아 의롭게 되었던 것이 아니냐? 믿음이 어떻게 행함과 더불어 작용하였으며 행함으로 인하여 믿음이 온전케 되는 것을 너희가 아느니라. 그러므로 “아브라함이 하나님을 믿으니 그것이 그에게 의로 여겨졌느니라.”는 성경 말씀이 이루어졌고, 그는 하나님의 친구라 불리웠느니라",
+      "hkjv2_quote": "우리의 조상 아브라함이 자기 아들 이삭을 제단에 드렸을 때, 그가 행함으로 말미암아 의롭게 되지 아니하였느냐? 믿음이 어떻게 그 행함과 더불어 작용하였으며, 믿음이 행함으로 온전케 되었음을 네가 보느냐? 그리하여 \"아브라함이 [하나님]을 믿으니 그것이 그에게 의로 여겨졌느니라.\"는 성경이 이루어졌고, 그는 [하나님]의 [친구]라 불렸느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          191
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q20",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 5,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "그러므로 우리가 믿음으로 의롭게 되었으니 우리 주 예수 그리스도를 통하여 하나님과 화평을 갖느니라.",
+      "textbook_quote": "그러므로 우리가 믿음으로 의롭게 되었으니, 우리 주 예수 그리스도를 통하여 하나님과 화평을 갖자",
+      "hkjv2_quote": "그러므로 우리가 믿음으로 의롭게 되었으니 우리 [주 예수 그리스도]를 통하여 [하나님]과 화평을 갖느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q21",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 5,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "또 그분으로 인하여 우리가 서 있는 이 은혜 안에 믿음으로 나아가며 하나님의 영광의 소망 안에서 즐거워하느니라.",
+      "textbook_quote": "또 그로 인하여 우리가 서 있는 이 은혜에 믿음으로 나아가며 하나님의 영광의 소망 안에서 즐거워하느니라",
+      "hkjv2_quote": "또 그분으로 인하여 우리가 서 있는 이 은혜 안에 믿음으로 나아가며 [하나님]의 영광의 소망 안에서 즐거워하느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q22",
+      "book": "디모데후서",
+      "book_no": 55,
+      "chapter": 3,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "full",
+      "source_quote": "실로 그리스도 예수 안에서 경건하게 살고자 하는 모든 사람은 박해를 받을 것이라.",
+      "textbook_quote": "실로 그리스도 예수 안에서 경건하게 살고자 하는 모든 사람은 박해를 받을 것이라",
+      "hkjv2_quote": "실로 [그리스도 예수] 안에서 경건하게 살고자 하는 모든 사람은 박해를 받을 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          47
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q23",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 53,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "그가 자기 혼의 고통을 보고 만족하게 되리라. 나의 의로운 종이 자기의 지식으로 많은 사람을 의롭게 하리니 이는 그가 그들의 죄악을 담당할 것임이라.",
+      "textbook_quote": "그가 자기 혼의 고통을 보고 만족하게 되리라. 나의 의로운 종이 자기의 지식으로 많은 사람을 의롭게 하리니 이는 그가 그들의 죄악을 담당하리라",
+      "hkjv2_quote": "그가 자기 혼의 고통을 보고 만족하게 되리라. 나의 의로운 종이 자기의 지식으로 많은 사람을 의롭게 하리니 이는 그가 그들의 죄악을 담당할 것임이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          83
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q24",
+      "book": "야고보서",
+      "book_no": 59,
+      "chapter": 2,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "나의 형제들아, 만일 누가 믿음을 가지고 있다 하면서 행함이 없다면 무슨 유익이 있겠느냐? 믿음이 그를 구원할 수 있겠느냐?",
+      "textbook_quote": "나의 형제들아, 만일 누가 믿음을 가지고 있다 하면서 (그 믿음의) 행함이 없다면 무슨 유익이 있겠느냐? 그 믿음이 그를 구원할 수 있겠느냐?",
+      "hkjv2_quote": "나의 형제들아, 만일 누가 믿음을 가지고 있다 하면서 행함이 없다면 무슨 유익이 있겠느냐? 믿음이 그를 구원할 수 있겠느냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          69
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q25",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 18,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "하나님이여, 죄인인 저에게 자비를 베푸소서.",
+      "textbook_quote": "하나님이시여, 죄인인 저에게 자비를 베푸소서",
+      "hkjv2_quote": "[하나님]이여, 죄인인 저에게 자비를 베푸소서.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          57,
+          83
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 461,
+      "source_number": 461,
+      "question_id": "047-461",
+      "lesson_question_no": 1,
+      "question": "의롭게 되는 것과 용서와의 차이는 무엇인가?",
+      "answer": "용서는 죄와 그 형벌을 사하는 것이고, 칭의는 그에 더하여 그리스도의 의가 믿는 자에게 전가되어 하나님께서 의롭다고 선언하시는 것이다.",
+      "explanation": "행위로 만들어낸 의가 아니라 그리스도의 의를 입는 법정적 선언이다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "사도행전 13:38-39",
+        "로마서 3:22"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 죄의 용서와 그에 따른 죄와 형벌의 제거\n거룩하시고 의로우신 하나님께서 죄를 용서하시는 것은 작은 일이 아니다. 그러나 진리란 하나님께서 죄를 용서하시고 정결케 하시는 것을 즐거워 하신다는 것이다. 『{{q09}}』(미카 7:18-19). 의롭게 됨으로 인하여 우리의 모든 죄는 용서함을 받았고 그에 따른 죄가와 형벌은 면제된 것이다. 『{{q10}}』(사도행전 13:38-39).\nB. 그리스도의 의를 우리에게로 넘겨주심(Imputation)\n용서받은 죄인은 형기를 마치고 감옥에서 나온 죄수와 같지 않다. 죄수는 더 받아야 할 형벌은 없다 하더라도 시민권은 없는 것이다. 그러나 그리스도 안에 있는 죄인은 시민으로서의 모든 권리를 받게 되는 것이다. 『{{q11}}』(로마서 3:22). 예수 그리스도의 완전하고 거룩한 의가 죄인에게로 넘겨진 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 425,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            337,
+            338
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "용서",
+        "형벌",
+        "그리스도의 의",
+        "전가",
+        "선포"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 의미와 차이 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 462,
+      "source_number": 462,
+      "question_id": "047-462",
+      "lesson_question_no": 2,
+      "question": "의롭게 되는 것을 정의하라.",
+      "answer": "믿는 죄인에게 그리스도의 의가 전가되어 하나님께서 그를 의롭다고 선포하시고 죄와 벌로부터 자유롭게 하시는 것이다.",
+      "explanation": "로마서 4:3-5의 믿음이 의로 여겨지는 것을 근거로 한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "로마서 4:3",
+        "로마서 4:5"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "의롭게 된다는 것은 하나님 앞에서 의롭다고 설명될 수는 있는 것이다. 죄인도 예수 그리스도의 의로 옷 입으면 하나님께서는 그를 그리스도의 의 속에서 완전하게 보시는 것이다. 그 후부터 하나님께서는 죄인을 구세주, 즉 숨겨진 그 분의 놀라운 인격 속에서 의롭게 보는 것이다. 의롭게 된다는 것은 하나님의 법칙이다. 그러므로 그리스도 안에서 믿음을 가진 자는 그것이 하나님께 의로 여겨져 의롭다고 선포되며 죄와 벌로부터 자유케 되는 것이다.\n『{{q07}}』(로마서 4:3). 『{{q08}}』(로마서 4:5).",
+          "evidence_start": 0,
+          "evidence_end": 284,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            337
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "믿음",
+        "그리스도의 의",
+        "의롭다",
+        "선포"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "동의어 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "로마서 4:3-5",
+            "start": 0,
+            "end": 9,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 5
+          }
+        ]
+      }
+    },
+    {
+      "number": 463,
+      "source_number": 463,
+      "question_id": "047-463",
+      "lesson_question_no": 3,
+      "question": "의롭게 되는 것을 내포하고 있는 성경구절 2개를 쓰라.",
+      "answer": "로마서 4:3, 로마서 4:5.",
+      "explanation": "교재 제1항의 두 구절은 아브라함의 믿음이 의로 여겨짐과 불경건한 자를 의롭다 하시는 하나님을 믿는 것을 제시한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "로마서 4:3",
+        "로마서 4:5"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "의롭게 된다는 것은 하나님 앞에서 의롭다고 설명될 수는 있는 것이다. 죄인도 예수 그리스도의 의로 옷 입으면 하나님께서는 그를 그리스도의 의 속에서 완전하게 보시는 것이다. 그 후부터 하나님께서는 죄인을 구세주, 즉 숨겨진 그 분의 놀라운 인격 속에서 의롭게 보는 것이다. 의롭게 된다는 것은 하나님의 법칙이다. 그러므로 그리스도 안에서 믿음을 가진 자는 그것이 하나님께 의로 여겨져 의롭다고 선포되며 죄와 벌로부터 자유케 되는 것이다.\n『{{q07}}』(로마서 4:3). 『{{q08}}』(로마서 4:5).",
+          "evidence_start": 0,
+          "evidence_end": 284,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            337
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "로마서 4:3",
+        "로마서 4:5"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "칭의에 관한 다른 명확한 성구 두 개도 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "로마서 4:3",
+            "start": 0,
+            "end": 7,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 3
+          },
+          {
+            "display_text": "로마서 4:5",
+            "start": 9,
+            "end": 16,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 4,
+            "start_verse": 5,
+            "end_verse": 5
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 464,
+      "source_number": 464,
+      "question_id": "047-464",
+      "lesson_question_no": 4,
+      "question": "당신은 어떻게 화목하게 되었는가? (출애굽기 23:7; 고린도전서 6:11).",
+      "answer": "나 자신의 의로 이루는 것이 아니라 예수 그리스도를 믿고 주 예수의 이름과 하나님의 영으로 씻음과 거룩하게 됨과 의롭게 됨을 받아 하나님과 화목한다.",
+      "explanation": "출애굽기 23:7은 하나님께서 악인을 의롭다 하지 않으신다는 공의를 보여주며 고린도전서 6:11은 주 예수의 이름과 성령으로 의롭게 된 성도를 보여준다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "출애굽기 23:7",
+        "고린도전서 6:11",
+        "로마서 5:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "의롭게 된다는 것은 하나님 앞에서 의롭다고 설명될 수는 있는 것이다. 죄인도 예수 그리스도의 의로 옷 입으면 하나님께서는 그를 그리스도의 의 속에서 완전하게 보시는 것이다. 그 후부터 하나님께서는 죄인을 구세주, 즉 숨겨진 그 분의 놀라운 인격 속에서 의롭게 보는 것이다. 의롭게 된다는 것은 하나님의 법칙이다. 그러므로 그리스도 안에서 믿음을 가진 자는 그것이 하나님께 의로 여겨져 의롭다고 선포되며 죄와 벌로부터 자유케 되는 것이다.\n『{{q07}}』(로마서 4:3). 『{{q08}}』(로마서 4:5).",
+          "evidence_start": 0,
+          "evidence_end": 284,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            337
+          ]
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 죄의 용서와 그에 따른 죄와 형벌의 제거\n거룩하시고 의로우신 하나님께서 죄를 용서하시는 것은 작은 일이 아니다. 그러나 진리란 하나님께서 죄를 용서하시고 정결케 하시는 것을 즐거워 하신다는 것이다. 『{{q09}}』(미카 7:18-19). 의롭게 됨으로 인하여 우리의 모든 죄는 용서함을 받았고 그에 따른 죄가와 형벌은 면제된 것이다. 『{{q10}}』(사도행전 13:38-39).\nB. 그리스도의 의를 우리에게로 넘겨주심(Imputation)\n용서받은 죄인은 형기를 마치고 감옥에서 나온 죄수와 같지 않다. 죄수는 더 받아야 할 형벌은 없다 하더라도 시민권은 없는 것이다. 그러나 그리스도 안에 있는 죄인은 시민으로서의 모든 권리를 받게 되는 것이다. 『{{q11}}』(로마서 3:22). 예수 그리스도의 완전하고 거룩한 의가 죄인에게로 넘겨진 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 425,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            337,
+            338
+          ]
+        },
+        {
+          "section_id": "s3",
+          "evidence_text": "죄인이 “어떻게 해야 내가 이 의의 선물을 받을 수 있습니까?”라고 부르짖을 때 주 예수 그리스도를 구세주와 주로 “믿으면”이라고 대답한다. 『{{q12}}』(갈라디아서 2:16). 『{{q13}}』(로마서 3:26). 인간으로서 최상의 것은 예수 그리스도 안에서 믿음으로 구원받아야 하는 것이며 사악한 죄인도 똑같은 방법으로 의롭게 될 수 있다.",
+          "evidence_start": 0,
+          "evidence_end": 194,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            338
+          ]
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 하나님\n하나님은 의를 창안하신 분이시며 또 기증자이시기도 하다. 『{{q14}}』(로마서 8:33). 의롭게 하시는 것은 전능하신 아버지 하나님이 행하시는 사법권이다.\nB. 은혜\n은혜는 의롭게 하는 근간이고 원천이다. 『{{q15}}』(로마서 3:24). 『{{q16}}』(디도서 3:7).\nC. 보혈\n보혈은 의롭게 하는 근원이고 기반이다. 『{{q17}}』(로마서 5:9).\nD. 부활하심\n부활은 의롭게 되었음을 시인이고 선포하는 것이다. 『{{q18}}』(로마서 4:25).",
+          "evidence_start": 0,
+          "evidence_end": 270,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            338,
+            339
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "참으로 의롭게 된 사람은 이 사실을 선을 행함으로 나타낼 것이다. 『{{q19}}』(야고보서 2:21-23). 이 말씀은 믿음과 행함 사이의 적절한 관계를 보여준다. 믿음으로 말미암아 우리가 의롭게 되었지만 그 후에는 선행을 나타내는 의로운 삶을 살아야 할 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 148,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            339
+          ]
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 화평\n『{{q20}}』(로마서 5:1).\n1) 하나님의 자비를 통한 양심의 화평\n2) 하나님의 사랑을 통한 심령의 화평\n3) 하나님의 진리를 통한 마음의 화평\n4) 하나님의 임재를 통한 영혼의 화평\nB. 경배와 찬양과 간구를 위하여 하나님의 임재 속으로 가까이 나아감\n『{{q21}}』(로마서 5:2). 하나님의 은혜에 들어가 의롭게 되어 새로이 산다.\nC. 환난\n인도 마드라스에 있는 사무엘 마테 목사는 그가 생각한 의롭게 되는 결과 두 가지를 매우 조심스럽게 지적하였다. 첫째는 하나님과의 화평이고 다음은 이 세상에서의 환난이다. 『{{q22}}』(디모데후서 3:12)(참조―로마서 5:3).",
+          "evidence_start": 0,
+          "evidence_end": 336,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            339,
+            340
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "예수 그리스도",
+        "믿음",
+        "씻음",
+        "성령",
+        "의롭게 됨"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "개인 서술형; 해당 두 성구의 의미를 종합."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "출애굽기 23:7",
+            "start": 20,
+            "end": 29,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 23,
+            "start_verse": 7,
+            "end_verse": 7
+          },
+          {
+            "display_text": "고린도전서 6:11",
+            "start": 31,
+            "end": 41,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 6,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "출애굽기 23:7",
+            "start": 0,
+            "end": 9,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 23,
+            "start_verse": 7,
+            "end_verse": 7
+          },
+          {
+            "display_text": "고린도전서 6:11",
+            "start": 43,
+            "end": 53,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 6,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ]
+      }
+    },
+    {
+      "number": 465,
+      "source_number": 465,
+      "question_id": "047-465",
+      "lesson_question_no": 5,
+      "question": "의롭게 되는 조건은 무엇인가? (성경구절 3개).",
+      "answer": "예수 그리스도를 믿는 믿음이다. 갈라디아서 2:16, 로마서 3:26, 로마서 4:5.",
+      "explanation": "교회 시대 칭의는 율법의 행위로 얻는 것이 아니라 그리스도를 믿음으로 얻는다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "갈라디아서 2:16",
+        "로마서 3:26",
+        "로마서 4:5"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "죄인이 “어떻게 해야 내가 이 의의 선물을 받을 수 있습니까?”라고 부르짖을 때 주 예수 그리스도를 구세주와 주로 “믿으면”이라고 대답한다. 『{{q12}}』(갈라디아서 2:16). 『{{q13}}』(로마서 3:26). 인간으로서 최상의 것은 예수 그리스도 안에서 믿음으로 구원받아야 하는 것이며 사악한 죄인도 똑같은 방법으로 의롭게 될 수 있다.",
+          "evidence_start": 0,
+          "evidence_end": 194,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            338
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "믿음",
+        "갈라디아서 2:16",
+        "로마서 3:26",
+        "로마서 4:5"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "다른 적합한 성구 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "갈라디아서 2:16",
+            "start": 18,
+            "end": 28,
+            "book": "갈라디아서",
+            "book_no": 48,
+            "chapter": 2,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "로마서 3:26",
+            "start": 30,
+            "end": 38,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 3,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "로마서 4:5",
+            "start": 40,
+            "end": 47,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 4,
+            "start_verse": 5,
+            "end_verse": 5
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 466,
+      "source_number": 466,
+      "question_id": "047-466",
+      "lesson_question_no": 6,
+      "question": "의롭게 되는 수단 3가지 (매 수단마다 성경구절 하나씩).",
+      "answer": "하나님: 로마서 8:33. 은혜: 로마서 3:24. 보혈: 로마서 5:9.",
+      "explanation": "본문은 세 항목에 더해 부활하심을 칭의의 시인과 선포로 설명한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "로마서 8:33",
+        "로마서 3:24",
+        "디도서 3:7",
+        "로마서 5:9",
+        "로마서 4:25"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 하나님\n하나님은 의를 창안하신 분이시며 또 기증자이시기도 하다. 『{{q14}}』(로마서 8:33). 의롭게 하시는 것은 전능하신 아버지 하나님이 행하시는 사법권이다.\nB. 은혜\n은혜는 의롭게 하는 근간이고 원천이다. 『{{q15}}』(로마서 3:24). 『{{q16}}』(디도서 3:7).\nC. 보혈\n보혈은 의롭게 하는 근원이고 기반이다. 『{{q17}}』(로마서 5:9).\nD. 부활하심\n부활은 의롭게 되었음을 시인이고 선포하는 것이다. 『{{q18}}』(로마서 4:25).",
+          "evidence_start": 0,
+          "evidence_end": 270,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            338,
+            339
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님",
+        "은혜",
+        "보혈",
+        "로마서 8:33",
+        "로마서 3:24",
+        "로마서 5:9"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "문제는 3가지 요구; 부활은 본문 D항 및 다음 문항. 적절한 성구 대체 허용."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "로마서 8:33",
+            "start": 5,
+            "end": 13,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 33,
+            "end_verse": 33
+          },
+          {
+            "display_text": "로마서 3:24",
+            "start": 19,
+            "end": 27,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 3,
+            "start_verse": 24,
+            "end_verse": 24
+          },
+          {
+            "display_text": "로마서 5:9",
+            "start": 33,
+            "end": 40,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 5,
+            "start_verse": 9,
+            "end_verse": 9
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 467,
+      "source_number": 467,
+      "question_id": "047-467",
+      "lesson_question_no": 7,
+      "question": "부활과 의롭게 되는 것과의 관계는 어떤 것인가?",
+      "answer": "그리스도께서 우리의 범죄함을 인하여 드려지시고 우리의 의롭게 하심을 위하여 다시 일으켜지셨다. 부활은 칭의를 확증한다.",
+      "explanation": "그리스도의 죽음과 부활은 분리되지 않으며 의롭게 하심은 그분의 구속 사역에 근거한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "로마서 4:25"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 하나님\n하나님은 의를 창안하신 분이시며 또 기증자이시기도 하다. 『{{q14}}』(로마서 8:33). 의롭게 하시는 것은 전능하신 아버지 하나님이 행하시는 사법권이다.\nB. 은혜\n은혜는 의롭게 하는 근간이고 원천이다. 『{{q15}}』(로마서 3:24). 『{{q16}}』(디도서 3:7).\nC. 보혈\n보혈은 의롭게 하는 근원이고 기반이다. 『{{q17}}』(로마서 5:9).\nD. 부활하심\n부활은 의롭게 되었음을 시인이고 선포하는 것이다. 『{{q18}}』(로마서 4:25).",
+          "evidence_start": 0,
+          "evidence_end": 270,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            338,
+            339
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "부활",
+        "의롭게 하심",
+        "범죄",
+        "확증"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "구절의 의미 설명."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 468,
+      "source_number": 468,
+      "question_id": "047-468",
+      "lesson_question_no": 8,
+      "question": "당신은 어떻게 화목케 되었는가? (야고보서 2:21-23; 로마서 4:3-5).",
+      "answer": "예수 그리스도를 믿음으로 하나님의 의를 받아 의롭게 되며 하나님과 화목하게 되었다. 믿음 이후에는 선행으로 그 믿음을 나타내는 삶을 살아야 한다.",
+      "explanation": "창세기 15:6의 아브라함의 믿음과 창세기 22장의 이삭을 드린 행함을 구분한다. 야고보서의 수신 대상과 문맥을 구분하고 교회 시대 신자의 영원한 구원에 행함을 추가 조건으로 삼지 않는다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "야고보서 2:21-23",
+        "로마서 4:3-5",
+        "로마서 5:1",
+        "창세기 15:6",
+        "창세기 22장"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "참으로 의롭게 된 사람은 이 사실을 선을 행함으로 나타낼 것이다. 『{{q19}}』(야고보서 2:21-23). 이 말씀은 믿음과 행함 사이의 적절한 관계를 보여준다. 믿음으로 말미암아 우리가 의롭게 되었지만 그 후에는 선행을 나타내는 의로운 삶을 살아야 할 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 148,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            339
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "믿음",
+        "의로 여김",
+        "화평",
+        "행함",
+        "증거"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교회 시대 믿음과 이후 선행을 구분하면 인정."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "야고보서 2:21-23",
+            "start": 19,
+            "end": 31,
+            "book": "야고보서",
+            "book_no": 59,
+            "chapter": 2,
+            "start_verse": 21,
+            "end_verse": 23
+          },
+          {
+            "display_text": "로마서 4:3-5",
+            "start": 33,
+            "end": 42,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 5
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "창세기 15:6",
+            "start": 0,
+            "end": 8,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 15,
+            "start_verse": 6,
+            "end_verse": 6
+          },
+          {
+            "display_text": "창세기 22장",
+            "start": 20,
+            "end": 27,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 22,
+            "start_verse": 1,
+            "end_verse": 24
+          }
+        ]
+      }
+    },
+    {
+      "number": 469,
+      "source_number": 469,
+      "question_id": "047-469",
+      "lesson_question_no": 9,
+      "question": "로마서 5:1-3에서 의롭게 되는 결과 5가지를 들라.",
+      "answer": "하나님과 화평, 은혜 안에 믿음으로 나아감, 하나님의 영광의 소망을 즐거워함, 환난 중에도 즐거워함, 환난을 통한 인내.",
+      "explanation": "로마서 5:1-3의 진술을 순서대로 요약한다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "로마서 5:1-3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 화평\n『{{q20}}』(로마서 5:1).\n1) 하나님의 자비를 통한 양심의 화평\n2) 하나님의 사랑을 통한 심령의 화평\n3) 하나님의 진리를 통한 마음의 화평\n4) 하나님의 임재를 통한 영혼의 화평\nB. 경배와 찬양과 간구를 위하여 하나님의 임재 속으로 가까이 나아감\n『{{q21}}』(로마서 5:2). 하나님의 은혜에 들어가 의롭게 되어 새로이 산다.\nC. 환난\n인도 마드라스에 있는 사무엘 마테 목사는 그가 생각한 의롭게 되는 결과 두 가지를 매우 조심스럽게 지적하였다. 첫째는 하나님과의 화평이고 다음은 이 세상에서의 환난이다. 『{{q22}}』(디모데후서 3:12)(참조―로마서 5:3).",
+          "evidence_start": 0,
+          "evidence_end": 336,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            339,
+            340
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "화평",
+        "은혜",
+        "소망",
+        "환난",
+        "인내"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 결과 2점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "로마서 5:1-3",
+            "start": 0,
+            "end": 9,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 5,
+            "start_verse": 1,
+            "end_verse": 3
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "로마서 5:1-3",
+            "start": 0,
+            "end": 9,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 5,
+            "start_verse": 1,
+            "end_verse": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 470,
+      "source_number": 470,
+      "question_id": "047-470",
+      "lesson_question_no": 10,
+      "question": "어떻게 로마서 5:1이 이사야 53:11의 성취인가?",
+      "answer": "이사야는 의로운 종이 사람들의 죄악을 담당하여 그들을 의롭게 할 것을 예언했다. 로마서는 예수 그리스도를 통하여 믿는 우리가 의롭게 되어 하나님과 화평을 누린다고 밝힌다.",
+      "explanation": "그리스도의 대속 사역으로 구약 예언이 성취된다는 연결이다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "로마서 5:1",
+        "이사야 53:11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "우리는 하나님에 의하여 정정당당하게 의롭게 되었다. 의롭게 하신 분은 하나님이시기 때문에 우리는 그리스도로 인하여 값없게 의롭게 되었다. 『{{q23}}』(이사야 53:11). 우리는 믿음으로 인하여 중재로 의롭게 되었다(로마서 5:1). 우리는 행함으로 인하여 분명히 의롭게 되었다. 『{{q24}}』(야고보서 2:14). 누가복음 18:13-14에서 죄인이 기도하기를 『{{q25}}』라고 했다. 이 사람이 의롭다함을 받고 집으로 돌아갔다고 예수님께서는 말씀하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 262,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            340,
+            341
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "의로운 종",
+        "죄악 담당",
+        "그리스도",
+        "믿음",
+        "의롭게 됨",
+        "화평"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "예언과 성취 연결."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "로마서 5:1",
+            "start": 4,
+            "end": 11,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 5,
+            "start_verse": 1,
+            "end_verse": 1
+          },
+          {
+            "display_text": "이사야 53:11",
+            "start": 13,
+            "end": 22,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 53,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 341,
+  "review_pages": [
+    341
+  ],
+  "notes": [
+    "338쪽 제목 용사의 조건은 인쇄 원문 표기를 보존하며 문맥은 칭의의 조건을 뜻한다.",
+    "466번은 본문 수단 네 항목 중 하나님·은혜·보혈을 요구하는 것으로 해석했고 부활은 467번에서 설명한다.",
+    "야고보서 2장과 로마서 4장의 수신 대상 및 세대적 문맥을 구별한다. 교회 시대 구원의 조건에 행함을 추가하지 않는다.",
+    "직접 인용 한킹2 엑셀 대조. 공식 해답지 및 앱 DB·실제 화면 확인 미완료."
+  ]
+}
