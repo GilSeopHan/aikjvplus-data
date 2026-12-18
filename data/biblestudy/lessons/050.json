@@ -1,0 +1,1791 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-050",
+  "lesson_no": 50,
+  "category_id": 7,
+  "category": "구원",
+  "title": "성화(거룩하게 됨)",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365
+    ],
+    "images": [
+      "27373.webp",
+      "27374.webp",
+      "27375.webp",
+      "27376.webp",
+      "27377.webp",
+      "27378.webp",
+      "27379.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "359",
+      "text": "본 과목은 매우 중요하다. 히브리서 12:14에서 말씀하시기를 『{{q01}}』고 하셨기 때문이다. 회심으로 우리의 성품은 변화되고, 의롭게 됨으로 우리의 처지가 달라지며, 입양됨으로 우리의 위치가 달라지고 거룩케 됨으로 우리의 인격이 변화된다. 거룩하게 됨이란 의로운 생활의 열매이다. 우리의 구세주께서 거룩하셨기에 우리도 거룩하게 되어야 할 필요가 있는 것이다.\n1. 그의 아버지로 말미암아—『{{q02}}』(요한복음 10:36).\n2. 주님 자신에 의하여—『{{q03}}』(요한복음 17:19).\n3. 믿는 사람들로 말미암아—『{{q04}}』(베드로전서 3:15).\n거룩하게 됨이란 모든 성도를 위한 하나님의 뜻이다. 『{{q05}}』(데살로니가전서 4:3). 경건(거룩함)과 성화(거룩하게 됨)의 주제는 성경에서 무려 1066회나 언급되고 있다.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 12:14",
+          "start": 15,
+          "end": 25,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 10:36",
+          "start": 231,
+          "end": 241,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 10,
+          "start_verse": 36,
+          "end_verse": 36
+        },
+        {
+          "display_text": "요한복음 17:19",
+          "start": 268,
+          "end": 278,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "베드로전서 3:15",
+          "start": 307,
+          "end": 317,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 3,
+          "start_verse": 15,
+          "end_verse": 15
+        },
+        {
+          "display_text": "데살로니가전서 4:3",
+          "start": 359,
+          "end": 370,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 4,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 성화(거룩하게 됨)의 의의",
+      "pages": "359-360",
+      "text": "거룩하게 됨이란 성령의 역사이다. 성화나 거룩함의 본질은 같다. 성화의 본래 뜻은 성별을 의미한다. 『{{q06}}』(시편 4:3). 하나님께서는 주님께서 원하시는 대로 사용하시도록 성도들을 따로 떼어 놓으셨다. 성화의 성경적 의미는 (1) 하나님께서 따로 세우시며 (2) 하나님을 위하여 (3) 죄로부터 멀리 떠나 (4) 경건한 생활을 하는 것이다(히브리서 12:14).\n『{{q07}}』(디모데후서 2:21). 성경에서 말하는 거룩한 성막과 그 내용물은 사람과 집과 전답과 첫 소산과 성전과 제사장과 나라이다(출애굽기 40:9-11; 레위기 27:14-16; 민수기 8:17).\n그러나 성도에게는 두 가지 의미를 가져다 준다. 첫 번째는 죄로부터의 분리(역대기하 29:5, 역대기하 29:15-18)이고, 두 번째는 하나님을 향한 분리이다(레위기 27:16).",
+      "scripture_links": [
+        {
+          "display_text": "시편 4:3",
+          "start": 66,
+          "end": 72,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 4,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "히브리서 12:14",
+          "start": 196,
+          "end": 206,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "디모데후서 2:21",
+          "start": 219,
+          "end": 229,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 2,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "출애굽기 40:9-11",
+          "start": 287,
+          "end": 299,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 40,
+          "start_verse": 9,
+          "end_verse": 11
+        },
+        {
+          "display_text": "레위기 27:14-16",
+          "start": 301,
+          "end": 313,
+          "book": "레위기",
+          "book_no": 3,
+          "chapter": 27,
+          "start_verse": 14,
+          "end_verse": 16
+        },
+        {
+          "display_text": "민수기 8:17",
+          "start": 315,
+          "end": 323,
+          "book": "민수기",
+          "book_no": 4,
+          "chapter": 8,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "역대기하 29:5",
+          "start": 368,
+          "end": 377,
+          "book": "역대기하",
+          "book_no": 14,
+          "chapter": 29,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "역대기하 29:15-18",
+          "start": 379,
+          "end": 392,
+          "book": "역대기하",
+          "book_no": 14,
+          "chapter": 29,
+          "start_verse": 15,
+          "end_verse": 18
+        },
+        {
+          "display_text": "레위기 27:16",
+          "start": 416,
+          "end": 425,
+          "book": "레위기",
+          "book_no": 3,
+          "chapter": 27,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 성화(거룩하게 됨)의 창시자(삼위)",
+      "pages": "360-361",
+      "text": "A. 아버지 하나님\n『{{q08}}』(데살로니가전서 5:23-24).\nB. 아들 하나님\n『{{q09}}』(에베소서 5:26, 성도가 지체가 된 교회).\nC. 성령 하나님\n『{{q10}}』(데살로니가후서 2:13).\n토마스 박사(Dr. Grilfith Thomas)는 말하기를 “경건은 성취시키기 위한 성사가 아니고 받아드려지는 은사이다”라고 했다. 이런 은사의 변함없는 활용은 성화를 더해 줄 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "데살로니가전서 5:23-24",
+          "start": 21,
+          "end": 36,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 5,
+          "start_verse": 23,
+          "end_verse": 24
+        },
+        {
+          "display_text": "에베소서 5:26",
+          "start": 59,
+          "end": 68,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 5,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "데살로니가후서 2:13",
+          "start": 105,
+          "end": 117,
+          "book": "데살로니가후서",
+          "book_no": 53,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 거룩함의 의의(우리는 어떻게 거룩하게 되었는가?)",
+      "pages": "361-362",
+      "text": "A. 하나님의 말씀으로\n『{{q11}}』(요한복음 17:17). 거룩하게 되기 위해서는 많은 시간을 하나님의 말씀으로 보낼 수 있어야 한다. 하나님의 말씀은 우리를 정화시키고 씻겨주신다. 죄를 깨닫게 해 주는 것은 하나님의 말씀이다. 전체 죄 202가지 중에서 103가지는 다른 종류인데 신약은 그 중에서 21가지를 열거하고 있다.\nB. 보혈로\n『{{q12}}』(히브리서 13:12). 말씀은 죄를 깨닫게 해주고 보혈은 그 죄를 씻어 준다. 그리고 그 결과는 성화로 남는 것이다.\nC. 징계로\n『{{q13}}』(히브리서 12:10-11).\nD. 하나님께 순종함으로\n『{{q14}}』(로마서 6:19).\nE. 우리들 자신에 의하여\n『{{q15}}』(고린도후서 7:1).\n우리도 또한 성화에 있어서 일익을 담당한다. 우리의 역할은 죄를 찾아내어 판별하고 내버리고 죄 씻음을 위하여 간구하고 경건한 삶을 영위할 수 있는 힘을 주시도록 기도하는 것이다. 날마다 우리의 경건한 삶을 위하여 그리스도의 삶은 적용되어야 하며 그 분의 거룩하심과 믿음과 사랑과 은혜를 구해야 할 것이다. 경건한 생활의 비결은 구세주의 경건한 생활에 끊임없이 맞춰가는 것이다. 성화의 깊이는 우리가 주님께 얼마만큼 발맞춰 나가느냐에 달려 있다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 17:17",
+          "start": 23,
+          "end": 33,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "히브리서 13:12",
+          "start": 203,
+          "end": 213,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 13,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "히브리서 12:10-11",
+          "start": 286,
+          "end": 299,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 12,
+          "start_verse": 10,
+          "end_verse": 11
+        },
+        {
+          "display_text": "로마서 6:19",
+          "start": 326,
+          "end": 334,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 6,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "고린도후서 7:1",
+          "start": 362,
+          "end": 371,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 7,
+          "start_verse": 1,
+          "end_verse": 1
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 성화(거룩하게 됨)의 시기",
+      "pages": "362-363",
+      "text": "이 문제에 있어서는 다양한 견해가 있다. 어떤 사람은 말하기를 그것은 우리가 믿는 순간, 즉 회심과 동시에 완성되었다고 한다. 또 어떤 사람은 회심과는 완전히 분리된 경험인 은혜의 두 번째 역사의 필요성을 강조한다. 혹자는 그것을 옛 성품을 근절시키는 전환적인 경험으로 다루기도 한다. 또 어떤 사람은 그것을 즉각적이고 진보적인 양자 모두라고도 가르친다. 개인적으로 나는 성경을 연구함에 있어서 이 두 가지의 혼성이 옳다고 믿는다.\nA. 회심과 동시에\n『{{q16}}』(고린도전서 6:11). 여기에서는 거룩하게 됨을 씻음과 의롭게 되는 과거의 경험으로서 설명하고 있다.\nB. 점진적으로\n야고보서 1:22-25에서는 사람이 거울을 들여다 보고 무엇이 묻어 있으면 가서 씻는다는 것을 예로 들고 있다. 거울은 죄를 일깨워 주는 하나님의 말씀이다. 그 다음에는 죄를 자백하는 것만 남아 있다. 성령께서는 한번에 우리의 비그리스도인적인 모든 사실을 일깨워 주시지 않는다. 그것은 자칫 우리를 낙심케 하고 절망으로 인도해 갈지도 모르기 때문이다. 뭔가를 깨달은 순간이면 우리는 자백하여 죄사함을 받고 점진적으로 거룩한 생활을 추구해야 할 것이다.\nC. 마지막 날에 온전하도록\n『{{q17}}』(데살로니가전서 5:23). 여러 부분, 즉 몸과 혼과 영이 온전히 거룩해 지도록 해야 할 것이다.\n언젠가 우리는 어떤 은혜도 잃어버리지 않고 완숙하고 완전함으로 거룩하게 될 것이다. 그리스도가 오실 때 이 경이로운 경험은 우리들의 것이 될 것이며 우리의 몸은 변화될 것이다. 그러면 우리도 그 분과 같이 되어서 요한일서 3:2에서와 같이 그 놀라운 날에 완전하고 거룩하게 될 것이다. 바울은 빌립보서 3:12-14에 보듯이 매일 세상에서 성화된 삶을 삶으로서 미래의 온전함으로 치닫고 있었다.",
+      "scripture_links": [
+        {
+          "display_text": "고린도전서 6:11",
+          "start": 263,
+          "end": 273,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 6,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "야고보서 1:22-25",
+          "start": 329,
+          "end": 341,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 1,
+          "start_verse": 22,
+          "end_verse": 25
+        },
+        {
+          "display_text": "데살로니가전서 5:23",
+          "start": 608,
+          "end": 620,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 5,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "요한일서 3:2",
+          "start": 782,
+          "end": 790,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 3,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "빌립보서 3:12-14",
+          "start": 827,
+          "end": 839,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 3,
+          "start_verse": 12,
+          "end_verse": 14
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 우리가 거룩하게 되어야 하는 이유",
+      "pages": "363",
+      "text": "『{{q18}}』(요한복음 17:19). 예수 그리스도께서 거룩하게 되심이 필요하시다면 나 또한 거룩하게 되어야 하는 것이 분명히 필요하다. 하나님의 거룩한 아들이신 그 분께서 더욱 거룩해야 할 이유가 어디 있는가? 그에 대한 해답을 로마서 15:3에서 찾을 수 있다. 『{{q19}}』. 늘 더 좋은 것을 갈구하였다. 우리가 제자로서 주님을 더욱 닮기 위하여 늘 정진하고 매진하는 것은 가치 있는 일이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 17:19",
+          "start": 10,
+          "end": 20,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 17,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "로마서 15:3",
+          "start": 131,
+          "end": 139,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 15,
+          "start_verse": 3,
+          "end_verse": 3
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 성화(거룩하게 됨)의 결과",
+      "pages": "363-364",
+      "text": "A. 그리스도를 통하여 온전하게 됨\n『{{q20}}』(히브리서 10:14).\nB. 성화의 열매\n『{{q21}}』(로마서 6:22).\n당신의 심령 속에 거룩하게 되고자 하는, 또 경건하게 되고자 하는, 정화를 위한, 예수님을 닮기 원하는, 보다 큰 하나님의 아들의 형상을 닮기 위한 간절함이 있는가? 그렇다면 먼저 죄를 자백하고 필요한 것을 구하라. 그러면 당신의 심령 가운데 있는 간절한 소망을 이루어 주실 것이다. 그 댓가로 죄와 더러움에서 떨어져 나가고 싶을 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 10:14",
+          "start": 30,
+          "end": 40,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 10,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "로마서 6:22",
+          "start": 63,
+          "end": 71,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 6,
+          "start_verse": 22,
+          "end_verse": 22
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 성화된 행실을 유지하는 방법",
+      "pages": "364",
+      "text": "A. 성령께서 당신에게 비춰 주시는 빛에 절대 복종하는 생활을 영위하라.\nB. 만일 실족하면 즉시 하나님께 그것을 자백한다. 그러면 하나님께서 곧 회복시켜 주실 것이다.\nC. 마귀를 대적하라. 그러면 마귀가 당신에게서 떠날 것이다(야고보서 4:7; 교재 표기: 야고보서 4:17).\nD. 규칙적으로 성경을 읽고, 기도와 간증, 다른 사람들을 위한 생활에 충실하라.",
+      "scripture_links": [
+        {
+          "display_text": "야고보서 4:7",
+          "start": 129,
+          "end": 137,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 4,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "야고보서 4:17",
+          "start": 146,
+          "end": 155,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 4,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "364",
+      "text": "성화(거룩하게 됨)란 우리에게 죽음을 초월하여 유업을 받도록 보장해 준다. 『{{q22}}』(사도행전 26:18). 안을 쳐다보고 실망하지 말고 위를 쳐다보고 위로를 받으라. 『{{q23}}』(데살로니가전서 5:24).",
+      "scripture_links": [
+        {
+          "display_text": "사도행전 26:18",
+          "start": 52,
+          "end": 62,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 26,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "데살로니가전서 5:24",
+          "start": 108,
+          "end": 120,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 5,
+          "start_verse": 24,
+          "end_verse": 24
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 12,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "모든 사람과 더불어 화평함과 거룩함을 추구하라. 이것이 없이는 아무도 주를 보지 못하리라.",
+      "textbook_quote": "모든 사람과 더불어 화평함과 거룩함을 추구하라. 이것이 없이는 아무도 주를 보지 못하리라",
+      "hkjv2_quote": "모든 사람과 더불어 화평함과 거룩함을 추구하라. 이것이 없이는 아무도 [주]를 보지 못하리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          52
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 10,
+      "verse": 36,
+      "end_verse": 36,
+      "scope": "partial",
+      "source_quote": "아버지께서 성결케 하시어 세상에 보내신",
+      "textbook_quote": "아버지께서 성결케 하시어 세상에 보내신",
+      "hkjv2_quote": "[아버지]께서 성결케 하시어 세상에 보내신",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          34,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 17,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "partial",
+      "source_quote": "그들을 위하여 나는 나 자신을 거룩하게 하오니",
+      "textbook_quote": "그들을 위하여 나는 나 자신을 거룩하게 하오니",
+      "hkjv2_quote": "그들을 위하여 나는 나 자신을 거룩하게 하오니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          2,
+          27
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 3,
+      "verse": 15,
+      "end_verse": 15,
+      "scope": "partial",
+      "source_quote": "너희 마음속에서 주 하나님을 거룩하게 여기며",
+      "textbook_quote": "너희 마음 속에서 주 하나님을 거룩하게 여기며",
+      "hkjv2_quote": "너희 마음속에서 [주 하나님]을 거룩하게 여기며",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          30
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "데살로니가전서",
+      "book_no": 52,
+      "chapter": 4,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "하나님의 뜻은 이것이니, 곧 너희의 거룩함이니라.",
+      "textbook_quote": "하나님의 뜻은 이것이니, 곧 너희의 거룩함이니라",
+      "hkjv2_quote": "[하나님]의 뜻은 이것이니, 곧 너희의 거룩함이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          29
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 4,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "주께서 자기를 위하여 경건한 자를 따로 세우셨음을 알라.",
+      "textbook_quote": "여호와께서 자기를 위하여 경건한 자를 택하신 줄 너희가 알지어다",
+      "hkjv2_quote": "{주}께서 자기를 위하여 경건한 자를 따로 세우셨음을 알라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          37
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "디모데후서",
+      "book_no": 55,
+      "chapter": 2,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "그러므로 이런 것들에서 자기를 깨끗하게 하는 사람은 귀한 그릇이 되어 거룩하여지고 주인이 쓰기에 합당하며, 모든 선한 일을 위하여 예비되느니라.",
+      "textbook_quote": "그러므로 누구든지 이런 것에서 자기를 깨끗하게 하면 그는 귀한 그릇이 되어 거룩하여지고 주인이 쓰시기에 합당하며, 모든 선한 일을 위하여 예비되느니라",
+      "hkjv2_quote": "그러므로 이런 것들에서 자기를 깨끗하게 하는 사람은 귀한 그릇이 되어 거룩하여지고 주인이 쓰기에 합당하며, 모든 선한 일을 위하여 예비되느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          80
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "데살로니가전서",
+      "book_no": 52,
+      "chapter": 5,
+      "verse": 23,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "화평의 하나님 바로 그분께서 너희를 온전히 거룩하게 하시고 너희의 온 영과 혼과 몸이 우리 주 예수 그리스도께서 오실 때까지 책망할 것이 없게 보존되기를 하나님께 기도하노라. 너희를 부르시는 분은 신실하시니 그가 또한 이것을 행하시리라.",
+      "textbook_quote": "화평의 하나님께서 너희를 온전히 거룩하게 하시고 너희의 온 영과 혼과 몸이 우리 주 예수 그리스도가 오실 때까지 책망할 것이 없게 보존되기를 바라노라. 너희를 부르시는 분은 신실하시니 그가 또한 이행하시리라",
+      "hkjv2_quote": "화평의 [하나님] 바로 그분께서 너희를 온전히 거룩하게 하시고 너희의 온 영과 혼과 몸이 우리 [주] [예수] [그리스도]께서 오실 때까지 책망할 것이 없게 보존되기를 하나님께 기도하노라. 너희를 부르시는 분은 신실하시니 그가 또한 이것을 행하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          140
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "에베소서",
+      "book_no": 49,
+      "chapter": 5,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "full",
+      "source_quote": "이는 그가 교회를 말씀에 의한 물로 씻어 거룩하게 하시고 깨끗게 하사",
+      "textbook_quote": "이는 그가 말씀에 의하여 물로 씻어 거룩하게 하시고 깨끗케 하사",
+      "hkjv2_quote": "이는 그가 교회를 말씀에 의한 물로 씻어 거룩하게 하시고 깨끗게 하사",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          38
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "데살로니가후서",
+      "book_no": 53,
+      "chapter": 2,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "partial",
+      "source_quote": "하나님께서 처음부터 너희를 택하시어 성령의 거룩케 하심과 진리를 믿음으로 구원을 받게 하심이니",
+      "textbook_quote": "하나님께서 처음부터 너희를 택하시어 성령의 거룩케 하심과 진리의 믿음으로 구원을 얻게 하심이니",
+      "hkjv2_quote": "[하나님]께서 처음부터 너희를 택하시어 [성령]의 거룩케 하심과 진리를 믿음으로 구원을 받게 하심이니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          55,
+          111
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 17,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "partial",
+      "source_quote": "아버지의 진리로 그들을 거룩하게 하여 주옵소서.",
+      "textbook_quote": "아버지의 진리로 그들을 거룩하게 하여 주옵소서",
+      "hkjv2_quote": "아버지의 진리로 그들을 거룩하게 하여 주옵소서.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 13,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "full",
+      "source_quote": "그런즉 예수께서도 자신의 피로써 사람들을 거룩하게 하시려고 성문 밖에서 고난을 받으셨느니라.",
+      "textbook_quote": "그런즉 예수께서도 자신의 피로써 사람들을 거룩하게 하시려고 성문 밖에서 고난을 받으셨느니라",
+      "hkjv2_quote": "그런즉 [예수]께서도 자신의 피로써 사람들을 거룩하게 하시려고 성문 밖에서 고난을 받으셨느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 12,
+      "verse": 10,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "그들은 정녕 자기들이 옳다고 생각한 대로 며칠 동안 우리를 징계하였지만, 하나님께서는 우리의 유익을 위하시고 또 우리로 그분의 거룩하심의 참여자들이 되도록 하시느니라. 징계가 당시에는 즐겁지 않고 슬픈 것 같으나 후에 그로 인하여 훈련된 자들에게는 화평한 의의 열매를 맺느니라.",
+      "textbook_quote": "그들은 정녕 자기들이 옳다고 생각한 대로 며칠 동안 우리를 징계하였지만, 하나님께서는 우리의 유익을 위하시고 또 우리가 그 분의 거룩하심에 참여하도록 하시느니라. 징계가 당시에는 즐거움이 되지 않고 슬픈 것 같으나 후에 그로 인하여 훈련된 자들에게는 평안한 의의 열매를 맺느니라",
+      "hkjv2_quote": "그들은 *정녕* 자기들이 옳다고 생각한 대로 며칠 동안 우리를 징계하였지만, 하나님께서는 우리의 유익을 위하시고 또 우리로 그분의 거룩하심의 참여자들이 되도록 하시느니라. 징계가 당시에는 즐겁지 않고 슬픈 것 같으나 후에 그로 인하여 훈련된 자들에게는 화평한 의의 열매를 맺느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          157
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 6,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "partial",
+      "source_quote": "이제는 너희 지체를 의의 종으로 드려 거룩함에 이르라.",
+      "textbook_quote": "이제는 너희 지체를 의의 종으로 드려 거룩함에 이르라",
+      "hkjv2_quote": "이제는 너희 지체를 의의 종으로 드려 거룩함에 이르라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          74,
+          104
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 7,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "그러므로 참으로 사랑하는 자들아, 우리가 이러한 약속들을 가졌으니 하나님을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자.",
+      "textbook_quote": "그러므로 사랑하는 자들아, 우리가 이러한 약속을 가졌으니, 하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 자신을 깨끗하게 하자",
+      "hkjv2_quote": "그러므로 참으로 사랑하는 자들아, 우리가 이러한 약속들을 가졌으니 [하나님]을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 6,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "너희 가운데도 이런 일을 행하였던 자들이 더러 있었으나 너희가 주 예수의 이름과 우리 하나님의 영으로 씻음을 받았고 거룩하게 되었으며 의롭게 되었느니라.",
+      "textbook_quote": "너희 가운데서도 이런 일을 행하였던 자들이 더러 있었으나 너희가 주 예수의 이름과 우리 하나님의 영으로 씻음을 받았고, 또 거룩하게 되었으며 또 의롭게 되었느니라",
+      "hkjv2_quote": "너희 가운데도 이런 일을 행하였던 자들이 더러 있었으나 너희가 [주 예수]의 이름과 우리 [하나님]의 [영]으로 씻음을 받았고 거룩하게 되었으며 의롭게 되었느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q17",
+      "book": "데살로니가전서",
+      "book_no": 52,
+      "chapter": 5,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "partial",
+      "source_quote": "화평의 하나님 바로 그분께서 너희를 온전히 거룩하게 하시고…우리 주 예수 그리스도께서 오실 때까지 책망할 것이 없게 보존되기를 하나님께 기도하노라.",
+      "textbook_quote": "화평의 하나님께서 너희를 온전히 거룩하게 하시고… 우리 주 예수 그리스도가 오실 때까지 책망할 것이 없게 보존되기를 바라노라",
+      "hkjv2_quote": "화평의 [하나님] 바로 그분께서 너희를 온전히 거룩하게 하시고…우리 [주] [예수] [그리스도]께서 오실 때까지 책망할 것이 없게 보존되기를 하나님께 기도하노라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          34
+        ],
+        [
+          50,
+          105
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q18",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 17,
+      "verse": 19,
+      "end_verse": 19,
+      "scope": "full",
+      "source_quote": "또 그들을 위하여 나는 나 자신을 거룩하게 하오니 이는 그들도 진리를 통해 거룩하게 되기 위함이니이다.",
+      "textbook_quote": "또 그들을 위하여 나는 나 자신을 거룩하게 하오니 이는 그들도 진리로 거룩하게 되기 위함이니이다",
+      "hkjv2_quote": "또 그들을 위하여 나는 나 자신을 거룩하게 하오니 이는 그들도 진리를 통해 거룩하게 되기 위함이니이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          57
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q19",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 15,
+      "verse": 3,
+      "end_verse": 3,
+      "scope": "partial",
+      "source_quote": "그리스도께서도 자신을 기쁘게 하지 아니하셨으니",
+      "textbook_quote": "그리스도께서도 자신을 기쁘게 하지 아니하셨으니",
+      "hkjv2_quote": "[그리스도]께서도 자신을 기쁘게 하지 아니하셨으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          27
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q20",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 10,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "full",
+      "source_quote": "이는 그가 한 번의 제사로써 거룩하게 된 자들을 영원히 온전케 하셨기 때문이라.",
+      "textbook_quote": "그가 한 번에 제물로써 거룩하게 된 자들을 영원히 온전케 하셨느니라",
+      "hkjv2_quote": "이는 그가 한 번의 제사로써 거룩하게 된 자들을 영원히 온전케 하셨기 때문이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          44
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q21",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 6,
+      "verse": 22,
+      "end_verse": 22,
+      "scope": "partial",
+      "source_quote": "그러나 이제는 너희가 죄로부터 자유롭게 되고 하나님의 종이 되어 거룩함에 이르는 열매를 얻었으니",
+      "textbook_quote": "그러나 이제는 너희가 죄로부터 해방되고 하나님의 종이 되어 거룩함에 이르는 결실을 얻었으니",
+      "hkjv2_quote": "그러나 이제는 너희가 죄로부터 자유롭게 되고 [하나님]의 종이 되어 거룩함에 이르는 열매를 얻었으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          55
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q22",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 26,
+      "verse": 18,
+      "end_verse": 18,
+      "scope": "partial",
+      "source_quote": "그들의 눈을 뜨게 하여 흑암에서 광명으로 사탄의 권세에서 하나님께로 돌아서게 하며 그들로 죄사함을 받게 하고 내 안에 있는 믿음으로 거룩하게 된 사람들 가운데서 유업을 받게 하려는 것이라.",
+      "textbook_quote": "그들의 눈을 뜨게 하여 흑암에서 광명으로, 사탄의 권세에서 하나님께로 돌아서게 하며 그들로 죄사함을 받게 하고, 내 안에 있는 믿음으로 거룩하게 된 사람들 가운데서 유업을 받게 하려는 것이라",
+      "hkjv2_quote": "그들의 눈을 뜨게 하여 흑암에서 광명으로 사탄의 권세에서 [하나님]께로 돌아서게 하며 그들로 죄사함을 받게 하고 내 안에 있는 믿음으로 거룩하게 된 사람들 가운데서 유업을 받게 하려는 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          107
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q23",
+      "book": "데살로니가전서",
+      "book_no": 52,
+      "chapter": 5,
+      "verse": 24,
+      "end_verse": 24,
+      "scope": "full",
+      "source_quote": "너희를 부르시는 분은 신실하시니 그가 또한 이것을 행하시리라.",
+      "textbook_quote": "너희를 부르시는 분은 신실하시니 그가 또한 이행하시리라",
+      "hkjv2_quote": "너희를 부르시는 분은 신실하시니 그가 또한 이것을 행하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          34
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 491,
+      "source_number": 491,
+      "question_id": "050-491",
+      "lesson_question_no": 1,
+      "question": "성화(거룩하게 됨)에 대한 정의를 내리라.",
+      "answer": "성화는 성령의 역사로 성도를 죄에서 분리하여 하나님을 위해 따로 세우고 경건한 생활을 하게 하는 것이다.",
+      "explanation": "성화의 본래 뜻은 성별이다. 죄에서 떠나는 것과 하나님께 드려지는 것을 함께 포함한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "시편 4:3",
+        "디모데후서 2:21",
+        "히브리서 12:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "거룩하게 됨이란 성령의 역사이다. 성화나 거룩함의 본질은 같다. 성화의 본래 뜻은 성별을 의미한다. 『{{q06}}』(시편 4:3). 하나님께서는 주님께서 원하시는 대로 사용하시도록 성도들을 따로 떼어 놓으셨다. 성화의 성경적 의미는 (1) 하나님께서 따로 세우시며 (2) 하나님을 위하여 (3) 죄로부터 멀리 떠나 (4) 경건한 생활을 하는 것이다(히브리서 12:14).\n『{{q07}}』(디모데후서 2:21). 성경에서 말하는 거룩한 성막과 그 내용물은 사람과 집과 전답과 첫 소산과 성전과 제사장과 나라이다(출애굽기 40:9-11; 레위기 27:14-16; 민수기 8:17).\n그러나 성도에게는 두 가지 의미를 가져다 준다. 첫 번째는 죄로부터의 분리(역대기하 29:5, 역대기하 29:15-18)이고, 두 번째는 하나님을 향한 분리이다(레위기 27:16).",
+          "evidence_start": 0,
+          "evidence_end": 427,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            359,
+            360
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성령",
+        "성별",
+        "죄로부터 분리",
+        "하나님을 위하여",
+        "경건한 생활"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 정의의 의미별 부분점수."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 492,
+      "source_number": 492,
+      "question_id": "050-492",
+      "lesson_question_no": 2,
+      "question": "데살로니가전서 4:3과 히브리서 12:14에서 성화에 관한 어떤 것을 배울 수 있는가?",
+      "answer": "성도의 거룩함은 하나님의 뜻이며, 음행을 삼가고 모든 사람과 더불어 화평함과 거룩함을 추구해야 한다.",
+      "explanation": "데살로니가전서 4:3은 하나님의 뜻을, 히브리서 12:14는 화평함과 거룩함을 추구할 것을 가르친다. 성화된 행실은 교회시대 믿는 사람의 구원을 얻거나 유지하는 공로와 구별한다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "데살로니가전서 4:3",
+        "히브리서 12:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "본 과목은 매우 중요하다. 히브리서 12:14에서 말씀하시기를 『{{q01}}』고 하셨기 때문이다. 회심으로 우리의 성품은 변화되고, 의롭게 됨으로 우리의 처지가 달라지며, 입양됨으로 우리의 위치가 달라지고 거룩케 됨으로 우리의 인격이 변화된다. 거룩하게 됨이란 의로운 생활의 열매이다. 우리의 구세주께서 거룩하셨기에 우리도 거룩하게 되어야 할 필요가 있는 것이다.\n1. 그의 아버지로 말미암아—『{{q02}}』(요한복음 10:36).\n2. 주님 자신에 의하여—『{{q03}}』(요한복음 17:19).\n3. 믿는 사람들로 말미암아—『{{q04}}』(베드로전서 3:15).\n거룩하게 됨이란 모든 성도를 위한 하나님의 뜻이다. 『{{q05}}』(데살로니가전서 4:3). 경건(거룩함)과 성화(거룩하게 됨)의 주제는 성경에서 무려 1066회나 언급되고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 421,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            359
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 뜻",
+        "음행",
+        "화평",
+        "거룩함",
+        "추구"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 구절의 핵심을 구별."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "데살로니가전서 4:3",
+            "start": 0,
+            "end": 11,
+            "book": "데살로니가전서",
+            "book_no": 52,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 3
+          },
+          {
+            "display_text": "히브리서 12:14",
+            "start": 13,
+            "end": 23,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 12,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "데살로니가전서 4:3",
+            "start": 0,
+            "end": 11,
+            "book": "데살로니가전서",
+            "book_no": 52,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 3
+          },
+          {
+            "display_text": "히브리서 12:14",
+            "start": 22,
+            "end": 32,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 12,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 493,
+      "source_number": 493,
+      "question_id": "050-493",
+      "lesson_question_no": 3,
+      "question": "성화(거룩하게 됨)에 삼위가 관련되어 있다는 성경구절을 하나씩 들라.",
+      "answer": "아버지 하나님: 데살로니가전서 5:23-24. 아들 하나님: 에베소서 5:26. 성령 하나님: 데살로니가후서 2:13.",
+      "explanation": "아버지는 영과 혼과 몸의 온전한 성화를 이루시며, 아들은 교회를 말씀에 의한 물로 씻고, 성령은 거룩케 하신다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "데살로니가전서 5:23-24",
+        "에베소서 5:26",
+        "데살로니가후서 2:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 아버지 하나님\n『{{q08}}』(데살로니가전서 5:23-24).\nB. 아들 하나님\n『{{q09}}』(에베소서 5:26, 성도가 지체가 된 교회).\nC. 성령 하나님\n『{{q10}}』(데살로니가후서 2:13).\n토마스 박사(Dr. Grilfith Thomas)는 말하기를 “경건은 성취시키기 위한 성사가 아니고 받아드려지는 은사이다”라고 했다. 이런 은사의 변함없는 활용은 성화를 더해 줄 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 224,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            360,
+            361
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아버지",
+        "데살로니가전서 5:23",
+        "아들",
+        "에베소서 5:26",
+        "성령",
+        "데살로니가후서 2:13"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "삼위와 해당 성구의 올바른 대응."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "데살로니가전서 5:23-24",
+            "start": 9,
+            "end": 24,
+            "book": "데살로니가전서",
+            "book_no": 52,
+            "chapter": 5,
+            "start_verse": 23,
+            "end_verse": 24
+          },
+          {
+            "display_text": "에베소서 5:26",
+            "start": 34,
+            "end": 43,
+            "book": "에베소서",
+            "book_no": 49,
+            "chapter": 5,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "데살로니가후서 2:13",
+            "start": 53,
+            "end": 65,
+            "book": "데살로니가후서",
+            "book_no": 53,
+            "chapter": 2,
+            "start_verse": 13,
+            "end_verse": 13
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 494,
+      "source_number": 494,
+      "question_id": "050-494",
+      "lesson_question_no": 4,
+      "question": "성결케 되는 수단을 4가지 들고 각각 성경구절을 인용하라.",
+      "answer": "하나님의 말씀(요한복음 17:17), 그리스도의 보혈(히브리서 13:12), 징계(히브리서 12:10-11), 하나님께 순종(로마서 6:19), 또는 우리 자신의 깨끗게 함(고린도후서 7:1) 중 서로 다른 네 가지를 성구와 함께 들면 된다.",
+      "explanation": "교재는 5가지 항목을 제시하나 질문은 네 가지를 요구한다. 하나님께 순종하는 삶과 죄를 버리는 실천은 구원의 공로가 아니라 성도의 삶에 해당한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 17:17",
+        "히브리서 13:12",
+        "히브리서 12:10-11",
+        "로마서 6:19",
+        "고린도후서 7:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 하나님의 말씀으로\n『{{q11}}』(요한복음 17:17). 거룩하게 되기 위해서는 많은 시간을 하나님의 말씀으로 보낼 수 있어야 한다. 하나님의 말씀은 우리를 정화시키고 씻겨주신다. 죄를 깨닫게 해 주는 것은 하나님의 말씀이다. 전체 죄 202가지 중에서 103가지는 다른 종류인데 신약은 그 중에서 21가지를 열거하고 있다.\nB. 보혈로\n『{{q12}}』(히브리서 13:12). 말씀은 죄를 깨닫게 해주고 보혈은 그 죄를 씻어 준다. 그리고 그 결과는 성화로 남는 것이다.\nC. 징계로\n『{{q13}}』(히브리서 12:10-11).\nD. 하나님께 순종함으로\n『{{q14}}』(로마서 6:19).\nE. 우리들 자신에 의하여\n『{{q15}}』(고린도후서 7:1).\n우리도 또한 성화에 있어서 일익을 담당한다. 우리의 역할은 죄를 찾아내어 판별하고 내버리고 죄 씻음을 위하여 간구하고 경건한 삶을 영위할 수 있는 힘을 주시도록 기도하는 것이다. 날마다 우리의 경건한 삶을 위하여 그리스도의 삶은 적용되어야 하며 그 분의 거룩하심과 믿음과 사랑과 은혜를 구해야 할 것이다. 경건한 생활의 비결은 구세주의 경건한 생활에 끊임없이 맞춰가는 것이다. 성화의 깊이는 우리가 주님께 얼마만큼 발맞춰 나가느냐에 달려 있다.",
+          "evidence_start": 0,
+          "evidence_end": 622,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            361,
+            362
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "말씀",
+        "보혈",
+        "징계",
+        "순종",
+        "자신을 깨끗하게"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 네 수단과 각각의 적절한 성구를 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "요한복음 17:17",
+            "start": 8,
+            "end": 18,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 17,
+            "start_verse": 17,
+            "end_verse": 17
+          },
+          {
+            "display_text": "히브리서 13:12",
+            "start": 30,
+            "end": 40,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 13,
+            "start_verse": 12,
+            "end_verse": 12
+          },
+          {
+            "display_text": "히브리서 12:10-11",
+            "start": 46,
+            "end": 59,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 12,
+            "start_verse": 10,
+            "end_verse": 11
+          },
+          {
+            "display_text": "로마서 6:19",
+            "start": 70,
+            "end": 78,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 6,
+            "start_verse": 19,
+            "end_verse": 19
+          },
+          {
+            "display_text": "고린도후서 7:1",
+            "start": 97,
+            "end": 106,
+            "book": "고린도후서",
+            "book_no": 47,
+            "chapter": 7,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 495,
+      "source_number": 495,
+      "question_id": "050-495",
+      "lesson_question_no": 5,
+      "question": "거룩케 되는 시기를 들고 성구를 하나씩 쓰라.",
+      "answer": "회심과 동시에(고린도전서 6:11), 점진적으로(야고보서 1:22-25), 마지막 날에 온전히(데살로니가전서 5:23; 요한일서 3:2).",
+      "explanation": "구원받을 때의 지위적 성화, 구원 이후의 실제적 성화, 주님께서 오실 때 몸까지 변화되는 최종 완성을 구별한다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "고린도전서 6:11",
+        "야고보서 1:22-25",
+        "데살로니가전서 5:23",
+        "요한일서 3:2"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "이 문제에 있어서는 다양한 견해가 있다. 어떤 사람은 말하기를 그것은 우리가 믿는 순간, 즉 회심과 동시에 완성되었다고 한다. 또 어떤 사람은 회심과는 완전히 분리된 경험인 은혜의 두 번째 역사의 필요성을 강조한다. 혹자는 그것을 옛 성품을 근절시키는 전환적인 경험으로 다루기도 한다. 또 어떤 사람은 그것을 즉각적이고 진보적인 양자 모두라고도 가르친다. 개인적으로 나는 성경을 연구함에 있어서 이 두 가지의 혼성이 옳다고 믿는다.\nA. 회심과 동시에\n『{{q16}}』(고린도전서 6:11). 여기에서는 거룩하게 됨을 씻음과 의롭게 되는 과거의 경험으로서 설명하고 있다.\nB. 점진적으로\n야고보서 1:22-25에서는 사람이 거울을 들여다 보고 무엇이 묻어 있으면 가서 씻는다는 것을 예로 들고 있다. 거울은 죄를 일깨워 주는 하나님의 말씀이다. 그 다음에는 죄를 자백하는 것만 남아 있다. 성령께서는 한번에 우리의 비그리스도인적인 모든 사실을 일깨워 주시지 않는다. 그것은 자칫 우리를 낙심케 하고 절망으로 인도해 갈지도 모르기 때문이다. 뭔가를 깨달은 순간이면 우리는 자백하여 죄사함을 받고 점진적으로 거룩한 생활을 추구해야 할 것이다.\nC. 마지막 날에 온전하도록\n『{{q17}}』(데살로니가전서 5:23). 여러 부분, 즉 몸과 혼과 영이 온전히 거룩해 지도록 해야 할 것이다.\n언젠가 우리는 어떤 은혜도 잃어버리지 않고 완숙하고 완전함으로 거룩하게 될 것이다. 그리스도가 오실 때 이 경이로운 경험은 우리들의 것이 될 것이며 우리의 몸은 변화될 것이다. 그러면 우리도 그 분과 같이 되어서 요한일서 3:2에서와 같이 그 놀라운 날에 완전하고 거룩하게 될 것이다. 바울은 빌립보서 3:12-14에 보듯이 매일 세상에서 성화된 삶을 삶으로서 미래의 온전함으로 치닫고 있었다.",
+          "evidence_start": 0,
+          "evidence_end": 883,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            362,
+            363
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "회심",
+        "점진적",
+        "마지막 날",
+        "고린도전서 6:11",
+        "야고보서 1:22-25",
+        "데살로니가전서 5:23"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "세 시기와 각 성구."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "고린도전서 6:11",
+            "start": 8,
+            "end": 18,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 6,
+            "start_verse": 11,
+            "end_verse": 11
+          },
+          {
+            "display_text": "야고보서 1:22-25",
+            "start": 27,
+            "end": 39,
+            "book": "야고보서",
+            "book_no": 59,
+            "chapter": 1,
+            "start_verse": 22,
+            "end_verse": 25
+          },
+          {
+            "display_text": "데살로니가전서 5:23",
+            "start": 53,
+            "end": 65,
+            "book": "데살로니가전서",
+            "book_no": 52,
+            "chapter": 5,
+            "start_verse": 23,
+            "end_verse": 23
+          },
+          {
+            "display_text": "요한일서 3:2",
+            "start": 67,
+            "end": 75,
+            "book": "요한일서",
+            "book_no": 62,
+            "chapter": 3,
+            "start_verse": 2,
+            "end_verse": 2
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 496,
+      "source_number": 496,
+      "question_id": "050-496",
+      "lesson_question_no": 6,
+      "question": "요한복음 17:19에서 우리가 거룩하게 되는 이유를 찾을 수 있는가?",
+      "answer": "그렇다. 예수 그리스도께서 우리를 위해 자신을 거룩하게 구별하신 것은 우리도 진리로 거룩하게 되게 하기 위함이다.",
+      "explanation": "죄 없으신 주 예수 그리스도의 자기 성별은 죄에서 정결케 되어야 했다는 의미가 아니라 아버지의 목적을 위해 자신을 구별하신 것이다. 성도는 주님을 닮기 위해 거룩함을 추구한다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "요한복음 17:19",
+        "로마서 15:3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "『{{q18}}』(요한복음 17:19). 예수 그리스도께서 거룩하게 되심이 필요하시다면 나 또한 거룩하게 되어야 하는 것이 분명히 필요하다. 하나님의 거룩한 아들이신 그 분께서 더욱 거룩해야 할 이유가 어디 있는가? 그에 대한 해답을 로마서 15:3에서 찾을 수 있다. 『{{q19}}』. 늘 더 좋은 것을 갈구하였다. 우리가 제자로서 주님을 더욱 닮기 위하여 늘 정진하고 매진하는 것은 가치 있는 일이다.",
+          "evidence_start": 0,
+          "evidence_end": 227,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            363
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "예수 그리스도",
+        "자신을 거룩하게",
+        "진리",
+        "우리도 거룩하게"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "본문의 목적을 설명할 것."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 17:19",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 17,
+            "start_verse": 19,
+            "end_verse": 19
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 497,
+      "source_number": 497,
+      "question_id": "050-497",
+      "lesson_question_no": 7,
+      "question": "거룩하게 되는 결과를 쓰라(6가지).",
+      "answer": "교재 제6항에는 (1) 그리스도를 통해 영원히 온전하게 됨, (2) 성화의 열매를 얻음이 직접 나타난다. 관련 본문에서 추가로 (3) 죄로부터 자유롭게 됨, (4) 하나님의 종이 됨, (5) 죄와 더러움에서 떠남, (6) 거룩하게 된 자들 가운데서 유업을 받음을 정리할 수 있다.",
+      "explanation": "6가지라는 질문과 달리 본문의 결과 항목은 A·B 두 가지이다. 추가 네 항목은 로마서 6:22, 제6항의 권면 및 결론의 사도행전 26:18에서 정리한 임시 답안이며, 공식 해답과 대조가 필요하다. 영생과 유업을 얻기 위해 선행으로 구원을 획득한다는 뜻은 아니다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "히브리서 10:14",
+        "로마서 6:22",
+        "사도행전 26:18"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "거룩하게 됨이란 성령의 역사이다. 성화나 거룩함의 본질은 같다. 성화의 본래 뜻은 성별을 의미한다. 『{{q06}}』(시편 4:3). 하나님께서는 주님께서 원하시는 대로 사용하시도록 성도들을 따로 떼어 놓으셨다. 성화의 성경적 의미는 (1) 하나님께서 따로 세우시며 (2) 하나님을 위하여 (3) 죄로부터 멀리 떠나 (4) 경건한 생활을 하는 것이다(히브리서 12:14).\n『{{q07}}』(디모데후서 2:21). 성경에서 말하는 거룩한 성막과 그 내용물은 사람과 집과 전답과 첫 소산과 성전과 제사장과 나라이다(출애굽기 40:9-11; 레위기 27:14-16; 민수기 8:17).\n그러나 성도에게는 두 가지 의미를 가져다 준다. 첫 번째는 죄로부터의 분리(역대기하 29:5, 역대기하 29:15-18)이고, 두 번째는 하나님을 향한 분리이다(레위기 27:16).",
+          "evidence_start": 0,
+          "evidence_end": 427,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            359,
+            360
+          ]
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "A. 아버지 하나님\n『{{q08}}』(데살로니가전서 5:23-24).\nB. 아들 하나님\n『{{q09}}』(에베소서 5:26, 성도가 지체가 된 교회).\nC. 성령 하나님\n『{{q10}}』(데살로니가후서 2:13).\n토마스 박사(Dr. Grilfith Thomas)는 말하기를 “경건은 성취시키기 위한 성사가 아니고 받아드려지는 은사이다”라고 했다. 이런 은사의 변함없는 활용은 성화를 더해 줄 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 224,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            360,
+            361
+          ]
+        },
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 하나님의 말씀으로\n『{{q11}}』(요한복음 17:17). 거룩하게 되기 위해서는 많은 시간을 하나님의 말씀으로 보낼 수 있어야 한다. 하나님의 말씀은 우리를 정화시키고 씻겨주신다. 죄를 깨닫게 해 주는 것은 하나님의 말씀이다. 전체 죄 202가지 중에서 103가지는 다른 종류인데 신약은 그 중에서 21가지를 열거하고 있다.\nB. 보혈로\n『{{q12}}』(히브리서 13:12). 말씀은 죄를 깨닫게 해주고 보혈은 그 죄를 씻어 준다. 그리고 그 결과는 성화로 남는 것이다.\nC. 징계로\n『{{q13}}』(히브리서 12:10-11).\nD. 하나님께 순종함으로\n『{{q14}}』(로마서 6:19).\nE. 우리들 자신에 의하여\n『{{q15}}』(고린도후서 7:1).\n우리도 또한 성화에 있어서 일익을 담당한다. 우리의 역할은 죄를 찾아내어 판별하고 내버리고 죄 씻음을 위하여 간구하고 경건한 삶을 영위할 수 있는 힘을 주시도록 기도하는 것이다. 날마다 우리의 경건한 삶을 위하여 그리스도의 삶은 적용되어야 하며 그 분의 거룩하심과 믿음과 사랑과 은혜를 구해야 할 것이다. 경건한 생활의 비결은 구세주의 경건한 생활에 끊임없이 맞춰가는 것이다. 성화의 깊이는 우리가 주님께 얼마만큼 발맞춰 나가느냐에 달려 있다.",
+          "evidence_start": 0,
+          "evidence_end": 622,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            361,
+            362
+          ]
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "이 문제에 있어서는 다양한 견해가 있다. 어떤 사람은 말하기를 그것은 우리가 믿는 순간, 즉 회심과 동시에 완성되었다고 한다. 또 어떤 사람은 회심과는 완전히 분리된 경험인 은혜의 두 번째 역사의 필요성을 강조한다. 혹자는 그것을 옛 성품을 근절시키는 전환적인 경험으로 다루기도 한다. 또 어떤 사람은 그것을 즉각적이고 진보적인 양자 모두라고도 가르친다. 개인적으로 나는 성경을 연구함에 있어서 이 두 가지의 혼성이 옳다고 믿는다.\nA. 회심과 동시에\n『{{q16}}』(고린도전서 6:11). 여기에서는 거룩하게 됨을 씻음과 의롭게 되는 과거의 경험으로서 설명하고 있다.\nB. 점진적으로\n야고보서 1:22-25에서는 사람이 거울을 들여다 보고 무엇이 묻어 있으면 가서 씻는다는 것을 예로 들고 있다. 거울은 죄를 일깨워 주는 하나님의 말씀이다. 그 다음에는 죄를 자백하는 것만 남아 있다. 성령께서는 한번에 우리의 비그리스도인적인 모든 사실을 일깨워 주시지 않는다. 그것은 자칫 우리를 낙심케 하고 절망으로 인도해 갈지도 모르기 때문이다. 뭔가를 깨달은 순간이면 우리는 자백하여 죄사함을 받고 점진적으로 거룩한 생활을 추구해야 할 것이다.\nC. 마지막 날에 온전하도록\n『{{q17}}』(데살로니가전서 5:23). 여러 부분, 즉 몸과 혼과 영이 온전히 거룩해 지도록 해야 할 것이다.\n언젠가 우리는 어떤 은혜도 잃어버리지 않고 완숙하고 완전함으로 거룩하게 될 것이다. 그리스도가 오실 때 이 경이로운 경험은 우리들의 것이 될 것이며 우리의 몸은 변화될 것이다. 그러면 우리도 그 분과 같이 되어서 요한일서 3:2에서와 같이 그 놀라운 날에 완전하고 거룩하게 될 것이다. 바울은 빌립보서 3:12-14에 보듯이 매일 세상에서 성화된 삶을 삶으로서 미래의 온전함으로 치닫고 있었다.",
+          "evidence_start": 0,
+          "evidence_end": 883,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            362,
+            363
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "『{{q18}}』(요한복음 17:19). 예수 그리스도께서 거룩하게 되심이 필요하시다면 나 또한 거룩하게 되어야 하는 것이 분명히 필요하다. 하나님의 거룩한 아들이신 그 분께서 더욱 거룩해야 할 이유가 어디 있는가? 그에 대한 해답을 로마서 15:3에서 찾을 수 있다. 『{{q19}}』. 늘 더 좋은 것을 갈구하였다. 우리가 제자로서 주님을 더욱 닮기 위하여 늘 정진하고 매진하는 것은 가치 있는 일이다.",
+          "evidence_start": 0,
+          "evidence_end": 227,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            363
+          ]
+        },
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 그리스도를 통하여 온전하게 됨\n『{{q20}}』(히브리서 10:14).\nB. 성화의 열매\n『{{q21}}』(로마서 6:22).\n당신의 심령 속에 거룩하게 되고자 하는, 또 경건하게 되고자 하는, 정화를 위한, 예수님을 닮기 원하는, 보다 큰 하나님의 아들의 형상을 닮기 위한 간절함이 있는가? 그렇다면 먼저 죄를 자백하고 필요한 것을 구하라. 그러면 당신의 심령 가운데 있는 간절한 소망을 이루어 주실 것이다. 그 댓가로 죄와 더러움에서 떨어져 나가고 싶을 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 263,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            363,
+            364
+          ]
+        },
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 성령께서 당신에게 비춰 주시는 빛에 절대 복종하는 생활을 영위하라.\nB. 만일 실족하면 즉시 하나님께 그것을 자백한다. 그러면 하나님께서 곧 회복시켜 주실 것이다.\nC. 마귀를 대적하라. 그러면 마귀가 당신에게서 떠날 것이다(야고보서 4:7; 교재 표기: 야고보서 4:17).\nD. 규칙적으로 성경을 읽고, 기도와 간증, 다른 사람들을 위한 생활에 충실하라.",
+          "evidence_start": 0,
+          "evidence_end": 203,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            364
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "온전",
+        "성화의 열매",
+        "죄로부터 자유",
+        "하나님의 종",
+        "더러움에서 떠남",
+        "유업"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "공식 해답 미확인. 두 직접 항목 및 타당한 성경적 결과에 부분점수, 수동 검토."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "로마서 6:22",
+            "start": 45,
+            "end": 53,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 6,
+            "start_verse": 22,
+            "end_verse": 22
+          },
+          {
+            "display_text": "사도행전 26:18",
+            "start": 69,
+            "end": 79,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 26,
+            "start_verse": 18,
+            "end_verse": 18
+          }
+        ]
+      }
+    },
+    {
+      "number": 498,
+      "source_number": 498,
+      "question_id": "050-498",
+      "lesson_question_no": 8,
+      "question": "어떻게 해야 성화된 행실을 지속할 수 있는가?",
+      "answer": "성령의 인도에 복종하고, 실족하면 즉시 하나님께 자백하며, 마귀를 대적하고, 규칙적으로 성경 읽기와 기도와 간증 및 다른 사람들을 위한 생활에 충실해야 한다.",
+      "explanation": "성화된 생활은 말씀과 성령에 순종하고 죄를 자백하며 마귀를 대적하는 생활이다. 원문의 야고보서 4:17은 문맥상 야고보서 4:7이 정확하다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "야고보서 4:7",
+        "요한일서 1:9"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 성령께서 당신에게 비춰 주시는 빛에 절대 복종하는 생활을 영위하라.\nB. 만일 실족하면 즉시 하나님께 그것을 자백한다. 그러면 하나님께서 곧 회복시켜 주실 것이다.\nC. 마귀를 대적하라. 그러면 마귀가 당신에게서 떠날 것이다(야고보서 4:7; 교재 표기: 야고보서 4:17).\nD. 규칙적으로 성경을 읽고, 기도와 간증, 다른 사람들을 위한 생활에 충실하라.",
+          "evidence_start": 0,
+          "evidence_end": 203,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            364
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성령",
+        "복종",
+        "자백",
+        "마귀 대적",
+        "성경 읽기",
+        "기도",
+        "간증",
+        "섬김"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "A~D의 네 항목 기준."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "야고보서 4:17",
+            "start": 48,
+            "end": 57,
+            "book": "야고보서",
+            "book_no": 59,
+            "chapter": 4,
+            "start_verse": 17,
+            "end_verse": 17
+          },
+          {
+            "display_text": "야고보서 4:7",
+            "start": 63,
+            "end": 71,
+            "book": "야고보서",
+            "book_no": 59,
+            "chapter": 4,
+            "start_verse": 7,
+            "end_verse": 7
+          }
+        ]
+      }
+    },
+    {
+      "number": 499,
+      "source_number": 499,
+      "question_id": "050-499",
+      "lesson_question_no": 9,
+      "question": "요한복음 17:17에 따른 성별과 성품은 무엇인가?",
+      "answer": "성별은 아버지의 진리, 곧 하나님의 말씀에 의해 하나님을 위해 구별되는 것이며, 성품은 말씀으로 죄를 깨닫고 정결한 삶을 추구하면서 변화되어 주님을 닮아가는 것이다.",
+      "explanation": "요한복음 17:17은 말씀 자체가 진리이며 그 진리로 거룩하게 되는 것을 가르친다. 성별은 구별, 성품은 그 진리에 따른 삶에서 나타나는 변화를 뜻한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 17:17"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "A. 하나님의 말씀으로\n『{{q11}}』(요한복음 17:17). 거룩하게 되기 위해서는 많은 시간을 하나님의 말씀으로 보낼 수 있어야 한다. 하나님의 말씀은 우리를 정화시키고 씻겨주신다. 죄를 깨닫게 해 주는 것은 하나님의 말씀이다. 전체 죄 202가지 중에서 103가지는 다른 종류인데 신약은 그 중에서 21가지를 열거하고 있다.\nB. 보혈로\n『{{q12}}』(히브리서 13:12). 말씀은 죄를 깨닫게 해주고 보혈은 그 죄를 씻어 준다. 그리고 그 결과는 성화로 남는 것이다.\nC. 징계로\n『{{q13}}』(히브리서 12:10-11).\nD. 하나님께 순종함으로\n『{{q14}}』(로마서 6:19).\nE. 우리들 자신에 의하여\n『{{q15}}』(고린도후서 7:1).\n우리도 또한 성화에 있어서 일익을 담당한다. 우리의 역할은 죄를 찾아내어 판별하고 내버리고 죄 씻음을 위하여 간구하고 경건한 삶을 영위할 수 있는 힘을 주시도록 기도하는 것이다. 날마다 우리의 경건한 삶을 위하여 그리스도의 삶은 적용되어야 하며 그 분의 거룩하심과 믿음과 사랑과 은혜를 구해야 할 것이다. 경건한 생활의 비결은 구세주의 경건한 생활에 끊임없이 맞춰가는 것이다. 성화의 깊이는 우리가 주님께 얼마만큼 발맞춰 나가느냐에 달려 있다.",
+          "evidence_start": 0,
+          "evidence_end": 622,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            361,
+            362
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "진리",
+        "하나님의 말씀",
+        "성별",
+        "성품",
+        "거룩함"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "구별과 성품 변화의 관계를 설명."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 17:17",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 17,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 17:17",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 17,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ]
+      }
+    },
+    {
+      "number": 500,
+      "source_number": 500,
+      "question_id": "050-500",
+      "lesson_question_no": 10,
+      "question": "성화(거룩하게 됨)와 경건(거룩함)의 차이는 무엇인가? (Santification–Holiness).",
+      "answer": "성화(Sanctification)는 하나님을 위해 구별되어 거룩하게 되는 것을 가리키고, 경건 또는 거룩함(Holiness)은 그 구별에 따른 거룩한 상태와 삶의 성품을 가리킨다. 교재는 둘의 본질이 같다고 설명한다.",
+      "explanation": "성화는 하나님의 역사와 거룩하게 되는 측면을, 거룩함은 그 성품과 삶의 상태를 강조한다. 구원 때의 성별과 이후의 실제적인 거룩한 행실을 함께 이해한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "히브리서 12:14",
+        "시편 4:3",
+        "데살로니가전서 4:3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "거룩하게 됨이란 성령의 역사이다. 성화나 거룩함의 본질은 같다. 성화의 본래 뜻은 성별을 의미한다. 『{{q06}}』(시편 4:3). 하나님께서는 주님께서 원하시는 대로 사용하시도록 성도들을 따로 떼어 놓으셨다. 성화의 성경적 의미는 (1) 하나님께서 따로 세우시며 (2) 하나님을 위하여 (3) 죄로부터 멀리 떠나 (4) 경건한 생활을 하는 것이다(히브리서 12:14).\n『{{q07}}』(디모데후서 2:21). 성경에서 말하는 거룩한 성막과 그 내용물은 사람과 집과 전답과 첫 소산과 성전과 제사장과 나라이다(출애굽기 40:9-11; 레위기 27:14-16; 민수기 8:17).\n그러나 성도에게는 두 가지 의미를 가져다 준다. 첫 번째는 죄로부터의 분리(역대기하 29:5, 역대기하 29:15-18)이고, 두 번째는 하나님을 향한 분리이다(레위기 27:16).",
+          "evidence_start": 0,
+          "evidence_end": 427,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            359,
+            360
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성화",
+        "구별",
+        "거룩하게 됨",
+        "경건",
+        "거룩함",
+        "본질"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "본질의 공통성과 강조점의 차이를 함께 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 365,
+  "review_pages": [
+    365
+  ],
+  "notes": [
+    "364쪽 7-C의 원문 성구는 야고보서 4:17이나 한킹2 본문 대조 결과 실제 마귀 대적 구절은 야고보서 4:7이다. 둘을 명시하여 보존한다.",
+    "494번은 본문 5가지 중 4가지를 요구한다. 497번은 6가지를 요구하지만 제6항에는 A·B 두 항목뿐이며 추가 4가지는 본문과 결론에서 추론한 초안으로 공식 해답지 검토 필요.",
+    "교재의 그리스도 성화 표현은 죄 없으신 그분의 목적을 위한 성별로 이해하며, 그분에게 죄의 정화가 필요했다는 뜻이 아니다.",
+    "500번 영어 인쇄 표기 Santification은 원문의 철자이며 해답에서 정상 표기 Sanctification을 사용한다.",
+    "본문의 1066회 및 죄 분류 숫자는 교재 저자 설명이며 독립 검증된 성경 통계가 아니다.",
+    "직접 인용 한킹2 엑셀 대조. 공식 해답지 및 앱 DB·실제 화면 확인 미완료."
+  ]
+}
