@@ -1,0 +1,1357 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-034",
+  "lesson_no": 34,
+  "category_id": 4,
+  "category": "성경",
+  "title": "성경의 더 깊은 연구",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251
+    ],
+    "images": [
+      "27052.webp",
+      "27053.webp",
+      "27054.webp",
+      "27055.webp",
+      "27056.webp",
+      "27057.webp",
+      "27058.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "245-246",
+      "text": "성경은 하나님의 말씀이 포함되어 있는 것이 아니고 바로 하나님의 말씀이다. 만일 성경이 단지 인간의 책이었다면 우리는 또 다른 책을 쉬 기대할 수 있었을 것이다. 만일 성경이 단지 인간의 책이었다면 사람들은 매 구절을 포착하고 이해하는데 왜 그렇게도 요원하고 난해함을 느낄까?\n인간들이 성경의 전체 영감성을 부인하는 이유는 죄 때문이며 죄와 죄의 영향과 마지막 결과를 과소평가해 보려는 시도 때문일 것이다. 성경은 수세기 동안 인간에게 알려지지 않은 진리를 포함하고 있으며 인간은 이제 그것을 찾아내고 있는 것이다. 에베소서 3:5 『{{q01}}』 선지자들에게 내려진 계시는 그들의 독자적인 생각에 맞는 것이었다(베드로전서 1:10-12). 그들이 강조하고 기록되었을 때 그 사실이 그들에게 계시되었다. 어떤 예언적 말씀도 선지자 자신의 의사는 아니었다(베드로후서 1:21). 다윗은 그의 말이 성령의 감동하심에서 비롯된다고 주장했다. 『{{q02}}』(사무엘하 23:2). 사도나 선지자들이 기록한 것은 하나님의 말씀이었다(베드로후서 1:21). 성경은 그 전체가 석영(Quartz, 값이 덜 나가는 물건)이 섞이지 않은 순금이다(디모데후서 3:16). 느헤미야는 선지자의 말씀을 하나님의 말씀으로 인정했다(느헤미야 9:13, 느헤미야 9:30). 예수님은 마태복음 22:31-32에서 성경을 인간에게 주신 참다운 하나님의 말씀이라고 인용하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "에베소서 3:5",
+          "start": 289,
+          "end": 297,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 3,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "베드로전서 1:10-12",
+          "start": 344,
+          "end": 357,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 10,
+          "end_verse": 12
+        },
+        {
+          "display_text": "베드로후서 1:21",
+          "start": 423,
+          "end": 433,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "사무엘하 23:2",
+          "start": 479,
+          "end": 488,
+          "book": "사무엘하",
+          "book_no": 10,
+          "chapter": 23,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "베드로후서 1:21",
+          "start": 519,
+          "end": 529,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 579,
+          "end": 589,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "느헤미야 9:13",
+          "start": 622,
+          "end": 631,
+          "book": "느헤미야",
+          "book_no": 16,
+          "chapter": 9,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "느헤미야 9:30",
+          "start": 633,
+          "end": 642,
+          "book": "느헤미야",
+          "book_no": 16,
+          "chapter": 9,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "마태복음 22:31-32",
+          "start": 650,
+          "end": 663,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 22,
+          "start_verse": 31,
+          "end_verse": 32
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 성경의 권위",
+      "pages": "246-247",
+      "text": "몇 세대 전에 성경은 하나님의 권위 있는 말씀으로 인정되었다. 이러한 상태가 더 이상 유지되지 못한 것은 매우 슬픈 일이다. 오늘날 사람들이 생각하기를 성경의 권위에 도전하는 것은 현명하고 총명한 일이라고 한다. 인간이 생활의 모든 영역, 즉 종교와 정치와 학문에서 권위에 대항하여 항거할 때 우리는 법 없는 세대에서 살게 되는 것이다.\n창조시에 인간은 권위를 열망하고 최상의 존재를 숭앙하도록 창조되었다. 오늘날 많은 사람들은 성경을 한갓 놀라운 책이라고 시인하면서도 그 책의 권위를 인정하기를 싫어한다. 무신론자들까지도 성경을 어떤 책에도 견줄 수 없는 아주 훌륭한 걸작품으로 격찬한다. 어떤 성도들은 예수 그리스도를 최상의 권위자로 인정하면서도 성경의 권위에 순복하는 것은 부인한다. 우리가 우리의 권위로 그리스도를 시인하는 것은 성경이 그리스도이기 때문이다. 성경을 최상의 권위로써 인정하지 못한 사람들이 갖는 몇 가지 이유가 있다.\nA. 그들은 성경과 과학이 일치하지 않는다고 생각한다.\n많은 근거 없는 비과학적인 학설이 성경과 불일치 함은 사실이다(디모데전서 6:20).\nB. 그들은 성경과 지질학이 일치하지 않는다고 생각한다.\n그러나 지질학자 거욧(Guyot)은 주장하기를 올바른 지질학과 성경은 완전히 일치한다고 했다.\nC. 그들은 성경과 일반 과학은 일치하지 않는다고 생각한다.\n그러나 영국 왕실학회 회장인 고 스토크스 경(Sir G.G.Stokes)은 이 점을 단호히 논박한다.\nD. 그들은 성경과 화학은 일치하지 않는다고 생각한다.\n그러나 미국의 위대한 화학자 레이더(Rader)는 이러한 오류를 논박한다.\nE. 그들은 성경과 지리학은 일치하지 않는다고 생각한다.\n그러나 유능한 지질학자인 크리스티 박사(DR. Christie)는 단호하게 성경에는 일점의 지리학적 착오도 없다고 했다.\nF. 어떤 사람들은 생각하기를 최상의 권위는 교회이지 성경이 아니라고 한다. 그러나 교회는 신약에서 생성된 것이지 구약에서 예정된 것은 아니다. 하나님의 무오한 말씀은 교회의 역사보다도 훨씬 오래되었으며 보다 정확한 것이다.\nG. 믿을 수 없는 참다운 이유는 아마도 사도행전 18:17에 있는 갈리오의 경우처럼 무관심인 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데전서 6:20",
+          "start": 537,
+          "end": 547,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 6,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "사도행전 18:17",
+          "start": 1048,
+          "end": 1058,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 18,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 성경의 대권(大權)",
+      "pages": "247",
+      "text": "성경은 지금까지 기록된 모든 서적을 능가하는 최상의 책이다. 성경은 인간이 비극과 죽음의 순간에 조력을 구하는 유일한 책이다. 성경은 삶과 죽음에 대한 의문에 해답을 주기에 적합한 최상의 책이다. 성경은 가장 오래된 책이다. 또 국가와 민족에게 끼치는 그 책의 영향력은 측정할 수가 없다. 성경은 신화나 공상적인 이야기가 섞이지 않은 순수한 책이다. 그것은 하나님의 말씀이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s3a",
+      "title": "3. 혹자는 성경에서의 모순을 거명한다. — A",
+      "pages": "247-248",
+      "text": "『{{q03}}』(요한복음 1:18).\n『{{q04}}』(출애굽기 24:10). 사실상 두 내용이 모두 맞다. 하나님은 영이시므로 그들은 하나님을 볼 수는 없었다. 그러나 그들은 하나님의 물리적인 영상은 보았다. 내가 거울을 들여다 보노라면 내 얼굴의 영상은 보지만 다른 사람이 나를 본 것과 같은 내 얼굴을 나는 결코 볼 수 없다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 1:18",
+          "start": 10,
+          "end": 19,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 1,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "출애굽기 24:10",
+          "start": 32,
+          "end": 42,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 24,
+          "start_verse": 10,
+          "end_verse": 10
+        }
+      ]
+    },
+    {
+      "id": "s3b",
+      "title": "B.",
+      "pages": "248",
+      "text": "민수기 25:9에서 염병으로 인하여 죽은 자는 24,000명이었으며 고린도전서 10:8에서는 하루에 23,000명이 죽었다고 했다. 그러나 23,000명은 하루에 죽은 숫자이며 24,000명은 죽은 자의 도합이다.",
+      "scripture_links": [
+        {
+          "display_text": "민수기 25:9",
+          "start": 0,
+          "end": 8,
+          "book": "민수기",
+          "book_no": 4,
+          "chapter": 25,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "고린도전서 10:8",
+          "start": 38,
+          "end": 48,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 10,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "s3c",
+      "title": "C.",
+      "pages": "248",
+      "text": "사무엘하 24:24에서 다윗은 은 50세켈로 타작 마당을 샀고 열왕기상 21:25에서는 다윗이 금 600세켈을 지불하였다. 거기에는 분명히 구별된 거래가 있는데 첫 번째 것은 다윗이 타작마당을 사는데 은 50세켈을 지불했고 나중 것은 금 600세켈로 전 농지(땅)를 산 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "사무엘하 24:24",
+          "start": 0,
+          "end": 10,
+          "book": "사무엘하",
+          "book_no": 10,
+          "chapter": 24,
+          "start_verse": 24,
+          "end_verse": 24
+        },
+        {
+          "display_text": "열왕기상 21:25",
+          "start": 35,
+          "end": 45,
+          "book": "열왕기상",
+          "book_no": 11,
+          "chapter": 21,
+          "start_verse": 25,
+          "end_verse": 25
+        }
+      ],
+      "source_correction_note": "원문 열왕기상 21:25는 오기. 실제 관련 성구는 역대기상 21:25.",
+      "corrected_reference": "역대기상 21:25"
+    },
+    {
+      "id": "s3d",
+      "title": "D.",
+      "pages": "248",
+      "text": "디모데전서 6:16에는 하나님은 빛에 거하신다고 했고 열왕기상 8:12에서는 주께서 캄캄한데(thick Darkness) 계신다고 했다. 두 가지 모두 옳다. 하나님은 무소부재하시므로 어느 곳에서나 거하실 수 있다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데전서 6:16",
+          "start": 0,
+          "end": 10,
+          "book": "디모데전서",
+          "book_no": 54,
+          "chapter": 6,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "열왕기상 8:12",
+          "start": 30,
+          "end": 39,
+          "book": "열왕기상",
+          "book_no": 11,
+          "chapter": 8,
+          "start_verse": 12,
+          "end_verse": 12
+        }
+      ]
+    },
+    {
+      "id": "s3e",
+      "title": "E.",
+      "pages": "248",
+      "text": "이사야 40:28에는 주는 피곤치 않으시며 쉼이 필요없으시다고 했고, 출애굽기 31:17에서는 주께서는 엿새 동안 천지를 창조하시고 제 칠일에 쉬어 평안하셨다고 했다. 그러나 주께서 피곤하셔서 쉬었다고는 말하지 않고 있다. 하나님은 결코 곤비치 않으신다. 하나님께서 제 칠일에 쉬신 것은 그 분께서 창조하신 것을 감상하시기 위해서이다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 40:28",
+          "start": 0,
+          "end": 9,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 40,
+          "start_verse": 28,
+          "end_verse": 28
+        },
+        {
+          "display_text": "출애굽기 31:17",
+          "start": 39,
+          "end": 49,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 31,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "s3f",
+      "title": "F.",
+      "pages": "248",
+      "text": "요한복음 13:27에는 사탄이 저녁 먹는 중에 유다에게 들어갔고 누가복음 22:3-4, 누가복음 22:7에는 사탄이 유다에게 들어간 것은 저녁 먹기 전임이 분명하다. 사탄은 유다에게 두 번 들어갔으며 두 번째가 보다 완벽하였다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 13:27",
+          "start": 0,
+          "end": 10,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 13,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "누가복음 22:3-4",
+          "start": 36,
+          "end": 47,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 22,
+          "start_verse": 3,
+          "end_verse": 4
+        },
+        {
+          "display_text": "누가복음 22:7",
+          "start": 49,
+          "end": 58,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 22,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s3g",
+      "title": "G.",
+      "pages": "248",
+      "text": "사도행전 1:9-12에는 예수님께서 감람산에서 승천하셨고 누가복음 24:50-51에는 예수님께서 베다니에서 승천하셨다. 두 가지 모두 맞다. 베다니는 감람산 옆에 있는 마을이다.",
+      "scripture_links": [
+        {
+          "display_text": "사도행전 1:9-12",
+          "start": 0,
+          "end": 11,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 1,
+          "start_verse": 9,
+          "end_verse": 12
+        },
+        {
+          "display_text": "누가복음 24:50-51",
+          "start": 32,
+          "end": 45,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 24,
+          "start_verse": 50,
+          "end_verse": 51
+        }
+      ]
+    },
+    {
+      "id": "s3h",
+      "title": "H.",
+      "pages": "249",
+      "text": "사도행전 9:7에는 바울과 함께 동행하던 사람들은 소리만 들었다고 했으나 사도행전 22:9, 사도행전 16:14에는 바울의 동료들은 소리를 듣지 못했다고 했다. 그 동행하는 자들은 소리는 들었지만 무슨 말인지는 알아 듣지 못했다.",
+      "scripture_links": [
+        {
+          "display_text": "사도행전 9:7",
+          "start": 0,
+          "end": 8,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 9,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "사도행전 22:9",
+          "start": 41,
+          "end": 50,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 22,
+          "start_verse": 9,
+          "end_verse": 9
+        },
+        {
+          "display_text": "사도행전 16:14",
+          "start": 52,
+          "end": 62,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        }
+      ],
+      "source_correction_note": "원문 사도행전 16:14는 루디아에 관한 성구이며, 복습 339번과 내용에 따르면 사도행전 26:14의 오기.",
+      "corrected_reference": "사도행전 26:14"
+    },
+    {
+      "id": "s3i",
+      "title": "I.",
+      "pages": "249",
+      "text": "열왕기상 6장에서는 출애굽에서 성전 건립 시까지의 기간을 480년으로 기록했는데 역사에 의하면 실제로 그 기간은 573년이었다. 93년의 차이는 정확하게 사사시대의 포로 기간이었으며 유대인의 역사에는 계수되지 않았다. 하나님으로부터 버림받고 보낸 세월은 상실되고 허송된 세월이며 그것은 하나님과 더불어 계산 될 수 없는 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "열왕기상 6장",
+          "start": 0,
+          "end": 7,
+          "book": "열왕기상",
+          "book_no": 11,
+          "chapter": 6,
+          "start_verse": 1,
+          "end_verse": 38
+        }
+      ]
+    },
+    {
+      "id": "s3j",
+      "title": "J.",
+      "pages": "249",
+      "text": "사무엘상 6:19에는 주의 궤를 들여다 본 것으로 인하여 그들을 쳐서 오만 칠십 인을 죽이셨다고 했는데 사학자 요세푸스(Josephus)는 단지 70인만을 죽였다고 했다. 아마도 두 가지 모두 옳을 것이다. 하나님께서는 그 자리에서 70인을 죽이셨고 이 일의 후유증으로 인하여 나중에 5만명이 죽었을 것이다.",
+      "scripture_links": [
+        {
+          "display_text": "사무엘상 6:19",
+          "start": 0,
+          "end": 9,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 6,
+          "start_verse": 19,
+          "end_verse": 19
+        }
+      ]
+    },
+    {
+      "id": "s3k",
+      "title": "K.",
+      "pages": "249",
+      "text": "누가복음 18:35, 누가복음 18:43에는 그들이 여리고에 가까이 왔을 때 예수님께서 한 소경을 고치셨다고 했고 마가복음 10:46-52에는 그들이 여리고를 떠날 때에 예수님께서 한 소경을 고쳐 주셨다고 되어 있다. 거기에는 각각 다른 세 가지 구별된 사례가 있다. 같은 내용을 세 가지로 기록한 것이 아니다.",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 18:35",
+          "start": 0,
+          "end": 10,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 18,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "누가복음 18:43",
+          "start": 12,
+          "end": 22,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 18,
+          "start_verse": 43,
+          "end_verse": 43
+        },
+        {
+          "display_text": "마가복음 10:46-52",
+          "start": 64,
+          "end": 77,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 10,
+          "start_verse": 46,
+          "end_verse": 52
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 성경의 신빙성",
+      "pages": "249-250",
+      "text": "성경은 하나님이 성경 저자들에게 영감을 불어 넣으시어 기록케하신 하나님의 말씀이다. 따라서 성경은 절대무오(Infallible)하며 흠도 없다(Inerrant). 성경은 성도의 믿음과 실행의 모든 면에 있어서 정확한 척도이기 때문에 성경이 틀리게 되면 교리가 틀리게 되어 혼동이 야기될 것임은 당연한 귀결일 것이다. 하나님의 영감은 성경 전체에 또 글자 한자 한자에 부어져 기록되었다. 그렇게 영감으로 기록된 성경이라 할지라도 후에 보존을 소홀히 하여 손상을 입게 된다면 하나님께서 영감으로 기록하신 본래의 의의가 없게 될 것이다. 살아계신 하나님께서 성경을 인간에게 주신 것은 그 말씀을 통해서 하나님의 계획과 뜻을 계시하시기 위함인데 하나님의 말씀이 제대로 보존되지 않는다면 인간은 하나님의 계시를 제대로 분별할 수 없게 될 것이다. 성경이 하나님의 영감으로 기록되었다고 믿는 사람은 성경이 하나님의 섭리적인 보존방법으로 보존되었음도 믿는다.\n그렇다면 과연 그 성경이 어떤 성경인가? 어떤 학자들은 바티칸 사본과 시내 사본이 그 성경이라고 주장하기도 한다. 그러나 그들의 주장은 설득력이 약하다. 이 두 사본은 4세기 때 기록된 것으로 알려져 있지만 구약의 외경이 포함되어 있고 삭제된 부분이 상당히 많다. 또 발견된 것도 바티칸 사본이 1481년, 시내 사본이 1844년인데 이들 두 사본이 원본에 가깝다면 이들 사본이 발견되기 이전에는 교계에는 온전한 하나님의 말씀이 없었다는 말인데 이를 수긍할 사람은 엉터리 학자들 외에는 없다.\n사도들의 서신은 한번도 그 맥이 끊어지지 않고 전래되어 왔다. 그래서 일명 전통원문이라고도 한다. 지중해 연안에서 시리아 안티옥과 발칸을 거쳐 유럽으로 들어왔다. 이 성경이 비잔틴 제국기간(A.D.312-1453) 동안 희랍 교회들에 사용되었고 1510년 에라스무스, 1550년 스테파누스, 1560년 베자, 1633년 엘지버 형제들을 거친 희랍어 표준원문(Textus Receptus)으로 편수되었고 여기에서 종교개혁 성경인 독일 루터성경(1536)이 나왔고 영어 킹 제임스 성경(1611)이 번역되었다.\n한편 1878년 영국에서는 웨스트코트(Westcott)와 홀트(Hort)가 앞서 말한 시내 사본과 바티칸 사본에서 또 한가지 희랍어 신약성경을 만들어 냈고 독일에서는 1898년 네슬(Nestle)이 그의 희랍어 성경을 만들어 냈는데 거기에서부터 RV(1881), ASV(1901), RSV(1946), NIV(1970), NASV(1980) 등이 번역되어 나오면서 변개된 성경이 확산되었던 것이다. 그러나 하나님의 말씀은 인간의 손으로 변개된다 해도 변개된 채 방치되는 것이 아니다. 변개되지 않는 말씀을 보존하는 것이 성도의 임무이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "250-251",
+      "text": "성경책을 경배하지 말고 성경 말씀을 믿고 따르라.(본 과의 자료는 알 리(R Lee) 저 교리의 개요(Doctrinal Outline) 47-50페이지에서 발췌했다).",
+      "scripture_links": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "에베소서",
+      "book_no": 49,
+      "chapter": 3,
+      "verse": 5,
+      "end_verse": 5,
+      "scope": "full",
+      "source_quote": "그것이 성령으로 그의 거룩한 사도들과 선지자들에게 지금 계시된 것처럼 다른 시대들에서는 사람들의 아들들에게 알려지지 아니하였으니",
+      "textbook_quote": "그것이 성령으로 그의 거룩한 사도들과 선지자들에게 지금 계시된 것처럼 다른 시대에서는 사람들의 아들들에게 알려지지 아니하였으니",
+      "hkjv2_quote": "그것이 [성령]으로 그의 거룩한 사도들과 선지자들에게 지금 계시된 것처럼 다른 시대들에서는 사람들의 아들들에게 알려지지 아니하였으니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          73
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "사무엘하",
+      "book_no": 10,
+      "chapter": 23,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "partial",
+      "source_quote": "주의 영이 나를 통하여 말씀하셨으니, 그의 말씀이 내 혀에 있었도다.",
+      "textbook_quote": "주의 영이 나를 통하여 말씀하심이여 그 말씀이 내 혀에 있도다",
+      "hkjv2_quote": "{주}의 [영]이 나를 통하여 말씀하셨으니, 그의 말씀이 내 혀에 있었도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 1,
+      "verse": 18,
+      "end_verse": 18,
+      "scope": "partial",
+      "source_quote": "아무도 어느 때나 하나님을 본 사람이 없지만",
+      "textbook_quote": "아무도 하나님을 본 사람이 없지만",
+      "hkjv2_quote": "아무도 어느 때나 [하나님]을 본 사람이 없지만",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 24,
+      "verse": 10,
+      "end_verse": 10,
+      "scope": "full",
+      "source_quote": "이스라엘의 하나님을 보니 그분의 발 아래는 마치 사파이어 돌로 포장한 것 같고 그 청명함은 하늘의 본체 같더라.",
+      "textbook_quote": "이스라엘의 하나님을 보았더니 그 발 아래로 마치 청옥석으로 포장한 것같고 그 청명함이 마치 하늘 같더라",
+      "hkjv2_quote": "이스라엘의 [하나님]을 보니 그분의 발 아래는 마치 사파이어 돌로 포장한 것 같고 그 청명함은 하늘의 본체 같더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          64
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 331,
+      "source_number": 331,
+      "question_id": "034-331",
+      "lesson_question_no": 1,
+      "question": "대략 몇 번이나 설교자들이 그들의 말이 성경에 있는 하나님의 말씀이라고 주장했을까?",
+      "answer": "제공된 제34과 본문에는 횟수가 명시되어 있지 않다. 공식 해답지 확인이 필요하다. 선지자들과 사도들은 자신들의 말이 하나님의 말씀에서 비롯되었음을 증언했다.",
+      "explanation": "서론은 사무엘하 23:2와 베드로후서 1:21 등을 근거로 제시하지만 횟수는 나타나지 않는다. 검증되지 않은 수치를 정답으로 확정하지 않는다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "사무엘하 23:2",
+        "베드로후서 1:21",
+        "디모데후서 3:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "성경은 하나님의 말씀이 포함되어 있는 것이 아니고 바로 하나님의 말씀이다. 만일 성경이 단지 인간의 책이었다면 우리는 또 다른 책을 쉬 기대할 수 있었을 것이다. 만일 성경이 단지 인간의 책이었다면 사람들은 매 구절을 포착하고 이해하는데 왜 그렇게도 요원하고 난해함을 느낄까?\n인간들이 성경의 전체 영감성을 부인하는 이유는 죄 때문이며 죄와 죄의 영향과 마지막 결과를 과소평가해 보려는 시도 때문일 것이다. 성경은 수세기 동안 인간에게 알려지지 않은 진리를 포함하고 있으며 인간은 이제 그것을 찾아내고 있는 것이다. 에베소서 3:5 『{{q01}}』 선지자들에게 내려진 계시는 그들의 독자적인 생각에 맞는 것이었다(베드로전서 1:10-12). 그들이 강조하고 기록되었을 때 그 사실이 그들에게 계시되었다. 어떤 예언적 말씀도 선지자 자신의 의사는 아니었다(베드로후서 1:21). 다윗은 그의 말이 성령의 감동하심에서 비롯된다고 주장했다. 『{{q02}}』(사무엘하 23:2). 사도나 선지자들이 기록한 것은 하나님의 말씀이었다(베드로후서 1:21). 성경은 그 전체가 석영(Quartz, 값이 덜 나가는 물건)이 섞이지 않은 순금이다(디모데후서 3:16). 느헤미야는 선지자의 말씀을 하나님의 말씀으로 인정했다(느헤미야 9:13, 느헤미야 9:30). 예수님은 마태복음 22:31-32에서 성경을 인간에게 주신 참다운 하나님의 말씀이라고 인용하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 699,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            245,
+            246
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 말씀",
+        "성령의 감동"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "manual_review",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "횟수에 관한 공식 해답 확인 전에는 자동 채점 보류, 수동 검토.",
+        "auto_grading_enabled": false
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "사무엘하 23:2",
+            "start": 4,
+            "end": 13,
+            "book": "사무엘하",
+            "book_no": 10,
+            "chapter": 23,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "베드로후서 1:21",
+            "start": 15,
+            "end": 25,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 1,
+            "start_verse": 21,
+            "end_verse": 21
+          }
+        ]
+      }
+    },
+    {
+      "number": 332,
+      "source_number": 332,
+      "question_id": "034-332",
+      "lesson_question_no": 2,
+      "question": "성경과 과학의 불일치점이 있는가?",
+      "answer": "교재의 입장에서는 성경과 올바른 과학적 사실 사이에 실제 모순이 없으며, 근거 없는 학설이나 해석과는 불일치할 수 있다.",
+      "explanation": "1항 A~E의 취지이다. 성경 해석과 경험적 과학의 개별 논점은 구별하여 검토할 필요가 있으며 교재에 인용된 학자들의 발언은 별도로 검증하지 않았다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "디모데전서 6:20"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "몇 세대 전에 성경은 하나님의 권위 있는 말씀으로 인정되었다. 이러한 상태가 더 이상 유지되지 못한 것은 매우 슬픈 일이다. 오늘날 사람들이 생각하기를 성경의 권위에 도전하는 것은 현명하고 총명한 일이라고 한다. 인간이 생활의 모든 영역, 즉 종교와 정치와 학문에서 권위에 대항하여 항거할 때 우리는 법 없는 세대에서 살게 되는 것이다.\n창조시에 인간은 권위를 열망하고 최상의 존재를 숭앙하도록 창조되었다. 오늘날 많은 사람들은 성경을 한갓 놀라운 책이라고 시인하면서도 그 책의 권위를 인정하기를 싫어한다. 무신론자들까지도 성경을 어떤 책에도 견줄 수 없는 아주 훌륭한 걸작품으로 격찬한다. 어떤 성도들은 예수 그리스도를 최상의 권위자로 인정하면서도 성경의 권위에 순복하는 것은 부인한다. 우리가 우리의 권위로 그리스도를 시인하는 것은 성경이 그리스도이기 때문이다. 성경을 최상의 권위로써 인정하지 못한 사람들이 갖는 몇 가지 이유가 있다.\nA. 그들은 성경과 과학이 일치하지 않는다고 생각한다.\n많은 근거 없는 비과학적인 학설이 성경과 불일치 함은 사실이다(디모데전서 6:20).\nB. 그들은 성경과 지질학이 일치하지 않는다고 생각한다.\n그러나 지질학자 거욧(Guyot)은 주장하기를 올바른 지질학과 성경은 완전히 일치한다고 했다.\nC. 그들은 성경과 일반 과학은 일치하지 않는다고 생각한다.\n그러나 영국 왕실학회 회장인 고 스토크스 경(Sir G.G.Stokes)은 이 점을 단호히 논박한다.\nD. 그들은 성경과 화학은 일치하지 않는다고 생각한다.\n그러나 미국의 위대한 화학자 레이더(Rader)는 이러한 오류를 논박한다.\nE. 그들은 성경과 지리학은 일치하지 않는다고 생각한다.\n그러나 유능한 지질학자인 크리스티 박사(DR. Christie)는 단호하게 성경에는 일점의 지리학적 착오도 없다고 했다.\nF. 어떤 사람들은 생각하기를 최상의 권위는 교회이지 성경이 아니라고 한다. 그러나 교회는 신약에서 생성된 것이지 구약에서 예정된 것은 아니다. 하나님의 무오한 말씀은 교회의 역사보다도 훨씬 오래되었으며 보다 정확한 것이다.\nG. 믿을 수 없는 참다운 이유는 아마도 사도행전 18:17에 있는 갈리오의 경우처럼 무관심인 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 1082,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            246,
+            247
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "모순 없음",
+        "잘못된 학설"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재의 입장 5점, 검증되지 않은 학설과 과학적 사실의 구분 5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 333,
+      "source_number": 333,
+      "question_id": "034-333",
+      "lesson_question_no": 3,
+      "question": "왜 당신은 성경이 최상의 책이라고 생각하는가? (6가지 이유).",
+      "answer": "교재에 따르면 모든 서적을 능가하며, 비극과 죽음에 처한 인간에게 도움을 주고, 삶과 죽음의 의문에 답하며, 오래된 책이고, 국가와 민족에 영향을 미쳤으며, 신화나 공상이 섞이지 않은 순수한 하나님의 말씀이다.",
+      "explanation": "2항의 여섯 가지 설명에 따른다. 하나님의 말씀이라는 결론 역시 정답으로 인정할 수 있다. 최고·최고(最古) 관련 표현은 교재의 주장이다.",
+      "section_id": "s2",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "성경은 지금까지 기록된 모든 서적을 능가하는 최상의 책이다. 성경은 인간이 비극과 죽음의 순간에 조력을 구하는 유일한 책이다. 성경은 삶과 죽음에 대한 의문에 해답을 주기에 적합한 최상의 책이다. 성경은 가장 오래된 책이다. 또 국가와 민족에게 끼치는 그 책의 영향력은 측정할 수가 없다. 성경은 신화나 공상적인 이야기가 섞이지 않은 순수한 책이다. 그것은 하나님의 말씀이다.",
+          "evidence_start": 0,
+          "evidence_end": 210,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            247
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "최상",
+        "도움",
+        "삶과 죽음",
+        "오래됨",
+        "영향력",
+        "순수한 말씀"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "제시된 서로 다른 이유 여섯 가지 각 10/6점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 334,
+      "source_number": 334,
+      "question_id": "034-334",
+      "lesson_question_no": 4,
+      "question": "요한복음 1:18과 출애굽기 24:10의 상이점을 어떻게 설명할 수 있는가?",
+      "answer": "아무도 하나님을 본 사람이 없다는 말씀과 이스라엘의 하나님을 보았다는 말씀은 하나님의 본질을 직접 보는 것과 하나님께서 나타내 보이신 모습을 보는 것을 구분하여 설명할 수 있다.",
+      "explanation": "요한복음 1:18은 독생자께서 하나님을 분명히 밝히셨음을 말한다. 출애굽기 24:10의 기록은 하나님이 나타내신 모습에 대한 것이다. 교재는 거울의 비유로 이를 설명한다.",
+      "section_id": "s3a",
+      "scripture_refs": [
+        "요한복음 1:18",
+        "출애굽기 24:10",
+        "요한복음 4:24"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3a",
+          "evidence_text": "『{{q03}}』(요한복음 1:18).\n『{{q04}}』(출애굽기 24:10). 사실상 두 내용이 모두 맞다. 하나님은 영이시므로 그들은 하나님을 볼 수는 없었다. 그러나 그들은 하나님의 물리적인 영상은 보았다. 내가 거울을 들여다 보노라면 내 얼굴의 영상은 보지만 다른 사람이 나를 본 것과 같은 내 얼굴을 나는 결코 볼 수 없다.",
+          "evidence_start": 0,
+          "evidence_end": 186,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            247,
+            248
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 본질",
+        "나타내신 모습"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 본문의 구분 6점, 설명 4점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 1:18",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 18,
+            "end_verse": 18
+          },
+          {
+            "display_text": "출애굽기 24:10",
+            "start": 11,
+            "end": 21,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 24,
+            "start_verse": 10,
+            "end_verse": 10
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 1:18",
+            "start": 0,
+            "end": 9,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 1,
+            "start_verse": 18,
+            "end_verse": 18
+          },
+          {
+            "display_text": "출애굽기 24:10",
+            "start": 37,
+            "end": 47,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 24,
+            "start_verse": 10,
+            "end_verse": 10
+          }
+        ]
+      }
+    },
+    {
+      "number": 335,
+      "source_number": 335,
+      "question_id": "034-335",
+      "lesson_question_no": 5,
+      "question": "민수기 25:9과 고린도전서 10:8의 상이점을 어떻게 설명할 수 있는가?",
+      "answer": "민수기의 24,000명은 재앙으로 죽은 전체 수이며 고린도전서의 23,000명은 하루 동안 죽은 수로 기록된다.",
+      "explanation": "고린도전서 10:8에는 하루라는 시간 범위가 명시되어 있다. 민수기 25:9의 총수와 구별한다.",
+      "section_id": "s3b",
+      "scripture_refs": [
+        "민수기 25:9",
+        "고린도전서 10:8"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3b",
+          "evidence_text": "민수기 25:9에서 염병으로 인하여 죽은 자는 24,000명이었으며 고린도전서 10:8에서는 하루에 23,000명이 죽었다고 했다. 그러나 23,000명은 하루에 죽은 숫자이며 24,000명은 죽은 자의 도합이다.",
+          "evidence_start": 0,
+          "evidence_end": 119,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            248
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "24000",
+        "23000",
+        "하루",
+        "전체"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 수와 각각의 범위 각 5점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "민수기 25:9",
+            "start": 0,
+            "end": 8,
+            "book": "민수기",
+            "book_no": 4,
+            "chapter": 25,
+            "start_verse": 9,
+            "end_verse": 9
+          },
+          {
+            "display_text": "고린도전서 10:8",
+            "start": 10,
+            "end": 20,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 10,
+            "start_verse": 8,
+            "end_verse": 8
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "고린도전서 10:8",
+            "start": 0,
+            "end": 10,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 10,
+            "start_verse": 8,
+            "end_verse": 8
+          },
+          {
+            "display_text": "민수기 25:9",
+            "start": 34,
+            "end": 42,
+            "book": "민수기",
+            "book_no": 4,
+            "chapter": 25,
+            "start_verse": 9,
+            "end_verse": 9
+          }
+        ]
+      }
+    },
+    {
+      "number": 336,
+      "source_number": 336,
+      "question_id": "034-336",
+      "lesson_question_no": 6,
+      "question": "사무엘하 24:24와 역대상 21:25의 상이점을 어떻게 설명할 수 있는가?",
+      "answer": "사무엘하 24:24는 타작마당과 소를 사기 위해 은 50세켈을 지불한 거래이고 역대기상 21:25는 그 장소를 위해 금 600세켈을 지불한 거래이다.",
+      "explanation": "구입 범위와 금속 및 액수가 다르다. 교재 본문에 열왕기상 21:25로 인쇄된 곳은 실제 내용 및 복습 문제로 보아 역대기상 21:25가 맞다.",
+      "section_id": "s3c",
+      "scripture_refs": [
+        "사무엘하 24:24",
+        "역대기상 21:25"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3c",
+          "evidence_text": "사무엘하 24:24에서 다윗은 은 50세켈로 타작 마당을 샀고 열왕기상 21:25에서는 다윗이 금 600세켈을 지불하였다. 거기에는 분명히 구별된 거래가 있는데 첫 번째 것은 다윗이 타작마당을 사는데 은 50세켈을 지불했고 나중 것은 금 600세켈로 전 농지(땅)를 산 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 155,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            248
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "은 50",
+        "금 600",
+        "타작마당",
+        "장소"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 거래의 구분 5점씩."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "사무엘하 24:24",
+            "start": 0,
+            "end": 10,
+            "book": "사무엘하",
+            "book_no": 10,
+            "chapter": 24,
+            "start_verse": 24,
+            "end_verse": 24
+          }
+        ],
+        "answer": [
+          {
+            "display_text": "사무엘하 24:24",
+            "start": 0,
+            "end": 10,
+            "book": "사무엘하",
+            "book_no": 10,
+            "chapter": 24,
+            "start_verse": 24,
+            "end_verse": 24
+          },
+          {
+            "display_text": "역대기상 21:25",
+            "start": 44,
+            "end": 54,
+            "book": "역대기상",
+            "book_no": 13,
+            "chapter": 21,
+            "start_verse": 25,
+            "end_verse": 25
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "열왕기상 21:25",
+            "start": 28,
+            "end": 38,
+            "book": "열왕기상",
+            "book_no": 11,
+            "chapter": 21,
+            "start_verse": 25,
+            "end_verse": 25
+          },
+          {
+            "display_text": "역대기상 21:25",
+            "start": 65,
+            "end": 75,
+            "book": "역대기상",
+            "book_no": 13,
+            "chapter": 21,
+            "start_verse": 25,
+            "end_verse": 25
+          }
+        ]
+      }
+    },
+    {
+      "number": 337,
+      "source_number": 337,
+      "question_id": "034-337",
+      "lesson_question_no": 7,
+      "question": "이사야 40:28에는 하나님은 쉼이 필요없으시다고 했는데 출애굽기 31:17에서는 하나님께서 왜 쉬셨는가?",
+      "answer": "하나님께서 피곤해서 쉬신 것이 아니라 창조 사역을 끝마치시고 일곱째 날에 그 일에서 쉬셨기 때문이다.",
+      "explanation": "이사야 40:28은 창조주가 피곤하거나 지치지 않으심을 말한다. 출애굽기 31:17과 창세기 2:2-3은 창조 사역을 마치고 쉬신 사실을 말한다.",
+      "section_id": "s3e",
+      "scripture_refs": [
+        "이사야 40:28",
+        "출애굽기 31:17",
+        "창세기 2:2-3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3e",
+          "evidence_text": "이사야 40:28에는 주는 피곤치 않으시며 쉼이 필요없으시다고 했고, 출애굽기 31:17에서는 주께서는 엿새 동안 천지를 창조하시고 제 칠일에 쉬어 평안하셨다고 했다. 그러나 주께서 피곤하셔서 쉬었다고는 말하지 않고 있다. 하나님은 결코 곤비치 않으신다. 하나님께서 제 칠일에 쉬신 것은 그 분께서 창조하신 것을 감상하시기 위해서이다.",
+          "evidence_start": 0,
+          "evidence_end": 187,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            248
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "피곤하지 않음",
+        "창조 완성",
+        "일곱째 날"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "피곤 때문이 아님 5점, 사역 완료 후 쉬심 5점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "이사야 40:28",
+            "start": 0,
+            "end": 9,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 40,
+            "start_verse": 28,
+            "end_verse": 28
+          },
+          {
+            "display_text": "출애굽기 31:17",
+            "start": 32,
+            "end": 42,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 31,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "이사야 40:28",
+            "start": 0,
+            "end": 9,
+            "book": "이사야",
+            "book_no": 23,
+            "chapter": 40,
+            "start_verse": 28,
+            "end_verse": 28
+          },
+          {
+            "display_text": "출애굽기 31:17",
+            "start": 36,
+            "end": 46,
+            "book": "출애굽기",
+            "book_no": 2,
+            "chapter": 31,
+            "start_verse": 17,
+            "end_verse": 17
+          },
+          {
+            "display_text": "창세기 2:2-3",
+            "start": 48,
+            "end": 57,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 2,
+            "start_verse": 2,
+            "end_verse": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 338,
+      "source_number": 338,
+      "question_id": "034-338",
+      "lesson_question_no": 8,
+      "question": "출애굽기에서의 성전 건축기간(480년)과 역사적 건축기간(573년)의 차이 93년을 설명하라.",
+      "answer": "교재는 사사 시대 이스라엘이 압제받은 기간 93년이 계수되지 않았다고 설명한다. 사사기에서 8+18+20+7+40년을 합하면 93년이다.",
+      "explanation": "열왕기상 6:1의 480년은 출애굽 후 성전 건축 시작까지의 기간이지 성전 자체의 공사 기간이 아니다. 573년 및 압제 기간 제외는 교재의 연대 해석으로 성경이 직접 설명하는 내용은 아니며 별도 역사 검증이 필요하다.",
+      "section_id": "s3i",
+      "scripture_refs": [
+        "열왕기상 6:1",
+        "재판관기 3:8",
+        "재판관기 3:14",
+        "재판관기 4:3",
+        "재판관기 6:1",
+        "재판관기 13:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3i",
+          "evidence_text": "열왕기상 6장에서는 출애굽에서 성전 건립 시까지의 기간을 480년으로 기록했는데 역사에 의하면 실제로 그 기간은 573년이었다. 93년의 차이는 정확하게 사사시대의 포로 기간이었으며 유대인의 역사에는 계수되지 않았다. 하나님으로부터 버림받고 보낸 세월은 상실되고 허송된 세월이며 그것은 하나님과 더불어 계산 될 수 없는 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 183,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            249
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "93년",
+        "사사 시대",
+        "압제 기간",
+        "계수되지 않음"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재의 연대 해석을 설명하면 10점. 기간 합산은 보충 근거로 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "열왕기상 6:1",
+            "start": 0,
+            "end": 8,
+            "book": "열왕기상",
+            "book_no": 11,
+            "chapter": 6,
+            "start_verse": 1,
+            "end_verse": 1
+          }
+        ]
+      }
+    },
+    {
+      "number": 339,
+      "source_number": 339,
+      "question_id": "034-339",
+      "lesson_question_no": 9,
+      "question": "사도행전 9:7과 22:9, 26:14의 상이점을 어떻게 설명할 수 있는가?",
+      "answer": "동행자들은 소리를 들었지만 바울에게 말씀하시는 음성의 의미를 알아듣지 못했다는 것이 교재의 설명이다. 사도행전 26:14에서는 모두 땅에 엎드렸고 바울이 말씀을 들었다고 기록한다.",
+      "explanation": "사도행전 9:7은 음성을 들었다는 기록이고 22:9는 바울에게 말씀하시는 분의 음성을 듣지 못했다고 한다. 이를 소리와 말씀의 이해의 차이로 설명하는 해석이다. 본문의 사도행전 16:14 표기는 복습 문제 및 내용상 26:14의 오기인 것으로 보인다.",
+      "section_id": "s3h",
+      "scripture_refs": [
+        "사도행전 9:7",
+        "사도행전 22:9",
+        "사도행전 26:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3h",
+          "evidence_text": "사도행전 9:7에는 바울과 함께 동행하던 사람들은 소리만 들었다고 했으나 사도행전 22:9, 사도행전 16:14에는 바울의 동료들은 소리를 듣지 못했다고 했다. 그 동행하는 자들은 소리는 들었지만 무슨 말인지는 알아 듣지 못했다.",
+          "evidence_start": 0,
+          "evidence_end": 128,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            249
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "소리",
+        "음성",
+        "말씀",
+        "이해하지 못함"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "들린 소리와 알아들은 말씀의 구분 10점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "사도행전 9:7",
+            "start": 0,
+            "end": 8,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 9,
+            "start_verse": 7,
+            "end_verse": 7
+          }
+        ],
+        "answer": [
+          {
+            "display_text": "사도행전 26:14",
+            "start": 57,
+            "end": 67,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 26,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "사도행전 9:7",
+            "start": 0,
+            "end": 8,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 9,
+            "start_verse": 7,
+            "end_verse": 7
+          },
+          {
+            "display_text": "사도행전 16:14",
+            "start": 94,
+            "end": 104,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 16,
+            "start_verse": 14,
+            "end_verse": 14
+          }
+        ]
+      }
+    },
+    {
+      "number": 340,
+      "source_number": 340,
+      "question_id": "034-340",
+      "lesson_question_no": 10,
+      "question": "성경의 보존에 대하여 설명하라.",
+      "answer": "교재는 하나님께서 영감으로 주신 말씀을 섭리로 보존하셨으며 전통원문 계열을 통해 전해진 말씀을 믿고 지켜야 한다고 설명한다.",
+      "explanation": "시편 12:6-7은 주의 말씀의 순수함과 보존에 대한 근거로 제시할 수 있다. 교재는 표준원문과 1611년 킹제임스성경의 전승을 강조한다. 사본 및 판본 연도 등 세부 역사 기록은 별도의 검증이 필요하다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "시편 12:6-7",
+        "디모데후서 3:16",
+        "마태복음 24:35"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "성경은 하나님이 성경 저자들에게 영감을 불어 넣으시어 기록케하신 하나님의 말씀이다. 따라서 성경은 절대무오(Infallible)하며 흠도 없다(Inerrant). 성경은 성도의 믿음과 실행의 모든 면에 있어서 정확한 척도이기 때문에 성경이 틀리게 되면 교리가 틀리게 되어 혼동이 야기될 것임은 당연한 귀결일 것이다. 하나님의 영감은 성경 전체에 또 글자 한자 한자에 부어져 기록되었다. 그렇게 영감으로 기록된 성경이라 할지라도 후에 보존을 소홀히 하여 손상을 입게 된다면 하나님께서 영감으로 기록하신 본래의 의의가 없게 될 것이다. 살아계신 하나님께서 성경을 인간에게 주신 것은 그 말씀을 통해서 하나님의 계획과 뜻을 계시하시기 위함인데 하나님의 말씀이 제대로 보존되지 않는다면 인간은 하나님의 계시를 제대로 분별할 수 없게 될 것이다. 성경이 하나님의 영감으로 기록되었다고 믿는 사람은 성경이 하나님의 섭리적인 보존방법으로 보존되었음도 믿는다.\n그렇다면 과연 그 성경이 어떤 성경인가? 어떤 학자들은 바티칸 사본과 시내 사본이 그 성경이라고 주장하기도 한다. 그러나 그들의 주장은 설득력이 약하다. 이 두 사본은 4세기 때 기록된 것으로 알려져 있지만 구약의 외경이 포함되어 있고 삭제된 부분이 상당히 많다. 또 발견된 것도 바티칸 사본이 1481년, 시내 사본이 1844년인데 이들 두 사본이 원본에 가깝다면 이들 사본이 발견되기 이전에는 교계에는 온전한 하나님의 말씀이 없었다는 말인데 이를 수긍할 사람은 엉터리 학자들 외에는 없다.\n사도들의 서신은 한번도 그 맥이 끊어지지 않고 전래되어 왔다. 그래서 일명 전통원문이라고도 한다. 지중해 연안에서 시리아 안티옥과 발칸을 거쳐 유럽으로 들어왔다. 이 성경이 비잔틴 제국기간(A.D.312-1453) 동안 희랍 교회들에 사용되었고 1510년 에라스무스, 1550년 스테파누스, 1560년 베자, 1633년 엘지버 형제들을 거친 희랍어 표준원문(Textus Receptus)으로 편수되었고 여기에서 종교개혁 성경인 독일 루터성경(1536)이 나왔고 영어 킹 제임스 성경(1611)이 번역되었다.\n한편 1878년 영국에서는 웨스트코트(Westcott)와 홀트(Hort)가 앞서 말한 시내 사본과 바티칸 사본에서 또 한가지 희랍어 신약성경을 만들어 냈고 독일에서는 1898년 네슬(Nestle)이 그의 희랍어 성경을 만들어 냈는데 거기에서부터 RV(1881), ASV(1901), RSV(1946), NIV(1970), NASV(1980) 등이 번역되어 나오면서 변개된 성경이 확산되었던 것이다. 그러나 하나님의 말씀은 인간의 손으로 변개된다 해도 변개된 채 방치되는 것이 아니다. 변개되지 않는 말씀을 보존하는 것이 성도의 임무이다.",
+          "evidence_start": 0,
+          "evidence_end": 1334,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            249,
+            250
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "영감",
+        "섭리",
+        "보존",
+        "전통원문",
+        "킹제임스성경"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님의 영감과 보존 5점, 전통원문 및 말씀을 지키는 적용 5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "시편 12:6-7",
+            "start": 0,
+            "end": 9,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 12,
+            "start_verse": 6,
+            "end_verse": 7
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 251,
+  "review_pages": [
+    251
+  ],
+  "notes": [
+    "245~251쪽 사진 전사. 첫 사진의 페이지 번호는 다음 페이지로부터 추정.",
+    "직접 인용 성구는 한킹2 엑셀 대조.",
+    "본문의 열왕기상 21:25 및 사도행전 16:14 원문 표기 보존. 정정 성구는 역대기상 21:25 및 사도행전 26:14.",
+    "331번의 횟수는 본문에 확인되지 않아 공식 해답 확인 전 자동 채점 보류.",
+    "338번의 573년 및 사사 시대 압제 기간 93년 제외는 교재의 연대 해석. J항의 사망 시점 구분은 교재의 추정.",
+    "사본, 판본 및 역사 연대는 원문 전사이며 역사 자료와 별도 대조하지 않음.",
+    "공식 해답지 미대조 AI 초안. 앱 DB 및 실제 화면 검증 미완료."
+  ]
+}
