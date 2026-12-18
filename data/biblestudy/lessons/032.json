@@ -1,0 +1,1303 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-032",
+  "lesson_no": 32,
+  "category_id": 4,
+  "category": "성경",
+  "title": "성경의 영감",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237
+    ],
+    "images": [
+      "27037.webp",
+      "27038.webp",
+      "27039.webp",
+      "27040.webp",
+      "27041.webp",
+      "27042.webp",
+      "27043.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "231",
+      "text": "성경의 저자는 성령님이시다. 성경의 매 장(章)은 하나님의 성품과 그 분의 목적을 기록의 형태로 보여주는 권위 있는 계시이다. 성경은 우리가 하나님에 관한 지식을 얻는 원천서(源泉書)이다. 그것은 거룩한 진리의 교과서이며 영생으로 인도하는 안내서이다. 성경(Bible)이란 단어는 책을 의미하는 희랍어 “biblos”에서 유래하였다. 이 책은 경전(the Scripture), 기록서(the Writings)와 같은 다른 명칭으로, 혹은 “하나님의 말씀”으로 명명되었다(누가복음 4:17; 고린도후서 3:14; 마가복음 12:10; 마태복음 22:29; 히브리서 4:12).\n성경은 66권을 합한 책이다. 또 크게 두 부분, 즉 신약과 구약으로 나뉘어져 있으며 구약은 39권, 신약은 27권으로 되어 있다. 성경은 1600년 이상의 기간 동안 지구의 다른 지역에 사는 서로 다른 부류에 속한 36~40명의 저자에 의하여 기록되었다. 그럼에도 성경이 동일하게 구성되어 있다는 점은 그것이 하나님의 영감에 의해서 기록되었음을 가장 잘 증명해 주는 것이다. 그렇게 많은 사람들이 모순없이 한 권의 책을 기록한다는 것은 기적이기 때문이다. 그 기적은 기록하게 하신 분의 인도하는 손에 의해서 만이 설명이 가능하다. 성경의 기본 주제는 성경을 이해하는데 열쇠가 되시는 그리스도이다. 구약은 본래 히브리어로, 다니엘서와 에스라 일부는 아람어(Aramic—셈어에 속하는 고대어)로, 신약은 희랍어로 기록되었다.",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 4:17",
+          "start": 263,
+          "end": 272,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "고린도후서 3:14",
+          "start": 274,
+          "end": 284,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 3,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "마가복음 12:10",
+          "start": 286,
+          "end": 296,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 12,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "마태복음 22:29",
+          "start": 298,
+          "end": 308,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 22,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "히브리서 4:12",
+          "start": 310,
+          "end": 319,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 4,
+          "start_verse": 12,
+          "end_verse": 12
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 영감의 의미",
+      "pages": "232",
+      "text": "“우리가 말하는 ‘영감에 의한’의 의미는 구약과 신약을 기록함에 있어서 하나님께서 초자연적으로 관장하심을 말한다.”—로버트 리(Robert Lee)\n성경은 하나님께서 숨을 불어 넣으신 것이다(theopneustos). 『{{q01}}』(디모데후서 3:16).\n“영감이란 하나님께서 인간에게 불어 넣는 강한 의식으로서 진리를 언어로 나타낼 수 있는 자격을 부여하는 것이다. 그것은 또한 인간을 통하여 하나님께서 말씀하고 계신 것이다.”—윌리암 이반스\n베드로후서 1:21은 『{{q02}}』라고 말한다. 성령님은 기적적으로 성경 기록자들에게 임재하시어 성경을 기록함에 있어서의 정확성을 보존하셨다. 성령의 보호를 받은 하나님의 경건한 사람들은 하나님의 명령을 받아 기록했고 따라서 그들이 아는 것이나 모르는 것을 기록했을 때 제반 오류로부터 보호를 받았다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 132,
+          "end": 142,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "베드로후서 1:21",
+          "start": 251,
+          "end": 261,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 성경 영감에 대한 다양한 이론",
+      "pages": "232",
+      "text": "성령 하나님께서 어떻게 성경말씀을 주셨는지에 대하여 정확히 배우는 것은 흥미진진한 일이다. 저자 중의 몇몇 사람은 그들이 보아온 역사를 기록하였고 어떤 사람들은 옛날에 있었던 일들을 기록하였고(모세와 창조) 또 어떤 사람들은 예언서를 기록했다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2a",
+      "title": "A. 계시설",
+      "pages": "232",
+      "text": "성경은 성경 저자들이 비몽사몽 간에 성경을 보았고 주님이 그들에게 계시해 주신대로 다만 한 마디 한 마디 씩 베끼는 형식으로 기록되었다는 학설. 그러나 저자의 상당수가 예언을 기록한 것은 시인할 수 있으나 이러한 계시설에는 찬성할 수 없다. 왜냐하면 그것은 저자에게는 전혀 단어를 선별하는 권한을 허용치 않았을 것이기 때문이다. 바울의 교육정도와 논리적인 지성은 로마서와 갈라디아서에 명백히 나타나 있다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2b",
+      "title": "B. 조명설",
+      "pages": "233",
+      "text": "성령님께서 저자들에게 영적인 방법으로 사건을 알수 있도록 조명하셨다. 그럴 때 저자의 언어와 기록 방법으로 기록하였다는 학설. 그러나 우리는 관념뿐만 아니라 어휘도 영감을 받았다고 믿는다. 하나님께서는 저자들에게 저자들의 언어와 교육 정도에 따라 그들의 개성을 나타내도록 허락하셨다. 따라서 우리는 이 이론이 성경 영감설에 대하여는 충분할 만큼 철저하지 못하므로 시인할 수 없다. 성경은 신앙심이 두터운 사람들이 하나님을 명상함으로 얻은 결정체가 아니고 하나님 자신이 인간에게 호흡을 불어 넣으시어 하나님의 생각을 기록케 하신 것이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2c",
+      "title": "C. 축어적인 기록",
+      "pages": "233",
+      "text": "하나님께서 성경을 기록하셨는데 그것은 마치 회사의 한 중역이 비서에게 대필하게 한 것과 같은 방법이다. 그러나 이 가설은 영감을 단순한 기계적인 작용으로 격하시키는 것이다. 우리는 다윗과 모세, 베드로의 저서에서 그들 특유의 개성과 특성이 분명하게 드러나는 것을 보아 이 주장을 반대한다. 의사인 누가는 누가복음 8:44에서 의학용어를 사용하였다. 『{{q03}}』—Stanched. 양치기였던 다윗은 양에 대하여, 물맷돌에 대하여, 목자의 도구(장대와 지팡이)등에 대하여 기록하였다.",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 8:44",
+          "start": 170,
+          "end": 179,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 8,
+          "start_verse": 44,
+          "end_verse": 44
+        }
+      ]
+    },
+    {
+      "id": "s2d",
+      "title": "D. 자연적인 영감설",
+      "pages": "233",
+      "text": "본 설은 인간의 천재성을 높이는 것으로서 영감의 초자연성과 신비성, 특수성 등을 부인 하는 것이다. 그러나 이런 주장은 성경을 세익스피어나 밀톤이나 공자나 호세 리장의 작품들과 같은 도서물로 격하시키는 것이다. 영감이란 그 이상의 것이다. 그것은 실제로 하나님께서 말씀하신 것이다. “주께서 말씀하시되” 우리는 이 가설을 부정한다. 그 이유는 성경이 하나님의 말씀인데 반하여 이 가설은 “성경은 하나님의 말씀을 포함하고 있다”는 설을 두둔하고 있기 때문이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2e",
+      "title": "E. 보편적인 기독교인의 영감설",
+      "pages": "233-234",
+      "text": "우리 모두는 하나님의 자녀이다. 따라서 각 사람은 서로 다른 때에 시도 쓰고, 책도 쓰도록 영감을 받는다. 만일 이 학설이 옳다고 한다면 우리는 언제든지 새로운 성경을 기대할 수 있을 것이다. 성경의 영감은 그 이상의 것이다. 그것은 하나님께서 인류에게 전하시는 메시지인 성경 기록의 특수한 과업을 위한 분명하고 특별한 영감이었다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2f",
+      "title": "F. 기계적인 영감설",
+      "pages": "234",
+      "text": "인간이 기계가 되어 강요에 의해 자신들은 알지도 못하고 깨닫지도 못하는 것을 기록했다는 학설. 그러나 우리는 이 가설도 부인한다. 왜냐하면 요한의 서신서에서 우리는 요한의 애정어린 성품을 볼 수 있으며 야고보서에서는 야고보의 단호한 성품을 볼 수 있고, 베드로의 서신에서는 베드로의 격한 감정의 표출을 볼 수 있기 때문이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2g",
+      "title": "G. 주입 영감설(Thought Inspiration)",
+      "pages": "234",
+      "text": "본 설은 하나님께서 저자에게 주요한 관념을 주입시키심으로 저자가 최상의 관념을 가질 때 그들의 언어로서 자유자재로 구사하였다고 하는 것이다. 그러나 우리는 이 가설을 부인한다. 그 이유는 저자이신 성령님께서 각 단어마다 자세히 관찰하셨고 조사하셨으며 승인하셨기 때문이다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2h",
+      "title": "H. 축자적인 영감설(Vebal Inspiration)",
+      "pages": "234",
+      "text": "모든 단어는 영감을 받았으며 구두점 하나에 이르기까지 모두 영감을 받았다고 하는 학설. 그러나 사실 원본에는 대문자나 구두점이 없다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2i",
+      "title": "I. 부분 영감설",
+      "pages": "234",
+      "text": "성경이 하나님의 말씀을 포함하고 있다고 암시하면서도 몇 부분만이 영감을 받았다고 하는 학설. 그러나 디모데후서 3:16에 『{{q04}}』이라고 주장하고 있기에 우리는 이것을 부인한다. 본 가설은 각 사람에게 “참으로 영감받은 부분”이 어디인지 선택하고 판단하도록 위임한다. 본 가설은 회의와 불확실과 절대적인 혼란으로 유도할 가능성이 있기에 우리는 부인한다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 56,
+          "end": 66,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 올바른 설명—완전하고 충만한 영감",
+      "pages": "234-235",
+      "text": "우리는 디모데후서 3:16의 말씀을 근거로 모든 성경이 동등하게 영감을 받았음을 믿는다. 영문 개역판의 디모데후서 3:16을 보면 『모든 성경은 하나님의 감동으로 된 것으로…유익하니』(All Scripture that is divinely inspired is also profitable)라고 되어 있다. 이것은 부분적인 영감을 가르치고 있기 때문에 오류를 범하고 있다. 우리는 사실상 영감이 “어떻게” 작용하는지는 잘 모르지만 모든 성경의 저자들이 일정한 범주 안에서 자신의 개성과 교육정도와 경험을 활용하는 자유를 가지고 있었음을 믿는다. 성령께서는 그 정확성을 보존하시기 위하여 모든 생각과 구절 하나, 단어 한 자까지도 인도하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 4,
+          "end": 14,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 58,
+          "end": 68,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 성경은 영감을 필요로 한다.",
+      "pages": "235",
+      "text": "A. 저자에 대하여\n『{{q05}}』(베드로후서 1:21).\nB. 기록에 대하여\n『{{q06}}』(디모데후서 3:16).\nC. 말씀에 대하여\n『{{q07}}』(고린도전서 2:13). 『{{q08}}』(베드로후서 3:2). 『{{q09}}』(유다서 1:17).",
+      "scripture_links": [
+        {
+          "display_text": "베드로후서 1:21",
+          "start": 21,
+          "end": 31,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "디모데후서 3:16",
+          "start": 55,
+          "end": 65,
+          "book": "디모데후서",
+          "book_no": 55,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "고린도전서 2:13",
+          "start": 89,
+          "end": 99,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "베드로후서 3:2",
+          "start": 112,
+          "end": 121,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 3,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "유다서 1:17",
+          "start": 134,
+          "end": 142,
+          "book": "유다서",
+          "book_no": 65,
+          "chapter": 1,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 영감에 관하여 기억해야 할 사실들",
+      "pages": "235-236",
+      "text": "번역본은 영감을 받아 된 것이 아니다. 사본기록의 과오도 있다. 원본은 오늘날 하나도 존재하지 않는다. 발견된 고대 사본들은 거의가 동일하다. 성경은 있는 그대로의 사실을 기록한다. 즉, 아나니아는 거짓말을 해서 그 거짓말이 기록되었으며 서기관들이 예수께 귀신들려 미쳤다고 한 거짓말도 기록되었다.",
+      "scripture_links": []
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "236",
+      "text": "우리는 성경이 무오한 하나님의 말씀이라는 것과 66권의 정전(正典)이 완전하다는 것을 믿는다. 우리는 외경(Apocrypha)을 포함하여 어떤 다른 저서도 감동을 받은 것으로 인정하지 않는다. 원전(原典—Original Scripture)은 마지막 날에 심판의 기준이 될 것이다(요한복음 12:48). 우리는 성경을 매일 읽고 우리의 일상 생활 속에서 그 말씀에 순종하자. 성경이 하나님의 책이므로 하나님의 사람들은 이 책을 소중하고 경건하게 다루어야 할 것이다. 하나님께서 말씀하셨고 성령의 권능으로 계시의 빛 속에서 행하게 하신 노력에 대하여 다 함께 기뻐하자.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 12:48",
+          "start": 156,
+          "end": 166,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 12,
+          "start_verse": 48,
+          "end_verse": 48
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "디모데후서",
+      "book_no": 55,
+      "chapter": 3,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "모든 성경은 하나님의 영감으로 주어진 것으로…",
+      "textbook_quote": "모든 성경은 하나님이 영감을 불어 넣으신 것으로…",
+      "hkjv2_quote": "모든 성경은 [하나님]의 영감으로 주어진 것으로…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "베드로후서",
+      "book_no": 61,
+      "chapter": 1,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라.",
+      "textbook_quote": "예언은 언제나 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라",
+      "hkjv2_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 *거룩한 사람들이* [성령]으로 감동을 받아 말한 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "누가복음",
+      "book_no": 42,
+      "chapter": 8,
+      "verse": 44,
+      "end_verse": 44,
+      "scope": "partial",
+      "source_quote": "즉시 유출병이 멈추더라.",
+      "textbook_quote": "즉시 혈루증이 멈추더라",
+      "hkjv2_quote": "즉시 유출병이 멈추더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          39
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "디모데후서",
+      "book_no": 55,
+      "chapter": 3,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "모든 성경은",
+      "textbook_quote": "모든 성경은",
+      "hkjv2_quote": "모든 성경은",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          6
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "베드로후서",
+      "book_no": 61,
+      "chapter": 1,
+      "verse": 21,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라.",
+      "textbook_quote": "예언은 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라",
+      "hkjv2_quote": "예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 *거룩한 사람들이* [성령]으로 감동을 받아 말한 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          67
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "디모데후서",
+      "book_no": 55,
+      "chapter": 3,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "모든 성경은 하나님의 영감으로 주어진 것으로",
+      "textbook_quote": "모든 성경은 하나님이 영감을 불어 넣으신 것으로",
+      "hkjv2_quote": "모든 성경은 [하나님]의 영감으로 주어진 것으로",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 2,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "또한 우리가 그것들을 말하되 인간의 지혜가 가르치는 말로 하지 아니하고 성령께서 가르치시는 말로 하나니 영적인 일들을 영적으로 비교하여 말하느니라.",
+      "textbook_quote": "또한 우리가 말하되, 인간의 지혜로 가르치는 말로 하지 아니하고 성령께서 가르치시는 말로 하나니, 영적인 일들은 영적으로 설명이 되느니라",
+      "hkjv2_quote": "또한 우리가 그것들을 말하되 인간의 지혜가 가르치는 말로 하지 아니하고 [성령]께서 가르치시는 말로 하나니 영적인 일들을 영적으로 비교하여 말하느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          84
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "베드로후서",
+      "book_no": 61,
+      "chapter": 3,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "그리하여 거룩한 선지자들이 미리 전한 말씀들과 주 곧 구주의 사도들인 우리에게 주신 계명을 생각나게 하려는 것이라.",
+      "textbook_quote": "그리하여 거룩한 선지자들이 미리 전한 말씀과 주와 구주의 사도인 우리에게 주신 명령을 생각나게 하려는 것이라",
+      "hkjv2_quote": "그리하여 거룩한 선지자들이 미리 전한 말씀들과 [주] 곧 [구주]의 사도들인 우리에게 주신 계명을 생각나게 하려는 것이라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          68
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "유다서",
+      "book_no": 65,
+      "chapter": 1,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "full",
+      "source_quote": "그러나 사랑하는 자들아, 너희는 우리 주 예수 그리스도의 사도들이 이전에 말한 말씀들을 기억하라.",
+      "textbook_quote": "그러나 사랑하는 자들아, 너희는 우리 주 예수 그리스도의 사도들이 이전에 말한 바를 기억하라",
+      "hkjv2_quote": "그러나 사랑하는 자들아, 너희는 우리 [주 예수 그리스도]의 사도들이 이전에 말한 말씀들을 기억하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 311,
+      "source_number": 311,
+      "question_id": "032-311",
+      "lesson_question_no": 1,
+      "question": "성경의 원래 저자는 누구인가?",
+      "answer": "성령님이시다.",
+      "explanation": "인간 기록자들은 성령의 인도 아래 기록했으며 성경의 궁극적인 저자는 하나님이시다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "베드로후서 1:21",
+        "디모데후서 3:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "성경의 저자는 성령님이시다. 성경의 매 장(章)은 하나님의 성품과 그 분의 목적을 기록의 형태로 보여주는 권위 있는 계시이다. 성경은 우리가 하나님에 관한 지식을 얻는 원천서(源泉書)이다. 그것은 거룩한 진리의 교과서이며 영생으로 인도하는 안내서이다. 성경(Bible)이란 단어는 책을 의미하는 희랍어 “biblos”에서 유래하였다. 이 책은 경전(the Scripture), 기록서(the Writings)와 같은 다른 명칭으로, 혹은 “하나님의 말씀”으로 명명되었다(누가복음 4:17; 고린도후서 3:14; 마가복음 12:10; 마태복음 22:29; 히브리서 4:12).\n성경은 66권을 합한 책이다. 또 크게 두 부분, 즉 신약과 구약으로 나뉘어져 있으며 구약은 39권, 신약은 27권으로 되어 있다. 성경은 1600년 이상의 기간 동안 지구의 다른 지역에 사는 서로 다른 부류에 속한 36~40명의 저자에 의하여 기록되었다. 그럼에도 성경이 동일하게 구성되어 있다는 점은 그것이 하나님의 영감에 의해서 기록되었음을 가장 잘 증명해 주는 것이다. 그렇게 많은 사람들이 모순없이 한 권의 책을 기록한다는 것은 기적이기 때문이다. 그 기적은 기록하게 하신 분의 인도하는 손에 의해서 만이 설명이 가능하다. 성경의 기본 주제는 성경을 이해하는데 열쇠가 되시는 그리스도이다. 구약은 본래 히브리어로, 다니엘서와 에스라 일부는 아람어(Aramic—셈어에 속하는 고대어)로, 신약은 희랍어로 기록되었다.",
+          "evidence_start": 0,
+          "evidence_end": 726,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            231
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성령",
+        "하나님"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성령님 또는 하나님 10점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 312,
+      "source_number": 312,
+      "question_id": "032-312",
+      "lesson_question_no": 2,
+      "question": "성경의 영감을 다룬 2개의 중요한 구절을 들라.",
+      "answer": "디모데후서 3:16과 베드로후서 1:21.",
+      "explanation": "모든 성경이 하나님의 영감으로 주어졌으며 거룩한 사람들이 성령으로 감동받아 말한 사실을 나타낸다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "디모데후서 3:16",
+        "베드로후서 1:21"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "“우리가 말하는 ‘영감에 의한’의 의미는 구약과 신약을 기록함에 있어서 하나님께서 초자연적으로 관장하심을 말한다.”—로버트 리(Robert Lee)\n성경은 하나님께서 숨을 불어 넣으신 것이다(theopneustos). 『{{q01}}』(디모데후서 3:16).\n“영감이란 하나님께서 인간에게 불어 넣는 강한 의식으로서 진리를 언어로 나타낼 수 있는 자격을 부여하는 것이다. 그것은 또한 인간을 통하여 하나님께서 말씀하고 계신 것이다.”—윌리암 이반스\n베드로후서 1:21은 『{{q02}}』라고 말한다. 성령님은 기적적으로 성경 기록자들에게 임재하시어 성경을 기록함에 있어서의 정확성을 보존하셨다. 성령의 보호를 받은 하나님의 경건한 사람들은 하나님의 명령을 받아 기록했고 따라서 그들이 아는 것이나 모르는 것을 기록했을 때 제반 오류로부터 보호를 받았다.",
+          "evidence_start": 0,
+          "evidence_end": 421,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            232
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "디모데후서 3:16",
+        "베드로후서 1:21"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 5점. 약칭 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "디모데후서 3:16",
+            "start": 0,
+            "end": 10,
+            "book": "디모데후서",
+            "book_no": 55,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "베드로후서 1:21",
+            "start": 12,
+            "end": 22,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 1,
+            "start_verse": 21,
+            "end_verse": 21
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 313,
+      "source_number": 313,
+      "question_id": "032-313",
+      "lesson_question_no": 3,
+      "question": "성경에 대하여 다음 것들을 설명하라. ① 명칭들 ② 구분 ③ 저자 ④ 기록한 기간 ⑤ 주제 ⑥ 언어",
+      "answer": "① 성경, 경전, 기록서, 하나님의 말씀. ② 구약 39권, 신약 27권, 총 66권. ③ 성령님이 원저자이며 인간 기록자는 교재 기준 36~40명. ④ 교재 기준 1600년 이상. ⑤ 그리스도. ⑥ 구약은 주로 히브리어, 다니엘서와 에스라 일부는 아람어, 신약은 희랍어.",
+      "explanation": "서론의 여섯 항목을 확인한다. 기록자 수와 기록 기간은 교재의 추정 수치이다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "누가복음 4:17",
+        "히브리서 4:12"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "성경의 저자는 성령님이시다. 성경의 매 장(章)은 하나님의 성품과 그 분의 목적을 기록의 형태로 보여주는 권위 있는 계시이다. 성경은 우리가 하나님에 관한 지식을 얻는 원천서(源泉書)이다. 그것은 거룩한 진리의 교과서이며 영생으로 인도하는 안내서이다. 성경(Bible)이란 단어는 책을 의미하는 희랍어 “biblos”에서 유래하였다. 이 책은 경전(the Scripture), 기록서(the Writings)와 같은 다른 명칭으로, 혹은 “하나님의 말씀”으로 명명되었다(누가복음 4:17; 고린도후서 3:14; 마가복음 12:10; 마태복음 22:29; 히브리서 4:12).\n성경은 66권을 합한 책이다. 또 크게 두 부분, 즉 신약과 구약으로 나뉘어져 있으며 구약은 39권, 신약은 27권으로 되어 있다. 성경은 1600년 이상의 기간 동안 지구의 다른 지역에 사는 서로 다른 부류에 속한 36~40명의 저자에 의하여 기록되었다. 그럼에도 성경이 동일하게 구성되어 있다는 점은 그것이 하나님의 영감에 의해서 기록되었음을 가장 잘 증명해 주는 것이다. 그렇게 많은 사람들이 모순없이 한 권의 책을 기록한다는 것은 기적이기 때문이다. 그 기적은 기록하게 하신 분의 인도하는 손에 의해서 만이 설명이 가능하다. 성경의 기본 주제는 성경을 이해하는데 열쇠가 되시는 그리스도이다. 구약은 본래 히브리어로, 다니엘서와 에스라 일부는 아람어(Aramic—셈어에 속하는 고대어)로, 신약은 희랍어로 기록되었다.",
+          "evidence_start": 0,
+          "evidence_end": 726,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            231
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "경전",
+        "39권",
+        "27권",
+        "36~40명",
+        "1600년",
+        "그리스도",
+        "히브리어",
+        "아람어",
+        "희랍어"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "6개 항목 각 10/6점. 항목 내부 부분점수 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 314,
+      "source_number": 314,
+      "question_id": "032-314",
+      "lesson_question_no": 4,
+      "question": "영감이란 무엇을 의미하는가?",
+      "answer": "하나님께서 숨을 불어 넣으시어 성경 기록을 초자연적으로 관장하고, 성령으로 감동받은 인간 기록자들을 통하여 정확한 말씀을 기록하게 하신 것이다.",
+      "explanation": "디모데후서 3:16과 베드로후서 1:21의 의미를 설명한다. 단순한 인간적 착상과 다르다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "디모데후서 3:16",
+        "베드로후서 1:21"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "“우리가 말하는 ‘영감에 의한’의 의미는 구약과 신약을 기록함에 있어서 하나님께서 초자연적으로 관장하심을 말한다.”—로버트 리(Robert Lee)\n성경은 하나님께서 숨을 불어 넣으신 것이다(theopneustos). 『{{q01}}』(디모데후서 3:16).\n“영감이란 하나님께서 인간에게 불어 넣는 강한 의식으로서 진리를 언어로 나타낼 수 있는 자격을 부여하는 것이다. 그것은 또한 인간을 통하여 하나님께서 말씀하고 계신 것이다.”—윌리암 이반스\n베드로후서 1:21은 『{{q02}}』라고 말한다. 성령님은 기적적으로 성경 기록자들에게 임재하시어 성경을 기록함에 있어서의 정확성을 보존하셨다. 성령의 보호를 받은 하나님의 경건한 사람들은 하나님의 명령을 받아 기록했고 따라서 그들이 아는 것이나 모르는 것을 기록했을 때 제반 오류로부터 보호를 받았다.",
+          "evidence_start": 0,
+          "evidence_end": 421,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            232
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하나님의 영감",
+        "성령",
+        "기록",
+        "정확성"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "하나님의 영감 5점, 성령과 기록의 정확성 5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "디모데후서 3:16",
+            "start": 0,
+            "end": 10,
+            "book": "디모데후서",
+            "book_no": 55,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "베드로후서 1:21",
+            "start": 12,
+            "end": 22,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 1,
+            "start_verse": 21,
+            "end_verse": 21
+          }
+        ]
+      }
+    },
+    {
+      "number": 315,
+      "source_number": 315,
+      "question_id": "032-315",
+      "lesson_question_no": 5,
+      "question": "영감에 대하여 잘못 기술한 학설 8개를 들라.",
+      "answer": "계시설, 조명설, 축어적인 기록, 자연적인 영감설, 보편적인 기독교인의 영감설, 기계적인 영감설, 주입 영감설, 부분 영감설.",
+      "explanation": "교재 2항에는 A~I 총 9개가 있다. H의 축자적 영감 자체(모든 단어에 대한 영감)와 구두점까지 원래 존재했다는 주장 사이를 구분한다. 교재에 실린 9개 중 문제 요구대로 서로 다른 8개를 인정한다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "디모데후서 3:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "“우리가 말하는 ‘영감에 의한’의 의미는 구약과 신약을 기록함에 있어서 하나님께서 초자연적으로 관장하심을 말한다.”—로버트 리(Robert Lee)\n성경은 하나님께서 숨을 불어 넣으신 것이다(theopneustos). 『{{q01}}』(디모데후서 3:16).\n“영감이란 하나님께서 인간에게 불어 넣는 강한 의식으로서 진리를 언어로 나타낼 수 있는 자격을 부여하는 것이다. 그것은 또한 인간을 통하여 하나님께서 말씀하고 계신 것이다.”—윌리암 이반스\n베드로후서 1:21은 『{{q02}}』라고 말한다. 성령님은 기적적으로 성경 기록자들에게 임재하시어 성경을 기록함에 있어서의 정확성을 보존하셨다. 성령의 보호를 받은 하나님의 경건한 사람들은 하나님의 명령을 받아 기록했고 따라서 그들이 아는 것이나 모르는 것을 기록했을 때 제반 오류로부터 보호를 받았다.",
+          "evidence_start": 0,
+          "evidence_end": 421,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            232
+          ]
+        },
+        {
+          "section_id": "s2",
+          "evidence_text": "성령 하나님께서 어떻게 성경말씀을 주셨는지에 대하여 정확히 배우는 것은 흥미진진한 일이다. 저자 중의 몇몇 사람은 그들이 보아온 역사를 기록하였고 어떤 사람들은 옛날에 있었던 일들을 기록하였고(모세와 창조) 또 어떤 사람들은 예언서를 기록했다.",
+          "evidence_start": 0,
+          "evidence_end": 136,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            232
+          ]
+        },
+        {
+          "section_id": "s2a",
+          "evidence_text": "성경은 성경 저자들이 비몽사몽 간에 성경을 보았고 주님이 그들에게 계시해 주신대로 다만 한 마디 한 마디 씩 베끼는 형식으로 기록되었다는 학설. 그러나 저자의 상당수가 예언을 기록한 것은 시인할 수 있으나 이러한 계시설에는 찬성할 수 없다. 왜냐하면 그것은 저자에게는 전혀 단어를 선별하는 권한을 허용치 않았을 것이기 때문이다. 바울의 교육정도와 논리적인 지성은 로마서와 갈라디아서에 명백히 나타나 있다.",
+          "evidence_start": 0,
+          "evidence_end": 226,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            232
+          ]
+        },
+        {
+          "section_id": "s2b",
+          "evidence_text": "성령님께서 저자들에게 영적인 방법으로 사건을 알수 있도록 조명하셨다. 그럴 때 저자의 언어와 기록 방법으로 기록하였다는 학설. 그러나 우리는 관념뿐만 아니라 어휘도 영감을 받았다고 믿는다. 하나님께서는 저자들에게 저자들의 언어와 교육 정도에 따라 그들의 개성을 나타내도록 허락하셨다. 따라서 우리는 이 이론이 성경 영감설에 대하여는 충분할 만큼 철저하지 못하므로 시인할 수 없다. 성경은 신앙심이 두터운 사람들이 하나님을 명상함으로 얻은 결정체가 아니고 하나님 자신이 인간에게 호흡을 불어 넣으시어 하나님의 생각을 기록케 하신 것이다.",
+          "evidence_start": 0,
+          "evidence_end": 299,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            233
+          ]
+        },
+        {
+          "section_id": "s2c",
+          "evidence_text": "하나님께서 성경을 기록하셨는데 그것은 마치 회사의 한 중역이 비서에게 대필하게 한 것과 같은 방법이다. 그러나 이 가설은 영감을 단순한 기계적인 작용으로 격하시키는 것이다. 우리는 다윗과 모세, 베드로의 저서에서 그들 특유의 개성과 특성이 분명하게 드러나는 것을 보아 이 주장을 반대한다. 의사인 누가는 누가복음 8:44에서 의학용어를 사용하였다. 『{{q03}}』—Stanched. 양치기였던 다윗은 양에 대하여, 물맷돌에 대하여, 목자의 도구(장대와 지팡이)등에 대하여 기록하였다.",
+          "evidence_start": 0,
+          "evidence_end": 271,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            233
+          ]
+        },
+        {
+          "section_id": "s2d",
+          "evidence_text": "본 설은 인간의 천재성을 높이는 것으로서 영감의 초자연성과 신비성, 특수성 등을 부인 하는 것이다. 그러나 이런 주장은 성경을 세익스피어나 밀톤이나 공자나 호세 리장의 작품들과 같은 도서물로 격하시키는 것이다. 영감이란 그 이상의 것이다. 그것은 실제로 하나님께서 말씀하신 것이다. “주께서 말씀하시되” 우리는 이 가설을 부정한다. 그 이유는 성경이 하나님의 말씀인데 반하여 이 가설은 “성경은 하나님의 말씀을 포함하고 있다”는 설을 두둔하고 있기 때문이다.",
+          "evidence_start": 0,
+          "evidence_end": 256,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            233
+          ]
+        },
+        {
+          "section_id": "s2e",
+          "evidence_text": "우리 모두는 하나님의 자녀이다. 따라서 각 사람은 서로 다른 때에 시도 쓰고, 책도 쓰도록 영감을 받는다. 만일 이 학설이 옳다고 한다면 우리는 언제든지 새로운 성경을 기대할 수 있을 것이다. 성경의 영감은 그 이상의 것이다. 그것은 하나님께서 인류에게 전하시는 메시지인 성경 기록의 특수한 과업을 위한 분명하고 특별한 영감이었다.",
+          "evidence_start": 0,
+          "evidence_end": 185,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            233,
+            234
+          ]
+        },
+        {
+          "section_id": "s2f",
+          "evidence_text": "인간이 기계가 되어 강요에 의해 자신들은 알지도 못하고 깨닫지도 못하는 것을 기록했다는 학설. 그러나 우리는 이 가설도 부인한다. 왜냐하면 요한의 서신서에서 우리는 요한의 애정어린 성품을 볼 수 있으며 야고보서에서는 야고보의 단호한 성품을 볼 수 있고, 베드로의 서신에서는 베드로의 격한 감정의 표출을 볼 수 있기 때문이다.",
+          "evidence_start": 0,
+          "evidence_end": 181,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234
+          ]
+        },
+        {
+          "section_id": "s2g",
+          "evidence_text": "본 설은 하나님께서 저자에게 주요한 관념을 주입시키심으로 저자가 최상의 관념을 가질 때 그들의 언어로서 자유자재로 구사하였다고 하는 것이다. 그러나 우리는 이 가설을 부인한다. 그 이유는 저자이신 성령님께서 각 단어마다 자세히 관찰하셨고 조사하셨으며 승인하셨기 때문이다.",
+          "evidence_start": 0,
+          "evidence_end": 151,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234
+          ]
+        },
+        {
+          "section_id": "s2h",
+          "evidence_text": "모든 단어는 영감을 받았으며 구두점 하나에 이르기까지 모두 영감을 받았다고 하는 학설. 그러나 사실 원본에는 대문자나 구두점이 없다.",
+          "evidence_start": 0,
+          "evidence_end": 74,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234
+          ]
+        },
+        {
+          "section_id": "s2i",
+          "evidence_text": "성경이 하나님의 말씀을 포함하고 있다고 암시하면서도 몇 부분만이 영감을 받았다고 하는 학설. 그러나 디모데후서 3:16에 『{{q04}}』이라고 주장하고 있기에 우리는 이것을 부인한다. 본 가설은 각 사람에게 “참으로 영감받은 부분”이 어디인지 선택하고 판단하도록 위임한다. 본 가설은 회의와 불확실과 절대적인 혼란으로 유도할 가능성이 있기에 우리는 부인한다.",
+          "evidence_start": 0,
+          "evidence_end": 201,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234
+          ]
+        },
+        {
+          "section_id": "s3",
+          "evidence_text": "우리는 디모데후서 3:16의 말씀을 근거로 모든 성경이 동등하게 영감을 받았음을 믿는다. 영문 개역판의 디모데후서 3:16을 보면 『모든 성경은 하나님의 감동으로 된 것으로…유익하니』(All Scripture that is divinely inspired is also profitable)라고 되어 있다. 이것은 부분적인 영감을 가르치고 있기 때문에 오류를 범하고 있다. 우리는 사실상 영감이 “어떻게” 작용하는지는 잘 모르지만 모든 성경의 저자들이 일정한 범주 안에서 자신의 개성과 교육정도와 경험을 활용하는 자유를 가지고 있었음을 믿는다. 성령께서는 그 정확성을 보존하시기 위하여 모든 생각과 구절 하나, 단어 한 자까지도 인도하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 358,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234,
+            235
+          ]
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 저자에 대하여\n『{{q05}}』(베드로후서 1:21).\nB. 기록에 대하여\n『{{q06}}』(디모데후서 3:16).\nC. 말씀에 대하여\n『{{q07}}』(고린도전서 2:13). 『{{q08}}』(베드로후서 3:2). 『{{q09}}』(유다서 1:17).",
+          "evidence_start": 0,
+          "evidence_end": 144,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            235
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "번역본은 영감을 받아 된 것이 아니다. 사본기록의 과오도 있다. 원본은 오늘날 하나도 존재하지 않는다. 발견된 고대 사본들은 거의가 동일하다. 성경은 있는 그대로의 사실을 기록한다. 즉, 아나니아는 거짓말을 해서 그 거짓말이 기록되었으며 서기관들이 예수께 귀신들려 미쳤다고 한 거짓말도 기록되었다.",
+          "evidence_start": 0,
+          "evidence_end": 166,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            235,
+            236
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "계시설",
+        "조명설",
+        "축어적 기록",
+        "자연적",
+        "보편적",
+        "기계적",
+        "주입",
+        "축자적",
+        "부분"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "서로 다른 8개 각 1.25점. 축자적 영감 자체를 거부해야 정답인 것은 아니다."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 316,
+      "source_number": 316,
+      "question_id": "032-316",
+      "lesson_question_no": 6,
+      "question": "우리가 왜 문제 315에 나온 학설을 부인하는지 한 마디로 답하라.",
+      "answer": "성경 전체의 단어까지 하나님께서 인도하신 사실과 인간 기록자의 개성을 함께 충분히 설명하지 못하기 때문이다.",
+      "explanation": "교재의 다양한 이론은 전부 기계적인 받아쓰기나 관념만의 영감, 일부만의 영감 등으로 영감의 본질을 제한한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "디모데후서 3:16",
+        "베드로후서 1:21"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "우리는 디모데후서 3:16의 말씀을 근거로 모든 성경이 동등하게 영감을 받았음을 믿는다. 영문 개역판의 디모데후서 3:16을 보면 『모든 성경은 하나님의 감동으로 된 것으로…유익하니』(All Scripture that is divinely inspired is also profitable)라고 되어 있다. 이것은 부분적인 영감을 가르치고 있기 때문에 오류를 범하고 있다. 우리는 사실상 영감이 “어떻게” 작용하는지는 잘 모르지만 모든 성경의 저자들이 일정한 범주 안에서 자신의 개성과 교육정도와 경험을 활용하는 자유를 가지고 있었음을 믿는다. 성령께서는 그 정확성을 보존하시기 위하여 모든 생각과 구절 하나, 단어 한 자까지도 인도하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 358,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234,
+            235
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "전체",
+        "단어",
+        "개성",
+        "하나님"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 취지 10점; 각각의 이론을 구체적으로 설명해도 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 317,
+      "source_number": 317,
+      "question_id": "032-317",
+      "lesson_question_no": 7,
+      "question": "절대적이고 완전한 영감설을 설명하라.",
+      "answer": "성경 전체가 동등하게 영감을 받았고 성령께서 모든 생각과 구절과 단어를 인도하여 정확성을 보존하셨다. 기록자들의 개성과 경험도 사용하셨다.",
+      "explanation": "완전하고 충만한 영감은 일부만의 영감이나 인간적인 재능만을 뜻하지 않는다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "디모데후서 3:16",
+        "고린도전서 2:13"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "우리는 디모데후서 3:16의 말씀을 근거로 모든 성경이 동등하게 영감을 받았음을 믿는다. 영문 개역판의 디모데후서 3:16을 보면 『모든 성경은 하나님의 감동으로 된 것으로…유익하니』(All Scripture that is divinely inspired is also profitable)라고 되어 있다. 이것은 부분적인 영감을 가르치고 있기 때문에 오류를 범하고 있다. 우리는 사실상 영감이 “어떻게” 작용하는지는 잘 모르지만 모든 성경의 저자들이 일정한 범주 안에서 자신의 개성과 교육정도와 경험을 활용하는 자유를 가지고 있었음을 믿는다. 성령께서는 그 정확성을 보존하시기 위하여 모든 생각과 구절 하나, 단어 한 자까지도 인도하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 358,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            234,
+            235
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "모든 성경",
+        "단어",
+        "정확성",
+        "개성"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "전체 영감 4점, 단어의 정확성 4점, 기록자 개성 2점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 318,
+      "source_number": 318,
+      "question_id": "032-318",
+      "lesson_question_no": 8,
+      "question": "성경은 영감으로 된 것임을 나타내는 성경구절을 들라. ① 저자 ② 기록 ③ 말씀",
+      "answer": "① 베드로후서 1:21. ② 디모데후서 3:16. ③ 고린도전서 2:13, 베드로후서 3:2, 유다서 1:17 중 하나 이상.",
+      "explanation": "교재 4항의 저자, 기록, 말씀 구분을 따른다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "베드로후서 1:21",
+        "디모데후서 3:16",
+        "고린도전서 2:13",
+        "베드로후서 3:2",
+        "유다서 1:17"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 저자에 대하여\n『{{q05}}』(베드로후서 1:21).\nB. 기록에 대하여\n『{{q06}}』(디모데후서 3:16).\nC. 말씀에 대하여\n『{{q07}}』(고린도전서 2:13). 『{{q08}}』(베드로후서 3:2). 『{{q09}}』(유다서 1:17).",
+          "evidence_start": 0,
+          "evidence_end": 144,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            235
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "베드로후서 1:21",
+        "디모데후서 3:16",
+        "고린도전서 2:13",
+        "베드로후서 3:2",
+        "유다서 1:17"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "3항목 각 10/3점. 말씀은 제시된 성구 중 하나 이상."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "베드로후서 1:21",
+            "start": 2,
+            "end": 12,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 1,
+            "start_verse": 21,
+            "end_verse": 21
+          },
+          {
+            "display_text": "디모데후서 3:16",
+            "start": 16,
+            "end": 26,
+            "book": "디모데후서",
+            "book_no": 55,
+            "chapter": 3,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "고린도전서 2:13",
+            "start": 30,
+            "end": 40,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 2,
+            "start_verse": 13,
+            "end_verse": 13
+          },
+          {
+            "display_text": "베드로후서 3:2",
+            "start": 42,
+            "end": 51,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 3,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "유다서 1:17",
+            "start": 53,
+            "end": 61,
+            "book": "유다서",
+            "book_no": 65,
+            "chapter": 1,
+            "start_verse": 17,
+            "end_verse": 17
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 319,
+      "source_number": 319,
+      "question_id": "032-319",
+      "lesson_question_no": 9,
+      "question": "킹 제임스 성경(King James Version)은 영감을 받은 것인가? 그 이유는?",
+      "answer": "교재 5항의 입장: 번역본은 원래 성경 기록 때와 같은 의미로 영감받아 된 것이 아니라고 설명한다. 별도로, 킹제임스성경을 최종 권위로 믿는 관점에서는 하나님의 영감받은 말씀이 번역 과정에서도 보존되었다고 믿으며, 원기록의 영감과 말씀의 보존을 구분한다.",
+      "explanation": "교재 원문은 수정하지 않는다. 시편 12:6-7은 하나님의 말씀에 대한 보존의 약속을 다룬다. 이 구절 자체에는 특정 영어 번역본의 명칭이 직접 나오지 않는다. 원기록의 영감과 보존된 말씀의 권위를 구분하여 검토하며 킹제임스성경과 한글킹제임스성경의 최종 권위를 믿는 답변을 단순 오답 처리하지 않는다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "디모데후서 3:16",
+        "시편 12:6-7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "번역본은 영감을 받아 된 것이 아니다. 사본기록의 과오도 있다. 원본은 오늘날 하나도 존재하지 않는다. 발견된 고대 사본들은 거의가 동일하다. 성경은 있는 그대로의 사실을 기록한다. 즉, 아나니아는 거짓말을 해서 그 거짓말이 기록되었으며 서기관들이 예수께 귀신들려 미쳤다고 한 거짓말도 기록되었다.",
+          "evidence_start": 0,
+          "evidence_end": 166,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            235,
+            236
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "영감",
+        "보존",
+        "킹제임스성경",
+        "원기록",
+        "최종 권위"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재 입장 또는 보존된 영감의 말씀이라는 관점의 명확한 설명 5점, 이유 및 근거 5점. 상반된 교리 해석은 수동 검토."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "시편 12:6-7",
+            "start": 17,
+            "end": 26,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 12,
+            "start_verse": 6,
+            "end_verse": 7
+          }
+        ]
+      }
+    },
+    {
+      "number": 320,
+      "source_number": 320,
+      "question_id": "032-320",
+      "lesson_question_no": 10,
+      "question": "우리가 외경을 부인하는 이유는? (성경구절 하나를 들라).",
+      "answer": "성경의 66권을 완전한 정전으로 믿으며 외경을 영감받은 정경에 더하지 않기 때문이다. 관련 근거로 로마서 3:2 또는 요한계시록 22:18-19를 참고한다.",
+      "explanation": "교재 결론의 66권 정경 입장이다. 제시 성구는 말씀의 위탁 또는 가감 금지의 원칙과 관련되며, 성경 66권의 목록 자체를 직접 제시하는 구절은 아니다. 요한계시록 22:18-19의 직접 문맥은 요한계시록의 예언이다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "로마서 3:2",
+        "요한계시록 22:18-19",
+        "디모데후서 3:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "우리는 성경이 무오한 하나님의 말씀이라는 것과 66권의 정전(正典)이 완전하다는 것을 믿는다. 우리는 외경(Apocrypha)을 포함하여 어떤 다른 저서도 감동을 받은 것으로 인정하지 않는다. 원전(原典—Original Scripture)은 마지막 날에 심판의 기준이 될 것이다(요한복음 12:48). 우리는 성경을 매일 읽고 우리의 일상 생활 속에서 그 말씀에 순종하자. 성경이 하나님의 책이므로 하나님의 사람들은 이 책을 소중하고 경건하게 다루어야 할 것이다. 하나님께서 말씀하셨고 성령의 권능으로 계시의 빛 속에서 행하게 하신 노력에 대하여 다 함께 기뻐하자.",
+          "evidence_start": 0,
+          "evidence_end": 316,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            236
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "66권",
+        "정전",
+        "외경",
+        "가감"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "이유 6점, 관련 성구 4점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "로마서 3:2",
+            "start": 55,
+            "end": 62,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 3,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "요한계시록 22:18-19",
+            "start": 66,
+            "end": 80,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 22,
+            "start_verse": 18,
+            "end_verse": 19
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "요한계시록 22:18-19",
+            "start": 86,
+            "end": 100,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 22,
+            "start_verse": 18,
+            "end_verse": 19
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 236,
+  "review_pages": [
+    236,
+    237
+  ],
+  "notes": [
+    "231~237쪽 사진 전사. 첫 사진 페이지 번호는 후속 232쪽으로부터 추정. 직접 성구 인용은 한킹2 엑셀 대조.",
+    "235쪽 영문 개역판 비교 인용은 한킹2로 대체하면 비교 취지가 사라지므로 원교재 표현으로 유지.",
+    "234쪽 Vebal Inspiration 철자와 구약 언어 Aramic은 원교재 표기 보존.",
+    "315번 문제는 8개를 요구하나 본문에는 9개 항목이 있어 그중 8개를 인정. 축자적 영감과 구두점에 대한 교재의 주장 구분.",
+    "319번은 교재의 번역본 영감 부정 입장을 그대로 유지하고 해답에서 원기록의 영감과 말씀 보존 및 킹제임스성경 최종 권위에 관한 신앙적 관점을 구별함.",
+    "320번 정경의 66권 목록을 직접 열거하는 성구는 없으며 관련 성구의 직접 문맥을 해설에 명시.",
+    "공식 해답지 미대조 AI 초안. 앱 DB와 실제 화면 검증 미완료."
+  ]
+}
