@@ -1,0 +1,1425 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-033",
+  "lesson_no": 33,
+  "category_id": 4,
+  "category": "성경",
+  "title": "성경",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244
+    ],
+    "images": [
+      "27044.webp",
+      "27045.webp",
+      "27046.webp",
+      "27047.webp",
+      "27048.webp",
+      "27049.webp",
+      "27050.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "238",
+      "text": "그리스도와 성령의 은사, 그리고 성경은 가장 위대한 하늘로부터의 선물이다. 많은 책을 저술했으며 대 장서를 소유하고 있는 월터 스코트 경(Sir Walter Scott)은 말하기를 “오직 한 권의 책이 있을 뿐이다. 그것은 성경이다”라고 했다. 성경은 지금까지 세상에 나와있는 책 중에서 가장 오래된 것이다. 그것을 기록하는데만도 무려 16세기나 걸렸다. 그 첫 저자는 맨 나중 저자가 태어나기 1450년 전에 세상을 떠났다. 성경은 그 자체가 번역의 목적을 달성케 했으며 천 개가 넘는 언어와 파생어로 전부 또는 부분적으로 번역되었다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1",
+      "title": "1. 성경의 7가지 경이",
+      "pages": "238-239",
+      "text": "A. 형성의 경이\n한 권의 책은 한 장소에서 한 언어로 기록되었으며 다른 책은 다른 나라에서 수 세기 후에 다른 언어로 기록되었다.\nB. 통일성의 경이\n성경은 66권이 한 권으로 된 책이다. 그것은 한 분의 저자 곧 성령이시기 때문이다. 성경에는 모순이 없다.\nC. 세대(시간)의 경이\n성경은 모든 책 중에서 가장 오래되었다.\nD. 판매의 경이\n전 세대를 통하여 가장 많이 판매된 책이다.\nE. 흥미의 경이\n성경은 인간의 직업적인 귀천과 연령을 초월하여 읽히는 유일한 책이다. 현인과 아이들도 읽으며 모든 민족이 읽는 책이다.\nF. 언어의 경이\n성경은 주로 배우지 못한 사람들에 의하여 쓰여졌으나 문학상의 걸작품으로 인정받고 있다.\nG. 보존의 경이\n성경은 모든 도서 중에서 가장 미움을 받은 책이다. 수차에 걸쳐 왕들과 정부들은 성경을 소각하여 폐기시키려고 획책하였으나 하나님께서는 오늘날까지 우리를 위하여 보존해 주셨으며 거의 모든 가정에서 소장하고 있다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s2a",
+      "title": "2. 하나님의 말씀을 조명하는데 사용된 7가지 비유 — A. 칼",
+      "pages": "239",
+      "text": "성경은 청종하는 자에게 확신을 주는 말씀이다. 『{{q01}}』(히브리서 4:12).",
+      "scripture_links": [
+        {
+          "display_text": "히브리서 4:12",
+          "start": 36,
+          "end": 45,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 4,
+          "start_verse": 12,
+          "end_verse": 12
+        }
+      ]
+    },
+    {
+      "id": "s2b",
+      "title": "B. 대망치",
+      "pages": "239",
+      "text": "성경은 능력이 있어서 듣는 자의 저항심을 무너뜨린다. 『{{q02}}』(예레미야 23:29).",
+      "scripture_links": [
+        {
+          "display_text": "예레미야 23:29",
+          "start": 40,
+          "end": 50,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 23,
+          "start_verse": 29,
+          "end_verse": 29
+        }
+      ]
+    },
+    {
+      "id": "s2c",
+      "title": "C. 씨앗",
+      "pages": "240",
+      "text": "성경은 청종하는 자를 회심시키는 살아 있는 말씀이다. 『{{q03}}』(베드로전서 1:23).",
+      "scripture_links": [
+        {
+          "display_text": "베드로전서 1:23",
+          "start": 40,
+          "end": 50,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s2d",
+      "title": "D. 거울",
+      "pages": "240",
+      "text": "성경은 신실하신 말씀이다. 각 사람으로 하여금 자신들을 보게 한다. 야고보서 1:23-25에서는 성경을 거울로 비유했다. 죄인(또는 성인)은 성경 말씀에서 마치 주님 자신이 보여 주신 것처럼 자신의 참다운 영성을 보고 알 수 있다.",
+      "scripture_links": [
+        {
+          "display_text": "야고보서 1:23-25",
+          "start": 38,
+          "end": 50,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 25
+        }
+      ]
+    },
+    {
+      "id": "s2e",
+      "title": "E. 불",
+      "pages": "240",
+      "text": "성경은 타오르는 불길 같은 말씀이다. 듣는 자에게서는 찌꺼기를 제거해 준다. 『{{q04}}』(예레미야 23:29). 『{{q05}}』(예레미야 20:9).",
+      "scripture_links": [
+        {
+          "display_text": "예레미야 23:29",
+          "start": 53,
+          "end": 63,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 23,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "예레미야 20:9",
+          "start": 76,
+          "end": 85,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 20,
+          "start_verse": 9,
+          "end_verse": 9
+        }
+      ]
+    },
+    {
+      "id": "s2f",
+      "title": "F. 등불",
+      "pages": "240",
+      "text": "성경은 날마다 성도를 인도해 주고 비춰주는 말씀이다. 『{{q06}}』(시편 119:105).",
+      "scripture_links": [
+        {
+          "display_text": "시편 119:105",
+          "start": 40,
+          "end": 50,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 119,
+          "start_verse": 105,
+          "end_verse": 105
+        }
+      ]
+    },
+    {
+      "id": "s2g",
+      "title": "G. 식물(食物)",
+      "pages": "240",
+      "text": "성경은 영혼을 양육하는 영양가 있는 음식이다. 『{{q07}}』(베드로전서 2:2, 참조—히브리서 5:12-14). 『{{q08}}』(고린도전서 3:2). 『{{q09}}』(로마서 10:17).\n하나님의 말씀은 각 사람에게 확신을 주며, 자신을 부수게 하고, 회개케 하며, 깨우쳐 주고, 악한 것을 제하여 주고, 조명하며 또 양육시켜 준다.",
+      "scripture_links": [
+        {
+          "display_text": "베드로전서 2:2",
+          "start": 36,
+          "end": 45,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 2,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "히브리서 5:12-14",
+          "start": 50,
+          "end": 62,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 5,
+          "start_verse": 12,
+          "end_verse": 14
+        },
+        {
+          "display_text": "고린도전서 3:2",
+          "start": 75,
+          "end": 84,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 3,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "로마서 10:17",
+          "start": 97,
+          "end": 106,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 10,
+          "start_verse": 17,
+          "end_verse": 17
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 하나님의 말씀을 전파해야 하는 7가지 이유",
+      "pages": "241-242",
+      "text": "마가복음 2:2에서 예수님께서는 모여드는 사람들을 보시고 놀라운 결심을 하셨다. 그것은 하나님의 말씀을 선포하는 것이었다. 하나님께서는 우리를 보내시어 새로운 교리를 전하게 하신 것이 아니고 성경에 계시된 대로 그리스도를 전파하게 하신 것이다. 우리는 성경말씀을 전파해야 한다. 왜냐하면 하나님의 말씀은 지금은 물론이요 영원까지 지속되기 때문이다. 『{{q10}}』(이사야 40:8).\nA. 죄의 찔림은 하나님의 말씀의 전파를 통하여 온다(사도행전 2:14, 사도행전 2:37). 베드로의 오순절 강론에서 23절 중의 9절은 구약에서 인용한 것이다.\nB. 믿음은 하나님의 말씀을 들음에서 난다.\n『{{q11}}』(로마서 10:17).\nC. 정결케 되는 것은 하나님의 말씀에서 연유된다.\n『{{q12}}』(고린도후서 7:1). 이 약속은 하나님의 말씀이다.\nD. 확신은 하나님의 말씀에서 온다.\n『{{q13}}』(요한일서 5:13).\nE. 위로는 하나님의 말씀에서 온다.\n『{{q14}}』(데살로니가전서 4:18).\nF. 진리는 하나님의 말씀에서 연유된다.\n『{{q15}}』(사도행전 17:11).\nG. 거듭남은 하나님의 말씀에서 연유된다.\n『{{q16}}』(베드로전서 1:23).",
+      "scripture_links": [
+        {
+          "display_text": "마가복음 2:2",
+          "start": 0,
+          "end": 8,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 2,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "이사야 40:8",
+          "start": 205,
+          "end": 213,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 40,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "사도행전 2:14",
+          "start": 246,
+          "end": 255,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "사도행전 2:37",
+          "start": 257,
+          "end": 266,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 37,
+          "end_verse": 37
+        },
+        {
+          "display_text": "로마서 10:17",
+          "start": 343,
+          "end": 352,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 10,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "고린도후서 7:1",
+          "start": 394,
+          "end": 403,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 7,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "요한일서 5:13",
+          "start": 454,
+          "end": 463,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 5,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "데살로니가전서 4:18",
+          "start": 497,
+          "end": 509,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 4,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "사도행전 17:11",
+          "start": 545,
+          "end": 555,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 17,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "베드로전서 1:23",
+          "start": 592,
+          "end": 602,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 사람들이 하나님의 말씀을 읽지 않는 7가지 이유",
+      "pages": "242",
+      "text": "A. 진리에 대하여 무지하여 성경의 형성과 그 연유를 아는 지식이 없기 때문이다.\nB. 이미 재(쓰레기) 위에서 먹고 양육되었기 때문이다(이사야 44:20).\nC. 병들어 있기 때문이다. 죄의 병을 앓고 있는 사람은 하나님의 말씀을 먹고자 하는 욕망이 없다.\nD. 경박하고 가치없는 핵심 없는 생활을 영위하기 때문이다.\nE. 세상의 다른 재미로(사업, 운동, 공부등) 인하여 성경에 대한 흥미를 잃었기 때문이다.\nF. 성경은 너무 달콤하기 때문이다(요한계시록 10:8-10).\n성경은 입 안에 있는 꿀처럼 달콤하다. 혹자는 생각하기를 성경은 다만 환자나 늙은 사람이나 죽어가는 사람들만을 위한 것이지 활동적이고 건강한 사람에게는 너무나 달콤하고 감상적이라서 알맞지 않다고 생각한다.\nG. 성경은 너무나 쓰기 때문이다(요한계시록 10:8-10).\n그가 성경을 먹자 마자 그것은 그의 배에는 쓰게 되었다. 심판과 지옥과 죄의 진리는 너무나도 쓰다. 그래서 어떤 사람들은 성경 읽기를 두려워 한다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 44:20",
+          "start": 77,
+          "end": 86,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 44,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "요한계시록 10:8-10",
+          "start": 251,
+          "end": 264,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 10,
+          "start_verse": 8,
+          "end_verse": 10
+        },
+        {
+          "display_text": "요한계시록 10:8-10",
+          "start": 401,
+          "end": 414,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 10,
+          "start_verse": 8,
+          "end_verse": 10
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 성경을 읽을 때 유념해야 할 7가지 요점",
+      "pages": "243",
+      "text": "A. 사랑하는 마음으로 읽으라.\n성경은 구세주의 말씀으로 내 안에 있다(시편 119:11).\nB. 경건한 마음으로 읽으라.\n성경은 전능하신 구세주이시며 심판자이신 하나님의 말씀이다.\nC. 기도하는 마음으로 읽으라.\n성경은 나의 마음과 생명에 주시는 하나님의 복음이다.\nD. 묵상하며 읽으라.\n옛날 이삭과 같이 말씀을 묵상하라.\nE. 체계적으로 읽으라.\n성경을 옳게 통독하라. 특정한 부분만을 선정하여 읽지 말라.\nF. ‘나는 내 아버지께서 성경을 통하여 내게 가르쳐 주신 것을 준행하겠다’는 각오로 읽으라.\nG. 매일 읽으라.\n주일날에만 읽지 말고 일상 생활을 통하여 꾸준히 한 부분씩 읽으라.",
+      "scripture_links": [
+        {
+          "display_text": "시편 119:11",
+          "start": 40,
+          "end": 49,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 119,
+          "start_verse": 11,
+          "end_verse": 11
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "243-244",
+      "text": "성경이 당신 생활에 있어서 변함없는 인도자와 동반자가 되게 하라. 성경은 하나님의 말씀이다. 믿을 가치가 있다. 경건한 장을 읽을 때마다 깨달을 수 있게 해 달라고 성령님께 기도하라. 하나님의 말씀을 멸리하면 마지막 날에 심판을 받을 것이다(요한복음 12:48). 주님은 이 책을 지극히 신중히 여기라고 가르쳐 주시며 필요할 때는 지키고 하나님의 모든 계획을 담대히 선포하라고 나에게 명하셨다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 12:48",
+          "start": 135,
+          "end": 145,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 12,
+          "start_verse": 48,
+          "end_verse": 48
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "히브리서",
+      "book_no": 58,
+      "chapter": 4,
+      "verse": 12,
+      "end_verse": 12,
+      "scope": "full",
+      "source_quote": "하나님의 말씀은 살아 있고 능력이 있어 양날이 있는 어떤 칼보다도 예리하여 혼과 영, 그리고 관절과 골수를 찔러 가르고 마음의 생각들과 의도들을 판별하느니라.",
+      "textbook_quote": "하나님의 말씀은 살아 있고 활력이 있어 양 날이 있는 어떤 칼보다도 예리하여 혼과 영, 그리고 관절과 골수를 찔러 가르고 마음의 생각과 의도를 판별하느니라",
+      "hkjv2_quote": "[하나님]의 말씀은 살아 있고 능력이 있어 양날이 있는 어떤 칼보다도 예리하여 혼과 영, 그리고 관절과 골수를 찔러 가르고 마음의 생각들과 의도들을 판별하느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          90
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "예레미야",
+      "book_no": 24,
+      "chapter": 23,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "full",
+      "source_quote": "주가 말하노라. 내 말이 불 같지 아니하냐? 바위를 부수어 조각내는 큰 망치 같지 아니하냐?",
+      "textbook_quote": "나 주가 말하노라. 내 말이 불같지 아니하냐 반석을 쳐서 부스러뜨리는 대망치 같지 아니하냐",
+      "hkjv2_quote": "{주}가 말하노라. 내 말이 불 같지 아니하냐? 바위를 부수어 조각내는 큰 망치 같지 아니하냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          53
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 1,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "full",
+      "source_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 거하는 하나님의 말씀으로 되었느니라.",
+      "textbook_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 있는 하나님의 말씀으로 되었느니라",
+      "hkjv2_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 거하는 [하나님]의 말씀으로 되었느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "예레미야",
+      "book_no": 24,
+      "chapter": 23,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "partial",
+      "source_quote": "내 말이 불 같지 아니하냐?",
+      "textbook_quote": "내 말이 불같지 아니하냐",
+      "hkjv2_quote": "내 말이 불 같지 아니하냐?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          11,
+          26
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "예레미야",
+      "book_no": 24,
+      "chapter": 20,
+      "verse": 9,
+      "end_verse": 9,
+      "scope": "partial",
+      "source_quote": "그의 말씀이 내 마음속에서 내 뼈들 속에 사무치는 타는 불 같아서 내가 참기에 지쳤고 견딜 수 없었나이다.",
+      "textbook_quote": "나의 중심이 불 붙는 것 같아서 골수에 사무치니 답답하여 견딜 수 없나이다",
+      "hkjv2_quote": "그의 말씀이 내 마음속에서 내 뼈들 속에 사무치는 타는 불 같아서 내가 참기에 지쳤고 견딜 수 없었나이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          58,
+          117
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 119,
+      "verse": 105,
+      "end_verse": 105,
+      "scope": "partial",
+      "source_quote": "주의 말씀은 내 발에 등불이요, 내 길에 빛이니이다.",
+      "textbook_quote": "주의 말씀은 내 발의 등이요 내 길에 빛이니이다",
+      "hkjv2_quote": "주의 말씀은 내 발에 등불이요, 내 길에 빛이니이다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          6,
+          35
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 2,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "갓난 아기들로서 순수한 말씀의 젖을 사모하라. 이는 너희가 그것으로 인하여 자라게 하려 함이니라.",
+      "textbook_quote": "갓난 아기들처럼 순수한 말씀의 젖을 사모하라. 이는 너희가 그것으로 인하여 자라게 하려 함이니라",
+      "hkjv2_quote": "갓난 아기들로서 순수한 *말씀의* 젖을 사모하라. 이는 너희가 그것으로 인하여 자라게 하려 함이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          56
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "고린도전서",
+      "book_no": 46,
+      "chapter": 3,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "내가 너희를 젖으로 먹이고 고기로 먹이지 아니하였으니 이는 너희가 지금까지 소화시킬 수 없었음이요, 아직도 그러하니라.",
+      "textbook_quote": "내가 너희를 젖으로 먹이고 고기로 먹이지 아니하였으니, 이는 너희가 아직 소화시킬 수 없었음이요, 지금도 그러하니라",
+      "hkjv2_quote": "내가 너희를 젖으로 먹이고 고기로 먹이지 아니하였으니 이는 너희가 지금까지 소화시킬 수 없었음이요, 아직도 그러하니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          66
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 10,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "full",
+      "source_quote": "그러므로 믿음은 들음에서 나오며 들음은 하나님의 말씀에 의해서니라.",
+      "textbook_quote": "그러므로 믿음은 들음에서 나오며 들음은 하나님의 말씀에 의해서이니라",
+      "hkjv2_quote": "그러므로 믿음은 들음에서 나오며 들음은 *[하나님]의* 말씀에 의해서니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 40,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "full",
+      "source_quote": "풀은 마르고 꽃은 시드나 우리 하나님의 말씀은 영원히 서리라.",
+      "textbook_quote": "풀은 마르고 꽃은 시드나 우리 하나님의 말씀은 영원히 서리라 하라",
+      "hkjv2_quote": "풀은 마르고 꽃은 시드나 우리 [하나님]의 말씀은 영원히 서리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          36
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "로마서",
+      "book_no": 45,
+      "chapter": 10,
+      "verse": 17,
+      "end_verse": 17,
+      "scope": "full",
+      "source_quote": "그러므로 믿음은 들음에서 나오며 들음은 하나님의 말씀에 의해서니라.",
+      "textbook_quote": "그러므로 믿음은 들음에서 나오며 들음은 하나님의 말씀에 의해서이니라",
+      "hkjv2_quote": "그러므로 믿음은 들음에서 나오며 들음은 *[하나님]의* 말씀에 의해서니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "고린도후서",
+      "book_no": 47,
+      "chapter": 7,
+      "verse": 1,
+      "end_verse": 1,
+      "scope": "full",
+      "source_quote": "그러므로 참으로 사랑하는 자들아, 우리가 이러한 약속들을 가졌으니 하나님을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자.",
+      "textbook_quote": "그러므로 사랑하는 자들아, 우리가 이러한 약속을 가졌으니, 하나님을 경외함에 있어서 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자",
+      "hkjv2_quote": "그러므로 참으로 사랑하는 자들아, 우리가 이러한 약속들을 가졌으니 [하나님]을 두려워함으로 거룩함을 온전히 이루어 육과 영의 모든 더러움에서 우리 자신을 깨끗하게 하자.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          94
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "요한일서",
+      "book_no": 62,
+      "chapter": 5,
+      "verse": 13,
+      "end_verse": 13,
+      "scope": "full",
+      "source_quote": "내가 하나님의 아들의 이름을 믿는 너희에게 이런 것들을 씀은 너희에게 영생이 있음을 알게 하려 함이며, 또한 너희가 하나님의 아들의 이름을 믿도록 하려 함이라.",
+      "textbook_quote": "내가 하나님의 아들의 이름을 믿는 너희에게 이런 것을 씀은 너희에게 영생이 있음을 알게 하려 함이며 또한 너희가 하나님의 아들의 이름을 믿도록 하려 함이라",
+      "hkjv2_quote": "내가 [하나님]의 [아들]의 이름을 믿는 너희에게 이런 것들을 씀은 너희에게 영생이 있음을 알게 하려 함이며, *또한 너희가 [하나님]의 [아들]의 이름을 믿도록 하려 함이라.*",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          99
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q14",
+      "book": "데살로니가전서",
+      "book_no": 52,
+      "chapter": 4,
+      "verse": 18,
+      "end_verse": 18,
+      "scope": "full",
+      "source_quote": "그러므로 이러한 말로 서로 위로하라.",
+      "textbook_quote": "그러므로 이러한 말로 서로 위로하라",
+      "hkjv2_quote": "그러므로 이러한 말로 서로 위로하라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          20
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q15",
+      "book": "사도행전",
+      "book_no": 44,
+      "chapter": 17,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "베뢰아 사람들은 데살로니가 사람들보다 더 고상하여서 전심으로 말씀을 받아들이고 그 말들이 그런가 하여 매일 성경을 상고하므로",
+      "textbook_quote": "베뢰아 사람들은 데살로니가 사람들보다 더 고상하여 진심으로 말씀을 받아들이고, 이 말씀이 그런가 하여 매일 성경을 상고하므로",
+      "hkjv2_quote": "베뢰아 사람들은 데살로니가 사람들보다 더 고상하여서 전심으로 말씀을 받아들이고 그 말들이 그런가 하여 매일 성경을 상고하므로",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          69
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q16",
+      "book": "베드로전서",
+      "book_no": 60,
+      "chapter": 1,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "full",
+      "source_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 거하는 하나님의 말씀으로 되었느니라.",
+      "textbook_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 있는 하나님의 말씀으로 되었느니라",
+      "hkjv2_quote": "너희가 거듭난 것은 썩어질 씨로 된 것이 아니라 썩지 아니할 씨로 된 것이니 살아 있고 영원히 거하는 [하나님]의 말씀으로 되었느니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          75
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 321,
+      "source_number": 321,
+      "question_id": "033-321",
+      "lesson_question_no": 1,
+      "question": "성경에 관한 5가지 사실을 말하라.",
+      "answer": "교재 서론 기준: 하늘로부터의 선물이며, 가장 오래된 책이라고 소개되고, 기록 기간은 약 16세기이며, 첫 기록자는 마지막 기록자가 태어나기 약 1450년 전에 세상을 떠났다고 설명하고, 천 개 이상의 언어와 파생어로 전부 또는 일부 번역되었다.",
+      "explanation": "교재의 서론에서 말하는 다섯 사실을 따른다. 연대 및 번역 언어 수는 교재의 기록 당시 추정 및 설명이며 최신 역사·통계로 검증한 수치가 아니다. 성경 66권과 성령이 저자라는 사실도 관련 답변으로 인정한다.",
+      "section_id": "intro",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "그리스도와 성령의 은사, 그리고 성경은 가장 위대한 하늘로부터의 선물이다. 많은 책을 저술했으며 대 장서를 소유하고 있는 월터 스코트 경(Sir Walter Scott)은 말하기를 “오직 한 권의 책이 있을 뿐이다. 그것은 성경이다”라고 했다. 성경은 지금까지 세상에 나와있는 책 중에서 가장 오래된 것이다. 그것을 기록하는데만도 무려 16세기나 걸렸다. 그 첫 저자는 맨 나중 저자가 태어나기 1450년 전에 세상을 떠났다. 성경은 그 자체가 번역의 목적을 달성케 했으며 천 개가 넘는 언어와 파생어로 전부 또는 부분적으로 번역되었다.",
+          "evidence_start": 0,
+          "evidence_end": 300,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            238
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "하늘의 선물",
+        "오래된 책",
+        "16세기",
+        "1450년",
+        "천 개 이상의 언어"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재에 제시된 서로 다른 사실 5개 각 2점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 322,
+      "source_number": 322,
+      "question_id": "033-322",
+      "lesson_question_no": 2,
+      "question": "성경의 7가지 독특한 경이를 들라.",
+      "answer": "형성, 통일성, 세대(시간), 판매, 흥미, 언어, 보존의 경이.",
+      "explanation": "1항 A~G를 참고한다. 다양한 기록자와 시대에도 통일된 하나님의 말씀으로 보존받았다는 교재의 설명이다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "시편 12:6-7"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "A. 형성의 경이\n한 권의 책은 한 장소에서 한 언어로 기록되었으며 다른 책은 다른 나라에서 수 세기 후에 다른 언어로 기록되었다.\nB. 통일성의 경이\n성경은 66권이 한 권으로 된 책이다. 그것은 한 분의 저자 곧 성령이시기 때문이다. 성경에는 모순이 없다.\nC. 세대(시간)의 경이\n성경은 모든 책 중에서 가장 오래되었다.\nD. 판매의 경이\n전 세대를 통하여 가장 많이 판매된 책이다.\nE. 흥미의 경이\n성경은 인간의 직업적인 귀천과 연령을 초월하여 읽히는 유일한 책이다. 현인과 아이들도 읽으며 모든 민족이 읽는 책이다.\nF. 언어의 경이\n성경은 주로 배우지 못한 사람들에 의하여 쓰여졌으나 문학상의 걸작품으로 인정받고 있다.\nG. 보존의 경이\n성경은 모든 도서 중에서 가장 미움을 받은 책이다. 수차에 걸쳐 왕들과 정부들은 성경을 소각하여 폐기시키려고 획책하였으나 하나님께서는 오늘날까지 우리를 위하여 보존해 주셨으며 거의 모든 가정에서 소장하고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 481,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            238,
+            239
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "형성",
+        "통일성",
+        "시간",
+        "판매",
+        "흥미",
+        "언어",
+        "보존"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 10/7점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 323,
+      "source_number": 323,
+      "question_id": "033-323",
+      "lesson_question_no": 3,
+      "question": "하나님의 말씀을 조명하는데 사용한 7가지 비유",
+      "answer": "칼, 대망치, 씨앗, 거울, 불, 등불, 식물(음식).",
+      "explanation": "칼은 판별, 망치는 저항을 무너뜨림, 씨는 거듭남, 거울은 자신을 살핌, 불은 정화, 등불은 인도, 음식은 영적 양육을 나타낸다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "히브리서 4:12",
+        "예레미야 23:29",
+        "베드로전서 1:23",
+        "야고보서 1:23-25",
+        "시편 119:105",
+        "베드로전서 2:2"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "A. 형성의 경이\n한 권의 책은 한 장소에서 한 언어로 기록되었으며 다른 책은 다른 나라에서 수 세기 후에 다른 언어로 기록되었다.\nB. 통일성의 경이\n성경은 66권이 한 권으로 된 책이다. 그것은 한 분의 저자 곧 성령이시기 때문이다. 성경에는 모순이 없다.\nC. 세대(시간)의 경이\n성경은 모든 책 중에서 가장 오래되었다.\nD. 판매의 경이\n전 세대를 통하여 가장 많이 판매된 책이다.\nE. 흥미의 경이\n성경은 인간의 직업적인 귀천과 연령을 초월하여 읽히는 유일한 책이다. 현인과 아이들도 읽으며 모든 민족이 읽는 책이다.\nF. 언어의 경이\n성경은 주로 배우지 못한 사람들에 의하여 쓰여졌으나 문학상의 걸작품으로 인정받고 있다.\nG. 보존의 경이\n성경은 모든 도서 중에서 가장 미움을 받은 책이다. 수차에 걸쳐 왕들과 정부들은 성경을 소각하여 폐기시키려고 획책하였으나 하나님께서는 오늘날까지 우리를 위하여 보존해 주셨으며 거의 모든 가정에서 소장하고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 481,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            238,
+            239
+          ]
+        },
+        {
+          "section_id": "s2a",
+          "evidence_text": "성경은 청종하는 자에게 확신을 주는 말씀이다. 『{{q01}}』(히브리서 4:12).",
+          "evidence_start": 0,
+          "evidence_end": 47,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            239
+          ]
+        },
+        {
+          "section_id": "s2b",
+          "evidence_text": "성경은 능력이 있어서 듣는 자의 저항심을 무너뜨린다. 『{{q02}}』(예레미야 23:29).",
+          "evidence_start": 0,
+          "evidence_end": 52,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            239
+          ]
+        },
+        {
+          "section_id": "s2c",
+          "evidence_text": "성경은 청종하는 자를 회심시키는 살아 있는 말씀이다. 『{{q03}}』(베드로전서 1:23).",
+          "evidence_start": 0,
+          "evidence_end": 52,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            240
+          ]
+        },
+        {
+          "section_id": "s2d",
+          "evidence_text": "성경은 신실하신 말씀이다. 각 사람으로 하여금 자신들을 보게 한다. 야고보서 1:23-25에서는 성경을 거울로 비유했다. 죄인(또는 성인)은 성경 말씀에서 마치 주님 자신이 보여 주신 것처럼 자신의 참다운 영성을 보고 알 수 있다.",
+          "evidence_start": 0,
+          "evidence_end": 129,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            240
+          ]
+        },
+        {
+          "section_id": "s2e",
+          "evidence_text": "성경은 타오르는 불길 같은 말씀이다. 듣는 자에게서는 찌꺼기를 제거해 준다. 『{{q04}}』(예레미야 23:29). 『{{q05}}』(예레미야 20:9).",
+          "evidence_start": 0,
+          "evidence_end": 87,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            240
+          ]
+        },
+        {
+          "section_id": "s2f",
+          "evidence_text": "성경은 날마다 성도를 인도해 주고 비춰주는 말씀이다. 『{{q06}}』(시편 119:105).",
+          "evidence_start": 0,
+          "evidence_end": 52,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            240
+          ]
+        },
+        {
+          "section_id": "s2g",
+          "evidence_text": "성경은 영혼을 양육하는 영양가 있는 음식이다. 『{{q07}}』(베드로전서 2:2, 참조—히브리서 5:12-14). 『{{q08}}』(고린도전서 3:2). 『{{q09}}』(로마서 10:17).\n하나님의 말씀은 각 사람에게 확신을 주며, 자신을 부수게 하고, 회개케 하며, 깨우쳐 주고, 악한 것을 제하여 주고, 조명하며 또 양육시켜 준다.",
+          "evidence_start": 0,
+          "evidence_end": 190,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            240
+          ]
+        },
+        {
+          "section_id": "s3",
+          "evidence_text": "마가복음 2:2에서 예수님께서는 모여드는 사람들을 보시고 놀라운 결심을 하셨다. 그것은 하나님의 말씀을 선포하는 것이었다. 하나님께서는 우리를 보내시어 새로운 교리를 전하게 하신 것이 아니고 성경에 계시된 대로 그리스도를 전파하게 하신 것이다. 우리는 성경말씀을 전파해야 한다. 왜냐하면 하나님의 말씀은 지금은 물론이요 영원까지 지속되기 때문이다. 『{{q10}}』(이사야 40:8).\nA. 죄의 찔림은 하나님의 말씀의 전파를 통하여 온다(사도행전 2:14, 사도행전 2:37). 베드로의 오순절 강론에서 23절 중의 9절은 구약에서 인용한 것이다.\nB. 믿음은 하나님의 말씀을 들음에서 난다.\n『{{q11}}』(로마서 10:17).\nC. 정결케 되는 것은 하나님의 말씀에서 연유된다.\n『{{q12}}』(고린도후서 7:1). 이 약속은 하나님의 말씀이다.\nD. 확신은 하나님의 말씀에서 온다.\n『{{q13}}』(요한일서 5:13).\nE. 위로는 하나님의 말씀에서 온다.\n『{{q14}}』(데살로니가전서 4:18).\nF. 진리는 하나님의 말씀에서 연유된다.\n『{{q15}}』(사도행전 17:11).\nG. 거듭남은 하나님의 말씀에서 연유된다.\n『{{q16}}』(베드로전서 1:23).",
+          "evidence_start": 0,
+          "evidence_end": 604,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            241,
+            242
+          ]
+        },
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 진리에 대하여 무지하여 성경의 형성과 그 연유를 아는 지식이 없기 때문이다.\nB. 이미 재(쓰레기) 위에서 먹고 양육되었기 때문이다(이사야 44:20).\nC. 병들어 있기 때문이다. 죄의 병을 앓고 있는 사람은 하나님의 말씀을 먹고자 하는 욕망이 없다.\nD. 경박하고 가치없는 핵심 없는 생활을 영위하기 때문이다.\nE. 세상의 다른 재미로(사업, 운동, 공부등) 인하여 성경에 대한 흥미를 잃었기 때문이다.\nF. 성경은 너무 달콤하기 때문이다(요한계시록 10:8-10).\n성경은 입 안에 있는 꿀처럼 달콤하다. 혹자는 생각하기를 성경은 다만 환자나 늙은 사람이나 죽어가는 사람들만을 위한 것이지 활동적이고 건강한 사람에게는 너무나 달콤하고 감상적이라서 알맞지 않다고 생각한다.\nG. 성경은 너무나 쓰기 때문이다(요한계시록 10:8-10).\n그가 성경을 먹자 마자 그것은 그의 배에는 쓰게 되었다. 심판과 지옥과 죄의 진리는 너무나도 쓰다. 그래서 어떤 사람들은 성경 읽기를 두려워 한다.",
+          "evidence_start": 0,
+          "evidence_end": 499,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            242
+          ]
+        },
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 사랑하는 마음으로 읽으라.\n성경은 구세주의 말씀으로 내 안에 있다(시편 119:11).\nB. 경건한 마음으로 읽으라.\n성경은 전능하신 구세주이시며 심판자이신 하나님의 말씀이다.\nC. 기도하는 마음으로 읽으라.\n성경은 나의 마음과 생명에 주시는 하나님의 복음이다.\nD. 묵상하며 읽으라.\n옛날 이삭과 같이 말씀을 묵상하라.\nE. 체계적으로 읽으라.\n성경을 옳게 통독하라. 특정한 부분만을 선정하여 읽지 말라.\nF. ‘나는 내 아버지께서 성경을 통하여 내게 가르쳐 주신 것을 준행하겠다’는 각오로 읽으라.\nG. 매일 읽으라.\n주일날에만 읽지 말고 일상 생활을 통하여 꾸준히 한 부분씩 읽으라.",
+          "evidence_start": 0,
+          "evidence_end": 332,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            243
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "칼",
+        "망치",
+        "씨",
+        "거울",
+        "불",
+        "등불",
+        "음식"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "7개 각 10/7점. 식물은 食物의 뜻으로 음식도 정답."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 324,
+      "source_number": 324,
+      "question_id": "033-324",
+      "lesson_question_no": 4,
+      "question": "하나님의 말씀을 전파해야 하는 7가지 이유.",
+      "answer": "죄의 찔림, 믿음, 정결함, 확신, 위로, 진리, 거듭남.",
+      "explanation": "3항 A~G를 참고한다. 말씀 선포는 죄를 깨닫게 하며 믿음과 영적 성장에 필요한 진리를 전달한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "사도행전 2:37",
+        "로마서 10:17",
+        "고린도후서 7:1",
+        "요한일서 5:13",
+        "데살로니가전서 4:18",
+        "사도행전 17:11",
+        "베드로전서 1:23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "마가복음 2:2에서 예수님께서는 모여드는 사람들을 보시고 놀라운 결심을 하셨다. 그것은 하나님의 말씀을 선포하는 것이었다. 하나님께서는 우리를 보내시어 새로운 교리를 전하게 하신 것이 아니고 성경에 계시된 대로 그리스도를 전파하게 하신 것이다. 우리는 성경말씀을 전파해야 한다. 왜냐하면 하나님의 말씀은 지금은 물론이요 영원까지 지속되기 때문이다. 『{{q10}}』(이사야 40:8).\nA. 죄의 찔림은 하나님의 말씀의 전파를 통하여 온다(사도행전 2:14, 사도행전 2:37). 베드로의 오순절 강론에서 23절 중의 9절은 구약에서 인용한 것이다.\nB. 믿음은 하나님의 말씀을 들음에서 난다.\n『{{q11}}』(로마서 10:17).\nC. 정결케 되는 것은 하나님의 말씀에서 연유된다.\n『{{q12}}』(고린도후서 7:1). 이 약속은 하나님의 말씀이다.\nD. 확신은 하나님의 말씀에서 온다.\n『{{q13}}』(요한일서 5:13).\nE. 위로는 하나님의 말씀에서 온다.\n『{{q14}}』(데살로니가전서 4:18).\nF. 진리는 하나님의 말씀에서 연유된다.\n『{{q15}}』(사도행전 17:11).\nG. 거듭남은 하나님의 말씀에서 연유된다.\n『{{q16}}』(베드로전서 1:23).",
+          "evidence_start": 0,
+          "evidence_end": 604,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            241,
+            242
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죄의 찔림",
+        "믿음",
+        "정결",
+        "확신",
+        "위로",
+        "진리",
+        "거듭남"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 10/7점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 325,
+      "source_number": 325,
+      "question_id": "033-325",
+      "lesson_question_no": 5,
+      "question": "히브리서 4:12에서 우리는 무엇을 배울 수 있는가? (다섯 가지).",
+      "answer": "하나님의 말씀은 살아 있고, 능력이 있으며, 어떤 양날 칼보다 예리하고, 혼과 영 및 관절과 골수를 찔러 가르며, 마음의 생각과 의도를 판별한다.",
+      "explanation": "히브리서 4:12의 말씀 자체가 다섯 특징을 묘사한다.",
+      "section_id": "s2a",
+      "scripture_refs": [
+        "히브리서 4:12"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2a",
+          "evidence_text": "성경은 청종하는 자에게 확신을 주는 말씀이다. 『{{q01}}』(히브리서 4:12).",
+          "evidence_start": 0,
+          "evidence_end": 47,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            239
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "살아 있음",
+        "능력",
+        "예리",
+        "혼과 영",
+        "판별"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 2점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "히브리서 4:12",
+            "start": 0,
+            "end": 9,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 4,
+            "start_verse": 12,
+            "end_verse": 12
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 4:12",
+            "start": 0,
+            "end": 9,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 4,
+            "start_verse": 12,
+            "end_verse": 12
+          }
+        ]
+      }
+    },
+    {
+      "number": 326,
+      "source_number": 326,
+      "question_id": "033-326",
+      "lesson_question_no": 6,
+      "question": "마가복음 2:2에서 예수님께서 왜 하나님의 말씀을 하셨는지 2가지 이유를 들라.",
+      "answer": "모여든 사람들에게 하나님의 말씀을 선포하시려는 것이었으며, 하나님의 말씀은 영원히 지속되는 진리이기 때문이다.",
+      "explanation": "교재 3항 도입부에 따라 말씀을 선포하는 사명(새로운 교리를 꾸며내지 않음)과 말씀의 영원성을 답한다. 마가복음 2:2 자체는 예수님의 말씀 전파를 기록하고 두 이유를 직접 열거하지는 않는다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "마가복음 2:2",
+        "이사야 40:8"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "마가복음 2:2에서 예수님께서는 모여드는 사람들을 보시고 놀라운 결심을 하셨다. 그것은 하나님의 말씀을 선포하는 것이었다. 하나님께서는 우리를 보내시어 새로운 교리를 전하게 하신 것이 아니고 성경에 계시된 대로 그리스도를 전파하게 하신 것이다. 우리는 성경말씀을 전파해야 한다. 왜냐하면 하나님의 말씀은 지금은 물론이요 영원까지 지속되기 때문이다. 『{{q10}}』(이사야 40:8).\nA. 죄의 찔림은 하나님의 말씀의 전파를 통하여 온다(사도행전 2:14, 사도행전 2:37). 베드로의 오순절 강론에서 23절 중의 9절은 구약에서 인용한 것이다.\nB. 믿음은 하나님의 말씀을 들음에서 난다.\n『{{q11}}』(로마서 10:17).\nC. 정결케 되는 것은 하나님의 말씀에서 연유된다.\n『{{q12}}』(고린도후서 7:1). 이 약속은 하나님의 말씀이다.\nD. 확신은 하나님의 말씀에서 온다.\n『{{q13}}』(요한일서 5:13).\nE. 위로는 하나님의 말씀에서 온다.\n『{{q14}}』(데살로니가전서 4:18).\nF. 진리는 하나님의 말씀에서 연유된다.\n『{{q15}}』(사도행전 17:11).\nG. 거듭남은 하나님의 말씀에서 연유된다.\n『{{q16}}』(베드로전서 1:23).",
+          "evidence_start": 0,
+          "evidence_end": 604,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            241,
+            242
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "말씀 선포",
+        "영원"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 취지 각 5점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "마가복음 2:2",
+            "start": 0,
+            "end": 8,
+            "book": "마가복음",
+            "book_no": 41,
+            "chapter": 2,
+            "start_verse": 2,
+            "end_verse": 2
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마가복음 2:2",
+            "start": 58,
+            "end": 66,
+            "book": "마가복음",
+            "book_no": 41,
+            "chapter": 2,
+            "start_verse": 2,
+            "end_verse": 2
+          }
+        ]
+      }
+    },
+    {
+      "number": 327,
+      "source_number": 327,
+      "question_id": "033-327",
+      "lesson_question_no": 7,
+      "question": "사람들이 성경을 읽지 않는 7가지 이유를 들라.",
+      "answer": "진리에 무지함, 재(쓰레기)로 양육됨, 죄로 병들어 있음, 경박하고 가치 없는 생활, 세상의 다른 재미에 몰두함, 성경을 너무 달콤하고 감상적이라고 여김, 심판 등의 진리가 너무 쓰다고 여김.",
+      "explanation": "4항 A~G의 교재가 제시하는 비유적인 이유들이다. 모든 비독서자에 대한 진단으로 일반화하지 않는다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "이사야 44:20",
+        "요한계시록 10:8-10"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 진리에 대하여 무지하여 성경의 형성과 그 연유를 아는 지식이 없기 때문이다.\nB. 이미 재(쓰레기) 위에서 먹고 양육되었기 때문이다(이사야 44:20).\nC. 병들어 있기 때문이다. 죄의 병을 앓고 있는 사람은 하나님의 말씀을 먹고자 하는 욕망이 없다.\nD. 경박하고 가치없는 핵심 없는 생활을 영위하기 때문이다.\nE. 세상의 다른 재미로(사업, 운동, 공부등) 인하여 성경에 대한 흥미를 잃었기 때문이다.\nF. 성경은 너무 달콤하기 때문이다(요한계시록 10:8-10).\n성경은 입 안에 있는 꿀처럼 달콤하다. 혹자는 생각하기를 성경은 다만 환자나 늙은 사람이나 죽어가는 사람들만을 위한 것이지 활동적이고 건강한 사람에게는 너무나 달콤하고 감상적이라서 알맞지 않다고 생각한다.\nG. 성경은 너무나 쓰기 때문이다(요한계시록 10:8-10).\n그가 성경을 먹자 마자 그것은 그의 배에는 쓰게 되었다. 심판과 지옥과 죄의 진리는 너무나도 쓰다. 그래서 어떤 사람들은 성경 읽기를 두려워 한다.",
+          "evidence_start": 0,
+          "evidence_end": 499,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            242
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "무지",
+        "재",
+        "병",
+        "경박",
+        "세상 재미",
+        "달콤",
+        "씀"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "각 10/7점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 328,
+      "source_number": 328,
+      "question_id": "033-328",
+      "lesson_question_no": 8,
+      "question": "성경은 어떻게 읽어야 하는가?",
+      "answer": "사랑하는 마음, 경건한 마음, 기도하는 마음으로 읽고, 묵상하며 체계적으로 읽으며, 말씀을 준행할 각오로 매일 읽어야 한다.",
+      "explanation": "5항의 일곱 요점이다. 일부 성구만 골라 읽기보다는 전체 말씀을 체계적으로 읽으며 순종한다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "시편 119:11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 사랑하는 마음으로 읽으라.\n성경은 구세주의 말씀으로 내 안에 있다(시편 119:11).\nB. 경건한 마음으로 읽으라.\n성경은 전능하신 구세주이시며 심판자이신 하나님의 말씀이다.\nC. 기도하는 마음으로 읽으라.\n성경은 나의 마음과 생명에 주시는 하나님의 복음이다.\nD. 묵상하며 읽으라.\n옛날 이삭과 같이 말씀을 묵상하라.\nE. 체계적으로 읽으라.\n성경을 옳게 통독하라. 특정한 부분만을 선정하여 읽지 말라.\nF. ‘나는 내 아버지께서 성경을 통하여 내게 가르쳐 주신 것을 준행하겠다’는 각오로 읽으라.\nG. 매일 읽으라.\n주일날에만 읽지 말고 일상 생활을 통하여 꾸준히 한 부분씩 읽으라.",
+          "evidence_start": 0,
+          "evidence_end": 332,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            243
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "사랑",
+        "경건",
+        "기도",
+        "묵상",
+        "체계적",
+        "준행",
+        "매일"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "7개 각 10/7점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 329,
+      "source_number": 329,
+      "question_id": "033-329",
+      "lesson_question_no": 9,
+      "question": "예수님은 왜 하나님의 말씀을 전파했는지 7가지 이유를 들라.",
+      "answer": "죄의 찔림을 주고, 믿음을 일으키며, 정결케 하고, 확신을 주고, 위로하며, 진리를 알게 하고, 거듭남에 이르게 하기 때문이다.",
+      "explanation": "324번과 관련된 3항의 일곱 가지 목적을 다시 묻는 문항이다. 개별 성구의 역사적 상황과 교회 시대의 적용은 구분한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "마가복음 2:2",
+        "로마서 10:17",
+        "베드로전서 1:23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "마가복음 2:2에서 예수님께서는 모여드는 사람들을 보시고 놀라운 결심을 하셨다. 그것은 하나님의 말씀을 선포하는 것이었다. 하나님께서는 우리를 보내시어 새로운 교리를 전하게 하신 것이 아니고 성경에 계시된 대로 그리스도를 전파하게 하신 것이다. 우리는 성경말씀을 전파해야 한다. 왜냐하면 하나님의 말씀은 지금은 물론이요 영원까지 지속되기 때문이다. 『{{q10}}』(이사야 40:8).\nA. 죄의 찔림은 하나님의 말씀의 전파를 통하여 온다(사도행전 2:14, 사도행전 2:37). 베드로의 오순절 강론에서 23절 중의 9절은 구약에서 인용한 것이다.\nB. 믿음은 하나님의 말씀을 들음에서 난다.\n『{{q11}}』(로마서 10:17).\nC. 정결케 되는 것은 하나님의 말씀에서 연유된다.\n『{{q12}}』(고린도후서 7:1). 이 약속은 하나님의 말씀이다.\nD. 확신은 하나님의 말씀에서 온다.\n『{{q13}}』(요한일서 5:13).\nE. 위로는 하나님의 말씀에서 온다.\n『{{q14}}』(데살로니가전서 4:18).\nF. 진리는 하나님의 말씀에서 연유된다.\n『{{q15}}』(사도행전 17:11).\nG. 거듭남은 하나님의 말씀에서 연유된다.\n『{{q16}}』(베드로전서 1:23).",
+          "evidence_start": 0,
+          "evidence_end": 604,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            241,
+            242
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죄의 찔림",
+        "믿음",
+        "정결",
+        "확신",
+        "위로",
+        "진리",
+        "거듭남"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "7개 각 10/7점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 330,
+      "source_number": 330,
+      "question_id": "033-330",
+      "lesson_question_no": 10,
+      "question": "요한복음 12:48에서 얻는 깊은 의미는 무엇인가?",
+      "answer": "예수 그리스도를 거절하고 그분의 말씀을 받아들이지 않는 사람은 주께서 말씀하신 그 말로 마지막 날에 심판받는다.",
+      "explanation": "말씀을 거부하는 일이 얼마나 엄중한지를 보여 준다. 문맥상 그리스도를 거절하는 자의 심판에 관한 말씀으로 그리스도인의 구원 상실이나 성경 읽기의 행위로 구원받는다는 뜻이 아니다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "요한복음 12:48"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "성경이 당신 생활에 있어서 변함없는 인도자와 동반자가 되게 하라. 성경은 하나님의 말씀이다. 믿을 가치가 있다. 경건한 장을 읽을 때마다 깨달을 수 있게 해 달라고 성령님께 기도하라. 하나님의 말씀을 멸리하면 마지막 날에 심판을 받을 것이다(요한복음 12:48). 주님은 이 책을 지극히 신중히 여기라고 가르쳐 주시며 필요할 때는 지키고 하나님의 모든 계획을 담대히 선포하라고 나에게 명하셨다.",
+          "evidence_start": 0,
+          "evidence_end": 220,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            243,
+            244
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "거절",
+        "말씀",
+        "마지막 날",
+        "심판"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "말씀 거부 4점, 말씀을 기준으로 마지막 날 심판 6점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "요한복음 12:48",
+            "start": 0,
+            "end": 10,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 12,
+            "start_verse": 48,
+            "end_verse": 48
+          }
+        ],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 244,
+  "review_pages": [
+    244
+  ],
+  "notes": [
+    "238~244쪽 사진 전사. 첫 사진의 페이지 번호는 다음 페이지로부터 추정.",
+    "직접 성구 인용은 한킹2 엑셀 대조. 시편 119:105의 히브리어 소제목은 인용 범위에서 제외.",
+    "교재의 역사적 기록 기간, 번역 언어 수, 판매 및 최고(最古) 관련 진술은 원문 보존이며 현재 통계나 역사 사실의 별도 검증은 미실시.",
+    "324번과 329번은 유사한 질문이나 각각 원문 번호를 보존. 326번은 성구 자체가 두 이유를 직접 열거하지 않으므로 교재 도입부의 취지에 따라 답변.",
+    "식물(食物)은 식물(植物)이 아닌 음식의 의미.",
+    "공식 해답지 미대조 AI 초안. 앱 DB 및 실제 화면 검증 미완료."
+  ]
+}
