@@ -1,0 +1,1979 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-026",
+  "lesson_no": 26,
+  "category_id": 3,
+  "category": "성령",
+  "title": "성령님이 하시는 일",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "images": [
+      "26995.webp",
+      "26996.webp",
+      "26997.webp",
+      "26998.webp",
+      "26999.webp",
+      "27000.webp",
+      "27001.webp",
+      "27002.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "188",
+      "text": "성령님께서는 이 세상에서 뚜렷한 기능을 가지고 계시는 신성의 인격체이시다. 성경연구를 통하여 성령님은 아주 활동적임을 알 수 있다. 그 분의 활동은 우주와 이 세상에 사는 인간들에게 관련되어 있음을 보여주고 있다. 오순절 이래로 그 분은 성도들과 연관하여 여러 가지를 변화시키는 일을 하셨다. 구약시대에는 들어왔다 나갔다하는 사역을 하셨으나 오순절에 오셔서는 성도들 안에 내주하시며 예수 그리스도의 살아 있는 교회에 거하신다.\n『{{q01}}』(재판관기 6:34). 『{{q02}}』(사무엘상 16:14). 『{{q03}}』(재판관기 11:29). 『{{q04}}』(시편 51:11). 다윗의 이러한 기도는 오순절 이후에는 확실히 적절하지 못하다. 이는 성령님께서 이미 영원히 처소를 마련하셨기 때문이다. 요한복음 14:16에 있는 말씀과 같다. 『{{q05}}』",
+      "scripture_links": [
+        {
+          "display_text": "재판관기 6:34",
+          "start": 249,
+          "end": 258,
+          "book": "재판관기",
+          "book_no": 7,
+          "chapter": 6,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "사무엘상 16:14",
+          "start": 271,
+          "end": 281,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "재판관기 11:29",
+          "start": 294,
+          "end": 304,
+          "book": "재판관기",
+          "book_no": 7,
+          "chapter": 11,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "시편 51:11",
+          "start": 317,
+          "end": 325,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 51,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "요한복음 14:16",
+          "start": 395,
+          "end": 405,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "1. 창조와 관련하여",
+      "pages": "188-189",
+      "text": "성령님께서는 창조에 참여하셨다. 『{{q06}}』(창세기 1:2, 참조—욥기 26:13-14; 시편 104:30; 욥기 33:4). 『{{q07}}』(시편 33:6, 여기에서 성령님은 하나님의 호흡이 된 것이다).",
+      "scripture_links": [
+        {
+          "display_text": "창세기 1:2",
+          "start": 28,
+          "end": 35,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "욥기 26:13-14",
+          "start": 40,
+          "end": 51,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 26,
+          "start_verse": 13,
+          "end_verse": 14
+        },
+        {
+          "display_text": "시편 104:30",
+          "start": 53,
+          "end": 62,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 104,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "욥기 33:4",
+          "start": 64,
+          "end": 71,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 33,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "시편 33:6",
+          "start": 84,
+          "end": 91,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 33,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 우주의 보존에 관련하여",
+      "pages": "189",
+      "text": "『{{q08}}』(이사야 40:8). 성령께서는 창조하시며 보존하시고 또 뜻에 따라 파괴도 하신다.\n『{{q09}}』(시편 104:30-31). 하나님의 말씀과 성령의 권능에 의하여 세상은 새롭게 변모된다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 40:8",
+          "start": 10,
+          "end": 18,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 40,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "시편 104:30-31",
+          "start": 66,
+          "end": 78,
+          "book": "시편",
+          "book_no": 19,
+          "chapter": 104,
+          "start_verse": 30,
+          "end_verse": 31
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 불신자와 관련하여",
+      "pages": "189",
+      "text": "『{{q10}}』(요한복음 16:8). 그 분은 세상에 죄를 깨우쳐 주실 것이다. 왜냐하면 세상이 예수 그리스도를 믿지 않기 때문이다. 그리스도는 완전히 의로우시기에 그 분은 세상에 의를 깨우쳐 주실 것이며, 그리스도께서 이미 심판(갈보리)을 받으셨으므로 그 분은 세상에 심판을 깨우쳐 주실 것이다. 그리스도와 갈보리의 끊임없는 증거가 되는 것은 성령님께서 하시는 일이시다. 성령님께서 이 증거의 사역을 성도의 간증을 통해서만 하지 않으시고 다양하게 하시는 것은 자신이 하나님의 말씀을 통하여 인간의 양심 위에서 역사하시기 때문이다.",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 16:8",
+          "start": 10,
+          "end": 19,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 8,
+          "end_verse": 8
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 성경과 관련하여",
+      "pages": "189-190",
+      "text": "성령님께서는 성경의 저자이시다.\n『{{q11}}』(베드로후서 1:20-21). 성령님은 또한 우리를 위한 성경의 해석자도 되신다(요한복음 16:14). 『{{q12}}』(요한복음 14:26).\n오! 얼마나 신실하게 성령님께서는 나의 생활 속에서 필요할 때마다 성경 구절을 생각나게 해 주셨는지! 특별히 어려운 질문을 받고 답변할 때는 더더구나 그렇게 도와주셨다.",
+      "scripture_links": [
+        {
+          "display_text": "베드로후서 1:20-21",
+          "start": 28,
+          "end": 41,
+          "book": "베드로후서",
+          "book_no": 61,
+          "chapter": 1,
+          "start_verse": 20,
+          "end_verse": 21
+        },
+        {
+          "display_text": "요한복음 16:14",
+          "start": 72,
+          "end": 82,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 14:26",
+          "start": 95,
+          "end": 105,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 예수 그리스도와 관련하여",
+      "pages": "190",
+      "text": "A. 예수님께서는 성령으로 잉태하셔서 실제로 성령으로 탄생하셨다(누가복음 1:35).\nB. 예수님께서는 침례를 받으신 후 마귀의 시험을 받으시려고 성령님께 이끌리어 광야로 나가셨다(마태복음 4:1).\nC. 예수님께서는 선한 일을 위하여 성령으로 기름부음을 받으셨다(사도행전 10:38).\nD. 예수님께서는 성령의 능력으로 십자가에 못 박히셨다(히브리서 9:14).\nE. 예수님께서는 성령의 능력으로 무덤에서 부활하셨다(로마서 8:11).\nF. 예수님께서는 제자들과 교회에게 성령을 통하여 교시를 주셨다(사도행전 1:2).\nG. 예수님께서는 성도들에게 성령을 주셨다(사도행전 2:33).",
+      "scripture_links": [
+        {
+          "display_text": "누가복음 1:35",
+          "start": 36,
+          "end": 45,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 1,
+          "start_verse": 35,
+          "end_verse": 35
+        },
+        {
+          "display_text": "마태복음 4:1",
+          "start": 101,
+          "end": 109,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 4,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "사도행전 10:38",
+          "start": 148,
+          "end": 158,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 10,
+          "start_verse": 38,
+          "end_verse": 38
+        },
+        {
+          "display_text": "히브리서 9:14",
+          "start": 192,
+          "end": 201,
+          "book": "히브리서",
+          "book_no": 58,
+          "chapter": 9,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "로마서 8:11",
+          "start": 234,
+          "end": 242,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "사도행전 1:2",
+          "start": 281,
+          "end": 289,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 1,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "사도행전 2:33",
+          "start": 316,
+          "end": 325,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 2,
+          "start_verse": 33,
+          "end_verse": 33
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 성도와 관련하여",
+      "pages": "190-194",
+      "text": "A. 성도들에게 아들 자격을 보증하시고 아들로 삼으셨다(로마서 8:16-17; 갈라디아서 4:6).\nB. 성도를 약속과 미래의 영광의 보증으로 인치셨다(고린도후서 1:22; 에베소서 1:13-14).\nC. 자신으로 성도들을 채우시고 승리의 삶을 주신다(사도행전 1:4-8; 에베소서 5:18).\nD. 성도들을 거룩한 곳으로 따로 떼어 놓아 성결하게 하신다(데살로니가후서 2:13; 베드로전서 1:2).\nE. 항상 성도들과 함께 하신다(요한복음 14:16).\nF. 하나님의 말씀을 택하여 성도를 가르친다(요한복음 14:26; 고린도전서 2:13).\nG. 우리가 믿음으로 배운 것을 생각나게 하신다(요한복음 14:26).\nH. 구세주에 관하여 우리에게 증거하시며 끊임없이 주님을 계시하신다(요한복음 15:26).\nI. 성도들을 모든 진리 가운데로 인도하신다(요한복음 16:13).\nJ. 우리의 몸을 취하고 또 우리의 몸을 통하여 그리스도께 영광을 돌리게 하신다(요한복음 16:14).\nK. 그는 그리스도의 것 즉, 영적인 것으로 우리에게 나타내신다(요한복음 16:14).\nL. 우리가 약할 때에 우리에게 능력을 주셔서 하나님께 복종하게 하며 우리를 강건하게 해 주신다(에스겔 36:27).\nM. 죄에 무관한 진리에 순종하는 능력을 성도들에게 주신다(베드로전서 1:22).\nN. 그 분은 죄와 사망의 법에서 성도를 해방시키는 자유를 주신다(로마서 8:2).\nO. 연약한 성도를 택하신 자기 안에서 의의 법을 이루신다(로마서 8:3-4).\nP. 성도들에게 능력을 주셔서 육신을 이기게 하심으로 하나님을 기쁘시게 하신다(로마서 8장).\nQ. 우리의 죽을 몸을 살리신다(로마서 8:11).\nR. 몸의 행실을 극기(克己)하는 힘을 주신다(로마서 8:13).\nS. 성도들로 하여금 하나님의 뜻 안에서 기도할 수 있도록 기도 생활을 인도하신다(로마서 8:26-27).\nT. 성도들에게 육체의 무서운 욕심에 대하여 승리하게 해 주신다(갈라디아서 5:16-17).\nU. 율법의 지배하에서 끌어내어 그리스도 안에 있는 해방으로 인도하신다(갈라디아서 5:18).\nV. 그 분은 우리로 하여금 성령의 열매를 맺게 하시는 유일한 분이시다(갈라디아서 5:22-23).\nW. 우리를 성령으로 인도하사 경건한 행실이 있게 하신다(갈라디아서 5:25).\nX. 그 분은 우리로 하여금 하나님 아버지를 기쁘시게 해 드리지 못하는 것들을 다 버리도록 해 주신다(에베소서 4:30-32).\nY. 사탄을 대항하여 기치(旗幟)를 듦으로써 사탄이 패하여 도망가게 만드신다(야고보서 4:7; 이사야 59:19).\nZ. 그 분은 주 안에서 의뢰하는 영혼들을 쉬게 하신다(이사야 63:14).\nA'. 예수 그리스도를 우리의 생활 가운데 주인(주인과 왕)이 되게 하신다(고린도전서 12:3).\nB'. 하나님의 자녀에게 자유함을 주신다(Freedom & Liberty)(고린도후서 3:17).\nC'. 하나님의 자녀에게 하나님의 사랑을 주신다(로마서 5:5; 골로새서 1:4, 골로새서 1:8).\nD'. 성도들에게 충만한 기쁨과 온전한 행복과 만족을 주신다(사도행전 13:52).\nE'. 영적 능력으로써 속 사람을 강건케 하신다(저항할 능력)(에베소서 3:16).\nF'. 하나님의 자녀들에게 의와 평강과 희락을 주신다(로마서 14:17, 로마서 15:13).\nG'. 하나님의 깊은 것을 보여 주시고 깨닫게 해 주시고 적용하게 해 주신다(고린도전서 2:9-14).\nH'. 우리에게 권능을 주셔서 다른 사람에게 진리를 전하게 하신다(사도행전 1:8; 고린도전서 2:1-4; 데살로니가전서 1:5).\nI'. 하나님 한 분을 경배하고 찬양하게 하신다(요한복음 4:23-24; 빌립보서 3:3).\nJ'. 그 분은 위로해 주신다(성령의 위로로 진행하여)(사도행전 9:31).\nK'. 그리스도 안에서 필요한 사람을 부르셔서 사역을 지도하신다(사도행전 8:27-29, 사도행전 13:2-4).\nL'. 성도의 생활과 소임을 자상하게 인도하신다(마태복음 4:1; 로마서 8:14; 사도행전 10장).\nM'. 하늘에 계신 아버지께로 참다운 접근을 하게 하신다(에베소서 2:18).\nN'. 그리스도 안에서 우리의 구속권과 소유권을 알게 하신다(고린도전서 2:12).",
+      "scripture_links": [
+        {
+          "display_text": "로마서 8:16-17",
+          "start": 31,
+          "end": 42,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 16,
+          "end_verse": 17
+        },
+        {
+          "display_text": "갈라디아서 4:6",
+          "start": 44,
+          "end": 53,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 4,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "고린도후서 1:22",
+          "start": 85,
+          "end": 95,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 1,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "에베소서 1:13-14",
+          "start": 97,
+          "end": 109,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 1,
+          "start_verse": 13,
+          "end_verse": 14
+        },
+        {
+          "display_text": "사도행전 1:4-8",
+          "start": 141,
+          "end": 151,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 1,
+          "start_verse": 4,
+          "end_verse": 8
+        },
+        {
+          "display_text": "에베소서 5:18",
+          "start": 153,
+          "end": 162,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 5,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "데살로니가후서 2:13",
+          "start": 199,
+          "end": 211,
+          "book": "데살로니가후서",
+          "book_no": 53,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "베드로전서 1:2",
+          "start": 213,
+          "end": 222,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "요한복음 14:16",
+          "start": 243,
+          "end": 253,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "요한복음 14:26",
+          "start": 281,
+          "end": 291,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "고린도전서 2:13",
+          "start": 293,
+          "end": 303,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 14:26",
+          "start": 333,
+          "end": 343,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 15:26",
+          "start": 384,
+          "end": 394,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 15,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 16:13",
+          "start": 422,
+          "end": 432,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "요한복음 16:14",
+          "start": 480,
+          "end": 490,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "요한복음 16:14",
+          "start": 529,
+          "end": 539,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 16,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "에스겔 36:27",
+          "start": 596,
+          "end": 605,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 36,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "베드로전서 1:22",
+          "start": 641,
+          "end": 651,
+          "book": "베드로전서",
+          "book_no": 60,
+          "chapter": 1,
+          "start_verse": 22,
+          "end_verse": 22
+        },
+        {
+          "display_text": "로마서 8:2",
+          "start": 691,
+          "end": 698,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "로마서 8:3-4",
+          "start": 734,
+          "end": 743,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 3,
+          "end_verse": 4
+        },
+        {
+          "display_text": "로마서 8장",
+          "start": 790,
+          "end": 796,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 1,
+          "end_verse": 39
+        },
+        {
+          "display_text": "로마서 8:11",
+          "start": 817,
+          "end": 825,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "로마서 8:13",
+          "start": 854,
+          "end": 862,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "로마서 8:26-27",
+          "start": 911,
+          "end": 922,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 26,
+          "end_verse": 27
+        },
+        {
+          "display_text": "갈라디아서 5:16-17",
+          "start": 961,
+          "end": 974,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 16,
+          "end_verse": 17
+        },
+        {
+          "display_text": "갈라디아서 5:18",
+          "start": 1017,
+          "end": 1027,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "갈라디아서 5:22-23",
+          "start": 1070,
+          "end": 1083,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 22,
+          "end_verse": 23
+        },
+        {
+          "display_text": "갈라디아서 5:25",
+          "start": 1118,
+          "end": 1128,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 25,
+          "end_verse": 25
+        },
+        {
+          "display_text": "에베소서 4:30-32",
+          "start": 1188,
+          "end": 1200,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 4,
+          "start_verse": 30,
+          "end_verse": 32
+        },
+        {
+          "display_text": "야고보서 4:7",
+          "start": 1246,
+          "end": 1254,
+          "book": "야고보서",
+          "book_no": 59,
+          "chapter": 4,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "이사야 59:19",
+          "start": 1256,
+          "end": 1265,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 59,
+          "start_verse": 19,
+          "end_verse": 19
+        },
+        {
+          "display_text": "이사야 63:14",
+          "start": 1299,
+          "end": 1308,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 63,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "고린도전서 12:3",
+          "start": 1353,
+          "end": 1363,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 12,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "고린도후서 3:17",
+          "start": 1408,
+          "end": 1418,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 3,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "로마서 5:5",
+          "start": 1448,
+          "end": 1455,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 5,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "골로새서 1:4",
+          "start": 1457,
+          "end": 1465,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 1,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "골로새서 1:8",
+          "start": 1467,
+          "end": 1475,
+          "book": "골로새서",
+          "book_no": 51,
+          "chapter": 1,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "사도행전 13:52",
+          "start": 1512,
+          "end": 1522,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 13,
+          "start_verse": 52,
+          "end_verse": 52
+        },
+        {
+          "display_text": "에베소서 3:16",
+          "start": 1560,
+          "end": 1569,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 3,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "로마서 14:17",
+          "start": 1602,
+          "end": 1611,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 14,
+          "start_verse": 17,
+          "end_verse": 17
+        },
+        {
+          "display_text": "로마서 15:13",
+          "start": 1613,
+          "end": 1622,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 15,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "고린도전서 2:9-14",
+          "start": 1668,
+          "end": 1680,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 9,
+          "end_verse": 14
+        },
+        {
+          "display_text": "사도행전 1:8",
+          "start": 1720,
+          "end": 1728,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 1,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "고린도전서 2:1-4",
+          "start": 1730,
+          "end": 1741,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 1,
+          "end_verse": 4
+        },
+        {
+          "display_text": "데살로니가전서 1:5",
+          "start": 1743,
+          "end": 1754,
+          "book": "데살로니가전서",
+          "book_no": 52,
+          "chapter": 1,
+          "start_verse": 5,
+          "end_verse": 5
+        },
+        {
+          "display_text": "요한복음 4:23-24",
+          "start": 1784,
+          "end": 1796,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 4,
+          "start_verse": 23,
+          "end_verse": 24
+        },
+        {
+          "display_text": "빌립보서 3:3",
+          "start": 1798,
+          "end": 1806,
+          "book": "빌립보서",
+          "book_no": 50,
+          "chapter": 3,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "사도행전 9:31",
+          "start": 1840,
+          "end": 1849,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 9,
+          "start_verse": 31,
+          "end_verse": 31
+        },
+        {
+          "display_text": "사도행전 8:27-29",
+          "start": 1888,
+          "end": 1900,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 8,
+          "start_verse": 27,
+          "end_verse": 29
+        },
+        {
+          "display_text": "사도행전 13:2-4",
+          "start": 1902,
+          "end": 1913,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 13,
+          "start_verse": 2,
+          "end_verse": 4
+        },
+        {
+          "display_text": "마태복음 4:1",
+          "start": 1943,
+          "end": 1951,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 4,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "로마서 8:14",
+          "start": 1953,
+          "end": 1961,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 8,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "사도행전 10장",
+          "start": 1963,
+          "end": 1971,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 10,
+          "start_verse": 1,
+          "end_verse": 48
+        },
+        {
+          "display_text": "에베소서 2:18",
+          "start": 2006,
+          "end": 2015,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 2,
+          "start_verse": 18,
+          "end_verse": 18
+        },
+        {
+          "display_text": "고린도전서 2:12",
+          "start": 2052,
+          "end": 2062,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 2,
+          "start_verse": 12,
+          "end_verse": 12
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 성령께서 하시는 기타 사역",
+      "pages": "194",
+      "text": "A. 창세기 6:3에서 그는 인간과 겨루어 그들을 죄에서 의로 돌이키시려고 시도하셨다.\nB. 그는 인간을 계몽시켜 총명을 주셨다(욥기 32:8).\nC. 인간에게 재주를 부여하셨다. 『{{q13}}』(출애굽기 31:2-5).\nD. 사람들에게 나팔(트럼펫)을 부는 것과 같은 평범한 일을 하도록 도와주신다(재판관기 6:34, 기드온).\nE. 삼손에게 육체적인 힘을 주셨다(재판관기 14:6).\n이상 열거한 것은 완전할 수 없다. 성령님이 하시는 일은 너무나 광범위하고 다양하기 때문이다.",
+      "scripture_links": [
+        {
+          "display_text": "창세기 6:3",
+          "start": 3,
+          "end": 10,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 6,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "욥기 32:8",
+          "start": 72,
+          "end": 79,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 32,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "출애굽기 31:2-5",
+          "start": 111,
+          "end": 122,
+          "book": "출애굽기",
+          "book_no": 2,
+          "chapter": 31,
+          "start_verse": 2,
+          "end_verse": 5
+        },
+        {
+          "display_text": "재판관기 6:34",
+          "start": 169,
+          "end": 178,
+          "book": "재판관기",
+          "book_no": 7,
+          "chapter": 6,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "재판관기 14:6",
+          "start": 206,
+          "end": 215,
+          "book": "재판관기",
+          "book_no": 7,
+          "chapter": 14,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "194",
+      "text": "영으로 회생케 하시는 신실하신 사역으로 인하여 주님을 찬양하자(요한복음 3장). 또 우리에게 은혜로 주신 은사로 인하여 주님을 찬양하자(고린도전서 12:7-11).",
+      "scripture_links": [
+        {
+          "display_text": "요한복음 3장",
+          "start": 35,
+          "end": 42,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 3,
+          "start_verse": 1,
+          "end_verse": 36
+        },
+        {
+          "display_text": "고린도전서 12:7-11",
+          "start": 76,
+          "end": 89,
+          "book": "고린도전서",
+          "book_no": 46,
+          "chapter": 12,
+          "start_verse": 7,
+          "end_verse": 11
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "재판관기",
+      "book_no": 7,
+      "chapter": 6,
+      "verse": 34,
+      "end_verse": 34,
+      "scope": "partial",
+      "source_quote": "주의 영이 기드온에게 임하시어",
+      "textbook_quote": "주의 영이 기드온에게 임하시니",
+      "hkjv2_quote": "{주}의 [영]이 기드온에게 임하시어",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          4,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "사무엘상",
+      "book_no": 9,
+      "chapter": 16,
+      "verse": 14,
+      "end_verse": 14,
+      "scope": "partial",
+      "source_quote": "주의 영이 사울에게서 떠나고",
+      "textbook_quote": "주의 영이 사울에게서 떠나고",
+      "hkjv2_quote": "{주}의 [영]이 사울에게서 떠나고",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          2,
+          21
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "재판관기",
+      "book_no": 7,
+      "chapter": 11,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "partial",
+      "source_quote": "주의 영이 입다에게 임하시니",
+      "textbook_quote": "그러나 주의 영이 입다에게 임하시니",
+      "hkjv2_quote": "{주}의 [영]이 입다에게 임하시니",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          5,
+          24
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 51,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "주의 면전에서 나를 내어쫓지 마시고 주의 거룩한 영을 내게서 거두어 가지 마소서.",
+      "textbook_quote": "주의 임재에서 나를 쫓아내지 마시고 주의 성령을 내게서 거두어 가지 마소서",
+      "hkjv2_quote": "주의 면전에서 나를 내어쫓지 마시고 주의 거룩한 영을 내게서 거두어 가지 마소서.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 16,
+      "end_verse": 16,
+      "scope": "partial",
+      "source_quote": "위로자를 너희에게 주시리니 그가 너희와 함께 영원히 거하시리라.",
+      "textbook_quote": "위로자를 너희에게 주시리니 그가 너희와 함께 영원히 거하시리라.",
+      "hkjv2_quote": "[위로자]를 너희에게 주시리니 그가 너희와 함께 영원히 거하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          29,
+          66
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "창세기",
+      "book_no": 1,
+      "chapter": 1,
+      "verse": 2,
+      "end_verse": 2,
+      "scope": "full",
+      "source_quote": "땅은 형체가 없고 공허하며 어두움이 깊음의 표면에 있으며 하나님의 영은 물들의 표면에서 거니시더라.",
+      "textbook_quote": "땅은 형체가 없었고 공허하였으며 어두움이 깊음의 표면에 있었으며 하나님의 성령이 물의 표면에서 거니셨더라",
+      "hkjv2_quote": "땅은 형체가 없고 공허하며 어두움이 깊음의 표면에 있으며 [하나님]의 [영]은 물들의 표면에서 거니시더라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          59
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q07",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 33,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "full",
+      "source_quote": "주의 말씀에 의하여 하늘들이 지음을 받았으며 그것들의 모든 군상도 그의 입김으로 되었도다.",
+      "textbook_quote": "주의 말씀에 의하여 하늘이 지음을 받았으며 하늘의 모든 일월성신도 그의 입김으로 되었느니라",
+      "hkjv2_quote": "{주}의 말씀에 의하여 하늘들이 지음을 받았으며 그것들의 모든 군상도 그의 입김으로 되었도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          52
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q08",
+      "book": "이사야",
+      "book_no": 23,
+      "chapter": 40,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "full",
+      "source_quote": "풀은 마르고 꽃은 시드나 우리 하나님의 말씀은 영원히 서리라.",
+      "textbook_quote": "풀은 마르고 꽃은 시드나 우리 하나님의 말씀은 영원히 서리라 하라",
+      "hkjv2_quote": "풀은 마르고 꽃은 시드나 우리 [하나님]의 말씀은 영원히 서리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          36
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q09",
+      "book": "시편",
+      "book_no": 19,
+      "chapter": 104,
+      "verse": 30,
+      "end_verse": 31,
+      "scope": "partial",
+      "source_quote": "주께서 주의 영을 보내시어 그들이 창조되었으니…주께서 지면을 새롭게 하시나이다. 주의 영광은 영원토록 지속되리니 주께서 자기의 작품들을 기뻐하시리로다.",
+      "textbook_quote": "주께서는 주의 영을 보내어 그들이 창조되었으니 자기가 하신 일로 인하여 기뻐하시리라",
+      "hkjv2_quote": "주께서 주의 영을 보내시어 그들이 창조되었으니…주께서 지면을 새롭게 하시나이다. 주의 영광은 영원토록 지속되리니 {주}께서 자기의 작품들을 기뻐하시리로다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          25
+        ],
+        [
+          26,
+          86
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q10",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 16,
+      "verse": 8,
+      "end_verse": 8,
+      "scope": "full",
+      "source_quote": "그분이 오시면 죄에 대하여, 의에 대하여, 심판에 대하여 세상을 책망하시리라.",
+      "textbook_quote": "그 분이 오시면 죄에 대하여, 의에 대하여, 심판에 대하여 세상을 책망하시리라",
+      "hkjv2_quote": "그분이 오시면 죄에 대하여, 의에 대하여, 심판에 대하여 세상을 책망하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          43
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q11",
+      "book": "베드로후서",
+      "book_no": 61,
+      "chapter": 1,
+      "verse": 20,
+      "end_verse": 21,
+      "scope": "full",
+      "source_quote": "먼저 이것을 알지니, 성경의 어떤 예언도 사사로운 해석에서 나온 것이 아니니, 예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라.",
+      "textbook_quote": "먼저 이것을 알지니 성경의 어떤 예언도 사사로운 해석이 되어서는 안 되나니 예언은 언제나 사람의 뜻에서 나온 것이 아니요 오직 하나님의 거룩한 사람들이 성령으로 감동을 받아 말한 것이니라",
+      "hkjv2_quote": "먼저 이것을 알지니, 성경의 어떤 예언도 사사로운 해석에서 나온 것이 아니니, 예언은 예전에 사람의 뜻에서 나온 것이 아니요 오직 하나님의 *거룩한 사람들이* [성령]으로 감동을 받아 말한 것이니라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          111
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q12",
+      "book": "요한복음",
+      "book_no": 43,
+      "chapter": 14,
+      "verse": 26,
+      "end_verse": 26,
+      "scope": "full",
+      "source_quote": "그러나 위로자이신 성령을 아버지께서 내 이름으로 보내시리니, 그가 너희에게 모든 것들을 가르치시며 또 내가 너희에게 말한 모든 것들을 기억나게 하시리라.",
+      "textbook_quote": "그러나 위로자이신 성령을 아버지께서 내 이름으로 보내시리니, 그가 너희에게 모든 것을 가르치시며 또 내가 너희에게 말한 모든 것을 생각나게 하시리라",
+      "hkjv2_quote": "그러나 [위로자]이신 [성령]을 [아버지]께서 내 이름으로 보내시리니, 그가 너희에게 모든 것들을 가르치시며 또 내가 너희에게 말한 모든 것들을 기억나게 하시리라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          91
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q13",
+      "book": "출애굽기",
+      "book_no": 2,
+      "chapter": 31,
+      "verse": 2,
+      "end_verse": 3,
+      "scope": "full",
+      "source_quote": "\"보라, 내가 유다 지파 훌의 손자요, 우리의 아들인 브살르엘을 지명하여 불렀노라. 내가 그를 하나님의 영으로 충만케 하여 지혜와 명철과 지식과 여러 가지 기술로써",
+      "textbook_quote": "보라, 내가 유다 지파의 훌의 손자요 우리의 아들인 브사렐을 지명하여 불러서 하나님의 영으로 충만케하여 지혜와 명철과 지식과 기술로써",
+      "hkjv2_quote": "\"보라, 내가 유다 지파 훌의 손자요, 우리의 아들인 브살르엘을 지명하여 불렀노라. 내가 그를 [하나님]의 영으로 충만케 하여 지혜와 명철과 지식과 여러 가지 기술로써",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          93
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 251,
+      "source_number": 241,
+      "question_id": "026-251",
+      "lesson_question_no": 1,
+      "question": "오늘날 시편 51:11의 하반부에 있는 기도가 우리에게 적합한가?",
+      "answer": "아니다. 다윗이 살던 구약 시대와 달리 교회 시대의 거듭난 성도에게 성령님은 영원히 내주하신다.",
+      "explanation": "시편 51:11은 성령을 거두지 말아 달라는 다윗의 기도이다. 요한복음 14:16은 성령의 영원한 내주를 약속한다.",
+      "section_id": "intro",
+      "scripture_refs": [
+        "시편 51:11",
+        "요한복음 14:16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "성령님께서는 이 세상에서 뚜렷한 기능을 가지고 계시는 신성의 인격체이시다. 성경연구를 통하여 성령님은 아주 활동적임을 알 수 있다. 그 분의 활동은 우주와 이 세상에 사는 인간들에게 관련되어 있음을 보여주고 있다. 오순절 이래로 그 분은 성도들과 연관하여 여러 가지를 변화시키는 일을 하셨다. 구약시대에는 들어왔다 나갔다하는 사역을 하셨으나 오순절에 오셔서는 성도들 안에 내주하시며 예수 그리스도의 살아 있는 교회에 거하신다.\n『{{q01}}』(재판관기 6:34). 『{{q02}}』(사무엘상 16:14). 『{{q03}}』(재판관기 11:29). 『{{q04}}』(시편 51:11). 다윗의 이러한 기도는 오순절 이후에는 확실히 적절하지 못하다. 이는 성령님께서 이미 영원히 처소를 마련하셨기 때문이다. 요한복음 14:16에 있는 말씀과 같다. 『{{q05}}』",
+          "evidence_start": 0,
+          "evidence_end": 427,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            188
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "구약",
+        "오순절",
+        "영원한 내주",
+        "성령을 거두지 않음"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "결론 3점, 시대 구분 3점, 영원한 내주 근거 4점."
+      },
+      "scripture_links": {
+        "question": [
+          {
+            "display_text": "시편 51:11",
+            "start": 4,
+            "end": 12,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 51,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "시편 51:11",
+            "start": 0,
+            "end": 8,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 51,
+            "start_verse": 11,
+            "end_verse": 11
+          },
+          {
+            "display_text": "요한복음 14:16",
+            "start": 35,
+            "end": 45,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 14,
+            "start_verse": 16,
+            "end_verse": 16
+          }
+        ]
+      }
+    },
+    {
+      "number": 252,
+      "source_number": 242,
+      "question_id": "026-252",
+      "lesson_question_no": 2,
+      "question": "성령님께서 창조에 동참하셨다는 2개의 성경구절을 들라.",
+      "answer": "창세기 1:2, 욥기 33:4.",
+      "explanation": "다른 근거로 욥기 26:13, 시편 104:30, 시편 33:6도 교재에 제시된다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "창세기 1:2",
+        "욥기 33:4",
+        "욥기 26:13",
+        "시편 104:30",
+        "시편 33:6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "성령님께서는 창조에 참여하셨다. 『{{q06}}』(창세기 1:2, 참조—욥기 26:13-14; 시편 104:30; 욥기 33:4). 『{{q07}}』(시편 33:6, 여기에서 성령님은 하나님의 호흡이 된 것이다).",
+          "evidence_start": 0,
+          "evidence_end": 119,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            188,
+            189
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "창세기 1:2",
+        "욥기 33:4",
+        "욥기 26:13",
+        "시편 104:30",
+        "시편 33:6"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "유효한 성구 2개 각 5점. 원문 21개 표기는 본문에 제시된 성구 수와 맞지 않아 2개로 잠정 정정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "창세기 1:2",
+            "start": 0,
+            "end": 7,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 1,
+            "start_verse": 2,
+            "end_verse": 2
+          },
+          {
+            "display_text": "욥기 33:4",
+            "start": 9,
+            "end": 16,
+            "book": "욥기",
+            "book_no": 18,
+            "chapter": 33,
+            "start_verse": 4,
+            "end_verse": 4
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "욥기 26:13",
+            "start": 7,
+            "end": 15,
+            "book": "욥기",
+            "book_no": 18,
+            "chapter": 26,
+            "start_verse": 13,
+            "end_verse": 13
+          },
+          {
+            "display_text": "시편 104:30",
+            "start": 17,
+            "end": 26,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 104,
+            "start_verse": 30,
+            "end_verse": 30
+          },
+          {
+            "display_text": "시편 33:6",
+            "start": 28,
+            "end": 35,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 33,
+            "start_verse": 6,
+            "end_verse": 6
+          }
+        ]
+      },
+      "source_question": "성령님께서 창조에 동참하셨다는 21개의 성경구절을 들라."
+    },
+    {
+      "number": 253,
+      "source_number": 243,
+      "question_id": "026-253",
+      "lesson_question_no": 3,
+      "question": "성령께서 우주를 새롭게 하시고 보존하신다는 것을 가르쳐 준 성경구절은 무엇인가?",
+      "answer": "시편 104:30.",
+      "explanation": "주께서 주의 영을 보내어 피조물을 창조하시고 지면을 새롭게 하신다고 기록되어 있다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "시편 104:30",
+        "이사야 40:8"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "『{{q08}}』(이사야 40:8). 성령께서는 창조하시며 보존하시고 또 뜻에 따라 파괴도 하신다.\n『{{q09}}』(시편 104:30-31). 하나님의 말씀과 성령의 권능에 의하여 세상은 새롭게 변모된다.",
+          "evidence_start": 0,
+          "evidence_end": 115,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            189
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "시편 104:30",
+        "주의 영",
+        "지면을 새롭게"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "시편 104:30 또는 해당 본문 내용 10점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "시편 104:30",
+            "start": 0,
+            "end": 9,
+            "book": "시편",
+            "book_no": 19,
+            "chapter": 104,
+            "start_verse": 30,
+            "end_verse": 30
+          }
+        ],
+        "explanation": []
+      }
+    },
+    {
+      "number": 254,
+      "source_number": 244,
+      "question_id": "026-254",
+      "lesson_question_no": 4,
+      "question": "성령께서 세상을 정죄하신 3가지 것은 무엇인가?",
+      "answer": "죄, 의, 심판.",
+      "explanation": "요한복음 16:8-11에서 죄는 그들이 그리스도를 믿지 않기 때문이며, 의는 그리스도께서 아버지께 가시기 때문이고, 심판은 이 세상의 통치자가 심판을 받기 때문이라고 설명한다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "요한복음 16:8-11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "『{{q10}}』(요한복음 16:8). 그 분은 세상에 죄를 깨우쳐 주실 것이다. 왜냐하면 세상이 예수 그리스도를 믿지 않기 때문이다. 그리스도는 완전히 의로우시기에 그 분은 세상에 의를 깨우쳐 주실 것이며, 그리스도께서 이미 심판(갈보리)을 받으셨으므로 그 분은 세상에 심판을 깨우쳐 주실 것이다. 그리스도와 갈보리의 끊임없는 증거가 되는 것은 성령님께서 하시는 일이시다. 성령님께서 이 증거의 사역을 성도의 간증을 통해서만 하지 않으시고 다양하게 하시는 것은 자신이 하나님의 말씀을 통하여 인간의 양심 위에서 역사하시기 때문이다.",
+          "evidence_start": 0,
+          "evidence_end": 298,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            189
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죄",
+        "의",
+        "심판"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "세 항목 각각 1/3의 점수."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한복음 16:8-11",
+            "start": 0,
+            "end": 12,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 16,
+            "start_verse": 8,
+            "end_verse": 11
+          }
+        ]
+      }
+    },
+    {
+      "number": 255,
+      "source_number": 245,
+      "question_id": "026-255",
+      "lesson_question_no": 5,
+      "question": "성경과 관련하여 행하신 성령의 2가지 사역을 들라.",
+      "answer": "성경의 저자이시며 성경의 해석자이시다.",
+      "explanation": "베드로후서 1:20-21은 성경 기록의 영감을, 요한복음 14:26은 가르치시고 기억나게 하시는 사역을 보여 준다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "베드로후서 1:20-21",
+        "요한복음 14:26",
+        "요한복음 16:14"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "성령님께서는 성경의 저자이시다.\n『{{q11}}』(베드로후서 1:20-21). 성령님은 또한 우리를 위한 성경의 해석자도 되신다(요한복음 16:14). 『{{q12}}』(요한복음 14:26).\n오! 얼마나 신실하게 성령님께서는 나의 생활 속에서 필요할 때마다 성경 구절을 생각나게 해 주셨는지! 특별히 어려운 질문을 받고 답변할 때는 더더구나 그렇게 도와주셨다.",
+          "evidence_start": 0,
+          "evidence_end": 202,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            189,
+            190
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "성경의 저자",
+        "영감",
+        "성경의 해석자",
+        "가르침"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "두 가지 각각 5점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "베드로후서 1:20-21",
+            "start": 0,
+            "end": 13,
+            "book": "베드로후서",
+            "book_no": 61,
+            "chapter": 1,
+            "start_verse": 20,
+            "end_verse": 21
+          },
+          {
+            "display_text": "요한복음 14:26",
+            "start": 27,
+            "end": 37,
+            "book": "요한복음",
+            "book_no": 43,
+            "chapter": 14,
+            "start_verse": 26,
+            "end_verse": 26
+          }
+        ]
+      }
+    },
+    {
+      "number": 256,
+      "source_number": 246,
+      "question_id": "026-256",
+      "lesson_question_no": 6,
+      "question": "구세주를 위하여 성령께서 행하신 7가지 일을 열거하라.",
+      "answer": "잉태와 탄생, 광야 시험 때 인도하심, 기름부음, 그리스도께서 자신을 하나님께 드리시는 일, 부활, 성령을 통한 제자들의 교훈, 성도들에게 성령을 주심.",
+      "explanation": "히브리서 9:14는 그리스도께서 영원하신 성령을 통하여 자신을 하나님께 드리셨음을 증거한다. 로마서 8:11은 부활, 사도행전 2:33은 성령을 부어 주신 일의 근거이다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "누가복음 1:35",
+        "마태복음 4:1",
+        "사도행전 10:38",
+        "히브리서 9:14",
+        "로마서 8:11",
+        "사도행전 1:2",
+        "사도행전 2:33"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "A. 예수님께서는 성령으로 잉태하셔서 실제로 성령으로 탄생하셨다(누가복음 1:35).\nB. 예수님께서는 침례를 받으신 후 마귀의 시험을 받으시려고 성령님께 이끌리어 광야로 나가셨다(마태복음 4:1).\nC. 예수님께서는 선한 일을 위하여 성령으로 기름부음을 받으셨다(사도행전 10:38).\nD. 예수님께서는 성령의 능력으로 십자가에 못 박히셨다(히브리서 9:14).\nE. 예수님께서는 성령의 능력으로 무덤에서 부활하셨다(로마서 8:11).\nF. 예수님께서는 제자들과 교회에게 성령을 통하여 교시를 주셨다(사도행전 1:2).\nG. 예수님께서는 성도들에게 성령을 주셨다(사도행전 2:33).",
+          "evidence_start": 0,
+          "evidence_end": 327,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            190
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "잉태",
+        "광야",
+        "기름부음",
+        "희생",
+        "부활",
+        "교훈",
+        "성령을 주심"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "7항목 각 1/7 점수. 희생은 성령을 통해 자신을 하나님께 드림으로 채점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "히브리서 9:14",
+            "start": 0,
+            "end": 9,
+            "book": "히브리서",
+            "book_no": 58,
+            "chapter": 9,
+            "start_verse": 14,
+            "end_verse": 14
+          },
+          {
+            "display_text": "로마서 8:11",
+            "start": 52,
+            "end": 60,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 11,
+            "end_verse": 11
+          },
+          {
+            "display_text": "사도행전 2:33",
+            "start": 66,
+            "end": 75,
+            "book": "사도행전",
+            "book_no": 44,
+            "chapter": 2,
+            "start_verse": 33,
+            "end_verse": 33
+          }
+        ]
+      }
+    },
+    {
+      "number": 257,
+      "source_number": 247,
+      "question_id": "026-257",
+      "lesson_question_no": 7,
+      "question": "성령께서 성도들을 위하여 행하신 40가지 일에 한 가지를 첨가시킬 수 있는가?",
+      "answer": "예: 성령께서 교회의 유익을 위하여 그분의 뜻대로 은사들을 나누어 주신다.",
+      "explanation": "고린도전서 12:7-11은 여러 은사가 동일한 성령으로 주어지는 것을 보여 준다. 본문 40가지와 겹치지 않는 성경적 사역도 인정한다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "고린도전서 12:7-11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 성도들에게 아들 자격을 보증하시고 아들로 삼으셨다(로마서 8:16-17; 갈라디아서 4:6).\nB. 성도를 약속과 미래의 영광의 보증으로 인치셨다(고린도후서 1:22; 에베소서 1:13-14).\nC. 자신으로 성도들을 채우시고 승리의 삶을 주신다(사도행전 1:4-8; 에베소서 5:18).\nD. 성도들을 거룩한 곳으로 따로 떼어 놓아 성결하게 하신다(데살로니가후서 2:13; 베드로전서 1:2).\nE. 항상 성도들과 함께 하신다(요한복음 14:16).\nF. 하나님의 말씀을 택하여 성도를 가르친다(요한복음 14:26; 고린도전서 2:13).\nG. 우리가 믿음으로 배운 것을 생각나게 하신다(요한복음 14:26).\nH. 구세주에 관하여 우리에게 증거하시며 끊임없이 주님을 계시하신다(요한복음 15:26).\nI. 성도들을 모든 진리 가운데로 인도하신다(요한복음 16:13).\nJ. 우리의 몸을 취하고 또 우리의 몸을 통하여 그리스도께 영광을 돌리게 하신다(요한복음 16:14).\nK. 그는 그리스도의 것 즉, 영적인 것으로 우리에게 나타내신다(요한복음 16:14).\nL. 우리가 약할 때에 우리에게 능력을 주셔서 하나님께 복종하게 하며 우리를 강건하게 해 주신다(에스겔 36:27).\nM. 죄에 무관한 진리에 순종하는 능력을 성도들에게 주신다(베드로전서 1:22).\nN. 그 분은 죄와 사망의 법에서 성도를 해방시키는 자유를 주신다(로마서 8:2).\nO. 연약한 성도를 택하신 자기 안에서 의의 법을 이루신다(로마서 8:3-4).\nP. 성도들에게 능력을 주셔서 육신을 이기게 하심으로 하나님을 기쁘시게 하신다(로마서 8장).\nQ. 우리의 죽을 몸을 살리신다(로마서 8:11).\nR. 몸의 행실을 극기(克己)하는 힘을 주신다(로마서 8:13).\nS. 성도들로 하여금 하나님의 뜻 안에서 기도할 수 있도록 기도 생활을 인도하신다(로마서 8:26-27).\nT. 성도들에게 육체의 무서운 욕심에 대하여 승리하게 해 주신다(갈라디아서 5:16-17).\nU. 율법의 지배하에서 끌어내어 그리스도 안에 있는 해방으로 인도하신다(갈라디아서 5:18).\nV. 그 분은 우리로 하여금 성령의 열매를 맺게 하시는 유일한 분이시다(갈라디아서 5:22-23).\nW. 우리를 성령으로 인도하사 경건한 행실이 있게 하신다(갈라디아서 5:25).\nX. 그 분은 우리로 하여금 하나님 아버지를 기쁘시게 해 드리지 못하는 것들을 다 버리도록 해 주신다(에베소서 4:30-32).\nY. 사탄을 대항하여 기치(旗幟)를 듦으로써 사탄이 패하여 도망가게 만드신다(야고보서 4:7; 이사야 59:19).\nZ. 그 분은 주 안에서 의뢰하는 영혼들을 쉬게 하신다(이사야 63:14).\nA'. 예수 그리스도를 우리의 생활 가운데 주인(주인과 왕)이 되게 하신다(고린도전서 12:3).\nB'. 하나님의 자녀에게 자유함을 주신다(Freedom & Liberty)(고린도후서 3:17).\nC'. 하나님의 자녀에게 하나님의 사랑을 주신다(로마서 5:5; 골로새서 1:4, 골로새서 1:8).\nD'. 성도들에게 충만한 기쁨과 온전한 행복과 만족을 주신다(사도행전 13:52).\nE'. 영적 능력으로써 속 사람을 강건케 하신다(저항할 능력)(에베소서 3:16).\nF'. 하나님의 자녀들에게 의와 평강과 희락을 주신다(로마서 14:17, 로마서 15:13).\nG'. 하나님의 깊은 것을 보여 주시고 깨닫게 해 주시고 적용하게 해 주신다(고린도전서 2:9-14).\nH'. 우리에게 권능을 주셔서 다른 사람에게 진리를 전하게 하신다(사도행전 1:8; 고린도전서 2:1-4; 데살로니가전서 1:5).\nI'. 하나님 한 분을 경배하고 찬양하게 하신다(요한복음 4:23-24; 빌립보서 3:3).\nJ'. 그 분은 위로해 주신다(성령의 위로로 진행하여)(사도행전 9:31).\nK'. 그리스도 안에서 필요한 사람을 부르셔서 사역을 지도하신다(사도행전 8:27-29, 사도행전 13:2-4).\nL'. 성도의 생활과 소임을 자상하게 인도하신다(마태복음 4:1; 로마서 8:14; 사도행전 10장).\nM'. 하늘에 계신 아버지께로 참다운 접근을 하게 하신다(에베소서 2:18).\nN'. 그리스도 안에서 우리의 구속권과 소유권을 알게 하신다(고린도전서 2:12).",
+          "evidence_start": 0,
+          "evidence_end": 2064,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "은사",
+        "성령의 뜻",
+        "교회의 유익"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "새로운 성경적 사역과 근거가 타당하면 10점. 다른 답도 허용하며 불확실하면 수동 확인."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "고린도전서 12:7-11",
+            "start": 0,
+            "end": 13,
+            "book": "고린도전서",
+            "book_no": 46,
+            "chapter": 12,
+            "start_verse": 7,
+            "end_verse": 11
+          }
+        ]
+      }
+    },
+    {
+      "number": 258,
+      "source_number": 248,
+      "question_id": "026-258",
+      "lesson_question_no": 8,
+      "question": "성령께서 당신에게 개인적으로 해 주신 가장 값진 5가지 일은 무엇인가?",
+      "answer": "개인 답변 예시: 영원한 내주, 구원의 확신, 말씀의 깨달음, 기도 중 도움, 성령의 열매.",
+      "explanation": "개인의 실제 신앙 경험을 바탕으로 성경에 부합하는 다섯 가지를 자유롭게 기록한다. 예시는 공식 정답이 아니다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "요한복음 14:16",
+        "로마서 8:16",
+        "요한복음 14:26",
+        "로마서 8:26-27",
+        "갈라디아서 5:22-23"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 성도들에게 아들 자격을 보증하시고 아들로 삼으셨다(로마서 8:16-17; 갈라디아서 4:6).\nB. 성도를 약속과 미래의 영광의 보증으로 인치셨다(고린도후서 1:22; 에베소서 1:13-14).\nC. 자신으로 성도들을 채우시고 승리의 삶을 주신다(사도행전 1:4-8; 에베소서 5:18).\nD. 성도들을 거룩한 곳으로 따로 떼어 놓아 성결하게 하신다(데살로니가후서 2:13; 베드로전서 1:2).\nE. 항상 성도들과 함께 하신다(요한복음 14:16).\nF. 하나님의 말씀을 택하여 성도를 가르친다(요한복음 14:26; 고린도전서 2:13).\nG. 우리가 믿음으로 배운 것을 생각나게 하신다(요한복음 14:26).\nH. 구세주에 관하여 우리에게 증거하시며 끊임없이 주님을 계시하신다(요한복음 15:26).\nI. 성도들을 모든 진리 가운데로 인도하신다(요한복음 16:13).\nJ. 우리의 몸을 취하고 또 우리의 몸을 통하여 그리스도께 영광을 돌리게 하신다(요한복음 16:14).\nK. 그는 그리스도의 것 즉, 영적인 것으로 우리에게 나타내신다(요한복음 16:14).\nL. 우리가 약할 때에 우리에게 능력을 주셔서 하나님께 복종하게 하며 우리를 강건하게 해 주신다(에스겔 36:27).\nM. 죄에 무관한 진리에 순종하는 능력을 성도들에게 주신다(베드로전서 1:22).\nN. 그 분은 죄와 사망의 법에서 성도를 해방시키는 자유를 주신다(로마서 8:2).\nO. 연약한 성도를 택하신 자기 안에서 의의 법을 이루신다(로마서 8:3-4).\nP. 성도들에게 능력을 주셔서 육신을 이기게 하심으로 하나님을 기쁘시게 하신다(로마서 8장).\nQ. 우리의 죽을 몸을 살리신다(로마서 8:11).\nR. 몸의 행실을 극기(克己)하는 힘을 주신다(로마서 8:13).\nS. 성도들로 하여금 하나님의 뜻 안에서 기도할 수 있도록 기도 생활을 인도하신다(로마서 8:26-27).\nT. 성도들에게 육체의 무서운 욕심에 대하여 승리하게 해 주신다(갈라디아서 5:16-17).\nU. 율법의 지배하에서 끌어내어 그리스도 안에 있는 해방으로 인도하신다(갈라디아서 5:18).\nV. 그 분은 우리로 하여금 성령의 열매를 맺게 하시는 유일한 분이시다(갈라디아서 5:22-23).\nW. 우리를 성령으로 인도하사 경건한 행실이 있게 하신다(갈라디아서 5:25).\nX. 그 분은 우리로 하여금 하나님 아버지를 기쁘시게 해 드리지 못하는 것들을 다 버리도록 해 주신다(에베소서 4:30-32).\nY. 사탄을 대항하여 기치(旗幟)를 듦으로써 사탄이 패하여 도망가게 만드신다(야고보서 4:7; 이사야 59:19).\nZ. 그 분은 주 안에서 의뢰하는 영혼들을 쉬게 하신다(이사야 63:14).\nA'. 예수 그리스도를 우리의 생활 가운데 주인(주인과 왕)이 되게 하신다(고린도전서 12:3).\nB'. 하나님의 자녀에게 자유함을 주신다(Freedom & Liberty)(고린도후서 3:17).\nC'. 하나님의 자녀에게 하나님의 사랑을 주신다(로마서 5:5; 골로새서 1:4, 골로새서 1:8).\nD'. 성도들에게 충만한 기쁨과 온전한 행복과 만족을 주신다(사도행전 13:52).\nE'. 영적 능력으로써 속 사람을 강건케 하신다(저항할 능력)(에베소서 3:16).\nF'. 하나님의 자녀들에게 의와 평강과 희락을 주신다(로마서 14:17, 로마서 15:13).\nG'. 하나님의 깊은 것을 보여 주시고 깨닫게 해 주시고 적용하게 해 주신다(고린도전서 2:9-14).\nH'. 우리에게 권능을 주셔서 다른 사람에게 진리를 전하게 하신다(사도행전 1:8; 고린도전서 2:1-4; 데살로니가전서 1:5).\nI'. 하나님 한 분을 경배하고 찬양하게 하신다(요한복음 4:23-24; 빌립보서 3:3).\nJ'. 그 분은 위로해 주신다(성령의 위로로 진행하여)(사도행전 9:31).\nK'. 그리스도 안에서 필요한 사람을 부르셔서 사역을 지도하신다(사도행전 8:27-29, 사도행전 13:2-4).\nL'. 성도의 생활과 소임을 자상하게 인도하신다(마태복음 4:1; 로마서 8:14; 사도행전 10장).\nM'. 하늘에 계신 아버지께로 참다운 접근을 하게 하신다(에베소서 2:18).\nN'. 그리스도 안에서 우리의 구속권과 소유권을 알게 하신다(고린도전서 2:12).",
+          "evidence_start": 0,
+          "evidence_end": 2064,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "내주",
+        "구원",
+        "말씀",
+        "기도",
+        "열매"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "성경적 사역과 연결된 실제 개인 답변 5개 각 2점. 경험의 진위나 신앙을 자동 판단하지 말고 자기 점검 또는 수동 검토."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 259,
+      "source_number": 249,
+      "question_id": "026-259",
+      "lesson_question_no": 9,
+      "question": "로마서에서 설명한 성도에 대한 성령의 사역 5가지를 들라.",
+      "answer": "아들 됨을 증거하심, 죄와 사망의 법에서 해방, 의의 법을 이루게 하심, 죽을 몸을 살리심, 기도를 도우심.",
+      "explanation": "로마서 8:16-17, 로마서 8:2-4, 로마서 8:11, 로마서 8:26-27 등에서 확인할 수 있다. 다른 로마서의 성령 사역도 인정한다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "로마서 8:16-17",
+        "로마서 8:2-4",
+        "로마서 8:11",
+        "로마서 8:26-27"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "A. 성도들에게 아들 자격을 보증하시고 아들로 삼으셨다(로마서 8:16-17; 갈라디아서 4:6).\nB. 성도를 약속과 미래의 영광의 보증으로 인치셨다(고린도후서 1:22; 에베소서 1:13-14).\nC. 자신으로 성도들을 채우시고 승리의 삶을 주신다(사도행전 1:4-8; 에베소서 5:18).\nD. 성도들을 거룩한 곳으로 따로 떼어 놓아 성결하게 하신다(데살로니가후서 2:13; 베드로전서 1:2).\nE. 항상 성도들과 함께 하신다(요한복음 14:16).\nF. 하나님의 말씀을 택하여 성도를 가르친다(요한복음 14:26; 고린도전서 2:13).\nG. 우리가 믿음으로 배운 것을 생각나게 하신다(요한복음 14:26).\nH. 구세주에 관하여 우리에게 증거하시며 끊임없이 주님을 계시하신다(요한복음 15:26).\nI. 성도들을 모든 진리 가운데로 인도하신다(요한복음 16:13).\nJ. 우리의 몸을 취하고 또 우리의 몸을 통하여 그리스도께 영광을 돌리게 하신다(요한복음 16:14).\nK. 그는 그리스도의 것 즉, 영적인 것으로 우리에게 나타내신다(요한복음 16:14).\nL. 우리가 약할 때에 우리에게 능력을 주셔서 하나님께 복종하게 하며 우리를 강건하게 해 주신다(에스겔 36:27).\nM. 죄에 무관한 진리에 순종하는 능력을 성도들에게 주신다(베드로전서 1:22).\nN. 그 분은 죄와 사망의 법에서 성도를 해방시키는 자유를 주신다(로마서 8:2).\nO. 연약한 성도를 택하신 자기 안에서 의의 법을 이루신다(로마서 8:3-4).\nP. 성도들에게 능력을 주셔서 육신을 이기게 하심으로 하나님을 기쁘시게 하신다(로마서 8장).\nQ. 우리의 죽을 몸을 살리신다(로마서 8:11).\nR. 몸의 행실을 극기(克己)하는 힘을 주신다(로마서 8:13).\nS. 성도들로 하여금 하나님의 뜻 안에서 기도할 수 있도록 기도 생활을 인도하신다(로마서 8:26-27).\nT. 성도들에게 육체의 무서운 욕심에 대하여 승리하게 해 주신다(갈라디아서 5:16-17).\nU. 율법의 지배하에서 끌어내어 그리스도 안에 있는 해방으로 인도하신다(갈라디아서 5:18).\nV. 그 분은 우리로 하여금 성령의 열매를 맺게 하시는 유일한 분이시다(갈라디아서 5:22-23).\nW. 우리를 성령으로 인도하사 경건한 행실이 있게 하신다(갈라디아서 5:25).\nX. 그 분은 우리로 하여금 하나님 아버지를 기쁘시게 해 드리지 못하는 것들을 다 버리도록 해 주신다(에베소서 4:30-32).\nY. 사탄을 대항하여 기치(旗幟)를 듦으로써 사탄이 패하여 도망가게 만드신다(야고보서 4:7; 이사야 59:19).\nZ. 그 분은 주 안에서 의뢰하는 영혼들을 쉬게 하신다(이사야 63:14).\nA'. 예수 그리스도를 우리의 생활 가운데 주인(주인과 왕)이 되게 하신다(고린도전서 12:3).\nB'. 하나님의 자녀에게 자유함을 주신다(Freedom & Liberty)(고린도후서 3:17).\nC'. 하나님의 자녀에게 하나님의 사랑을 주신다(로마서 5:5; 골로새서 1:4, 골로새서 1:8).\nD'. 성도들에게 충만한 기쁨과 온전한 행복과 만족을 주신다(사도행전 13:52).\nE'. 영적 능력으로써 속 사람을 강건케 하신다(저항할 능력)(에베소서 3:16).\nF'. 하나님의 자녀들에게 의와 평강과 희락을 주신다(로마서 14:17, 로마서 15:13).\nG'. 하나님의 깊은 것을 보여 주시고 깨닫게 해 주시고 적용하게 해 주신다(고린도전서 2:9-14).\nH'. 우리에게 권능을 주셔서 다른 사람에게 진리를 전하게 하신다(사도행전 1:8; 고린도전서 2:1-4; 데살로니가전서 1:5).\nI'. 하나님 한 분을 경배하고 찬양하게 하신다(요한복음 4:23-24; 빌립보서 3:3).\nJ'. 그 분은 위로해 주신다(성령의 위로로 진행하여)(사도행전 9:31).\nK'. 그리스도 안에서 필요한 사람을 부르셔서 사역을 지도하신다(사도행전 8:27-29, 사도행전 13:2-4).\nL'. 성도의 생활과 소임을 자상하게 인도하신다(마태복음 4:1; 로마서 8:14; 사도행전 10장).\nM'. 하늘에 계신 아버지께로 참다운 접근을 하게 하신다(에베소서 2:18).\nN'. 그리스도 안에서 우리의 구속권과 소유권을 알게 하신다(고린도전서 2:12).",
+          "evidence_start": 0,
+          "evidence_end": 2064,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아들",
+        "해방",
+        "의의 법",
+        "죽을 몸",
+        "기도",
+        "몸의 행실",
+        "사랑",
+        "평강",
+        "희락"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "로마서에 근거한 서로 다른 사역 5개 각 2점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "로마서 8:16-17",
+            "start": 0,
+            "end": 11,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 16,
+            "end_verse": 17
+          },
+          {
+            "display_text": "로마서 8:2-4",
+            "start": 13,
+            "end": 22,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 2,
+            "end_verse": 4
+          },
+          {
+            "display_text": "로마서 8:11",
+            "start": 24,
+            "end": 32,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 11,
+            "end_verse": 11
+          },
+          {
+            "display_text": "로마서 8:26-27",
+            "start": 34,
+            "end": 45,
+            "book": "로마서",
+            "book_no": 45,
+            "chapter": 8,
+            "start_verse": 26,
+            "end_verse": 27
+          }
+        ]
+      }
+    },
+    {
+      "number": 260,
+      "source_number": 250,
+      "question_id": "026-260",
+      "lesson_question_no": 10,
+      "question": "성령의 사역 5가지를 열거하라.",
+      "answer": "인간을 죄에서 돌이키도록 역사하심, 총명을 주심, 재주를 주심, 기드온의 일을 도우심, 삼손에게 육체적인 힘을 주심.",
+      "explanation": "7항에 열거된 다섯 가지 예이다. 질문이 일반적이므로 다른 본문 내 성경적 사역도 인정한다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "창세기 6:3",
+        "욥기 32:8",
+        "출애굽기 31:2-5",
+        "재판관기 6:34",
+        "재판관기 14:6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 창세기 6:3에서 그는 인간과 겨루어 그들을 죄에서 의로 돌이키시려고 시도하셨다.\nB. 그는 인간을 계몽시켜 총명을 주셨다(욥기 32:8).\nC. 인간에게 재주를 부여하셨다. 『{{q13}}』(출애굽기 31:2-5).\nD. 사람들에게 나팔(트럼펫)을 부는 것과 같은 평범한 일을 하도록 도와주신다(재판관기 6:34, 기드온).\nE. 삼손에게 육체적인 힘을 주셨다(재판관기 14:6).\n이상 열거한 것은 완전할 수 없다. 성령님이 하시는 일은 너무나 광범위하고 다양하기 때문이다.",
+          "evidence_start": 0,
+          "evidence_end": 270,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            194
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "죄",
+        "총명",
+        "재주",
+        "기드온",
+        "삼손"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "타당한 서로 다른 사역 5개 각 2점."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    }
+  ],
+  "review_page": 195,
+  "review_pages": [
+    195
+  ],
+  "notes": [
+    "188~195쪽 사진 육안 전사. 직접 인용 원교재 표현은 textbook_quote에 보존, 한킹2 엑셀 실제 본문으로 대조.",
+    "195쪽 원교재 복습번호 241~250은 제25과와 중복. 앱 번호 251~260으로 정정, source_number에 원래 번호 보존. 원문 242번의 21개의 표기는 본문 근거 수와 불일치하여 2개로 잠정 정정, source_question 보존.",
+    "189쪽 원문 욥기 25:13,14는 해당 절이 존재하지 않아 욥기 26:13-14로 정정. 시편 104:30 인용은 31절 일부까지 포함되어 104:30-31로 정정. 190쪽 E 부활의 히브리서 9:14는 로마서 8:11로, G 성령을 주심의 사도행전 2:23은 2:33으로 정정.",
+    "190쪽 D의 십자가 사역은 히브리서 9:14의 직접 의미인 영원하신 성령을 통하여 자신을 하나님께 드리심으로 해설. 189쪽 심판 설명은 원문을 보존하되 요한복음 16:11에서 이 세상의 통치자가 심판을 받는다고 명시. 에스겔 36:27은 원문 문맥상 이스라엘의 회복 약속이므로 교회 성도에게 적용하는 것은 구별하여 이해.",
+    "해답·해설·채점 기준은 공식 해답지 미대조 AI 초안. 개인 경험 질문은 자기 점검 또는 수동 검토. 앱 DB 및 실제 화면 검증 미완료."
+  ]
+}

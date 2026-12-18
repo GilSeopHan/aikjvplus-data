@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "biblestudy",
   "title": "가정성경공부 100과",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "expected_lessons": 100,
-  "registered_lessons": 25,
+  "registered_lessons": 26,
   "bible_version": "한글킹제임스2",
   "categories": [
     {
@@ -362,6 +362,19 @@
       "source_pages": [
         180,
         187
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    },
+    {
+      "id": "BIBLESTUDY-026",
+      "lesson_no": 26,
+      "category_id": 3,
+      "title": "성령님이 하시는 일",
+      "path": "lessons/026.json",
+      "source_pages": [
+        188,
+        195
       ],
       "review_count": 10,
       "status": "transcribed_pending_hkjv2_verification"
