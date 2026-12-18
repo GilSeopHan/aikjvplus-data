@@ -1,0 +1,1504 @@
+{
+  "schema_version": 1,
+  "id": "BIBLESTUDY-041",
+  "lesson_no": 41,
+  "category_id": 6,
+  "category": "천사와 사탄",
+  "title": "악마 연구",
+  "source": {
+    "book": "가정성경공부 100과(상)",
+    "pages": [
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300
+    ],
+    "images": [
+      "27298.webp",
+      "27299.webp",
+      "27300.webp",
+      "27301.webp",
+      "27302.webp",
+      "27303.webp",
+      "27304.webp"
+    ]
+  },
+  "status": "transcribed_pending_hkjv2_verification",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "서론",
+      "pages": "294",
+      "text": "본 과의 요점은 “악마 연구의 중요성”(랭톤(Langton)가 지음)과 “성경적 악마 연구”(언저(Unger 지음))와 “천사와 악마”(니드함(Neaddham)가 지음) 등에서 발췌한 것이다.\n악령의 존재를 믿기 시작한 것은 인간이 지식을 갖게 되면서부터 세계의 모든 유명 인사들 간에 널리 유행하게 되었다. 원시인과 야만인들은 이런 영들은 산 사람들을 괴롭히려고 나갔던 귀신이 되돌아 온 것이라고 생각했다. 귀신을 보았다는 사람들의 증언에 의하면 귀신의 형태는 사람 모양은 물론이고 여러 가지 동물의 모양이나 또는 혼성 동물의 모양이라고 한다. 예수님께서는 악마가 존재한다는 사실을 이의없이 받아들이셨다. 마가복음은 예수님께서 악마를 내어쫓으신 여러 가지 기사를 기록하고 있다. 오늘날에도 ‘악마와 악령이 존재하는가?’라고 의문을 제기할 때 그것들은 존재한다고 강력히 믿는다.",
+      "scripture_links": []
+    },
+    {
+      "id": "s1",
+      "title": "1. 악마의 근원",
+      "pages": "294-295",
+      "text": "성경은 오히려 이 문제에 대한 답이 불투명한 상태이다. 우리의 판단을 돕기 위해 여기 몇 가지 해답이 제시되었다. 오늘날 인정받고 있는 것은 다음 이론 중에서 첫 번째(A)이다.\nA. 사탄이 하나님을 거역하여 범죄했을 때(이사야 14:12-20; 에스겔 28:11-19), 어떤 사람은 말하기를 사탄 혼자 한 것이 아니고 사탄은 천사들로 구성된 한 집단의 우두머리였다고 한다. 사탄이 타락하여 그와 그의 천사들이 쫓겨났을 때 그 타락한 천사들이 악마가 된 것이다. 마태복음 12:26에 보면 사탄은 작은 귀신들의 왕국의 왕으로서 출현한다.\nB. 어떤 이는 창세기 6:1-6을 인용하여 천사들이 사람의 딸들과 함께 살기 위해서 지상에 내려온 것이라고 본다. 그 자손이 늘어나서 그들이 죽은 후에 악마가 되었다고 보는 이도 있다. 또 어떤 사람은 이것을 신(神)적인 셋의 계보와 비신(非神)적인 가인의 계보와의 혼인으로 설명하기도 한다. 만일 이것이 사실이라면 아이들이 거인이나 초인간적인 존재가 되었던 원인은 무엇이었을까?(창세기 6:4). “하나님의 아들”이라는 똑같은 표현이 욥기 1:6에 나온다. 거기에 보면 『{{q01}}』 하나님 앞에 섰었다고 했다. 그러나 분명히 셋의 자손들은 하늘 나라에 가까이 가지 못했었다. 그러므로 “하나님의 아들들”은 천사같은 존재였다고 추론할 수 있다.\nC. 세 번째 설명은 귀신은 아담 자손 이전의 인간의 영이라고 한다. 이것은 창세기 1:1-2 사이에 멸망했었다. 그리고 예레미야 4:23-26에 『{{q02}}』라고 묘사되어 있다. 이 주장은 한 때 그 곳에 인간이 있었다는 것을 추측케하는 말이다.",
+      "scripture_links": [
+        {
+          "display_text": "이사야 14:12-20",
+          "start": 124,
+          "end": 136,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 14,
+          "start_verse": 12,
+          "end_verse": 20
+        },
+        {
+          "display_text": "에스겔 28:11-19",
+          "start": 138,
+          "end": 150,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 28,
+          "start_verse": 11,
+          "end_verse": 19
+        },
+        {
+          "display_text": "마태복음 12:26",
+          "start": 260,
+          "end": 270,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 12,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "창세기 6:1-6",
+          "start": 311,
+          "end": 320,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 6,
+          "start_verse": 1,
+          "end_verse": 6
+        },
+        {
+          "display_text": "창세기 6:4",
+          "start": 516,
+          "end": 523,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 6,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "욥기 1:6",
+          "start": 547,
+          "end": 553,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 1,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "창세기 1:1-2",
+          "start": 710,
+          "end": 719,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 1,
+          "start_verse": 1,
+          "end_verse": 2
+        },
+        {
+          "display_text": "예레미야 4:23-26",
+          "start": 735,
+          "end": 747,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 4,
+          "start_verse": 23,
+          "end_verse": 26
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "2. 오늘날 귀신의 존재",
+      "pages": "295",
+      "text": "주님께서 이 지상에 계셨을 때 악마가 수없이 많았다는 것은 성경을 통하여 확증할 수 있다. 오늘날 과학과 계몽을 자랑하는 세대에 살고 있는 인간은 성경적 주장을 한낱 중세풍의 미신의 잔재로, 아니면 또 하찮은 농담으로 전락시키고 있다. 신약 성경의 저자들은 악마의 존재를 확실히 믿고 있었다. 요한계시록 9:20에서 요한은 인간들이 계속해서 악마를 섬길 것이라는 미래의 시기(대환란)에 관하여 말하고 있다. 오늘날 우상을 숭배하는 사람들은 열렬한 악령 숭배자가 되고 있다.",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 9:20",
+          "start": 164,
+          "end": 174,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 9,
+          "start_verse": 20,
+          "end_verse": 20
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "3. 귀신의 성품",
+      "pages": "296",
+      "text": "귀신은 영적인 존재이다. 마태복음 8:16에서 주님은 악령을 쫓아내셨다. 마가복음 1:23에서는 악마를 『{{q03}}』이라고 불렀다. 악마와 악령은 하나이며 똑같다. 바울은 에베소서 6:12에서 말하기를 우리의 싸움은 혈과 육에 대항하는 것이 아니요 비물질적이요 무형인 하늘에 있는 보이지 않는 악한 영적 세력에 대항하는 것이라고 했다. 악령은 비록 영일지라도 개성을 갖고 있으며 지적인 존재로서 나타내어지고 있다(마가복음 5:10; 누가복음 4:34; 창세기 3:1; 고린도후서 11:14). 그들의 초자연적인 지식 때문에 사람들은 다가올 일에 대하여 악령들로부터 사전 정보를 들으려고 애쓴다. 사람들이 점을 보는 것은 악령들과 상의하는 것이다. 그들은 도덕적으로도 불결한 존재임을 드러낸다(마태복음 10:1; 마가복음 1:27; 로마서 6:13; 누가복음 8:2, 누가복음 8:7). 귀신들린 사람을 붙잡기 위해서는 여러 사람이 동원되어야 하는 것으로 미루어 그들은 초인간적인 힘을 갖고 있는 듯하다. 그래서 그들은 벙어리와 장님, 발작과 자살(suicided mania)등을 유발시킨다.\n※ 편집자 안내: 위 문단은 교재의 종교적 서술을 전사한 것이며 질병, 장애, 발작, 자살 위험을 악령의 영향으로 진단하는 근거가 아니다. 신체적·정신적 증상은 의료 전문가의 평가와 치료를 받아야 한다.",
+      "scripture_links": [
+        {
+          "display_text": "마태복음 8:16",
+          "start": 14,
+          "end": 23,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 8,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "마가복음 1:23",
+          "start": 41,
+          "end": 50,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "에베소서 6:12",
+          "start": 98,
+          "end": 107,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 6,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "마가복음 5:10",
+          "start": 233,
+          "end": 242,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 5,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "누가복음 4:34",
+          "start": 244,
+          "end": 253,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 4,
+          "start_verse": 34,
+          "end_verse": 34
+        },
+        {
+          "display_text": "창세기 3:1",
+          "start": 255,
+          "end": 262,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 3,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "고린도후서 11:14",
+          "start": 264,
+          "end": 275,
+          "book": "고린도후서",
+          "book_no": 47,
+          "chapter": 11,
+          "start_verse": 14,
+          "end_verse": 14
+        },
+        {
+          "display_text": "마태복음 10:1",
+          "start": 389,
+          "end": 398,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 10,
+          "start_verse": 1,
+          "end_verse": 1
+        },
+        {
+          "display_text": "마가복음 1:27",
+          "start": 400,
+          "end": 409,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 1,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "로마서 6:13",
+          "start": 411,
+          "end": 419,
+          "book": "로마서",
+          "book_no": 45,
+          "chapter": 6,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "누가복음 8:2",
+          "start": 421,
+          "end": 429,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 8,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "누가복음 8:7",
+          "start": 431,
+          "end": 439,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 8,
+          "start_verse": 7,
+          "end_verse": 7
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "4. 귀신의 활동",
+      "pages": "296-297",
+      "text": "A. 그들은 하나님을 거역하며 하나님의 뜻을 좌절시키려고 한다. 사탄은 형제들을 고소한다. 사탄은 정한 시간과 장소에 제한을 받는다. 그의 종인 귀신은 사탄을 위하여 정보를 수집하는 활동을 한다(요한계시록 12:10, 요한계시록 2:13).\nB. 그들은 인간을 억압하고 인간의 화평을 방해하려고 한다(욥기 1:12). 누가복음 13:16에서 그 여인은 18년 간이나 사탄에게 매여 있었다(그것은 사탄이 아니면 그의 종 마귀이다). 사탄은 무소부재하지도 않으며 전지전능하지도 않다. 그러므로 그의 활발한 활동의 중요한 부분은 귀신들에게 위탁하는 수 밖에 없다. 귀신은 인간들의 몸과 마음을 발작케하여 괴롭힌다(마가복음 1:23-27, 마가복음 5:1-20).\nC. 마귀는 결코 하나님의 목적을 성취하지 못한다. 열왕기상 22:23에 보면 하나님께서는 아합왕을 벌하기 위하여 거짓말하는 영을 쓰셨다. 요한계시록 16:13-16에서는 마귀가 하나님을 대항하는 군대를 아마겟돈이라는 곳으로 유혹하여 집결시킨다.",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 12:10",
+          "start": 109,
+          "end": 120,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 12,
+          "start_verse": 10,
+          "end_verse": 10
+        },
+        {
+          "display_text": "요한계시록 2:13",
+          "start": 122,
+          "end": 132,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "욥기 1:12",
+          "start": 168,
+          "end": 175,
+          "book": "욥기",
+          "book_no": 18,
+          "chapter": 1,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "누가복음 13:16",
+          "start": 178,
+          "end": 188,
+          "book": "누가복음",
+          "book_no": 42,
+          "chapter": 13,
+          "start_verse": 16,
+          "end_verse": 16
+        },
+        {
+          "display_text": "마가복음 1:23-27",
+          "start": 340,
+          "end": 352,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 1,
+          "start_verse": 23,
+          "end_verse": 27
+        },
+        {
+          "display_text": "마가복음 5:1-20",
+          "start": 354,
+          "end": 365,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 5,
+          "start_verse": 1,
+          "end_verse": 20
+        },
+        {
+          "display_text": "열왕기상 22:23",
+          "start": 397,
+          "end": 407,
+          "book": "열왕기상",
+          "book_no": 11,
+          "chapter": 22,
+          "start_verse": 23,
+          "end_verse": 23
+        },
+        {
+          "display_text": "요한계시록 16:13-16",
+          "start": 446,
+          "end": 460,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 16,
+          "start_verse": 13,
+          "end_verse": 16
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "5. 귀신의 조직",
+      "pages": "297",
+      "text": "사탄은 동시편재(同時遍在)의 존재이다. 그러므로 그는 동시에 여러 곳에 출현할 수 있는 것같이 보인다. 그러나 사실은 한 번에 한 곳의 지리적인 장소에 제한을 받는다. 요한계시록 2:13에서 사탄이 거하는 곳은 퍼가모였다. 그러나 그 이후로 여러번 장소를 옮겼다. 오늘날 사탄이 거하는 곳은 아마도 허리우드나 모스크바일 것이다. 사탄은 훌륭한 조직을 갖춘 다수의 마귀들을 거느리고 있다(다니엘 7:19-20; 요한계시록 12:4, 요한계시록 12:7). 사탄의 왕국은 오합지졸(烏合之卒)로 구성되어 있는 것이 아니라(마태복음 12:26), 정교하게 조직화되고 최고로 제도화된 악마의 제국으로서 나타난다. 사탄은 교만과 야망, 자기 이익과 세력, 탐욕과 쾌락의 정권으로 타락한 인간을 다스린다(요한복음 14:30, 요한복음 18:36; 에베소서 2:2, 에베소서 6:12; 요한일서 2:15-17). 사탄은 타락한 영들에 대해서도 조직화된 악마의 왕국으로서 비슷한 세력을 잡고 있다. 자기들의 처음 위치를 지키지 아니하고 자신들의 처소를 떠난 타락한 천사들은 영원한 사슬에 묶여 흑암 속에 갇혀 있다(유다서 1:6).",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 2:13",
+          "start": 94,
+          "end": 104,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 2,
+          "start_verse": 13,
+          "end_verse": 13
+        },
+        {
+          "display_text": "다니엘 7:19-20",
+          "start": 216,
+          "end": 227,
+          "book": "다니엘",
+          "book_no": 27,
+          "chapter": 7,
+          "start_verse": 19,
+          "end_verse": 20
+        },
+        {
+          "display_text": "요한계시록 12:4",
+          "start": 229,
+          "end": 239,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 12,
+          "start_verse": 4,
+          "end_verse": 4
+        },
+        {
+          "display_text": "요한계시록 12:7",
+          "start": 241,
+          "end": 251,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 12,
+          "start_verse": 7,
+          "end_verse": 7
+        },
+        {
+          "display_text": "마태복음 12:26",
+          "start": 289,
+          "end": 299,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 12,
+          "start_verse": 26,
+          "end_verse": 26
+        },
+        {
+          "display_text": "요한복음 14:30",
+          "start": 387,
+          "end": 397,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 14,
+          "start_verse": 30,
+          "end_verse": 30
+        },
+        {
+          "display_text": "요한복음 18:36",
+          "start": 399,
+          "end": 409,
+          "book": "요한복음",
+          "book_no": 43,
+          "chapter": 18,
+          "start_verse": 36,
+          "end_verse": 36
+        },
+        {
+          "display_text": "에베소서 2:2",
+          "start": 411,
+          "end": 419,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 2,
+          "start_verse": 2,
+          "end_verse": 2
+        },
+        {
+          "display_text": "에베소서 6:12",
+          "start": 421,
+          "end": 430,
+          "book": "에베소서",
+          "book_no": 49,
+          "chapter": 6,
+          "start_verse": 12,
+          "end_verse": 12
+        },
+        {
+          "display_text": "요한일서 2:15-17",
+          "start": 432,
+          "end": 444,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 2,
+          "start_verse": 15,
+          "end_verse": 17
+        },
+        {
+          "display_text": "유다서 1:6",
+          "start": 559,
+          "end": 566,
+          "book": "유다서",
+          "book_no": 65,
+          "chapter": 1,
+          "start_verse": 6,
+          "end_verse": 6
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "6. 마귀의 운명",
+      "pages": "297-298",
+      "text": "모든 마귀의 운명은 사탄과 마찬가지로 갈보리에서 그리스도에 의하여 패망하였다. 끝없이 깊은 구렁은 마귀를 벌하는 중간 지점이다(요한계시록 9:11). 마귀는 자기들에게 파멸의 날이 다가오고 있다는 것을 감지하고 있다. 마태복음 8:29에는 『{{q04}}』라고 했다. 마귀는 사탄과 함께 영원한 불 속에서 영원히 파멸될 것이다. 『{{q05}}』(마태복음 25:41).",
+      "scripture_links": [
+        {
+          "display_text": "요한계시록 9:11",
+          "start": 71,
+          "end": 81,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 9,
+          "start_verse": 11,
+          "end_verse": 11
+        },
+        {
+          "display_text": "마태복음 8:29",
+          "start": 122,
+          "end": 131,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 8,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "마태복음 25:41",
+          "start": 194,
+          "end": 204,
+          "book": "마태복음",
+          "book_no": 40,
+          "chapter": 25,
+          "start_verse": 41,
+          "end_verse": 41
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "7. 마귀가 실행하는 일들",
+      "pages": "298-299",
+      "text": "A. 예언(점) — 미래를 내다보고 또 예언도 하는 즉, 신접(神接)을 도와주는 능력이 있다. 레위기 20:27에서는 신접한 자는 사형에 처했다.\nB. 강신술(降神術, Necromancy) — 이것은 마치 사울이 사무엘을 접촉할 때 했던 것처럼 사자(死者)와 접촉하는 것이다(사무엘상 28:8). 이것은 하나님 보시기에 가증한 죄이다(역대기하 33:6; 예레미야 20:6).\nC. 예지(豫知, Prognostication)\n이것은 에스겔 21:21에 예시되어 있다. 그리고 예언과 우상과 가금(새)과 동물의 내장을 검사하는 것도 여기에 포함된다.\nD. 마술(Magic)\n이것은 애굽에서는 훌륭한 과학이었다(창세기 41:8). 과학(천문학과 점성술)과 신접의 혼합을 수반했다. 이것은 오늘날에도 최면술 심령치유(Mind Cure), 점치는 것으로 시행되고 있다. 신비로운 방법으로 병을 치유하려 해서는 안된다.\nE. 마법(Sorcery)\n여기에는 천문학, 화학과 신접을 포함하는 이상스런 양식을 내포하고 있다(이사야 47:9-13). 사도행전 19:18-19에서도 언급하고 있으며 거기에서는 관계된 모든 서적을 불태워 버렸다.\nF. 마력(Witchcraft)\n악령과 더불어 하는 의식적인 연루(連累)이다. 갈라디아서 5:20에서는 이것을 죄로 단정했다. 그것은 본질적으로 우상숭배이며 반역으로 간주된다(사무엘상 15:23).\n본 과목에 관하여 보다 자세한 설명을 얻고자 한다면, 이 분야의 전문가인 커트 콕(Kout Koch) 저 “그리스도와 사탄의 관계”(Between Christ and Satan)를 읽어보라.",
+      "scripture_links": [
+        {
+          "display_text": "레위기 20:27",
+          "start": 53,
+          "end": 62,
+          "book": "레위기",
+          "book_no": 3,
+          "chapter": 20,
+          "start_verse": 27,
+          "end_verse": 27
+        },
+        {
+          "display_text": "사무엘상 28:8",
+          "start": 154,
+          "end": 163,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 28,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "역대기하 33:6",
+          "start": 187,
+          "end": 196,
+          "book": "역대기하",
+          "book_no": 14,
+          "chapter": 33,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "예레미야 20:6",
+          "start": 198,
+          "end": 207,
+          "book": "예레미야",
+          "book_no": 24,
+          "chapter": 20,
+          "start_verse": 6,
+          "end_verse": 6
+        },
+        {
+          "display_text": "에스겔 21:21",
+          "start": 241,
+          "end": 250,
+          "book": "에스겔",
+          "book_no": 26,
+          "chapter": 21,
+          "start_verse": 21,
+          "end_verse": 21
+        },
+        {
+          "display_text": "창세기 41:8",
+          "start": 339,
+          "end": 347,
+          "book": "창세기",
+          "book_no": 1,
+          "chapter": 41,
+          "start_verse": 8,
+          "end_verse": 8
+        },
+        {
+          "display_text": "이사야 47:9-13",
+          "start": 508,
+          "end": 519,
+          "book": "이사야",
+          "book_no": 23,
+          "chapter": 47,
+          "start_verse": 9,
+          "end_verse": 13
+        },
+        {
+          "display_text": "사도행전 19:18-19",
+          "start": 522,
+          "end": 535,
+          "book": "사도행전",
+          "book_no": 44,
+          "chapter": 19,
+          "start_verse": 18,
+          "end_verse": 19
+        },
+        {
+          "display_text": "갈라디아서 5:20",
+          "start": 618,
+          "end": 628,
+          "book": "갈라디아서",
+          "book_no": 48,
+          "chapter": 5,
+          "start_verse": 20,
+          "end_verse": 20
+        },
+        {
+          "display_text": "사무엘상 15:23",
+          "start": 672,
+          "end": 682,
+          "book": "사무엘상",
+          "book_no": 9,
+          "chapter": 15,
+          "start_verse": 23,
+          "end_verse": 23
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "결론",
+      "pages": "299",
+      "text": "4가지 시험은 마귀의 실재와 마귀의 영향력을 인정하는데 도움이 될 것이다.\n1. 악령과 관계를 맺고 있는 일은 항상 어둠 속에서 행해진다.\n2. 그 영은 사탄의 인격이 악한 존재라고 생각하지 않는다.\n3. 그들은 주 예수 그리스도의 이름과 “그리스도의 보혈”이란 표현을 싫어한다.\n4. 그들은 예수 그리스도께서 육신으로 오신 것을 부인한다(요한일서 4:3).\n귀신을 쫓아 내는데 도움이 되는 몇 가지 제안\n1. 주 예수 그리스도의 이름으로 사탄에게 대항하라. 구세주의 완전한 칭호를 사용하는 것이 가장 좋다.\n2. 믿음으로 기도하고 가능하면 당신과 함께 기도할 수 있는 사람을 더 많이 구하라. 급할 때를 제외하고는 혼자서 일하지 말라.\n3. 귀신이 고집을 부리면 금식하라(마가복음 9:29).\n4. 주님의 보혈에 관하여 이야기하고 찬송하라. 『{{q06}}』(요한계시록 12:11).\n5. 그리스도께서 모든 마귀의 권세를 이기신 사례를 들면서 성경을 읽고 인용하라.\n※ 편집자 안내: 위 시험과 제안은 교재의 종교적 설명이다. 사람의 질환을 판정하거나 금식·구마를 강제하는 지침이 아니며 의료적 치료를 대신하지 않는다.",
+      "scripture_links": [
+        {
+          "display_text": "요한일서 4:3",
+          "start": 190,
+          "end": 198,
+          "book": "요한일서",
+          "book_no": 62,
+          "chapter": 4,
+          "start_verse": 3,
+          "end_verse": 3
+        },
+        {
+          "display_text": "마가복음 9:29",
+          "start": 377,
+          "end": 386,
+          "book": "마가복음",
+          "book_no": 41,
+          "chapter": 9,
+          "start_verse": 29,
+          "end_verse": 29
+        },
+        {
+          "display_text": "요한계시록 12:11",
+          "start": 426,
+          "end": 437,
+          "book": "요한계시록",
+          "book_no": 66,
+          "chapter": 12,
+          "start_verse": 11,
+          "end_verse": 11
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q01",
+      "book": "욥기",
+      "book_no": 18,
+      "chapter": 1,
+      "verse": 6,
+      "end_verse": 6,
+      "scope": "partial",
+      "source_quote": "하나님의 아들들이",
+      "textbook_quote": "하나님의 아들들",
+      "hkjv2_quote": "[하나님]의 아들들이",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          6,
+          17
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q02",
+      "book": "예레미야",
+      "book_no": 24,
+      "chapter": 4,
+      "verse": 25,
+      "end_verse": 25,
+      "scope": "partial",
+      "source_quote": "사람도 없고…",
+      "textbook_quote": "사람이 없으며…",
+      "hkjv2_quote": "사람도 없고…",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          13,
+          19
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q03",
+      "book": "마가복음",
+      "book_no": 41,
+      "chapter": 1,
+      "verse": 23,
+      "end_verse": 23,
+      "scope": "partial",
+      "source_quote": "더러운 영",
+      "textbook_quote": "더러운 영",
+      "hkjv2_quote": "더러운 영",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          8,
+          13
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q04",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 8,
+      "verse": 29,
+      "end_verse": 29,
+      "scope": "partial",
+      "source_quote": "그런데, 보라, 그들이 부르짖어 말하기를 \"하나님의 아들 예수여, 우리가 당신과 무슨 상관이 있나이까? 당신은 때가 되기 전에 우리를 괴롭히려고 여기에 오셨나이까?",
+      "textbook_quote": "그런데, 보라, 그들이 부르짖어 말하기를 “하나님의 아들 예수시여, 우리가 당신과 무슨 상관이 있나이까? 당신은 때가 되기 전에 우리를 괴롭히려고 여기에 오셨나이까?”",
+      "hkjv2_quote": "그런데, 보라, 그들이 부르짖어 말하기를 \"[하나님]의 [아들] *[예수]여*, 우리가 당신과 무슨 상관이 있나이까? 당신은 때가 되기 전에 우리를 괴롭히려고 여기에 오셨나이까?",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          0,
+          99
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q05",
+      "book": "마태복음",
+      "book_no": 40,
+      "chapter": 25,
+      "verse": 41,
+      "end_verse": 41,
+      "scope": "partial",
+      "source_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라.",
+      "textbook_quote": "이 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라",
+      "hkjv2_quote": "너희 저주받은 자들아, 내게서 떠나 마귀와 그의 천사들을 위하여 준비한 영원한 불 속으로 들어가라.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "manual_excerpt",
+      "hkjv2_ranges": [
+        [
+          26,
+          81
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    },
+    {
+      "id": "q06",
+      "book": "요한계시록",
+      "book_no": 66,
+      "chapter": 12,
+      "verse": 11,
+      "end_verse": 11,
+      "scope": "full",
+      "source_quote": "그들이 어린양의 피와 자기들이 증거한 말로 그를 이겼으니, 그들은 죽기까지 자기들의 생명을 사랑하지 아니하였도다.",
+      "textbook_quote": "그들이 어린 양의 피와 자기들이 증거한 말로 그를 이겼으니, 그들은 죽기까지 자기들의 생명을 사랑하지 아니하였도다",
+      "hkjv2_quote": "그들이 [어린양]의 피와 자기들이 증거한 말로 그를 이겼으니, 그들은 죽기까지 자기들의 생명을 사랑하지 아니하였도다.",
+      "verification": "hkjv2_workbook_compared_pending_app_db",
+      "render": "app_hkjv2",
+      "hkjv2_alignment": "full_verse",
+      "hkjv2_ranges": [
+        [
+          0,
+          65
+        ]
+      ],
+      "hkjv2_source": "5kjvheidsql0613csv:한글킹제임스2"
+    }
+  ],
+  "review": [
+    {
+      "number": 401,
+      "source_number": 401,
+      "question_id": "041-401",
+      "lesson_question_no": 1,
+      "question": "악령에 관한 이교도들의 관념은 어떤 것인가?",
+      "answer": "죽은 자의 영이 산 사람을 괴롭히려고 되돌아오며, 사람 또는 동물이나 혼성 동물의 모습으로 나타난다고 생각했다.",
+      "explanation": "교재 서론에서 소개하는 이교도의 관념이지 성경에서 확정한 악령의 기원이 아니다.",
+      "section_id": "intro",
+      "scripture_refs": [],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "intro",
+          "evidence_text": "본 과의 요점은 “악마 연구의 중요성”(랭톤(Langton)가 지음)과 “성경적 악마 연구”(언저(Unger 지음))와 “천사와 악마”(니드함(Neaddham)가 지음) 등에서 발췌한 것이다.\n악령의 존재를 믿기 시작한 것은 인간이 지식을 갖게 되면서부터 세계의 모든 유명 인사들 간에 널리 유행하게 되었다. 원시인과 야만인들은 이런 영들은 산 사람들을 괴롭히려고 나갔던 귀신이 되돌아 온 것이라고 생각했다. 귀신을 보았다는 사람들의 증언에 의하면 귀신의 형태는 사람 모양은 물론이고 여러 가지 동물의 모양이나 또는 혼성 동물의 모양이라고 한다. 예수님께서는 악마가 존재한다는 사실을 이의없이 받아들이셨다. 마가복음은 예수님께서 악마를 내어쫓으신 여러 가지 기사를 기록하고 있다. 오늘날에도 ‘악마와 악령이 존재하는가?’라고 의문을 제기할 때 그것들은 존재한다고 강력히 믿는다.",
+          "evidence_start": 0,
+          "evidence_end": 435,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            294
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "되돌아온 영",
+        "산 사람",
+        "사람 동물 모습"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "원문 관념을 설명하면 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 402,
+      "source_number": 402,
+      "question_id": "041-402",
+      "lesson_question_no": 2,
+      "question": "마귀의 근원(본질)에 대한 3가지 가능한 설명을 하라.",
+      "answer": "사탄과 함께 타락한 천사들, 창세기 6장의 천사와 인간 사이 자손이 죽은 뒤의 영들, 아담 이전 세계에서 멸망한 존재들의 영들.",
+      "explanation": "교재는 첫 번째 견해를 일반적으로 인정된 것으로 소개한다. 창세기 6:1-6과 욥기 1:6에서 하나님의 아들들에 관한 연결을 검토하지만 악령의 기원을 성경이 직접 확정한 것은 아니다.",
+      "section_id": "s1",
+      "scripture_refs": [
+        "이사야 14:12-20",
+        "에스겔 28:11-19",
+        "마태복음 12:26",
+        "창세기 6:1-6",
+        "욥기 1:6",
+        "창세기 1:1-2",
+        "예레미야 4:23-26"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s1",
+          "evidence_text": "성경은 오히려 이 문제에 대한 답이 불투명한 상태이다. 우리의 판단을 돕기 위해 여기 몇 가지 해답이 제시되었다. 오늘날 인정받고 있는 것은 다음 이론 중에서 첫 번째(A)이다.\nA. 사탄이 하나님을 거역하여 범죄했을 때(이사야 14:12-20; 에스겔 28:11-19), 어떤 사람은 말하기를 사탄 혼자 한 것이 아니고 사탄은 천사들로 구성된 한 집단의 우두머리였다고 한다. 사탄이 타락하여 그와 그의 천사들이 쫓겨났을 때 그 타락한 천사들이 악마가 된 것이다. 마태복음 12:26에 보면 사탄은 작은 귀신들의 왕국의 왕으로서 출현한다.\nB. 어떤 이는 창세기 6:1-6을 인용하여 천사들이 사람의 딸들과 함께 살기 위해서 지상에 내려온 것이라고 본다. 그 자손이 늘어나서 그들이 죽은 후에 악마가 되었다고 보는 이도 있다. 또 어떤 사람은 이것을 신(神)적인 셋의 계보와 비신(非神)적인 가인의 계보와의 혼인으로 설명하기도 한다. 만일 이것이 사실이라면 아이들이 거인이나 초인간적인 존재가 되었던 원인은 무엇이었을까?(창세기 6:4). “하나님의 아들”이라는 똑같은 표현이 욥기 1:6에 나온다. 거기에 보면 『{{q01}}』 하나님 앞에 섰었다고 했다. 그러나 분명히 셋의 자손들은 하늘 나라에 가까이 가지 못했었다. 그러므로 “하나님의 아들들”은 천사같은 존재였다고 추론할 수 있다.\nC. 세 번째 설명은 귀신은 아담 자손 이전의 인간의 영이라고 한다. 이것은 창세기 1:1-2 사이에 멸망했었다. 그리고 예레미야 4:23-26에 『{{q02}}』라고 묘사되어 있다. 이 주장은 한 때 그 곳에 인간이 있었다는 것을 추측케하는 말이다.",
+          "evidence_start": 0,
+          "evidence_end": 807,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            294,
+            295
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "타락한 천사",
+        "창세기 6장 자손",
+        "아담 이전 영"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "세 견해를 구별하여 부분점수."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [
+          {
+            "display_text": "창세기 6장",
+            "start": 16,
+            "end": 22,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 6,
+            "start_verse": 1,
+            "end_verse": 22
+          }
+        ],
+        "explanation": [
+          {
+            "display_text": "창세기 6:1-6",
+            "start": 33,
+            "end": 42,
+            "book": "창세기",
+            "book_no": 1,
+            "chapter": 6,
+            "start_verse": 1,
+            "end_verse": 6
+          },
+          {
+            "display_text": "욥기 1:6",
+            "start": 44,
+            "end": 50,
+            "book": "욥기",
+            "book_no": 18,
+            "chapter": 1,
+            "start_verse": 6,
+            "end_verse": 6
+          }
+        ]
+      }
+    },
+    {
+      "number": 403,
+      "source_number": 403,
+      "question_id": "041-403",
+      "lesson_question_no": 3,
+      "question": "교육과 과학이 악령과 귀신을 근절시켰는가? 그렇다면 왜 그런가?",
+      "answer": "교재의 관점에서는 그렇지 않다. 성경은 예수님 당시의 악령과 미래 대환란기의 마귀 숭배를 기록한다.",
+      "explanation": "요한계시록 9:20은 미래 시기에 관한 증언이다. 과학의 성과와 종교적 신념은 구별하며, 현대 질병을 악령으로 판정하는 근거는 아니다.",
+      "section_id": "s2",
+      "scripture_refs": [
+        "요한계시록 9:20"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s2",
+          "evidence_text": "주님께서 이 지상에 계셨을 때 악마가 수없이 많았다는 것은 성경을 통하여 확증할 수 있다. 오늘날 과학과 계몽을 자랑하는 세대에 살고 있는 인간은 성경적 주장을 한낱 중세풍의 미신의 잔재로, 아니면 또 하찮은 농담으로 전락시키고 있다. 신약 성경의 저자들은 악마의 존재를 확실히 믿고 있었다. 요한계시록 9:20에서 요한은 인간들이 계속해서 악마를 섬길 것이라는 미래의 시기(대환란)에 관하여 말하고 있다. 오늘날 우상을 숭배하는 사람들은 열렬한 악령 숭배자가 되고 있다.",
+          "evidence_start": 0,
+          "evidence_end": 264,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            295
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "아니다",
+        "성경 증언",
+        "대환란"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재 관점과 관련 성구를 제시하면 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한계시록 9:20",
+            "start": 0,
+            "end": 10,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 9,
+            "start_verse": 20,
+            "end_verse": 20
+          }
+        ]
+      }
+    },
+    {
+      "number": 404,
+      "source_number": 404,
+      "question_id": "041-404",
+      "lesson_question_no": 4,
+      "question": "귀신과 악령에 관하여 6가지를 말하라.",
+      "answer": "교재는 영적인 존재, 개성, 지성, 초자연적 지식, 도덕적 불결함, 초인간적인 힘이라는 여섯 특징을 제시한다.",
+      "explanation": "마태복음 8:16, 마가복음 1:23, 누가복음 4:34 등은 성경 기록의 예다. 현대의 신체 장애나 정신적 증상을 악령의 증거로 간주해서는 안 된다.",
+      "section_id": "s3",
+      "scripture_refs": [
+        "마태복음 8:16",
+        "마가복음 1:23",
+        "에베소서 6:12",
+        "마가복음 5:10",
+        "누가복음 4:34",
+        "마태복음 10:1"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s3",
+          "evidence_text": "귀신은 영적인 존재이다. 마태복음 8:16에서 주님은 악령을 쫓아내셨다. 마가복음 1:23에서는 악마를 『{{q03}}』이라고 불렀다. 악마와 악령은 하나이며 똑같다. 바울은 에베소서 6:12에서 말하기를 우리의 싸움은 혈과 육에 대항하는 것이 아니요 비물질적이요 무형인 하늘에 있는 보이지 않는 악한 영적 세력에 대항하는 것이라고 했다. 악령은 비록 영일지라도 개성을 갖고 있으며 지적인 존재로서 나타내어지고 있다(마가복음 5:10; 누가복음 4:34; 창세기 3:1; 고린도후서 11:14). 그들의 초자연적인 지식 때문에 사람들은 다가올 일에 대하여 악령들로부터 사전 정보를 들으려고 애쓴다. 사람들이 점을 보는 것은 악령들과 상의하는 것이다. 그들은 도덕적으로도 불결한 존재임을 드러낸다(마태복음 10:1; 마가복음 1:27; 로마서 6:13; 누가복음 8:2, 누가복음 8:7). 귀신들린 사람을 붙잡기 위해서는 여러 사람이 동원되어야 하는 것으로 미루어 그들은 초인간적인 힘을 갖고 있는 듯하다. 그래서 그들은 벙어리와 장님, 발작과 자살(suicided mania)등을 유발시킨다.\n※ 편집자 안내: 위 문단은 교재의 종교적 서술을 전사한 것이며 질병, 장애, 발작, 자살 위험을 악령의 영향으로 진단하는 근거가 아니다. 신체적·정신적 증상은 의료 전문가의 평가와 치료를 받아야 한다.",
+          "evidence_start": 0,
+          "evidence_end": 670,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            296
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "영적",
+        "개성",
+        "지성",
+        "지식",
+        "불결",
+        "힘"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재의 성품을 요약한 여섯 항목별 부분점수. 질병을 악령으로 진단하는 답을 요구하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 8:16",
+            "start": 0,
+            "end": 9,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 8,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "마가복음 1:23",
+            "start": 11,
+            "end": 20,
+            "book": "마가복음",
+            "book_no": 41,
+            "chapter": 1,
+            "start_verse": 23,
+            "end_verse": 23
+          },
+          {
+            "display_text": "누가복음 4:34",
+            "start": 22,
+            "end": 31,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 4,
+            "start_verse": 34,
+            "end_verse": 34
+          }
+        ]
+      }
+    },
+    {
+      "number": 405,
+      "source_number": 405,
+      "question_id": "041-405",
+      "lesson_question_no": 5,
+      "question": "귀신의 활동을 설명하라.",
+      "answer": "하나님을 거역하고 그 뜻을 좌절시키려 함, 사탄의 고소를 돕는 활동, 인간을 억압하고 화평을 방해함, 사람을 미혹함을 교재가 제시한다. 하나님의 주권은 그보다 높다.",
+      "explanation": "요한계시록 12:10, 누가복음 13:16, 열왕기상 22:23, 요한계시록 16:13-16과 연결된다. 성경의 특정 사건을 현대 증상의 진단법으로 사용하지 않는다.",
+      "section_id": "s4",
+      "scripture_refs": [
+        "요한계시록 12:10",
+        "욥기 1:12",
+        "누가복음 13:16",
+        "열왕기상 22:23",
+        "요한계시록 16:13-16"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s4",
+          "evidence_text": "A. 그들은 하나님을 거역하며 하나님의 뜻을 좌절시키려고 한다. 사탄은 형제들을 고소한다. 사탄은 정한 시간과 장소에 제한을 받는다. 그의 종인 귀신은 사탄을 위하여 정보를 수집하는 활동을 한다(요한계시록 12:10, 요한계시록 2:13).\nB. 그들은 인간을 억압하고 인간의 화평을 방해하려고 한다(욥기 1:12). 누가복음 13:16에서 그 여인은 18년 간이나 사탄에게 매여 있었다(그것은 사탄이 아니면 그의 종 마귀이다). 사탄은 무소부재하지도 않으며 전지전능하지도 않다. 그러므로 그의 활발한 활동의 중요한 부분은 귀신들에게 위탁하는 수 밖에 없다. 귀신은 인간들의 몸과 마음을 발작케하여 괴롭힌다(마가복음 1:23-27, 마가복음 5:1-20).\nC. 마귀는 결코 하나님의 목적을 성취하지 못한다. 열왕기상 22:23에 보면 하나님께서는 아합왕을 벌하기 위하여 거짓말하는 영을 쓰셨다. 요한계시록 16:13-16에서는 마귀가 하나님을 대항하는 군대를 아마겟돈이라는 곳으로 유혹하여 집결시킨다.",
+          "evidence_start": 0,
+          "evidence_end": 505,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            296,
+            297
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "거역",
+        "고소",
+        "억압",
+        "미혹",
+        "하나님 주권"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "본문의 활동과 하나님의 주권을 설명하면 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한계시록 12:10",
+            "start": 0,
+            "end": 11,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 12,
+            "start_verse": 10,
+            "end_verse": 10
+          },
+          {
+            "display_text": "누가복음 13:16",
+            "start": 13,
+            "end": 23,
+            "book": "누가복음",
+            "book_no": 42,
+            "chapter": 13,
+            "start_verse": 16,
+            "end_verse": 16
+          },
+          {
+            "display_text": "열왕기상 22:23",
+            "start": 25,
+            "end": 35,
+            "book": "열왕기상",
+            "book_no": 11,
+            "chapter": 22,
+            "start_verse": 23,
+            "end_verse": 23
+          },
+          {
+            "display_text": "요한계시록 16:13-16",
+            "start": 37,
+            "end": 51,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 16,
+            "start_verse": 13,
+            "end_verse": 16
+          }
+        ]
+      }
+    },
+    {
+      "number": 406,
+      "source_number": 406,
+      "question_id": "041-406",
+      "lesson_question_no": 6,
+      "question": "마귀의 세력을 통한 사탄의 조직을 자세히 설명하라.",
+      "answer": "사탄은 한 장소에 제한되는 피조물이지만 여러 악한 영의 조직을 통해 활동한다고 교재는 설명한다. 타락한 인간을 교만과 야망, 탐욕과 쾌락으로 미혹하며, 타락한 천사들 중에는 흑암에 갇힌 자들도 있다.",
+      "explanation": "마태복음 12:26, 에베소서 6:12, 유다서 1:6에 근거한다. 사탄의 현대 거처에 관한 지명은 저자의 추측이므로 사실로 단정하지 않는다.",
+      "section_id": "s5",
+      "scripture_refs": [
+        "마태복음 12:26",
+        "요한계시록 2:13",
+        "에베소서 6:12",
+        "유다서 1:6"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s5",
+          "evidence_text": "사탄은 동시편재(同時遍在)의 존재이다. 그러므로 그는 동시에 여러 곳에 출현할 수 있는 것같이 보인다. 그러나 사실은 한 번에 한 곳의 지리적인 장소에 제한을 받는다. 요한계시록 2:13에서 사탄이 거하는 곳은 퍼가모였다. 그러나 그 이후로 여러번 장소를 옮겼다. 오늘날 사탄이 거하는 곳은 아마도 허리우드나 모스크바일 것이다. 사탄은 훌륭한 조직을 갖춘 다수의 마귀들을 거느리고 있다(다니엘 7:19-20; 요한계시록 12:4, 요한계시록 12:7). 사탄의 왕국은 오합지졸(烏合之卒)로 구성되어 있는 것이 아니라(마태복음 12:26), 정교하게 조직화되고 최고로 제도화된 악마의 제국으로서 나타난다. 사탄은 교만과 야망, 자기 이익과 세력, 탐욕과 쾌락의 정권으로 타락한 인간을 다스린다(요한복음 14:30, 요한복음 18:36; 에베소서 2:2, 에베소서 6:12; 요한일서 2:15-17). 사탄은 타락한 영들에 대해서도 조직화된 악마의 왕국으로서 비슷한 세력을 잡고 있다. 자기들의 처음 위치를 지키지 아니하고 자신들의 처소를 떠난 타락한 천사들은 영원한 사슬에 묶여 흑암 속에 갇혀 있다(유다서 1:6).",
+          "evidence_start": 0,
+          "evidence_end": 568,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            297
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "장소 제한",
+        "조직",
+        "악한 영",
+        "미혹",
+        "갇힌 천사"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "지명 추측이나 동시편재를 필수 정답으로 삼지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 12:26",
+            "start": 0,
+            "end": 10,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 12,
+            "start_verse": 26,
+            "end_verse": 26
+          },
+          {
+            "display_text": "에베소서 6:12",
+            "start": 12,
+            "end": 21,
+            "book": "에베소서",
+            "book_no": 49,
+            "chapter": 6,
+            "start_verse": 12,
+            "end_verse": 12
+          },
+          {
+            "display_text": "유다서 1:6",
+            "start": 23,
+            "end": 30,
+            "book": "유다서",
+            "book_no": 65,
+            "chapter": 1,
+            "start_verse": 6,
+            "end_verse": 6
+          }
+        ]
+      }
+    },
+    {
+      "number": 407,
+      "source_number": 407,
+      "question_id": "041-407",
+      "lesson_question_no": 7,
+      "question": "악령의 최후의 운명은 어떻게 되는가?",
+      "answer": "그리스도께 패배하고 사탄과 함께 영원한 불의 심판을 받는다고 교재는 설명한다.",
+      "explanation": "마태복음 8:29는 정해진 때의 심판을 두려워하는 모습이며 마태복음 25:41은 마귀와 그의 천사들을 위하여 준비된 영원한 불을 말한다.",
+      "section_id": "s6",
+      "scripture_refs": [
+        "마태복음 8:29",
+        "마태복음 25:41",
+        "요한계시록 9:11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s6",
+          "evidence_text": "모든 마귀의 운명은 사탄과 마찬가지로 갈보리에서 그리스도에 의하여 패망하였다. 끝없이 깊은 구렁은 마귀를 벌하는 중간 지점이다(요한계시록 9:11). 마귀는 자기들에게 파멸의 날이 다가오고 있다는 것을 감지하고 있다. 마태복음 8:29에는 『{{q04}}』라고 했다. 마귀는 사탄과 함께 영원한 불 속에서 영원히 파멸될 것이다. 『{{q05}}』(마태복음 25:41).",
+          "evidence_start": 0,
+          "evidence_end": 206,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            297,
+            298
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "그리스도",
+        "패배",
+        "영원한 불",
+        "심판"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "핵심 심판 내용 인정."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마태복음 8:29",
+            "start": 0,
+            "end": 9,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 8,
+            "start_verse": 29,
+            "end_verse": 29
+          },
+          {
+            "display_text": "마태복음 25:41",
+            "start": 33,
+            "end": 43,
+            "book": "마태복음",
+            "book_no": 40,
+            "chapter": 25,
+            "start_verse": 41,
+            "end_verse": 41
+          }
+        ]
+      }
+    },
+    {
+      "number": 408,
+      "source_number": 408,
+      "question_id": "041-408",
+      "lesson_question_no": 8,
+      "question": "마귀가 실행하는 6가지 형태를 들라.",
+      "answer": "예언(점), 강신술, 예지, 마술, 마법, 마력(주술).",
+      "explanation": "교재의 분류이다. 하나님의 말씀에 근거한 성경적 예언과 점술을 구분한다.",
+      "section_id": "s7",
+      "scripture_refs": [
+        "레위기 20:27",
+        "사무엘상 28:8",
+        "에스겔 21:21",
+        "창세기 41:8",
+        "이사야 47:9-13",
+        "갈라디아서 5:20"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "s7",
+          "evidence_text": "A. 예언(점) — 미래를 내다보고 또 예언도 하는 즉, 신접(神接)을 도와주는 능력이 있다. 레위기 20:27에서는 신접한 자는 사형에 처했다.\nB. 강신술(降神術, Necromancy) — 이것은 마치 사울이 사무엘을 접촉할 때 했던 것처럼 사자(死者)와 접촉하는 것이다(사무엘상 28:8). 이것은 하나님 보시기에 가증한 죄이다(역대기하 33:6; 예레미야 20:6).\nC. 예지(豫知, Prognostication)\n이것은 에스겔 21:21에 예시되어 있다. 그리고 예언과 우상과 가금(새)과 동물의 내장을 검사하는 것도 여기에 포함된다.\nD. 마술(Magic)\n이것은 애굽에서는 훌륭한 과학이었다(창세기 41:8). 과학(천문학과 점성술)과 신접의 혼합을 수반했다. 이것은 오늘날에도 최면술 심령치유(Mind Cure), 점치는 것으로 시행되고 있다. 신비로운 방법으로 병을 치유하려 해서는 안된다.\nE. 마법(Sorcery)\n여기에는 천문학, 화학과 신접을 포함하는 이상스런 양식을 내포하고 있다(이사야 47:9-13). 사도행전 19:18-19에서도 언급하고 있으며 거기에서는 관계된 모든 서적을 불태워 버렸다.\nF. 마력(Witchcraft)\n악령과 더불어 하는 의식적인 연루(連累)이다. 갈라디아서 5:20에서는 이것을 죄로 단정했다. 그것은 본질적으로 우상숭배이며 반역으로 간주된다(사무엘상 15:23).\n본 과목에 관하여 보다 자세한 설명을 얻고자 한다면, 이 분야의 전문가인 커트 콕(Kout Koch) 저 “그리스도와 사탄의 관계”(Between Christ and Satan)를 읽어보라.",
+          "evidence_start": 0,
+          "evidence_end": 791,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            298,
+            299
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "점",
+        "강신술",
+        "예지",
+        "마술",
+        "마법",
+        "마력"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "여섯 항목별 부분점수, 실제 실행 방법은 요구하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": []
+      }
+    },
+    {
+      "number": 409,
+      "source_number": 409,
+      "question_id": "041-409",
+      "lesson_question_no": 9,
+      "question": "악령을 소유하거나 영향력을 인정하는데 도움을 주는 4가지 시험을 들라.",
+      "answer": "교재는 어둠 속에서의 활동, 사탄의 악함을 인정하지 않음, 주 예수 그리스도의 이름과 보혈에 대한 거부, 예수 그리스도의 육신으로 오심을 부인함을 열거한다.",
+      "explanation": "요한일서 4:3의 교리적 시험과 교재 저자가 제안한 다른 특징을 구분한다. 이러한 항목은 사람의 정신적·신체적 상태를 판정하는 진단 기준이 아니다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "요한일서 4:3"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "4가지 시험은 마귀의 실재와 마귀의 영향력을 인정하는데 도움이 될 것이다.\n1. 악령과 관계를 맺고 있는 일은 항상 어둠 속에서 행해진다.\n2. 그 영은 사탄의 인격이 악한 존재라고 생각하지 않는다.\n3. 그들은 주 예수 그리스도의 이름과 “그리스도의 보혈”이란 표현을 싫어한다.\n4. 그들은 예수 그리스도께서 육신으로 오신 것을 부인한다(요한일서 4:3).\n귀신을 쫓아 내는데 도움이 되는 몇 가지 제안\n1. 주 예수 그리스도의 이름으로 사탄에게 대항하라. 구세주의 완전한 칭호를 사용하는 것이 가장 좋다.\n2. 믿음으로 기도하고 가능하면 당신과 함께 기도할 수 있는 사람을 더 많이 구하라. 급할 때를 제외하고는 혼자서 일하지 말라.\n3. 귀신이 고집을 부리면 금식하라(마가복음 9:29).\n4. 주님의 보혈에 관하여 이야기하고 찬송하라. 『{{q06}}』(요한계시록 12:11).\n5. 그리스도께서 모든 마귀의 권세를 이기신 사례를 들면서 성경을 읽고 인용하라.\n※ 편집자 안내: 위 시험과 제안은 교재의 종교적 설명이다. 사람의 질환을 판정하거나 금식·구마를 강제하는 지침이 아니며 의료적 치료를 대신하지 않는다.",
+          "evidence_start": 0,
+          "evidence_end": 571,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            299
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "어둠",
+        "사탄의 악함",
+        "예수 그리스도 이름과 보혈",
+        "육신으로 오심 부인"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재 내용을 서술하는 학습 문제로만 채점. 실제 사람에게 시험하거나 판정하도록 요구하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "요한일서 4:3",
+            "start": 0,
+            "end": 8,
+            "book": "요한일서",
+            "book_no": 62,
+            "chapter": 4,
+            "start_verse": 3,
+            "end_verse": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 410,
+      "source_number": 410,
+      "question_id": "041-410",
+      "lesson_question_no": 10,
+      "question": "마귀를 쫓는데 필요한 5가지 제안은?",
+      "answer": "교재가 열거하는 제안은 주 예수 그리스도의 이름, 믿음의 기도, 금식에 관한 성구, 주님의 보혈에 대한 찬송, 그리스도의 승리에 관한 성경 읽기이다.",
+      "explanation": "마가복음 9:29와 요한계시록 12:11을 인용하는 종교적 학습 내용이다. 이는 증상이 있는 사람에 대한 구마·금식 시행 지침이 아니며 치료를 중단하거나 강제하지 않는다.",
+      "section_id": "conclusion",
+      "scripture_refs": [
+        "마가복음 9:29",
+        "요한계시록 12:11"
+      ],
+      "answer_origin": "AI draft based on source lesson",
+      "evidence": [
+        {
+          "section_id": "conclusion",
+          "evidence_text": "4가지 시험은 마귀의 실재와 마귀의 영향력을 인정하는데 도움이 될 것이다.\n1. 악령과 관계를 맺고 있는 일은 항상 어둠 속에서 행해진다.\n2. 그 영은 사탄의 인격이 악한 존재라고 생각하지 않는다.\n3. 그들은 주 예수 그리스도의 이름과 “그리스도의 보혈”이란 표현을 싫어한다.\n4. 그들은 예수 그리스도께서 육신으로 오신 것을 부인한다(요한일서 4:3).\n귀신을 쫓아 내는데 도움이 되는 몇 가지 제안\n1. 주 예수 그리스도의 이름으로 사탄에게 대항하라. 구세주의 완전한 칭호를 사용하는 것이 가장 좋다.\n2. 믿음으로 기도하고 가능하면 당신과 함께 기도할 수 있는 사람을 더 많이 구하라. 급할 때를 제외하고는 혼자서 일하지 말라.\n3. 귀신이 고집을 부리면 금식하라(마가복음 9:29).\n4. 주님의 보혈에 관하여 이야기하고 찬송하라. 『{{q06}}』(요한계시록 12:11).\n5. 그리스도께서 모든 마귀의 권세를 이기신 사례를 들면서 성경을 읽고 인용하라.\n※ 편집자 안내: 위 시험과 제안은 교재의 종교적 설명이다. 사람의 질환을 판정하거나 금식·구마를 강제하는 지침이 아니며 의료적 치료를 대신하지 않는다.",
+          "evidence_start": 0,
+          "evidence_end": 571,
+          "offset_unit": "utf16",
+          "basis": "lesson_section_source_text",
+          "source_pages": [
+            299
+          ]
+        }
+      ],
+      "grading_keywords": [
+        "예수 그리스도 이름",
+        "기도",
+        "금식 성구",
+        "보혈 찬송",
+        "성경"
+      ],
+      "grading_criteria": {
+        "max_points": 10,
+        "method": "semantic_rubric",
+        "accept_equivalent_meaning": true,
+        "partial_credit": true,
+        "require_manual_review_if_uncertain": true,
+        "notes": "교재 항목의 기억을 평가하며 실제 시행은 요구하지 않음."
+      },
+      "scripture_links": {
+        "question": [],
+        "answer": [],
+        "explanation": [
+          {
+            "display_text": "마가복음 9:29",
+            "start": 0,
+            "end": 9,
+            "book": "마가복음",
+            "book_no": 41,
+            "chapter": 9,
+            "start_verse": 29,
+            "end_verse": 29
+          },
+          {
+            "display_text": "요한계시록 12:11",
+            "start": 11,
+            "end": 22,
+            "book": "요한계시록",
+            "book_no": 66,
+            "chapter": 12,
+            "start_verse": 11,
+            "end_verse": 11
+          }
+        ]
+      }
+    }
+  ],
+  "review_page": 299,
+  "review_pages": [
+    299,
+    300
+  ],
+  "notes": [
+    "294~300쪽 원본 사진 7장 전사.",
+    "직접 인용 한킹2 엑셀 대조. 예레미야 4:23-26 중 인용 구절은 4:25. 욥기 1:6의 하나님의 아들들이 표기 반영.",
+    "298쪽 렘 20:6은 원문 유지. 문맥상 레위기 20:6이 관련 성구로 보이나 공식 교정은 보류.",
+    "297쪽 동시편재 표현은 바로 다음 문장 및 296쪽의 장소 제한과 상충한다. 현대 거처에 관한 지명은 저자의 추측.",
+    "악령 기원 세 견해는 교재의 설명이며 확정된 성경 사실과 구분.",
+    "질병·장애·자살 관련 주장 및 구마·금식 제안은 원문 보존하되 의료적 진단이나 실행 지침으로 오해하지 않도록 편집자 안내 별도 표시.",
+    "공식 해답지 대조 및 앱 DB·실제 화면 확인 미완료."
+  ]
+}
