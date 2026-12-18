@@ -2,9 +2,9 @@
   "schema_version": 1,
   "dataset": "biblestudy",
   "title": "가정성경공부 100과",
-  "version": "1.7.5",
+  "version": "1.7.6",
   "expected_lessons": 100,
-  "registered_lessons": 35,
+  "registered_lessons": 36,
   "bible_version": "한글킹제임스2",
   "categories": [
     {
@@ -492,6 +492,19 @@
       "source_pages": [
         253,
         258
+      ],
+      "review_count": 10,
+      "status": "transcribed_pending_hkjv2_verification"
+    },
+    {
+      "id": "BIBLESTUDY-036",
+      "lesson_no": 36,
+      "category_id": 5,
+      "title": "진화론",
+      "path": "lessons/036.json",
+      "source_pages": [
+        259,
+        265
       ],
       "review_count": 10,
       "status": "transcribed_pending_hkjv2_verification"
