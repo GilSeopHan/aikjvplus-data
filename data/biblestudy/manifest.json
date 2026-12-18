@@ -2,7 +2,7 @@
   "schema_version": 1,
   "dataset": "biblestudy",
   "title": "가정성경공부",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "expected_lessons": 50,
   "registered_lessons": 50,
   "bible_version": "한글킹제임스2",
@@ -691,5 +691,6 @@
       "review_count": 10,
       "status": "transcribed_pending_hkjv2_verification"
     }
-  ]
+  ],
+  "quote_render_mode": "inline_hkjv2"
 }
