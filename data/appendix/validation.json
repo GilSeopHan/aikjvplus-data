@@ -33,11 +33,22 @@
     31,
     32,
     33,
-    34
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
   ],
   "app_compatible": false,
   "app_compatibility_note": "실제 앱 계약 미확인; 검증 필요",
-  "text_review_pending": 34,
+  "text_review_pending": 45,
   "prior_omissions": [
     5,
     10,
@@ -46,15 +57,15 @@
   ],
   "sqlite_integrity": "ok",
   "sqlite_foreign_key_errors": 0,
-  "sqlite_items": 44,
+  "sqlite_items": 55,
   "original_png_count": 10,
   "image_sha256_matches": 10,
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 376832,
-      "sha256": "a4284f273b98f5befc760cd01e305ca6ab1cf29627c831f571b9e4454ecfe249",
-      "git_blob_sha": "3f0e0a78d92dc9ca826dcb7669b596a07f05598d"
+      "size_bytes": 454656,
+      "sha256": "63d2d1a4df27578c2e016f4639d62b6ff16ac457b888a2171671e8ddbd72ffae",
+      "git_blob_sha": "ea45f50e976a6090652af34f2534b81324119355"
     },
     {
       "path": "appendix001.json",
@@ -325,6 +336,72 @@
       "size_bytes": 8378,
       "sha256": "28a8f572eca5c0aa596a5e697d914fd92cf1415b6f33b336cb80f4e8aa6de6a3",
       "git_blob_sha": "1ebed9500af70397a09935c041ae7b8b180dd0e1"
+    },
+    {
+      "path": "appendix035.json",
+      "size_bytes": 6567,
+      "sha256": "e2deb95deba9bda1c4cfa410b293b636c0e57ad3040f0dd18e0ab8368b237bd8",
+      "git_blob_sha": "842bbf2f6c2df7a5225ae6186377fcc49ed5637a"
+    },
+    {
+      "path": "appendix036.json",
+      "size_bytes": 6990,
+      "sha256": "d6b87894c5db75893fe9ef5bae6943d46ea1d2fdb939e1ae7523e442a0da55cb",
+      "git_blob_sha": "c598fc8b07ef35fb9b1c7d59a8e15ed1a109ada7"
+    },
+    {
+      "path": "appendix037.json",
+      "size_bytes": 9999,
+      "sha256": "ba1e8d8de9511863c0925e42e094b6a5dc62569a8f6609a043cbb3aeaad23087",
+      "git_blob_sha": "15257a2ced3d36ef84fe6bf1193d614624bee02c"
+    },
+    {
+      "path": "appendix038.json",
+      "size_bytes": 5693,
+      "sha256": "0bcf11f8b64a3820924441a10f1f068102bf7fdeaa843fa89d143822fa6faa50",
+      "git_blob_sha": "15850af44ea23a3106afef21739e91a0f504fb06"
+    },
+    {
+      "path": "appendix039.json",
+      "size_bytes": 3480,
+      "sha256": "bc05669b0af840ba3625772593dbe474887a8456fc4e29acdb7293fb528a1bac",
+      "git_blob_sha": "06ffe2a11ba345540795dc7ef5ee764c148646a8"
+    },
+    {
+      "path": "appendix040.json",
+      "size_bytes": 10654,
+      "sha256": "b8b06f7fefb49801ed2739c5ca3a22a0bdf16ce7407c67d84807a000154f87b2",
+      "git_blob_sha": "e78692a518d3399a3933daf5143f7fa4cdef7622"
+    },
+    {
+      "path": "appendix041.json",
+      "size_bytes": 4178,
+      "sha256": "b6dff4c14272817f968964276617cbeaf8a7a950d8933b85f16f6642420c536a",
+      "git_blob_sha": "852d91f739ecc034db7ab41eaf384b3732034112"
+    },
+    {
+      "path": "appendix042.json",
+      "size_bytes": 1000,
+      "sha256": "12c5c6750fdab090e7bd266fa8a4387dbb3efbebd60b9f9c7f16680eba42ce0e",
+      "git_blob_sha": "1d519035d1248efb4f7e6e7e2c7938fe60c88533"
+    },
+    {
+      "path": "appendix043.json",
+      "size_bytes": 10568,
+      "sha256": "585a6b3f33ceaaf93c11b11a1141b3023afcae28fcacb5ecc8d5773a361deb63",
+      "git_blob_sha": "1c6cc30314e91f4002bf3a4b1927ea841f051f2a"
+    },
+    {
+      "path": "appendix044.json",
+      "size_bytes": 6484,
+      "sha256": "8cea64e689798b5478cb07be9e95a90514ad0997faa5c7a6369ed384b85c4d95",
+      "git_blob_sha": "8331063764aed242165fcbeccaf818ba2b3948fd"
+    },
+    {
+      "path": "appendix045.json",
+      "size_bytes": 7506,
+      "sha256": "c8ab37c91fae9d45d86851eaf8e9336b63e2d2c3dbce3dbafc8103d2f66db0f4",
+      "git_blob_sha": "06bf5e266501bac96158122fa738be37549428ce"
     }
   ],
   "public_distribution": {
@@ -515,6 +592,110 @@
     "appendix31_numbered_items": 28,
     "appendix32_comparison_rows": 24,
     "appendix33_numbered_items": 15,
+    "transcription_review_pending": true,
+    "external_claims_verified": false,
+    "app_display_verified": false
+  },
+  "update_1_7_4": {
+    "previous_public_commit": "0e109a2b30c2ad9c1fb17981e5fb6192fdac1b02",
+    "source_pages": "1638–1653",
+    "new_appendices": [
+      {
+        "id": 35,
+        "title": "타락한 천사들과 현대의 학자들",
+        "source_pages": "1638–1639",
+        "characters": 2581,
+        "lines": 19,
+        "source_notes": "원저자의 신학적·역사적 주장. 인명·외국어 및 성구 대조 필요."
+      },
+      {
+        "id": 36,
+        "title": "십일조: 십분의 일",
+        "source_pages": "1640–1641",
+        "characters": 2910,
+        "lines": 19,
+        "source_notes": "원저자의 신학적 해석 및 주장. 성구 및 역사·사실 대조 필요."
+      },
+      {
+        "id": 37,
+        "title": "짐승의 표",
+        "source_pages": "1641–1643",
+        "characters": 4376,
+        "lines": 81,
+        "source_notes": "원저자의 종교적 주장과 인용을 기록한 전사 초안. 일부 학살 관련 수치는 [수치 생략]으로 표시하여 원본과 다른 부분이 있음."
+      },
+      {
+        "id": 38,
+        "title": "성경 해석학",
+        "source_pages": "1643–1644",
+        "characters": 2298,
+        "lines": 46,
+        "source_notes": "성경 해석 법칙 15개 및 그릇된 해석의 원인들. 원저자의 교리적 견해 및 종교적 논쟁 표현."
+      },
+      {
+        "id": 39,
+        "title": "성경에 관한 통계",
+        "source_pages": "1644–1645",
+        "characters": 1439,
+        "lines": 23,
+        "source_notes": "원본 수치와 표를 옮겼으며 수치의 사실 검증은 별도."
+      },
+      {
+        "id": 40,
+        "title": "새 예루살렘",
+        "source_pages": "1645–1647",
+        "characters": 4494,
+        "lines": 48,
+        "source_notes": "1646쪽 우측 일부 흐린 글자는 [판독 불명]으로 표시. 한자와 성구 표기 추가 검수 필요. 원저자의 교리적 견해."
+      },
+      {
+        "id": 41,
+        "title": "아론의 흉배",
+        "source_pages": "1647–1648",
+        "characters": 1719,
+        "lines": 13,
+        "source_notes": "히브리어 글자 및 모음점은 추가 원본 대조 필요. 원저자의 교리적 견해."
+      },
+      {
+        "id": 42,
+        "title": "성경의 역사와 현대 이스라엘의 역사와 관련된 지도들",
+        "source_pages": "1648, 부록 끝",
+        "characters": 21,
+        "lines": 1,
+        "source_notes": "본문 안내문만 등록. 지도 1–24의 기존 사진은 재촬영 예정이므로 등록하지 않음. 재촬영 후 검수·이미지 추가 예정."
+      },
+      {
+        "id": 43,
+        "title": "루시와 빅뱅 이론",
+        "source_pages": "1648–1650",
+        "characters": 4368,
+        "lines": 51,
+        "source_notes": "원저자의 주장 및 인용의 전사. 현재 과학적 사실로 검증된 설명이 아니며, 과학적 사실 확인은 별도."
+      },
+      {
+        "id": 44,
+        "title": "실제로 검증하고 입증할 수 있는 과학적 법칙들",
+        "source_pages": "1650–1651",
+        "characters": 2576,
+        "lines": 57,
+        "source_notes": "원저자의 주장 및 인용의 전사. 현재 과학적 사실로 검증된 설명이 아니며, 과학적 사실 확인은 별도."
+      },
+      {
+        "id": 45,
+        "title": "소위 <킹제임스성경>의 “오류들”",
+        "source_pages": "1651–1653",
+        "characters": 3090,
+        "lines": 60,
+        "source_notes": "원저자가 제시한 학자들의 주장과 저자의 논평을 구분한 전사. 성구·원어 추가 검수 필요."
+      }
+    ],
+    "existing_appendices_1_34_db_rows_unchanged": true,
+    "existing_images_and_hotspot_metadata_unchanged": true,
+    "appendix42_maps_pending_rephotography": true,
+    "appendix42_intro_only": true,
+    "appendix37_omitted_numeric_values": 3,
+    "appendix40_unreadable_markers": 1,
+    "appendix46_excluded": true,
     "transcription_review_pending": true,
     "external_claims_verified": false,
     "app_display_verified": false

@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.3",
+  "version": "1.7.4",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 34,
+  "appendix_count": 45,
   "image_count": 10,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 376832,
-    "sha256": "a4284f273b98f5befc760cd01e305ca6ab1cf29627c831f571b9e4454ecfe249",
-    "git_blob_sha": "3f0e0a78d92dc9ca826dcb7669b596a07f05598d"
+    "size_bytes": 454656,
+    "sha256": "63d2d1a4df27578c2e016f4639d62b6ff16ac457b888a2171671e8ddbd72ffae",
+    "git_blob_sha": "ea45f50e976a6090652af34f2534b81324119355"
   },
   "appendices": [
     {
@@ -219,14 +219,81 @@
       "title": "일곱이라는 숫자",
       "status": "transcribed_review_pending",
       "file": "appendix034.json"
+    },
+    {
+      "id": 35,
+      "title": "타락한 천사들과 현대의 학자들",
+      "status": "transcribed_review_pending",
+      "file": "appendix035.json"
+    },
+    {
+      "id": 36,
+      "title": "십일조: 십분의 일",
+      "status": "transcribed_review_pending",
+      "file": "appendix036.json"
+    },
+    {
+      "id": 37,
+      "title": "짐승의 표",
+      "status": "transcribed_review_pending",
+      "file": "appendix037.json"
+    },
+    {
+      "id": 38,
+      "title": "성경 해석학",
+      "status": "transcribed_review_pending",
+      "file": "appendix038.json"
+    },
+    {
+      "id": 39,
+      "title": "성경에 관한 통계",
+      "status": "transcribed_review_pending",
+      "file": "appendix039.json"
+    },
+    {
+      "id": 40,
+      "title": "새 예루살렘",
+      "status": "transcribed_review_pending",
+      "file": "appendix040.json"
+    },
+    {
+      "id": 41,
+      "title": "아론의 흉배",
+      "status": "transcribed_review_pending",
+      "file": "appendix041.json"
+    },
+    {
+      "id": 42,
+      "title": "성경의 역사와 현대 이스라엘의 역사와 관련된 지도들",
+      "status": "transcribed_review_pending",
+      "file": "appendix042.json",
+      "map_status": "awaiting_rephotography"
+    },
+    {
+      "id": 43,
+      "title": "루시와 빅뱅 이론",
+      "status": "transcribed_review_pending",
+      "file": "appendix043.json"
+    },
+    {
+      "id": 44,
+      "title": "실제로 검증하고 입증할 수 있는 과학적 법칙들",
+      "status": "transcribed_review_pending",
+      "file": "appendix044.json"
+    },
+    {
+      "id": 45,
+      "title": "소위 <킹제임스성경>의 “오류들”",
+      "status": "transcribed_review_pending",
+      "file": "appendix045.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 376832,
-      "sha256": "a4284f273b98f5befc760cd01e305ca6ab1cf29627c831f571b9e4454ecfe249",
-      "git_blob_sha": "3f0e0a78d92dc9ca826dcb7669b596a07f05598d"
+      "size_bytes": 454656,
+      "sha256": "63d2d1a4df27578c2e016f4639d62b6ff16ac457b888a2171671e8ddbd72ffae",
+      "git_blob_sha": "ea45f50e976a6090652af34f2534b81324119355"
     },
     {
       "path": "appendix001.json",
@@ -497,6 +564,72 @@
       "size_bytes": 8378,
       "sha256": "28a8f572eca5c0aa596a5e697d914fd92cf1415b6f33b336cb80f4e8aa6de6a3",
       "git_blob_sha": "1ebed9500af70397a09935c041ae7b8b180dd0e1"
+    },
+    {
+      "path": "appendix035.json",
+      "size_bytes": 6567,
+      "sha256": "e2deb95deba9bda1c4cfa410b293b636c0e57ad3040f0dd18e0ab8368b237bd8",
+      "git_blob_sha": "842bbf2f6c2df7a5225ae6186377fcc49ed5637a"
+    },
+    {
+      "path": "appendix036.json",
+      "size_bytes": 6990,
+      "sha256": "d6b87894c5db75893fe9ef5bae6943d46ea1d2fdb939e1ae7523e442a0da55cb",
+      "git_blob_sha": "c598fc8b07ef35fb9b1c7d59a8e15ed1a109ada7"
+    },
+    {
+      "path": "appendix037.json",
+      "size_bytes": 9999,
+      "sha256": "ba1e8d8de9511863c0925e42e094b6a5dc62569a8f6609a043cbb3aeaad23087",
+      "git_blob_sha": "15257a2ced3d36ef84fe6bf1193d614624bee02c"
+    },
+    {
+      "path": "appendix038.json",
+      "size_bytes": 5693,
+      "sha256": "0bcf11f8b64a3820924441a10f1f068102bf7fdeaa843fa89d143822fa6faa50",
+      "git_blob_sha": "15850af44ea23a3106afef21739e91a0f504fb06"
+    },
+    {
+      "path": "appendix039.json",
+      "size_bytes": 3480,
+      "sha256": "bc05669b0af840ba3625772593dbe474887a8456fc4e29acdb7293fb528a1bac",
+      "git_blob_sha": "06ffe2a11ba345540795dc7ef5ee764c148646a8"
+    },
+    {
+      "path": "appendix040.json",
+      "size_bytes": 10654,
+      "sha256": "b8b06f7fefb49801ed2739c5ca3a22a0bdf16ce7407c67d84807a000154f87b2",
+      "git_blob_sha": "e78692a518d3399a3933daf5143f7fa4cdef7622"
+    },
+    {
+      "path": "appendix041.json",
+      "size_bytes": 4178,
+      "sha256": "b6dff4c14272817f968964276617cbeaf8a7a950d8933b85f16f6642420c536a",
+      "git_blob_sha": "852d91f739ecc034db7ab41eaf384b3732034112"
+    },
+    {
+      "path": "appendix042.json",
+      "size_bytes": 1000,
+      "sha256": "12c5c6750fdab090e7bd266fa8a4387dbb3efbebd60b9f9c7f16680eba42ce0e",
+      "git_blob_sha": "1d519035d1248efb4f7e6e7e2c7938fe60c88533"
+    },
+    {
+      "path": "appendix043.json",
+      "size_bytes": 10568,
+      "sha256": "585a6b3f33ceaaf93c11b11a1141b3023afcae28fcacb5ecc8d5773a361deb63",
+      "git_blob_sha": "1c6cc30314e91f4002bf3a4b1927ea841f051f2a"
+    },
+    {
+      "path": "appendix044.json",
+      "size_bytes": 6484,
+      "sha256": "8cea64e689798b5478cb07be9e95a90514ad0997faa5c7a6369ed384b85c4d95",
+      "git_blob_sha": "8331063764aed242165fcbeccaf818ba2b3948fd"
+    },
+    {
+      "path": "appendix045.json",
+      "size_bytes": 7506,
+      "sha256": "c8ab37c91fae9d45d86851eaf8e9336b63e2d2c3dbce3dbafc8103d2f66db0f4",
+      "git_blob_sha": "06bf5e266501bac96158122fa738be37549428ce"
     }
   ],
   "image_popups": [
@@ -508,5 +641,36 @@
       "hotspot_count": 3,
       "verse_hotspot_count": 27
     }
-  ]
+  ],
+  "pending_maps": {
+    "appendix_id": 42,
+    "expected_map_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "status": "awaiting_rephotography",
+    "published_image_count": 0
+  }
 }
