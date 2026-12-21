@@ -29,11 +29,15 @@
     27,
     28,
     29,
-    30
+    30,
+    31,
+    32,
+    33,
+    34
   ],
   "app_compatible": false,
   "app_compatibility_note": "실제 앱 계약 미확인; 검증 필요",
-  "text_review_pending": 30,
+  "text_review_pending": 34,
   "prior_omissions": [
     5,
     10,
@@ -42,15 +46,15 @@
   ],
   "sqlite_integrity": "ok",
   "sqlite_foreign_key_errors": 0,
-  "sqlite_items": 40,
+  "sqlite_items": 44,
   "original_png_count": 10,
   "image_sha256_matches": 10,
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 344064,
-      "sha256": "b6ebec12fc24a06efac1d421eb99e0b70061187055726812a31397c0041673fc",
-      "git_blob_sha": "f2307010a61bb199149422d2bd24e5cf5291ce49"
+      "size_bytes": 376832,
+      "sha256": "a4284f273b98f5befc760cd01e305ca6ab1cf29627c831f571b9e4454ecfe249",
+      "git_blob_sha": "3f0e0a78d92dc9ca826dcb7669b596a07f05598d"
     },
     {
       "path": "appendix001.json",
@@ -297,6 +301,30 @@
       "size_bytes": 4258,
       "sha256": "e0662648b17eea55dc33a6ebe452001639329dc8ccae38d5051926127b31bcb5",
       "git_blob_sha": "54b8f6e4062d6f9c3ac0aec0cb1eee9b17f8260f"
+    },
+    {
+      "path": "appendix031.json",
+      "size_bytes": 1735,
+      "sha256": "bff2214f1b13ea568f00463c28ace1afb2a94a53a499442668d71a331307155a",
+      "git_blob_sha": "553afb5713835c2cbf351381b4e6cc1a403f8dba"
+    },
+    {
+      "path": "appendix032.json",
+      "size_bytes": 21264,
+      "sha256": "02072a66cf3b14d7a808f12657de734d833bd39e7039d111187e9e1a437f1032",
+      "git_blob_sha": "02d3b115d322b9af9b310567ab9572225eceda67"
+    },
+    {
+      "path": "appendix033.json",
+      "size_bytes": 13259,
+      "sha256": "78c04df2597a7f5a589595c6ee139c8d88f318c6901e0b22344ffe8b14fe31a8",
+      "git_blob_sha": "f3e35b5f3629e68464249b8bbf8d2696b03e9ce1"
+    },
+    {
+      "path": "appendix034.json",
+      "size_bytes": 8378,
+      "sha256": "28a8f572eca5c0aa596a5e697d914fd92cf1415b6f33b336cb80f4e8aa6de6a3",
+      "git_blob_sha": "1ebed9500af70397a09935c041ae7b8b180dd0e1"
     }
   ],
   "public_distribution": {
@@ -448,5 +476,47 @@
     "appendix30_preserved": true,
     "app_display_verified": false,
     "verse_click_app_implementation_verified": false
+  },
+  "update_1_7_3": {
+    "previous_public_commit": "2de046e368c55196d5d89144b578351afe49d5fa",
+    "source_pages": "1627–1638",
+    "new_appendices": [
+      {
+        "id": 31,
+        "title": "성경에 나온 나귀들",
+        "source_pages": "1627",
+        "characters": 754,
+        "lines": 30
+      },
+      {
+        "id": 32,
+        "title": "거짓 신들",
+        "source_pages": "1627–1632",
+        "characters": 10246,
+        "lines": 126
+      },
+      {
+        "id": 33,
+        "title": "거짓 메시야들",
+        "source_pages": "1632–1635",
+        "characters": 5751,
+        "lines": 35
+      },
+      {
+        "id": 34,
+        "title": "일곱이라는 숫자",
+        "source_pages": "1635–1638",
+        "characters": 4375,
+        "lines": 196
+      }
+    ],
+    "existing_appendices_1_30_db_rows_unchanged": true,
+    "existing_images_and_hotspot_metadata_unchanged": true,
+    "appendix31_numbered_items": 28,
+    "appendix32_comparison_rows": 24,
+    "appendix33_numbered_items": 15,
+    "transcription_review_pending": true,
+    "external_claims_verified": false,
+    "app_display_verified": false
   }
 }
