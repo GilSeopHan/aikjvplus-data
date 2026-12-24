@@ -76,28 +76,6 @@
       "updatedAt": "2026-12-24",
       "size": 8148,
       "sha256": "27456547cffba6ff5320f7149dc607461546c617c89211a0bd744846d888a1dc"
-    },
-    {
-      "id": "1samuel",
-      "bookNo": 9,
-      "bookName": "사무엘상",
-      "version": "2026.12.24.1",
-      "path": "09_사무엘상.xlsx",
-      "count": 75,
-      "updatedAt": "2026-12-24",
-      "size": 30464,
-      "sha256": "dd20f61244a9de88a964e1616fe3ec8d43dc11dcf2d5ea66ae3edfd7f4104429"
-    },
-    {
-      "id": "2samuel",
-      "bookNo": 10,
-      "bookName": "사무엘하",
-      "version": "2026.12.24.1",
-      "path": "10_사무엘하.xlsx",
-      "count": 73,
-      "updatedAt": "2026-12-24",
-      "size": 28779,
-      "sha256": "52f000961a7d57580661efea0b5118cd7d607bd914bed98dba0c1bd75f4bae82"
     }
   ]
 }
