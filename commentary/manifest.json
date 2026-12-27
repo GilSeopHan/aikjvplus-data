@@ -4,78 +4,111 @@
       "id": "genesis",
       "bookNo": 1,
       "bookName": "창세기",
-      "version": "2026.12.15.1",
+      "version": "2026.12.27.1",
       "path": "01_창세기.xlsx",
-      "count": 299,
-      "updatedAt": "2026-12-15",
-      "size": 113184,
-      "sha256": "824239984130375f36764ed3313ca29b4710a6004530b168d12ed42aa59ba069"
+      "count": 298,
+      "updatedAt": "2026-12-27",
+      "size": 155656,
+      "sha256": "2f65e587ecd84e0e4ccaa1edfc974d4eab29065b0ce01087a6b20d466dfd345e"
     },
     {
       "id": "exodus",
       "bookNo": 2,
       "bookName": "출애굽기",
-      "version": "2026.12.15.1",
+      "version": "2026.12.27.1",
       "path": "02_출애굽기.xlsx",
       "count": 226,
-      "updatedAt": "2026-12-15",
-      "size": 75340,
-      "sha256": "89fbc342b0971fea9a3f2e6662d84b171cd40ec815cdbb72558d61ae11b85213"
+      "updatedAt": "2026-12-27",
+      "size": 84293,
+      "sha256": "74d10f37de55def59ff30bde22fe524e0d696270510eaebdad13b69768bf8348"
     },
     {
       "id": "leviticus",
       "bookNo": 3,
       "bookName": "레위기",
-      "version": "2026.12.15.1",
+      "version": "2026.12.27.1",
       "path": "03_레위기.xlsx",
       "count": 68,
-      "updatedAt": "2026-12-15",
-      "size": 27481,
-      "sha256": "4466d4dcc63b633701ff737356244078f51cb7acde188ee8ccb085f5a780e1ee"
+      "updatedAt": "2026-12-27",
+      "size": 36834,
+      "sha256": "a34f720e3560cd41a47515800ae68da0af0dbb08dd967ad85378ad3b83d9180f"
     },
     {
       "id": "numbers",
       "bookNo": 4,
       "bookName": "민수기",
-      "version": "2026.12.15.1",
+      "version": "2026.12.27.1",
       "path": "04_민수기.xlsx",
       "count": 75,
-      "updatedAt": "2026-12-15",
-      "size": 27200,
-      "sha256": "3be889962014722e66ed5460f195ad91189266e6f68e49f1a55e8aff49eec5a4"
+      "updatedAt": "2026-12-27",
+      "size": 35955,
+      "sha256": "1b274cc966a4d5c6b2b3fca289e08618a0fa9a3ba126636d4a79cd02e568814d"
     },
     {
       "id": "deuteronomy",
       "bookNo": 5,
       "bookName": "신명기",
-      "version": "2026.12.16.1",
+      "version": "2026.12.27.1",
       "path": "05_신명기.xlsx",
       "count": 115,
-      "updatedAt": "2026-12-16",
-      "size": 39267,
-      "sha256": "d0b6f8e0982b024007e1267c02b02685917b58c9a88f9da64921f7a8bd9f4f64"
+      "updatedAt": "2026-12-27",
+      "size": 47340,
+      "sha256": "c94975c1562c01157a500b0a652f1950d418ad00caf21f0e5a23c57a41d99d70"
     },
     {
       "id": "joshua",
       "bookNo": 6,
       "bookName": "여호수아",
-      "version": "2026.12.16.1",
+      "version": "2026.12.27.1",
       "path": "06_여호수아.xlsx",
       "count": 51,
-      "updatedAt": "2026-12-16",
-      "size": 20277,
-      "sha256": "52290da1042fd077a1ad4c70d12482ac0403e09a5a251b3da4313b2b72f9f438"
+      "updatedAt": "2026-12-27",
+      "size": 27280,
+      "sha256": "0fdb11fee3bcc9704d967c07581ab9bc9ed8ae46b5f97b88021d69edb0a079e3"
+    },
+    {
+      "id": "judges",
+      "bookNo": 7,
+      "bookName": "재판관기",
+      "version": "2026.12.27.1",
+      "path": "07_재판관기.xlsx",
+      "count": 87,
+      "updatedAt": "2026-12-27",
+      "size": 42452,
+      "sha256": "73b3754d7992b65fa28f21a1bc8ddf57ee8f03be7752300b46694a6ee6b803df"
     },
     {
       "id": "ruth",
       "bookNo": 8,
       "bookName": "룻기",
-      "version": "2026.12.24.1",
+      "version": "2026.12.27.1",
       "path": "08_룻기.xlsx",
       "count": 13,
-      "updatedAt": "2026-12-24",
-      "size": 8148,
-      "sha256": "27456547cffba6ff5320f7149dc607461546c617c89211a0bd744846d888a1dc"
+      "updatedAt": "2026-12-27",
+      "size": 13894,
+      "sha256": "d066bad146ada635ed14d1e33af07479da16a6620b91514daff1537e7345abb1"
+    },
+    {
+      "id": "1samuel",
+      "bookNo": 9,
+      "bookName": "사무엘상",
+      "version": "2026.12.27.1",
+      "path": "09_사무엘상.xlsx",
+      "count": 75,
+      "updatedAt": "2026-12-27",
+      "size": 37023,
+      "sha256": "efc3b3e303a68e5a876ddccbba00c75c222686090393a386f966ec060f5faf47"
+    },
+    {
+      "id": "2samuel",
+      "bookNo": 10,
+      "bookName": "사무엘하",
+      "version": "2026.12.27.1",
+      "path": "10_사무엘하.xlsx",
+      "count": 73,
+      "updatedAt": "2026-12-27",
+      "size": 34308,
+      "sha256": "c6b2ed47372315b26df28bd9713ce3018b6b638bc3c840f2239a9b5f8be47340"
     }
   ]
 }
