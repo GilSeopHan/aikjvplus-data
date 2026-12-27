@@ -15,12 +15,12 @@
       "id": "exodus",
       "bookNo": 2,
       "bookName": "출애굽기",
-      "version": "2026.12.27.1",
+      "version": "2026.12.27.2",
       "path": "02_출애굽기.xlsx",
       "count": 226,
       "updatedAt": "2026-12-27",
-      "size": 84293,
-      "sha256": "74d10f37de55def59ff30bde22fe524e0d696270510eaebdad13b69768bf8348"
+      "size": 85151,
+      "sha256": "cf3c7c0ee953c4d3b20d3e91fb9b4e27ebcea1e133a93fa447303dcb2294da1c"
     },
     {
       "id": "leviticus",
