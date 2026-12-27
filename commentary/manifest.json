@@ -4,12 +4,12 @@
       "id": "genesis",
       "bookNo": 1,
       "bookName": "창세기",
-      "version": "2026.12.27.1",
+      "version": "2026.12.27.2",
       "path": "01_창세기.xlsx",
       "count": 298,
       "updatedAt": "2026-12-27",
-      "size": 155656,
-      "sha256": "2f65e587ecd84e0e4ccaa1edfc974d4eab29065b0ce01087a6b20d466dfd345e"
+      "size": 134877,
+      "sha256": "8c4bd215da6a26abee4c3de938cde483af37c042328c8eb2e9800bf35c412bae"
     },
     {
       "id": "exodus",
@@ -103,12 +103,12 @@
       "id": "2samuel",
       "bookNo": 10,
       "bookName": "사무엘하",
-      "version": "2026.12.27.1",
+      "version": "2026.12.27.2",
       "path": "10_사무엘하.xlsx",
       "count": 73,
       "updatedAt": "2026-12-27",
-      "size": 34308,
-      "sha256": "c6b2ed47372315b26df28bd9713ce3018b6b638bc3c840f2239a9b5f8be47340"
+      "size": 28941,
+      "sha256": "f1f004ca347f87bc3fb27b07c2153f1db1b2457375e075f9ead1723de8123d79"
     }
   ]
 }
