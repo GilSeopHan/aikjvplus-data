@@ -109,6 +109,17 @@
       "updatedAt": "2026-12-27",
       "size": 28941,
       "sha256": "f1f004ca347f87bc3fb27b07c2153f1db1b2457375e075f9ead1723de8123d79"
+    },
+    {
+      "id": "1kings",
+      "bookNo": 11,
+      "bookName": "열왕기상",
+      "version": "2026.12.28.1",
+      "path": "11_열왕기상.xlsx",
+      "count": 51,
+      "updatedAt": "2026-12-28",
+      "size": 20221,
+      "sha256": "6e21d872410719ea092429a757a91470e0e2f690d706dc650125f54b6a2d385b"
     }
   ]
 }
