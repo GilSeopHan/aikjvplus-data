@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.5",
+  "version": "1.7.6",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 45,
+  "appendix_count": 75,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 462848,
-    "sha256": "71fea984bb4d6af374dfd90cb1aea17fdf3c5ecaac2daba1224ef9be0b08fbda",
-    "git_blob_sha": "466af1d60da7c6b68791c40fd7a133da6bcbab4b"
+    "size_bytes": 700416,
+    "sha256": "7dc4d95757c647813d0c4f57b47a9249e195c49a0444f9df195df9eaac47ae10",
+    "git_blob_sha": "44ae691de6725e89b08df265b7df8039835559a6"
   },
   "appendices": [
     {
@@ -286,14 +286,194 @@
       "title": "소위 <킹제임스성경>의 “오류들”",
       "status": "transcribed_review_pending",
       "file": "appendix045.json"
+    },
+    {
+      "id": 46,
+      "title": "이방인 역사에서 주요한 전쟁들과 전투들",
+      "status": "transcribed_review_pending",
+      "file": "appendix046.json"
+    },
+    {
+      "id": 47,
+      "title": "칼빈의 “영원한 판결”(작정)의 허구",
+      "status": "transcribed_review_pending",
+      "file": "appendix047.json"
+    },
+    {
+      "id": 48,
+      "title": "사해 사본",
+      "status": "transcribed_review_pending",
+      "file": "appendix048.json"
+    },
+    {
+      "id": 49,
+      "title": "<킹제임스성경>에 나오는 이탤릭체의 의미",
+      "status": "transcribed_review_pending",
+      "file": "appendix049.json"
+    },
+    {
+      "id": 50,
+      "title": "마호메트",
+      "status": "transcribed_review_pending",
+      "file": "appendix050.json"
+    },
+    {
+      "id": 51,
+      "title": "재림의 표적들",
+      "status": "transcribed_review_pending",
+      "file": "appendix051.json"
+    },
+    {
+      "id": 52,
+      "title": "하나님께서 미국을 축복하시기를!",
+      "status": "transcribed_review_pending",
+      "file": "appendix052.json"
+    },
+    {
+      "id": 53,
+      "title": "무엇이 죄인가?",
+      "status": "transcribed_review_pending",
+      "file": "appendix053.json"
+    },
+    {
+      "id": 54,
+      "title": "고양이",
+      "status": "transcribed_review_pending",
+      "file": "appendix054.json"
+    },
+    {
+      "id": 55,
+      "title": "유니콘과 용",
+      "status": "transcribed_review_pending",
+      "file": "appendix055.json"
+    },
+    {
+      "id": 56,
+      "title": "머피의 법칙",
+      "status": "transcribed_review_pending",
+      "file": "appendix056.json"
+    },
+    {
+      "id": 57,
+      "title": "성경의 정경",
+      "status": "transcribed_review_pending",
+      "file": "appendix057.json"
+    },
+    {
+      "id": 58,
+      "title": "이스라엘과 이스라엘의 대적들",
+      "status": "transcribed_review_pending",
+      "file": "appendix058.json"
+    },
+    {
+      "id": 59,
+      "title": "성경 vs. 전통",
+      "status": "transcribed_review_pending",
+      "file": "appendix059.json"
+    },
+    {
+      "id": 60,
+      "title": "성전 재건",
+      "status": "transcribed_review_pending",
+      "file": "appendix060.json"
+    },
+    {
+      "id": 61,
+      "title": "하나님의 말씀을 변개하는 자들",
+      "status": "transcribed_review_pending",
+      "file": "appendix061.json"
+    },
+    {
+      "id": 62,
+      "title": "싸이코들을 위한 크리스마스",
+      "status": "transcribed_review_pending",
+      "file": "appendix062.json"
+    },
+    {
+      "id": 63,
+      "title": "하나님 vs. 국제연합(UN)",
+      "status": "transcribed_review_pending",
+      "file": "appendix063.json"
+    },
+    {
+      "id": 64,
+      "title": "사실을 호도하기 위한 표현들",
+      "status": "transcribed_review_pending",
+      "file": "appendix064.json"
+    },
+    {
+      "id": 65,
+      "title": "성경의 정중앙 구절들",
+      "status": "transcribed_review_pending",
+      "file": "appendix065.json"
+    },
+    {
+      "id": 66,
+      "title": "히브리어 구약 원문",
+      "status": "transcribed_review_pending",
+      "file": "appendix066.json"
+    },
+    {
+      "id": 67,
+      "title": "“침례교-신부”의 이단 교리",
+      "status": "transcribed_review_pending",
+      "file": "appendix067.json"
+    },
+    {
+      "id": 68,
+      "title": "부정적인 양극단",
+      "status": "transcribed_review_pending",
+      "file": "appendix068.json"
+    },
+    {
+      "id": 69,
+      "title": "삼위일체",
+      "status": "transcribed_review_pending",
+      "file": "appendix069.json"
+    },
+    {
+      "id": 70,
+      "title": "차량 범퍼 스티커",
+      "status": "transcribed_review_pending",
+      "file": "appendix070.json"
+    },
+    {
+      "id": 71,
+      "title": "무게, 동전, 치수",
+      "status": "transcribed_review_pending",
+      "file": "appendix071.json"
+    },
+    {
+      "id": 72,
+      "title": "이단들의 기원",
+      "status": "transcribed_review_pending",
+      "file": "appendix072.json"
+    },
+    {
+      "id": 73,
+      "title": "비잔틴 원문의 정통성",
+      "status": "transcribed_review_pending",
+      "file": "appendix073.json"
+    },
+    {
+      "id": 74,
+      "title": "고대의 바빌론",
+      "status": "transcribed_review_pending",
+      "file": "appendix074.json"
+    },
+    {
+      "id": 75,
+      "title": "신약에 나오는 라틴어 단어들",
+      "status": "transcribed_review_pending",
+      "file": "appendix075.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 462848,
-      "sha256": "71fea984bb4d6af374dfd90cb1aea17fdf3c5ecaac2daba1224ef9be0b08fbda",
-      "git_blob_sha": "466af1d60da7c6b68791c40fd7a133da6bcbab4b"
+      "size_bytes": 700416,
+      "sha256": "7dc4d95757c647813d0c4f57b47a9249e195c49a0444f9df195df9eaac47ae10",
+      "git_blob_sha": "44ae691de6725e89b08df265b7df8039835559a6"
     },
     {
       "path": "appendix001.json",
@@ -828,6 +1008,186 @@
       "size_bytes": 387368,
       "sha256": "88e8f378acd7290d8fba34c4894b3fd691ae83f10b3bb91bd5c4bef541648273",
       "git_blob_sha": "13de190a2452a3bca061cd17f899941635d2fbef"
+    },
+    {
+      "path": "appendix046.json",
+      "size_bytes": 4475,
+      "sha256": "2071ec2cfb2b6885ea0b986f00159b7d51099a0163148a34a22c98f6a95cc35e",
+      "git_blob_sha": "7589e1353a128c476390fb958a6e8f1e40c6aa2d"
+    },
+    {
+      "path": "appendix047.json",
+      "size_bytes": 1050,
+      "sha256": "43204e46db279c42a4a1f0dc1da89c5875d4457a1112844151ce7245a53e411a",
+      "git_blob_sha": "ffa7d65d3621281f15fdb154e2a7fed32c3c8500"
+    },
+    {
+      "path": "appendix048.json",
+      "size_bytes": 20387,
+      "sha256": "7a4d1eeb69fc9bf6cd1ccea9b48e5ec60fb8e74eea112858e4359e7626962243",
+      "git_blob_sha": "20590e02be8e3a39c804120f9c6ca226f865dc06"
+    },
+    {
+      "path": "appendix049.json",
+      "size_bytes": 3354,
+      "sha256": "699a00d35058eb58163745b58cdcf273c8eb9050b5a017038a7674074460aed3",
+      "git_blob_sha": "d80c13fa61da8eb687b9e30eabf58238471c583e"
+    },
+    {
+      "path": "appendix050.json",
+      "size_bytes": 16317,
+      "sha256": "cb92f99216146aeec7faf813605feec2756dd9f179c16c041dfb6d3f3703b75e",
+      "git_blob_sha": "a9f23ee7e53073d95707d9dfbd358b432e523044"
+    },
+    {
+      "path": "appendix051.json",
+      "size_bytes": 8523,
+      "sha256": "d14a4122c50f175fa889fe461b55d64a3d2cafc893411b258587f43ac949da6a",
+      "git_blob_sha": "303ab537f686eeeb5942198189abd1fb35b65362"
+    },
+    {
+      "path": "appendix052.json",
+      "size_bytes": 7443,
+      "sha256": "029ddc3c3e35df2ff59c36a57c6d4097c0956d8d0da1182d24e81fed97816ba7",
+      "git_blob_sha": "6d74044fbcb51db6c301f766c6f5ddb4bfc87b0d"
+    },
+    {
+      "path": "appendix053.json",
+      "size_bytes": 3788,
+      "sha256": "e130d9ed8a034b8cdcfcaac1dda331d477cb15a99c138766ef0f82dc9756948d",
+      "git_blob_sha": "e69d5fe2d770c61aa25acfd2e88262aaa1825baf"
+    },
+    {
+      "path": "appendix054.json",
+      "size_bytes": 3842,
+      "sha256": "a7009ae10695fe8a7263120fef762c3384c95234c69c66c6b86b92740a1eac54",
+      "git_blob_sha": "6352f23c19a38b38ccd53ce8c21be7e33e6a7523"
+    },
+    {
+      "path": "appendix055.json",
+      "size_bytes": 7310,
+      "sha256": "5952990f3cd31328eddc7e42229e80065033f59de528ebe9b381dd5a4ae13f74",
+      "git_blob_sha": "2db5ebecaa59872db7db6fd4e6d977f68ece1b5d"
+    },
+    {
+      "path": "appendix056.json",
+      "size_bytes": 8650,
+      "sha256": "2a2427f80a5dc7138435397ea0a3ba17666b8ca8d330e2c34c9d9423a501ff2f",
+      "git_blob_sha": "c13f6ffe361fceea0a4250e115e0cdf238e0fe93"
+    },
+    {
+      "path": "appendix057.json",
+      "size_bytes": 12355,
+      "sha256": "cf45bf4e073a781130c6049317694e0e1004973352cd946007ad17dcbe930772",
+      "git_blob_sha": "cfec6535edee98a15e986c1daed7f5c25b1b9db6"
+    },
+    {
+      "path": "appendix058.json",
+      "size_bytes": 3996,
+      "sha256": "503724551dbd038a3eb325eaf9f76a6fffd10ae316ab9c8399dcce83cea69a09",
+      "git_blob_sha": "ebb2c83302c7305f5757e33587b7d2d0c5e0a6ca"
+    },
+    {
+      "path": "appendix059.json",
+      "size_bytes": 7732,
+      "sha256": "59a5b9ddf0a16e803ddae5f8d7f811fd149818caae900873e11f0b70c86c3b4e",
+      "git_blob_sha": "996c073da29f1cf5906f7135cddb3862dc3327c0"
+    },
+    {
+      "path": "appendix060.json",
+      "size_bytes": 14072,
+      "sha256": "46312c388cadbb93d9d50c655b3ba0bac394b4722c28391abb571c48429840bf",
+      "git_blob_sha": "162936f5e1694a7603325f73a7417f58d01aad3a"
+    },
+    {
+      "path": "appendix061.json",
+      "size_bytes": 9063,
+      "sha256": "2d2bbc80b4495fc8811a478c561bf51069e204bebe671aed222e115b915fd095",
+      "git_blob_sha": "0c54e76254c40e1405fc0fde4270c859269bcaf8"
+    },
+    {
+      "path": "appendix062.json",
+      "size_bytes": 3119,
+      "sha256": "0b429141126c3ad68ae9e33a11ed624e950279cb68349a43adec3310a7ed18f1",
+      "git_blob_sha": "cc47b2ea2ebe179c384a15fd8c13fcde4956371b"
+    },
+    {
+      "path": "appendix063.json",
+      "size_bytes": 2903,
+      "sha256": "c2db9e65a30dde95601fbc111022353c09b04459e94debf4505181e6b6798edc",
+      "git_blob_sha": "6a48aa37d3f5e17b4bf901b462a22184221caf34"
+    },
+    {
+      "path": "appendix064.json",
+      "size_bytes": 7128,
+      "sha256": "b58fa404cbef3d07384cf0a049c7a627802048d52532b6f7f95ea5e5a89bb743",
+      "git_blob_sha": "d86141a9d84138a744bf0fc18c1b595c8f92e972"
+    },
+    {
+      "path": "appendix065.json",
+      "size_bytes": 2067,
+      "sha256": "a77e4ae824cef908979fb6ccdcebd0432d5aaf37fd954ad1494fc53a8251971d",
+      "git_blob_sha": "1b1231c56197d6c1778ce9fc167701c310f9b7d9"
+    },
+    {
+      "path": "appendix066.json",
+      "size_bytes": 9602,
+      "sha256": "d3a5c58c75b17f01c90bcda0fe329c018190681ac5677eb5e4baf6792b0f8577",
+      "git_blob_sha": "9daac3a71cd089f8a985c305fecb2f5f2e72d79a"
+    },
+    {
+      "path": "appendix067.json",
+      "size_bytes": 9664,
+      "sha256": "ed2ec3940bf97b69c827b9bff7812c86ab87c8eb9b76c7f063d60c6af0a2431a",
+      "git_blob_sha": "2b53eecf2a548e57324bf20752f67c724dd718e1"
+    },
+    {
+      "path": "appendix068.json",
+      "size_bytes": 6907,
+      "sha256": "675871c67222b8e7b7ea04c524fc3dc4eaeab325e84368c3c0a78c677bfb2694",
+      "git_blob_sha": "7e821f1eb01268b2e6da69c3d63d469872049e7d"
+    },
+    {
+      "path": "appendix069.json",
+      "size_bytes": 4965,
+      "sha256": "f53927dc4a7afc1fa67d9620f6b34582ddafd017332953841e7d9b6bae682319",
+      "git_blob_sha": "9b573a492a6411004d879426a83d703185c5b98b"
+    },
+    {
+      "path": "appendix070.json",
+      "size_bytes": 6681,
+      "sha256": "b9de44b15e2c73ba00957176180052d99f129b8a8b8a36bb5705922d7c5d31e6",
+      "git_blob_sha": "57a98ae69ac44f3362db6b1248b94eb02c6af71d"
+    },
+    {
+      "path": "appendix071.json",
+      "size_bytes": 5090,
+      "sha256": "b2a156d6660968b81c5b47499bfce85cf8103a03af6386406dcea618f2b1f8c2",
+      "git_blob_sha": "f5871353715a64b210b4fb3d7fa3d472ae782e9b"
+    },
+    {
+      "path": "appendix072.json",
+      "size_bytes": 11912,
+      "sha256": "a9c288083db8707adabc3716c25765244aa260bb7fce2c5e2193f61bc28d8d63",
+      "git_blob_sha": "671dc464d0153b32121da3e3957c104f9a58dbca"
+    },
+    {
+      "path": "appendix073.json",
+      "size_bytes": 14586,
+      "sha256": "eb882b8f2a798768a9497a7f7a908d77a9c49c8dee8ab436ca1558204996fd24",
+      "git_blob_sha": "2aa8b788784ba506378de3c3ea8d71fe9098b582"
+    },
+    {
+      "path": "appendix074.json",
+      "size_bytes": 8106,
+      "sha256": "3464d589abfeadd80489b6cb7c1377bf2b413ce6299b6078c801b4d3e9c45d99",
+      "git_blob_sha": "44686392e10a557483b8073ad4d746324b152c94"
+    },
+    {
+      "path": "appendix075.json",
+      "size_bytes": 2492,
+      "sha256": "eb0c9f448ee33a43302a68d3cc7f5cfd102e78c401977125e0df04f9e4a8d202",
+      "git_blob_sha": "5421a1ef05eec470cffbdbc451425334b2309884"
     }
   ],
   "image_popups": [
