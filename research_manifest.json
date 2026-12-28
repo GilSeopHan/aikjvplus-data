@@ -56,6 +56,23 @@
                       "auto_download":  false,
                       "source":  "GilSeopHan/aikjvplus-data",
                       "license":  "기존 공개 저장소 메타데이터"
+                  },
+                  {
+                      "data_name": "성경사전 문단·연결 개선 자료",
+                      "file_name": "data/dictionary/layout/EZRA-RELEASE-001-layout.sqlite",
+                      "area": "dictionary_layout",
+                      "data_version": "140K.1",
+                      "schema_version": "1.0",
+                      "updated_at": "2026-12-28T12:00:00+09:00",
+                      "size_bytes": 1941504,
+                      "sha256": "7dab20ba0033e52284cc0969d7cc2db641d750e71fc991a83f4af2132cee866d",
+                      "download_url": "https://raw.githubusercontent.com/GilSeopHan/aikjvplus-data/main/data/dictionary/layout/EZRA-RELEASE-001-layout.sqlite",
+                      "display_menu": "성경사전 관리",
+                      "verification_status": "published_metadata_only_android_emulator_verified_real_device_pending",
+                      "app_support": "supported",
+                      "auto_download": true,
+                      "source": "EZRA-RELEASE-001-layout.sqlite",
+                      "license": "본문·표제어·소제목을 포함하지 않는 구조/공백 메타데이터 후보; 원사전 재배포 권한 확인 전 공개 배포 금지"
                   }
               ]
 }
