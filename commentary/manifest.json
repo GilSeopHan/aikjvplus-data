@@ -241,6 +241,17 @@
       "updatedAt": "2026-12-29T09:38:19.607210Z",
       "size": 6460,
       "sha256": "02c5eb9e0a656207de81d1b9b249c8fcd513550f8257eacc38b6ec703ea1ebd5"
+    },
+    {
+      "id": "jude",
+      "bookNo": 65,
+      "bookName": "유다서",
+      "version": "2026.12.29.1",
+      "path": "65_유다서.xlsx",
+      "count": 2,
+      "updatedAt": "2026-12-29T09:39:17.148067Z",
+      "size": 5685,
+      "sha256": "6ad4d2f8d6b702e8995121cb2e929328a5da8328a7afae1c2b6f4ae7b2f3939e"
     }
   ]
 }
