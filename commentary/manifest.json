@@ -120,6 +120,17 @@
       "updatedAt": "2026-12-28",
       "size": 20221,
       "sha256": "6e21d872410719ea092429a757a91470e0e2f690d706dc650125f54b6a2d385b"
+    },
+    {
+      "id": "2kings",
+      "bookNo": 12,
+      "bookName": "열왕기하",
+      "version": "2026.12.29.1",
+      "path": "12_열왕기하.xlsx",
+      "count": 31,
+      "updatedAt": "2026-12-29T04:43:21.381026Z",
+      "size": 14421,
+      "sha256": "bb0aefca69f65537bbbc8388f23de5e19cb520458ec190f2e11555602211a913"
     }
   ]
 }
