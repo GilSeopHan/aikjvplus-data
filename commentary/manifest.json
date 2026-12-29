@@ -142,6 +142,17 @@
       "updatedAt": "2026-12-29T05:07:23.333462Z",
       "size": 14969,
       "sha256": "88f0594d92661a9896c8e9816bfc14354fd46ab34e7a7237aa63519bee9a9c0c"
+    },
+    {
+      "id": "ezra",
+      "bookNo": 15,
+      "bookName": "에스라",
+      "version": "2026.12.29.1",
+      "path": "15_에스라.xlsx",
+      "count": 48,
+      "updatedAt": "2026-12-29T05:36:47.090070Z",
+      "size": 19546,
+      "sha256": "74701389afb062c0b8e766095a68ba33887c711cab8cf31263b0dfb71c4136d0"
     }
   ]
 }
