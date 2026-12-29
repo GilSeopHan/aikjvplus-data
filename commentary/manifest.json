@@ -221,6 +221,17 @@
       "sha256": "8c7943a983b9e019e4884ecf04233f9ff3be08e0820708707c0f953ab7bc20a1"
     },
     {
+      "id": "lamentations",
+      "bookNo": 25,
+      "bookName": "예레미야애가",
+      "version": "2026.12.29.1",
+      "path": "25_예레미야애가.xlsx",
+      "count": 10,
+      "updatedAt": "2026-12-29T10:04:27.669056Z",
+      "size": 7977,
+      "sha256": "d42d32dd0f383d2aaf993e3fff1f058457daa5fa23ab6a95a932200316b926da"
+    },
+    {
       "id": "titus",
       "bookNo": 56,
       "bookName": "디도서",
