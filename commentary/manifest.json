@@ -186,6 +186,17 @@
       "updatedAt": "2026-12-29T07:12:04.265997Z",
       "size": 15895,
       "sha256": "0861084b5af5d7049c982218a0653d7de8e86e64fded86d8cba6456101991e29"
+    },
+    {
+      "id": "songofsolomon",
+      "bookNo": 22,
+      "bookName": "솔로몬의노래",
+      "version": "2026.12.29.1",
+      "path": "22_솔로몬의노래.xlsx",
+      "count": 20,
+      "updatedAt": "2026-12-29T07:32:45.713357Z",
+      "size": 10305,
+      "sha256": "8c7943a983b9e019e4884ecf04233f9ff3be08e0820708707c0f953ab7bc20a1"
     }
   ]
 }
