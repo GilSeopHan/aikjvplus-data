@@ -243,6 +243,17 @@
       "sha256": "02c5eb9e0a656207de81d1b9b249c8fcd513550f8257eacc38b6ec703ea1ebd5"
     },
     {
+      "id": "3john",
+      "bookNo": 64,
+      "bookName": "요한삼서",
+      "version": "2026.12.29.1",
+      "path": "64_요한삼서.xlsx",
+      "count": 1,
+      "updatedAt": "2026-12-29T09:39:58.890865Z",
+      "size": 5856,
+      "sha256": "ce1cde9888f752f66e63485a49625ddbc388a40531f52b07618bf6e9a322ac5d"
+    },
+    {
       "id": "jude",
       "bookNo": 65,
       "bookName": "유다서",
