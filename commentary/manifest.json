@@ -243,6 +243,17 @@
       "sha256": "02c5eb9e0a656207de81d1b9b249c8fcd513550f8257eacc38b6ec703ea1ebd5"
     },
     {
+      "id": "1peter",
+      "bookNo": 60,
+      "bookName": "베드로전서",
+      "version": "2026.12.29.1",
+      "path": "60_베드로전서.xlsx",
+      "count": 8,
+      "updatedAt": "2026-12-29T09:44:25.370669Z",
+      "size": 8701,
+      "sha256": "2e1ff750789cff96656f785ecf782438452e5398d35a137c8ae6c83143a1ab8d"
+    },
+    {
       "id": "1john",
       "bookNo": 62,
       "bookName": "요한일서",
