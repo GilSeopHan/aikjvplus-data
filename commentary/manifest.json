@@ -213,12 +213,12 @@
       "id": "ecclesiastes",
       "bookNo": 21,
       "bookName": "전도서",
-      "version": "2026.12.29.1",
+      "version": "2026.12.30.1",
       "path": "21_전도서.xlsx",
       "count": 24,
-      "updatedAt": "2026-12-29T09:25:36.335104Z",
-      "size": 11776,
-      "sha256": "c99ff956d60f45479cf1f5c91a1e80a84b812fda857a8fdc042bf68c544c9753"
+      "updatedAt": "2026-12-29T20:29:05.253752Z",
+      "size": 11792,
+      "sha256": "e8906d323d4920d0cb8548dbc451569105d6687c01fb3a90db9557a9225ead10"
     },
     {
       "id": "songofsolomon",
