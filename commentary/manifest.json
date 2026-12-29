@@ -254,6 +254,17 @@
       "sha256": "bf305ffb60cf69153a5ba681a9158a8787a00cce92fd42fbccac96123cbb22d6"
     },
     {
+      "id": "malachi",
+      "bookNo": 39,
+      "bookName": "말라키",
+      "version": "2026.12.29.1",
+      "path": "39_말라키.xlsx",
+      "count": 14,
+      "updatedAt": "2026-12-29T10:17:01.133027Z",
+      "size": 9301,
+      "sha256": "0faebd704df19e62577c4c35d3dbe0931d06a97b40d086956863d33136a8f7ea"
+    },
+    {
       "id": "titus",
       "bookNo": 56,
       "bookName": "디도서",
