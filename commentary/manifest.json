@@ -243,6 +243,17 @@
       "sha256": "02c5eb9e0a656207de81d1b9b249c8fcd513550f8257eacc38b6ec703ea1ebd5"
     },
     {
+      "id": "2john",
+      "bookNo": 63,
+      "bookName": "요한이서",
+      "version": "2026.12.29.1",
+      "path": "63_요한이서.xlsx",
+      "count": 1,
+      "updatedAt": "2026-12-29T09:40:38.330643Z",
+      "size": 5787,
+      "sha256": "96de002b002fe5e301710fa737c0c79f54636719588a53a5bf3674e4855833c8"
+    },
+    {
       "id": "3john",
       "bookNo": 64,
       "bookName": "요한삼서",
