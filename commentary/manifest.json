@@ -144,6 +144,17 @@
       "sha256": "88f0594d92661a9896c8e9816bfc14354fd46ab34e7a7237aa63519bee9a9c0c"
     },
     {
+      "id": "2chronicles",
+      "bookNo": 14,
+      "bookName": "역대기하",
+      "version": "2026.12.29.1",
+      "path": "14_역대기하.xlsx",
+      "count": 51,
+      "updatedAt": "2026-12-29T06:04:17.711858Z",
+      "size": 22039,
+      "sha256": "1a9119299ca7a6dfe397cb93378d8a664e9d315a1c5134d1268f73c3e1f9abe7"
+    },
+    {
       "id": "ezra",
       "bookNo": 15,
       "bookName": "에스라",
