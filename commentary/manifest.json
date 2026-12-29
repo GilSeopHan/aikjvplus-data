@@ -131,6 +131,17 @@
       "updatedAt": "2026-12-29T04:43:21.381026Z",
       "size": 14421,
       "sha256": "bb0aefca69f65537bbbc8388f23de5e19cb520458ec190f2e11555602211a913"
+    },
+    {
+      "id": "1chronicles",
+      "bookNo": 13,
+      "bookName": "역대기상",
+      "version": "2026.12.29.1",
+      "path": "13_역대기상.xlsx",
+      "count": 32,
+      "updatedAt": "2026-12-29T05:07:23.333462Z",
+      "size": 14969,
+      "sha256": "88f0594d92661a9896c8e9816bfc14354fd46ab34e7a7237aa63519bee9a9c0c"
     }
   ]
 }
