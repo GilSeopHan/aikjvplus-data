@@ -243,6 +243,17 @@
       "sha256": "d42d32dd0f383d2aaf993e3fff1f058457daa5fa23ab6a95a932200316b926da"
     },
     {
+      "id": "nahum",
+      "bookNo": 34,
+      "bookName": "나훔",
+      "version": "2026.12.29.1",
+      "path": "34_나훔.xlsx",
+      "count": 5,
+      "updatedAt": "2026-12-29T10:13:44.002602Z",
+      "size": 6528,
+      "sha256": "bf305ffb60cf69153a5ba681a9158a8787a00cce92fd42fbccac96123cbb22d6"
+    },
+    {
       "id": "titus",
       "bookNo": 56,
       "bookName": "디도서",
