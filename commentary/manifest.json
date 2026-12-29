@@ -219,6 +219,17 @@
       "updatedAt": "2026-12-29T07:32:45.713357Z",
       "size": 10305,
       "sha256": "8c7943a983b9e019e4884ecf04233f9ff3be08e0820708707c0f953ab7bc20a1"
+    },
+    {
+      "id": "titus",
+      "bookNo": 56,
+      "bookName": "디도서",
+      "version": "2026.12.29.1",
+      "path": "56_디도서.xlsx",
+      "count": 6,
+      "updatedAt": "2026-12-29T09:37:07.723980Z",
+      "size": 7483,
+      "sha256": "73663643bdc1991b7417a851593cc4fe06910025bcc7769d4eb2de05fb84a07b"
     }
   ]
 }
