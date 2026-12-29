@@ -199,6 +199,17 @@
       "sha256": "12c73ea0d2b57950fa3fbb9a3838cc16bba65773354eb08cf81aa11ad2c6c14e"
     },
     {
+      "id": "proverbs",
+      "bookNo": 20,
+      "bookName": "잠언",
+      "version": "2026.12.29.1",
+      "path": "20_잠언.xlsx",
+      "count": 41,
+      "updatedAt": "2026-12-29T10:11:13.440367Z",
+      "size": 16421,
+      "sha256": "db1991b78442c087eb64167d6774ce347e5933334fd06551799b0925ce574bd7"
+    },
+    {
       "id": "ecclesiastes",
       "bookNo": 21,
       "bookName": "전도서",
