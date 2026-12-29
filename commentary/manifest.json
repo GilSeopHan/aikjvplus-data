@@ -243,6 +243,17 @@
       "sha256": "02c5eb9e0a656207de81d1b9b249c8fcd513550f8257eacc38b6ec703ea1ebd5"
     },
     {
+      "id": "1john",
+      "bookNo": 62,
+      "bookName": "요한일서",
+      "version": "2026.12.29.1",
+      "path": "62_요한일서.xlsx",
+      "count": 7,
+      "updatedAt": "2026-12-29T09:42:18.256472Z",
+      "size": 9498,
+      "sha256": "efd1e2a49e0ba578e37e89ff096a608d12ae9dab29e644574a91901fa1d9284b"
+    },
+    {
       "id": "2john",
       "bookNo": 63,
       "bookName": "요한이서",
