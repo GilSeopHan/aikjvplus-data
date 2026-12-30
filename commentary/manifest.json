@@ -232,6 +232,17 @@
       "sha256": "8c7943a983b9e019e4884ecf04233f9ff3be08e0820708707c0f953ab7bc20a1"
     },
     {
+      "id": "isaiah",
+      "bookNo": 23,
+      "bookName": "이사야",
+      "version": "2026.12.31.1",
+      "path": "23_이사야.xlsx",
+      "count": 142,
+      "updatedAt": "2026-12-30T23:52:16.211752Z",
+      "size": 40255,
+      "sha256": "a0b1c89eb58e5c40ab1589be84e2785400164dec994e01f5cb63821d954bca5e"
+    },
+    {
       "id": "lamentations",
       "bookNo": 25,
       "bookName": "예레미야애가",
