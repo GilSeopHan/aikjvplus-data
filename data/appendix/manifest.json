@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.50",
+  "version": "1.7.51",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 81,
+  "appendix_count": 85,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 839680,
-    "sha256": "ed5a5e231d258fc16a11ebc7892ed719e8aaa8eb98c43bcf4d34d860bee34e6b",
-    "git_blob_sha": "aa8192ddd06546a85ab83ebd875f93fc13e9f90b"
+    "size_bytes": 868352,
+    "sha256": "e2552fbc9ee232ee1a9233354b9b367d31e05e7a032bc984a81db6d47238317b",
+    "git_blob_sha": "f8edb3a3a256a72afa54a3d27f04bd9f3261b899"
   },
   "appendices": [
     {
@@ -502,14 +502,38 @@
       "title": "정신병에 걸린 학자들",
       "status": "transcribed_review_pending",
       "file": "appendix081.json"
+    },
+    {
+      "id": 82,
+      "title": "영화 스타들의 가명",
+      "status": "transcribed_review_pending",
+      "file": "appendix082.json"
+    },
+    {
+      "id": 83,
+      "title": "미국 범죄의 가장 주된 요인",
+      "status": "transcribed_review_pending",
+      "file": "appendix083.json"
+    },
+    {
+      "id": 84,
+      "title": "여성들이 주도하는 나라, 미국",
+      "status": "transcribed_review_pending",
+      "file": "appendix084.json"
+    },
+    {
+      "id": 85,
+      "title": "“독생자”(Only Begotten)라는 용어",
+      "status": "transcribed_review_pending",
+      "file": "appendix085.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 839680,
-      "sha256": "ed5a5e231d258fc16a11ebc7892ed719e8aaa8eb98c43bcf4d34d860bee34e6b",
-      "git_blob_sha": "aa8192ddd06546a85ab83ebd875f93fc13e9f90b"
+      "size_bytes": 868352,
+      "sha256": "e2552fbc9ee232ee1a9233354b9b367d31e05e7a032bc984a81db6d47238317b",
+      "git_blob_sha": "f8edb3a3a256a72afa54a3d27f04bd9f3261b899"
     },
     {
       "path": "appendix001.json",
@@ -1260,6 +1284,30 @@
       "size_bytes": 10760,
       "sha256": "f58e12ea3417ee2d029e68d9019c38c3b593bdd6b66d0e6cfba90bb4756fdba0",
       "git_blob_sha": "4c6541c511647d3f7c6c3805ab466d5e83fab2af"
+    },
+    {
+      "path": "appendix082.json",
+      "size_bytes": 5910,
+      "sha256": "13232f5039ef74d0f303695efcecd8c7b567c22722c19141df679ccbfa3ff1bc",
+      "git_blob_sha": "ef17036e5bee497c8939bf2cf2700ae2bec31d2a"
+    },
+    {
+      "path": "appendix083.json",
+      "size_bytes": 5701,
+      "sha256": "1f15c8ce5fbe7832fa2e293c44eec1ff6f5f061dbb132ce304c5c9ea70910228",
+      "git_blob_sha": "9fc484fca9bd5452c0ab2f7de5b2a998c30f568f"
+    },
+    {
+      "path": "appendix084.json",
+      "size_bytes": 6165,
+      "sha256": "63110d3df46fbfc7fb1ad6397ac8e9bbf2e33a3be99b1e791e802b385d09b9fb",
+      "git_blob_sha": "fa22940eed73eef5a5fee5f40d3233ec94755580"
+    },
+    {
+      "path": "appendix085.json",
+      "size_bytes": 7182,
+      "sha256": "783fc1e4fc748f67bec588233ffe85dc34790b33349e6144af5bc729d9fa6425",
+      "git_blob_sha": "1b32ea448f2ee58b5fa94970f70787791144697e"
     }
   ],
   "image_popups": [
