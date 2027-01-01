@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.58",
+  "version": "1.7.59",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
   "appendix_count": 94,
-  "image_count": 45,
+  "image_count": 43,
   "database": {
     "path": "appendix.db",
     "size_bytes": 942080,
-    "sha256": "1e5f6cdb7dbfe2f8d80e8e92b6dfdf4256597b61ee784de9c0bf41691aaee76a",
-    "git_blob_sha": "981b1b45822f0a28d82e9b612e26a96f4d25d86a"
+    "sha256": "1b11567bdc3dbe66d3400823f4fe33f045860b7f584f2f5f6c8769e5d91737fc",
+    "git_blob_sha": "4c4babcf81f5b9569c8e6e375516a2f734e2c77c"
   },
   "appendices": [
     {
@@ -586,8 +586,8 @@
     {
       "path": "appendix.db",
       "size_bytes": 942080,
-      "sha256": "1e5f6cdb7dbfe2f8d80e8e92b6dfdf4256597b61ee784de9c0bf41691aaee76a",
-      "git_blob_sha": "981b1b45822f0a28d82e9b612e26a96f4d25d86a"
+      "sha256": "1b11567bdc3dbe66d3400823f4fe33f045860b7f584f2f5f6c8769e5d91737fc",
+      "git_blob_sha": "4c4babcf81f5b9569c8e6e375516a2f734e2c77c"
     },
     {
       "path": "appendix001.json",
@@ -1395,9 +1395,9 @@
     },
     {
       "path": "appendix097.json",
-      "size_bytes": 7937,
-      "sha256": "c6efa5a71c9274d4cea9178a59c2c8c4421ebea61fc55f8ae2aeae909bec5e36",
-      "git_blob_sha": "c5333cc933836fa9680aa58bbcf78c695552ea10"
+      "size_bytes": 7314,
+      "sha256": "b6178814c75f34305ca988f8e427e1c46a2a93ff3e7c57ec13a5535d90a25e09",
+      "git_blob_sha": "a80748848a3503f0a08e4991f842b88d5f801dce"
     },
     {
       "path": "appendix086.json",
@@ -1416,18 +1416,6 @@
       "size_bytes": 14138,
       "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
       "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
-    },
-    {
-      "path": "images/appendix097/02-bullinger-v2.webp",
-      "size_bytes": 25296,
-      "sha256": "678f26d1493b910383eb37a7bd5fe0a913766a4ee2a0454599362418ba37bebf",
-      "git_blob_sha": "bd8fafccb19a51b362c413b0ae500a2199da65ef"
-    },
-    {
-      "path": "images/appendix097/03-tribulation.gif",
-      "size_bytes": 193028,
-      "sha256": "1a40bd20f0fe6391b03168e757d95c06f95f2af31240d923420c9d28b607b6c2",
-      "git_blob_sha": "426f9f19d45d3d6c26bb6a9054da90c0230ec140"
     }
   ],
   "image_popups": [
