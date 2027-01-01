@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.67",
+  "version": "1.7.68",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 95,
+  "appendix_count": 96,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 954368,
-    "sha256": "72e47dcb734eb65a1f94e518e8017153fa5ff5917477fda4d5a872c822e71bad",
-    "git_blob_sha": "09b33daca15aa2494f317a22cb6432d746a4735f"
+    "size_bytes": 962560,
+    "sha256": "e167fbe936a52c0e21b279f64decd9529f9b012f488afc104867b4b0616b5920",
+    "git_blob_sha": "f12e592113f6f809d44f1e078b85d46d33daa1dd"
   },
   "appendices": [
     {
@@ -582,6 +582,12 @@
       "status": "transcribed_review_pending"
     },
     {
+      "id": 95,
+      "title": "변개된 모조품 성경들",
+      "file": "appendix095.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 97,
       "title": "환란시대를 위한 “복음”과 “연대결정”(Time Datings)",
       "status": "transcribed_review_pending",
@@ -591,9 +597,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 954368,
-      "sha256": "72e47dcb734eb65a1f94e518e8017153fa5ff5917477fda4d5a872c822e71bad",
-      "git_blob_sha": "09b33daca15aa2494f317a22cb6432d746a4735f"
+      "size_bytes": 962560,
+      "sha256": "e167fbe936a52c0e21b279f64decd9529f9b012f488afc104867b4b0616b5920",
+      "git_blob_sha": "f12e592113f6f809d44f1e078b85d46d33daa1dd"
     },
     {
       "path": "appendix001.json",
@@ -1428,6 +1434,12 @@
       "size_bytes": 5189,
       "sha256": "9d811af473956e21744a5b2972b9e081d3b648b81c21fbc94d3d8cb82ecf4c07",
       "git_blob_sha": "5171714e4a4efd72280459d6f8238de1ee18bd50"
+    },
+    {
+      "path": "appendix095.json",
+      "size_bytes": 8177,
+      "sha256": "41de1a45ddb672dfebf682bd51bdd29088917bca614ac90b2885d5cc1a6138a3",
+      "git_blob_sha": "3e50b1c7fa1fedb91c144c09a9c76ffd9103f67a"
     }
   ],
   "image_popups": [
