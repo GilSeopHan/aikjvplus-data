@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.53",
+  "version": "1.7.54",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 92,
+  "appendix_count": 93,
   "image_count": 46,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 913408,
-    "sha256": "3c212e775ef288dd156c0888d567e27fb5cd75b4390a4a8ed2407330bd99717e",
-    "git_blob_sha": "ee97c24d4a88e19e9485b4048b5f5641b8c07973"
+    "size_bytes": 921600,
+    "sha256": "dcfeec5889a2fec189e90a4caa37b7d246c7cdaaff0b3c80766dbf6071fe07b0",
+    "git_blob_sha": "31e6f797ff76412e12e06c6fd017df8b0e648f9d"
   },
   "appendices": [
     {
@@ -552,6 +552,12 @@
       "file": "appendix089.json"
     },
     {
+      "id": 91,
+      "title": "“왈칭 마틸다”(Waltzing Matilda)와 “승전 무도회”(The Victory Ball)",
+      "file": "appendix091.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 92,
       "title": "E. T.: 거룩한 구더기(The Holy Maggot)",
       "status": "transcribed_review_pending",
@@ -573,9 +579,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 913408,
-      "sha256": "3c212e775ef288dd156c0888d567e27fb5cd75b4390a4a8ed2407330bd99717e",
-      "git_blob_sha": "ee97c24d4a88e19e9485b4048b5f5641b8c07973"
+      "size_bytes": 921600,
+      "sha256": "dcfeec5889a2fec189e90a4caa37b7d246c7cdaaff0b3c80766dbf6071fe07b0",
+      "git_blob_sha": "31e6f797ff76412e12e06c6fd017df8b0e648f9d"
     },
     {
       "path": "appendix001.json",
@@ -1410,6 +1416,12 @@
       "size_bytes": 13640,
       "sha256": "4a4e5e218b5b2428244823a2af54c0da6b6decbe1c87d14a9348987bc0905ee4",
       "git_blob_sha": "fdbe321f99fc3f9e45138cfb73b043560f9e9681"
+    },
+    {
+      "path": "appendix091.json",
+      "size_bytes": 7583,
+      "sha256": "0150d1422c65e675f4c4929bb340c1d4b6160c48453aced0769abc3b886974c2",
+      "git_blob_sha": "1902758f214ed80d4ae7d0f158f37ba2d1eca3d5"
     }
   ],
   "image_popups": [
