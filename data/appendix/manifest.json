@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.56",
+  "version": "1.7.57",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
   "appendix_count": 94,
-  "image_count": 46,
+  "image_count": 45,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 937984,
-    "sha256": "5966e21ce8aa3176508ba448f94936400c3f60678dfdf7a170814b23d678015a",
-    "git_blob_sha": "1d0b3308af1c35d7a2766ef62f1b07e33e758b6b"
+    "size_bytes": 942080,
+    "sha256": "4787304048888d209fed185ba7317bcba44225f3719517893301e85d803fb83c",
+    "git_blob_sha": "6d56c281b8c8bd0d9369e7d87665bc7204734e79"
   },
   "appendices": [
     {
@@ -585,9 +585,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 937984,
-      "sha256": "5966e21ce8aa3176508ba448f94936400c3f60678dfdf7a170814b23d678015a",
-      "git_blob_sha": "1d0b3308af1c35d7a2766ef62f1b07e33e758b6b"
+      "size_bytes": 942080,
+      "sha256": "4787304048888d209fed185ba7317bcba44225f3719517893301e85d803fb83c",
+      "git_blob_sha": "6d56c281b8c8bd0d9369e7d87665bc7204734e79"
     },
     {
       "path": "appendix001.json",
@@ -1395,9 +1395,9 @@
     },
     {
       "path": "appendix097.json",
-      "size_bytes": 8203,
-      "sha256": "500f2b33af19ea90470f8f527f90a9a1afe87621d08754f9e33a103cafc663b2",
-      "git_blob_sha": "60ffef9a07a4b72952bd9f09f398b9d2941b66c5"
+      "size_bytes": 7841,
+      "sha256": "c7c2234c360de893c0c450f7ce3f38639c77757a8f68a35bec0c0c0c28f8e498",
+      "git_blob_sha": "b633d2d41af6545aa0a98c3d441a4393051199ac"
     },
     {
       "path": "appendix086.json",
@@ -1416,12 +1416,6 @@
       "size_bytes": 14138,
       "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
       "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
-    },
-    {
-      "path": "images/appendix097/01-larkin-v2.webp",
-      "size_bytes": 24746,
-      "sha256": "eb4157e9228a630119b2e7d87a090aef0c8857468d19a4c2d48c8abc792a090d",
-      "git_blob_sha": "f3be8b4f984e5b2ad442c62327cd964ba1e031d9"
     },
     {
       "path": "images/appendix097/02-bullinger-v2.webp",
