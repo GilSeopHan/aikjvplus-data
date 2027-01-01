@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.49",
+  "version": "1.7.50",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 79,
+  "appendix_count": 81,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 823296,
-    "sha256": "23fae7f0d6a934a2f7bbe88184c2a8a1a5cad31ea43f2b4a0eb8f82e6e693596",
-    "git_blob_sha": "c161cec9d15dcd16e37e2ab857ca311af5175091"
+    "size_bytes": 839680,
+    "sha256": "ed5a5e231d258fc16a11ebc7892ed719e8aaa8eb98c43bcf4d34d860bee34e6b",
+    "git_blob_sha": "aa8192ddd06546a85ab83ebd875f93fc13e9f90b"
   },
   "appendices": [
     {
@@ -490,14 +490,26 @@
       "title": "느부캇넷살(Nebuchadnezzar)의 철자를 기록하는 여섯 가지 방법",
       "status": "transcribed_review_pending",
       "file": "appendix079.json"
+    },
+    {
+      "id": 80,
+      "title": "유대인의 인구",
+      "status": "transcribed_review_pending",
+      "file": "appendix080.json"
+    },
+    {
+      "id": 81,
+      "title": "정신병에 걸린 학자들",
+      "status": "transcribed_review_pending",
+      "file": "appendix081.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 823296,
-      "sha256": "23fae7f0d6a934a2f7bbe88184c2a8a1a5cad31ea43f2b4a0eb8f82e6e693596",
-      "git_blob_sha": "c161cec9d15dcd16e37e2ab857ca311af5175091"
+      "size_bytes": 839680,
+      "sha256": "ed5a5e231d258fc16a11ebc7892ed719e8aaa8eb98c43bcf4d34d860bee34e6b",
+      "git_blob_sha": "aa8192ddd06546a85ab83ebd875f93fc13e9f90b"
     },
     {
       "path": "appendix001.json",
@@ -1236,6 +1248,18 @@
       "size_bytes": 1504,
       "sha256": "9362414a10e4d76989be5643c51a03b498d868772b484180db26238c344ee891",
       "git_blob_sha": "9204831aecf044f9f42d02caafb4ac880bc14eaa"
+    },
+    {
+      "path": "appendix080.json",
+      "size_bytes": 2337,
+      "sha256": "1310586ff35d77b62eaf516489c0eb0279506c4a3a7b8976d3a59d51f6424047",
+      "git_blob_sha": "fdc0a49a88e56a0c323015d7ef619e3ea5377821"
+    },
+    {
+      "path": "appendix081.json",
+      "size_bytes": 10760,
+      "sha256": "f58e12ea3417ee2d029e68d9019c38c3b593bdd6b66d0e6cfba90bb4756fdba0",
+      "git_blob_sha": "4c6541c511647d3f7c6c3805ab466d5e83fab2af"
     }
   ],
   "image_popups": [
