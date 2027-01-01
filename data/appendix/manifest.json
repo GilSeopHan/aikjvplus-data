@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.27",
+  "version": "1.7.28",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
@@ -12,8 +12,8 @@
   "database": {
     "path": "appendix.db",
     "size_bytes": 733184,
-    "sha256": "d30c77617cf73371fae5a82b94d144340c769a0c236580f43e552a9ff373fe65",
-    "git_blob_sha": "65692bf1805b509ac005c15ddfb1b566a3f3dd69"
+    "sha256": "ae5e0bb9758d9996586245c2f4fe59331e33a73f2e4b0497b123f8f486728368",
+    "git_blob_sha": "0640c5e0b7e7a4736d9c49c47bf79c8fd5b1e45b"
   },
   "appendices": [
     {
@@ -472,8 +472,8 @@
     {
       "path": "appendix.db",
       "size_bytes": 733184,
-      "sha256": "d30c77617cf73371fae5a82b94d144340c769a0c236580f43e552a9ff373fe65",
-      "git_blob_sha": "65692bf1805b509ac005c15ddfb1b566a3f3dd69"
+      "sha256": "ae5e0bb9758d9996586245c2f4fe59331e33a73f2e4b0497b123f8f486728368",
+      "git_blob_sha": "0640c5e0b7e7a4736d9c49c47bf79c8fd5b1e45b"
     },
     {
       "path": "appendix001.json",
@@ -1071,9 +1071,9 @@
     },
     {
       "path": "appendix056.json",
-      "size_bytes": 8650,
-      "sha256": "2a2427f80a5dc7138435397ea0a3ba17666b8ca8d330e2c34c9d9423a501ff2f",
-      "git_blob_sha": "c13f6ffe361fceea0a4250e115e0cdf238e0fe93"
+      "size_bytes": 9480,
+      "sha256": "c7e99e2d28e6d742faf1acd6cfd0b25771d4f66d26bbb15da99560dc19be2e01",
+      "git_blob_sha": "56315270936d0449949b5f625fc4db0909b7975a"
     },
     {
       "path": "appendix057.json",
