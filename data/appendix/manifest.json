@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.52",
+  "version": "1.7.53",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 91,
+  "appendix_count": 92,
   "image_count": 46,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 897024,
-    "sha256": "6d6e90e44b666bcbb0f8bd2ee0a58713c914335451fc2d0e08b6076652f8f512",
-    "git_blob_sha": "7cd3b2a9a422ccc9685f32b8e10b852985659201"
+    "size_bytes": 913408,
+    "sha256": "3c212e775ef288dd156c0888d567e27fb5cd75b4390a4a8ed2407330bd99717e",
+    "git_blob_sha": "ee97c24d4a88e19e9485b4048b5f5641b8c07973"
   },
   "appendices": [
     {
@@ -528,6 +528,12 @@
       "file": "appendix085.json"
     },
     {
+      "id": 86,
+      "title": "“역사적인 예수”",
+      "file": "appendix086.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 87,
       "title": "특별한 성경 어휘: “tion”(명사형 어미)",
       "status": "transcribed_review_pending",
@@ -567,9 +573,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 897024,
-      "sha256": "6d6e90e44b666bcbb0f8bd2ee0a58713c914335451fc2d0e08b6076652f8f512",
-      "git_blob_sha": "7cd3b2a9a422ccc9685f32b8e10b852985659201"
+      "size_bytes": 913408,
+      "sha256": "3c212e775ef288dd156c0888d567e27fb5cd75b4390a4a8ed2407330bd99717e",
+      "git_blob_sha": "ee97c24d4a88e19e9485b4048b5f5641b8c07973"
     },
     {
       "path": "appendix001.json",
@@ -1398,6 +1404,12 @@
       "size_bytes": 8148,
       "sha256": "659dd247293010a826e77ecec3183cd140125b88ba77b26a67bc05d3424ccf13",
       "git_blob_sha": "388e55d5ccc72ed1a51465071acfc5640d20c525"
+    },
+    {
+      "path": "appendix086.json",
+      "size_bytes": 13640,
+      "sha256": "4a4e5e218b5b2428244823a2af54c0da6b6decbe1c87d14a9348987bc0905ee4",
+      "git_blob_sha": "fdbe321f99fc3f9e45138cfb73b043560f9e9681"
     }
   ],
   "image_popups": [
