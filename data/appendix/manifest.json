@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.59",
+  "version": "1.7.60",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
   "appendix_count": 94,
-  "image_count": 43,
+  "image_count": 44,
   "database": {
     "path": "appendix.db",
     "size_bytes": 942080,
-    "sha256": "1b11567bdc3dbe66d3400823f4fe33f045860b7f584f2f5f6c8769e5d91737fc",
-    "git_blob_sha": "4c4babcf81f5b9569c8e6e375516a2f734e2c77c"
+    "sha256": "dc2ea946c21374b49681f35825e65e09c91578af052881c23a86520af5f7d1b7",
+    "git_blob_sha": "ba9a45178588f7e345a542d63b40b677d3ac6022"
   },
   "appendices": [
     {
@@ -586,8 +586,8 @@
     {
       "path": "appendix.db",
       "size_bytes": 942080,
-      "sha256": "1b11567bdc3dbe66d3400823f4fe33f045860b7f584f2f5f6c8769e5d91737fc",
-      "git_blob_sha": "4c4babcf81f5b9569c8e6e375516a2f734e2c77c"
+      "sha256": "dc2ea946c21374b49681f35825e65e09c91578af052881c23a86520af5f7d1b7",
+      "git_blob_sha": "ba9a45178588f7e345a542d63b40b677d3ac6022"
     },
     {
       "path": "appendix001.json",
@@ -1395,9 +1395,9 @@
     },
     {
       "path": "appendix097.json",
-      "size_bytes": 7314,
-      "sha256": "b6178814c75f34305ca988f8e427e1c46a2a93ff3e7c57ec13a5535d90a25e09",
-      "git_blob_sha": "a80748848a3503f0a08e4991f842b88d5f801dce"
+      "size_bytes": 7779,
+      "sha256": "1b28191ed971ba998b146a7ee7d8a98c7a0cd77fbfdbb9ad52ee2f32e13a7d28",
+      "git_blob_sha": "cbb0c8221c58169dbefdb6580ee44b96daf87917"
     },
     {
       "path": "appendix086.json",
@@ -1416,6 +1416,12 @@
       "size_bytes": 14138,
       "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
       "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
+    },
+    {
+      "path": "images/appendix097/03-tribulation.gif",
+      "size_bytes": 193028,
+      "sha256": "1a40bd20f0fe6391b03168e757d95c06f95f2af31240d923420c9d28b607b6c2",
+      "git_blob_sha": "426f9f19d45d3d6c26bb6a9054da90c0230ec140"
     }
   ],
   "image_popups": [
