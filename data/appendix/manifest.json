@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.51",
+  "version": "1.7.52",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 85,
-  "image_count": 43,
+  "appendix_count": 91,
+  "image_count": 46,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 868352,
-    "sha256": "e2552fbc9ee232ee1a9233354b9b367d31e05e7a032bc984a81db6d47238317b",
-    "git_blob_sha": "f8edb3a3a256a72afa54a3d27f04bd9f3261b899"
+    "size_bytes": 897024,
+    "sha256": "6d6e90e44b666bcbb0f8bd2ee0a58713c914335451fc2d0e08b6076652f8f512",
+    "git_blob_sha": "7cd3b2a9a422ccc9685f32b8e10b852985659201"
   },
   "appendices": [
     {
@@ -526,14 +526,50 @@
       "title": "“독생자”(Only Begotten)라는 용어",
       "status": "transcribed_review_pending",
       "file": "appendix085.json"
+    },
+    {
+      "id": 87,
+      "title": "특별한 성경 어휘: “tion”(명사형 어미)",
+      "status": "transcribed_review_pending",
+      "file": "appendix087.json"
+    },
+    {
+      "id": 88,
+      "title": "“작은 일들”(Small Things)",
+      "status": "transcribed_review_pending",
+      "file": "appendix088.json"
+    },
+    {
+      "id": 89,
+      "title": "“전기”(Electricity)",
+      "status": "transcribed_review_pending",
+      "file": "appendix089.json"
+    },
+    {
+      "id": 92,
+      "title": "E. T.: 거룩한 구더기(The Holy Maggot)",
+      "status": "transcribed_review_pending",
+      "file": "appendix092.json"
+    },
+    {
+      "id": 93,
+      "title": "하나님께서 이스라엘에게 주신 땅",
+      "status": "transcribed_review_pending",
+      "file": "appendix093.json"
+    },
+    {
+      "id": 97,
+      "title": "환란시대를 위한 “복음”과 “연대결정”(Time Datings)",
+      "status": "transcribed_review_pending",
+      "file": "appendix097.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 868352,
-      "sha256": "e2552fbc9ee232ee1a9233354b9b367d31e05e7a032bc984a81db6d47238317b",
-      "git_blob_sha": "f8edb3a3a256a72afa54a3d27f04bd9f3261b899"
+      "size_bytes": 897024,
+      "sha256": "6d6e90e44b666bcbb0f8bd2ee0a58713c914335451fc2d0e08b6076652f8f512",
+      "git_blob_sha": "7cd3b2a9a422ccc9685f32b8e10b852985659201"
     },
     {
       "path": "appendix001.json",
@@ -1308,6 +1344,60 @@
       "size_bytes": 7182,
       "sha256": "783fc1e4fc748f67bec588233ffe85dc34790b33349e6144af5bc729d9fa6425",
       "git_blob_sha": "1b32ea448f2ee58b5fa94970f70787791144697e"
+    },
+    {
+      "path": "appendix087.json",
+      "size_bytes": 2846,
+      "sha256": "a2d0ca875d95fc865c10831d16b0bfb1af84d840464a47be50923307420794c4",
+      "git_blob_sha": "7940350c24bb5326eac110244110a418cb9f21e7"
+    },
+    {
+      "path": "appendix088.json",
+      "size_bytes": 3646,
+      "sha256": "5e51741ff325742c38ccaa3aec23e78b46145b6c8e6373153a887ce21883ee2d",
+      "git_blob_sha": "0d94acff93df0925c6bb3ff92f8333bd8ba08b3f"
+    },
+    {
+      "path": "appendix089.json",
+      "size_bytes": 5781,
+      "sha256": "6e27bf5b1a1dae5567cae325d0b309def793bd6cf52df2edfec74c0cc1ec015e",
+      "git_blob_sha": "a3b273e9c9330282175320e4203b8bd757dabab5"
+    },
+    {
+      "path": "appendix092.json",
+      "size_bytes": 2522,
+      "sha256": "edfc4aef93895bfd279e1c86d73744294235d1d14fede7c2ab8a88c2030152fc",
+      "git_blob_sha": "aa82c9c016351d79af19b7fd98d36592a93ab10e"
+    },
+    {
+      "path": "appendix093.json",
+      "size_bytes": 3878,
+      "sha256": "ff1db3a088d052a750e17cf7efb9be42cb45e71f148ae4a7018c3443451d3ebc",
+      "git_blob_sha": "ed6b49a7f33eec120be99c0b71c722d97c394dce"
+    },
+    {
+      "path": "images/appendix097/01.webp",
+      "size_bytes": 19100,
+      "sha256": "21e53d12aa04790925ccc4d24e280d88916c5c04473ebfa8864c2fa235546e83",
+      "git_blob_sha": "4cd5351dccde86ae8314002c271e47c7b7a0c639"
+    },
+    {
+      "path": "images/appendix097/02.webp",
+      "size_bytes": 11950,
+      "sha256": "ec9e7ea4a6f9b45dbf1b31309600da17926be18277c43d3b8103d993a7e61826",
+      "git_blob_sha": "70e8c8d4ab9b3624dbeccba477960e79da16468c"
+    },
+    {
+      "path": "images/appendix097/03.webp",
+      "size_bytes": 48542,
+      "sha256": "0066a90124c148e5f4b2cce72951b13dedab7aa3fcb4b0733e0c691893c8cf9a",
+      "git_blob_sha": "473e724941efd5177cc3e4f1f3c2233e032b884c"
+    },
+    {
+      "path": "appendix097.json",
+      "size_bytes": 8148,
+      "sha256": "659dd247293010a826e77ecec3183cd140125b88ba77b26a67bc05d3424ccf13",
+      "git_blob_sha": "388e55d5ccc72ed1a51465071acfc5640d20c525"
     }
   ],
   "image_popups": [
