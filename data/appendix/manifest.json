@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.48",
+  "version": "1.7.49",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 76,
+  "appendix_count": 79,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 778240,
-    "sha256": "9270098f7a0b3ed1c3552aec8ffa82724e6aa90d9928551e720dccef969e4860",
-    "git_blob_sha": "ee4b6b71e00b1ae3c799bda15d189da100145508"
+    "size_bytes": 823296,
+    "sha256": "23fae7f0d6a934a2f7bbe88184c2a8a1a5cad31ea43f2b4a0eb8f82e6e693596",
+    "git_blob_sha": "c161cec9d15dcd16e37e2ab857ca311af5175091"
   },
   "appendices": [
     {
@@ -472,14 +472,32 @@
       "title": "밥존스대학(Bob Jones University)과 대배교",
       "status": "transcribed_review_pending",
       "file": "appendix076.json"
+    },
+    {
+      "id": 77,
+      "title": "소위 “거룩하다”고 불리는 코란",
+      "status": "transcribed_review_pending",
+      "file": "appendix077.json"
+    },
+    {
+      "id": 78,
+      "title": "시몬 베드로의 무덤",
+      "status": "transcribed_review_pending",
+      "file": "appendix078.json"
+    },
+    {
+      "id": 79,
+      "title": "느부캇넷살(Nebuchadnezzar)의 철자를 기록하는 여섯 가지 방법",
+      "status": "transcribed_review_pending",
+      "file": "appendix079.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 778240,
-      "sha256": "9270098f7a0b3ed1c3552aec8ffa82724e6aa90d9928551e720dccef969e4860",
-      "git_blob_sha": "ee4b6b71e00b1ae3c799bda15d189da100145508"
+      "size_bytes": 823296,
+      "sha256": "23fae7f0d6a934a2f7bbe88184c2a8a1a5cad31ea43f2b4a0eb8f82e6e693596",
+      "git_blob_sha": "c161cec9d15dcd16e37e2ab857ca311af5175091"
     },
     {
       "path": "appendix001.json",
@@ -1200,6 +1218,24 @@
       "size_bytes": 11479,
       "sha256": "f4782dd7db76e6c74ea556a10b6f3cbb0a0f956a7fe050ee4f66e15077d27d7a",
       "git_blob_sha": "83daffee361d22eacdfd64aaaf016e1f5992e42f"
+    },
+    {
+      "path": "appendix077.json",
+      "size_bytes": 39348,
+      "sha256": "9ee2e5cf807fc86d644626115ee19bcb0eaa9a715d9c28c8fdf93b0ccf0e0089",
+      "git_blob_sha": "59b649032ad3b4e212cb9c77f0d6aa25d866fcd5"
+    },
+    {
+      "path": "appendix078.json",
+      "size_bytes": 1977,
+      "sha256": "f419ebc678e1369780de92d5f714c4dc06f6fbf8beda9c6092340bb60bc99123",
+      "git_blob_sha": "09d61dd29e8691e8730b9b2f436cd7ce10acdadf"
+    },
+    {
+      "path": "appendix079.json",
+      "size_bytes": 1504,
+      "sha256": "9362414a10e4d76989be5643c51a03b498d868772b484180db26238c344ee891",
+      "git_blob_sha": "9204831aecf044f9f42d02caafb4ac880bc14eaa"
     }
   ],
   "image_popups": [
