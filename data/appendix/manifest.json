@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.69",
+  "version": "1.7.70",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 97,
+  "appendix_count": 100,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 966656,
-    "sha256": "f172919527874efdda0ddabe7dfd6f6c67033935875433a02b8c59e426dcdcc5",
-    "git_blob_sha": "e6da115d63f2de089bf59493738056472789b1a3"
+    "size_bytes": 995328,
+    "sha256": "ef7d15bc1cd227413f55a29bd436881f823d9c7a8663c1980b02bb8933831998",
+    "git_blob_sha": "9565e3c4835d4a65a49777f4750f80cac06c42fb"
   },
   "appendices": [
     {
@@ -598,14 +598,32 @@
       "title": "환란시대를 위한 “복음”과 “연대결정”(Time Datings)",
       "status": "transcribed_review_pending",
       "file": "appendix097.json"
+    },
+    {
+      "id": 98,
+      "title": "마귀들(Demons and Devils)",
+      "file": "appendix098.json",
+      "status": "transcribed_review_pending"
+    },
+    {
+      "id": 99,
+      "title": "모든 영화, 텔레비전, 책들을 위한 모든 소설 줄거리들의 출처는 A.D. 90년 이전에 이미 제공되었다.",
+      "file": "appendix099.json",
+      "status": "transcribed_review_pending"
+    },
+    {
+      "id": 100,
+      "title": "그리스도에 관한 터무니없는 모형들",
+      "file": "appendix100.json",
+      "status": "partial_transcription"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 966656,
-      "sha256": "f172919527874efdda0ddabe7dfd6f6c67033935875433a02b8c59e426dcdcc5",
-      "git_blob_sha": "e6da115d63f2de089bf59493738056472789b1a3"
+      "size_bytes": 995328,
+      "sha256": "ef7d15bc1cd227413f55a29bd436881f823d9c7a8663c1980b02bb8933831998",
+      "git_blob_sha": "9565e3c4835d4a65a49777f4750f80cac06c42fb"
     },
     {
       "path": "appendix001.json",
@@ -1452,6 +1470,24 @@
       "size_bytes": 4724,
       "sha256": "0a86b2a1dcc1d3e4deb568c07a39b53c140629f0bf8e5ddb011a82a4d6812168",
       "git_blob_sha": "bda4ef14e7fdc098a1912afb4d61b23d2fc75e5a"
+    },
+    {
+      "path": "appendix098.json",
+      "size_bytes": 8663,
+      "sha256": "e6e654032f46ae07f0316cda42d369a5239e36b6ea785bfa891dfe5495297b0c",
+      "git_blob_sha": "8e35c4396a32a76dad2d2e335d8a17f455ddfe88"
+    },
+    {
+      "path": "appendix099.json",
+      "size_bytes": 12393,
+      "sha256": "a6fe76c83cc388bed1ccf5b8b4df6748dbb610e8db2964a534241f06cf098856",
+      "git_blob_sha": "63892fed3818abee7bd3b4f0ec1f6d38ea9bdc90"
+    },
+    {
+      "path": "appendix100.json",
+      "size_bytes": 1780,
+      "sha256": "d3cf52bfc75220da7efe32a5966dcc74d7973adbebb6f9d820fdbac8bd973e00",
+      "git_blob_sha": "5ec6e6e808c9637e323e457a54af8939c11c46f4"
     }
   ],
   "image_popups": [
