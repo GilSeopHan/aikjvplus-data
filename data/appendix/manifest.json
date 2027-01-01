@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.54",
+  "version": "1.7.55",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 93,
+  "appendix_count": 94,
   "image_count": 46,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 921600,
-    "sha256": "dcfeec5889a2fec189e90a4caa37b7d246c7cdaaff0b3c80766dbf6071fe07b0",
-    "git_blob_sha": "31e6f797ff76412e12e06c6fd017df8b0e648f9d"
+    "size_bytes": 937984,
+    "sha256": "51a0260288ddf496372304530e3c07770987ee762129b9fc0c97da7c59881df3",
+    "git_blob_sha": "fcb65675356b69aa9dcf8af455568b234ec5004f"
   },
   "appendices": [
     {
@@ -552,6 +552,12 @@
       "file": "appendix089.json"
     },
     {
+      "id": 90,
+      "title": "“매우 과장된 말들”",
+      "file": "appendix090.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 91,
       "title": "“왈칭 마틸다”(Waltzing Matilda)와 “승전 무도회”(The Victory Ball)",
       "file": "appendix091.json",
@@ -579,9 +585,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 921600,
-      "sha256": "dcfeec5889a2fec189e90a4caa37b7d246c7cdaaff0b3c80766dbf6071fe07b0",
-      "git_blob_sha": "31e6f797ff76412e12e06c6fd017df8b0e648f9d"
+      "size_bytes": 937984,
+      "sha256": "51a0260288ddf496372304530e3c07770987ee762129b9fc0c97da7c59881df3",
+      "git_blob_sha": "fcb65675356b69aa9dcf8af455568b234ec5004f"
     },
     {
       "path": "appendix001.json",
@@ -1422,6 +1428,12 @@
       "size_bytes": 7583,
       "sha256": "0150d1422c65e675f4c4929bb340c1d4b6160c48453aced0769abc3b886974c2",
       "git_blob_sha": "1902758f214ed80d4ae7d0f158f37ba2d1eca3d5"
+    },
+    {
+      "path": "appendix090.json",
+      "size_bytes": 14138,
+      "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
+      "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
     }
   ],
   "image_popups": [
