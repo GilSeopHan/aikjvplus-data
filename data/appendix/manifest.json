@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.66",
+  "version": "1.7.67",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 94,
+  "appendix_count": 95,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 950272,
-    "sha256": "90c78a8c3e39dbd12ef1fb652d2d19598cf98dc2cb7a37099a3c9ed7763dbec8",
-    "git_blob_sha": "feb9d6405fa25b0ec21fc5ed5c4b08977e2d1692"
+    "size_bytes": 954368,
+    "sha256": "72e47dcb734eb65a1f94e518e8017153fa5ff5917477fda4d5a872c822e71bad",
+    "git_blob_sha": "09b33daca15aa2494f317a22cb6432d746a4735f"
   },
   "appendices": [
     {
@@ -576,6 +576,12 @@
       "file": "appendix093.json"
     },
     {
+      "id": 94,
+      "title": "9명의 타락한 늙은 사람들: 대법원",
+      "file": "appendix094.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 97,
       "title": "환란시대를 위한 “복음”과 “연대결정”(Time Datings)",
       "status": "transcribed_review_pending",
@@ -585,9 +591,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 950272,
-      "sha256": "90c78a8c3e39dbd12ef1fb652d2d19598cf98dc2cb7a37099a3c9ed7763dbec8",
-      "git_blob_sha": "feb9d6405fa25b0ec21fc5ed5c4b08977e2d1692"
+      "size_bytes": 954368,
+      "sha256": "72e47dcb734eb65a1f94e518e8017153fa5ff5917477fda4d5a872c822e71bad",
+      "git_blob_sha": "09b33daca15aa2494f317a22cb6432d746a4735f"
     },
     {
       "path": "appendix001.json",
@@ -1416,6 +1422,12 @@
       "size_bytes": 14138,
       "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
       "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
+    },
+    {
+      "path": "appendix094.json",
+      "size_bytes": 5189,
+      "sha256": "9d811af473956e21744a5b2972b9e081d3b648b81c21fbc94d3d8cb82ecf4c07",
+      "git_blob_sha": "5171714e4a4efd72280459d6f8238de1ee18bd50"
     }
   ],
   "image_popups": [
