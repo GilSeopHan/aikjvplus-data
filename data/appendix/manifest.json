@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.68",
+  "version": "1.7.69",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 96,
+  "appendix_count": 97,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 962560,
-    "sha256": "e167fbe936a52c0e21b279f64decd9529f9b012f488afc104867b4b0616b5920",
-    "git_blob_sha": "f12e592113f6f809d44f1e078b85d46d33daa1dd"
+    "size_bytes": 966656,
+    "sha256": "f172919527874efdda0ddabe7dfd6f6c67033935875433a02b8c59e426dcdcc5",
+    "git_blob_sha": "e6da115d63f2de089bf59493738056472789b1a3"
   },
   "appendices": [
     {
@@ -588,6 +588,12 @@
       "status": "transcribed_review_pending"
     },
     {
+      "id": 96,
+      "title": "성경에 등장하는 천직",
+      "file": "appendix096.json",
+      "status": "transcribed_review_pending"
+    },
+    {
       "id": 97,
       "title": "환란시대를 위한 “복음”과 “연대결정”(Time Datings)",
       "status": "transcribed_review_pending",
@@ -597,9 +603,9 @@
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 962560,
-      "sha256": "e167fbe936a52c0e21b279f64decd9529f9b012f488afc104867b4b0616b5920",
-      "git_blob_sha": "f12e592113f6f809d44f1e078b85d46d33daa1dd"
+      "size_bytes": 966656,
+      "sha256": "f172919527874efdda0ddabe7dfd6f6c67033935875433a02b8c59e426dcdcc5",
+      "git_blob_sha": "e6da115d63f2de089bf59493738056472789b1a3"
     },
     {
       "path": "appendix001.json",
@@ -1440,6 +1446,12 @@
       "size_bytes": 8177,
       "sha256": "41de1a45ddb672dfebf682bd51bdd29088917bca614ac90b2885d5cc1a6138a3",
       "git_blob_sha": "3e50b1c7fa1fedb91c144c09a9c76ffd9103f67a"
+    },
+    {
+      "path": "appendix096.json",
+      "size_bytes": 4724,
+      "sha256": "0a86b2a1dcc1d3e4deb568c07a39b53c140629f0bf8e5ddb011a82a4d6812168",
+      "git_blob_sha": "bda4ef14e7fdc098a1912afb4d61b23d2fc75e5a"
     }
   ],
   "image_popups": [
