@@ -19,11 +19,11 @@
       "order": 2,
       "title": "라킨의 연대표",
       "text": "",
-      "image": "images/appendix097/01.webp",
+      "image": "images/appendix097/01-larkin-v2.webp",
       "page": 1747,
-      "sha256": "21e53d12aa04790925ccc4d24e280d88916c5c04473ebfa8864c2fa235546e83",
-      "image_size_bytes": 19100,
-      "image_source": "사용자 제공 원본 사진"
+      "sha256": "eb4157e9228a630119b2e7d87a090aef0c8857468d19a4c2d48c8abc792a090d",
+      "image_size_bytes": 24746,
+      "image_source": "사용자가 첨부한 교체용 도표 (2027-01-02)"
     },
     {
       "order": 3,
@@ -34,11 +34,11 @@
       "order": 4,
       "title": "벌링거의 연대표",
       "text": "",
-      "image": "images/appendix097/02.webp",
+      "image": "images/appendix097/02-bullinger-v2.webp",
       "page": 1747,
-      "sha256": "ec9e7ea4a6f9b45dbf1b31309600da17926be18277c43d3b8103d993a7e61826",
-      "image_size_bytes": 11950,
-      "image_source": "사용자 제공 원본 사진"
+      "sha256": "678f26d1493b910383eb37a7bd5fe0a913766a4ee2a0454599362418ba37bebf",
+      "image_size_bytes": 25296,
+      "image_source": "사용자가 첨부한 교체용 도표 (2027-01-02)"
     },
     {
       "order": 5,
@@ -49,12 +49,12 @@
       "order": 6,
       "title": "대환란 끝에 관한 시간들 도표",
       "text": "",
-      "image": "images/appendix097/03.webp",
+      "image": "images/appendix097/03-tribulation-v2.webp",
       "page": 1748,
-      "sha256": "0066a90124c148e5f4b2cce72951b13dedab7aa3fcb4b0733e0c691893c8cf9a",
-      "image_size_bytes": 48542,
-      "image_source": "사용자 제공 원본 사진"
+      "sha256": "4c38f2d21140d3cc37784e097c9bf18009f8824f5ade62b058e1d6c0ba8e7699",
+      "image_size_bytes": 29314,
+      "image_source": "사용자가 첨부한 교체용 도표 (2027-01-02)"
     }
   ],
-  "note": "사용자 제공 원문 사진 또는 전사 본문. 원저자의 주장 및 인용을 그대로 보존하며 별도의 사실 검증은 하지 않음. 최종 원문 대조 교정 대기. 삽화는 사용자 원본 사진에서 해당 영역만 분리했으며 1747쪽 연대표 2개 및 1748쪽 도표 1개를 해당 본문 직후 배치함. 사진의 비침과 그림자가 남아 있음."
+  "note": "사용자 제공 원본 사진의 문자 추출 초안. 원저자의 주장 및 인용을 그대로 보존하며 별도의 사실 검증은 하지 않음. 최종 원문 대조 교정 대기. 2027-01-02 사용자가 첨부한 교체용 도표 3장을 해당 설명 문장 직후 배치했으며 이전 삽화는 현재 버전에서 제거함."
 }

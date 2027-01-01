@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.55",
+  "version": "1.7.56",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
@@ -12,8 +12,8 @@
   "database": {
     "path": "appendix.db",
     "size_bytes": 937984,
-    "sha256": "51a0260288ddf496372304530e3c07770987ee762129b9fc0c97da7c59881df3",
-    "git_blob_sha": "fcb65675356b69aa9dcf8af455568b234ec5004f"
+    "sha256": "5966e21ce8aa3176508ba448f94936400c3f60678dfdf7a170814b23d678015a",
+    "git_blob_sha": "1d0b3308af1c35d7a2766ef62f1b07e33e758b6b"
   },
   "appendices": [
     {
@@ -586,8 +586,8 @@
     {
       "path": "appendix.db",
       "size_bytes": 937984,
-      "sha256": "51a0260288ddf496372304530e3c07770987ee762129b9fc0c97da7c59881df3",
-      "git_blob_sha": "fcb65675356b69aa9dcf8af455568b234ec5004f"
+      "sha256": "5966e21ce8aa3176508ba448f94936400c3f60678dfdf7a170814b23d678015a",
+      "git_blob_sha": "1d0b3308af1c35d7a2766ef62f1b07e33e758b6b"
     },
     {
       "path": "appendix001.json",
@@ -1394,28 +1394,10 @@
       "git_blob_sha": "ed6b49a7f33eec120be99c0b71c722d97c394dce"
     },
     {
-      "path": "images/appendix097/01.webp",
-      "size_bytes": 19100,
-      "sha256": "21e53d12aa04790925ccc4d24e280d88916c5c04473ebfa8864c2fa235546e83",
-      "git_blob_sha": "4cd5351dccde86ae8314002c271e47c7b7a0c639"
-    },
-    {
-      "path": "images/appendix097/02.webp",
-      "size_bytes": 11950,
-      "sha256": "ec9e7ea4a6f9b45dbf1b31309600da17926be18277c43d3b8103d993a7e61826",
-      "git_blob_sha": "70e8c8d4ab9b3624dbeccba477960e79da16468c"
-    },
-    {
-      "path": "images/appendix097/03.webp",
-      "size_bytes": 48542,
-      "sha256": "0066a90124c148e5f4b2cce72951b13dedab7aa3fcb4b0733e0c691893c8cf9a",
-      "git_blob_sha": "473e724941efd5177cc3e4f1f3c2233e032b884c"
-    },
-    {
       "path": "appendix097.json",
-      "size_bytes": 8148,
-      "sha256": "659dd247293010a826e77ecec3183cd140125b88ba77b26a67bc05d3424ccf13",
-      "git_blob_sha": "388e55d5ccc72ed1a51465071acfc5640d20c525"
+      "size_bytes": 8203,
+      "sha256": "500f2b33af19ea90470f8f527f90a9a1afe87621d08754f9e33a103cafc663b2",
+      "git_blob_sha": "60ffef9a07a4b72952bd9f09f398b9d2941b66c5"
     },
     {
       "path": "appendix086.json",
@@ -1434,6 +1416,24 @@
       "size_bytes": 14138,
       "sha256": "53d88aa1a3bd474e9022405b16ae93fce597ed4b0ebe29f3f2123e1c3af9d52d",
       "git_blob_sha": "1326df5c004975172088b2a3924124430e1914aa"
+    },
+    {
+      "path": "images/appendix097/01-larkin-v2.webp",
+      "size_bytes": 24746,
+      "sha256": "eb4157e9228a630119b2e7d87a090aef0c8857468d19a4c2d48c8abc792a090d",
+      "git_blob_sha": "f3be8b4f984e5b2ad442c62327cd964ba1e031d9"
+    },
+    {
+      "path": "images/appendix097/02-bullinger-v2.webp",
+      "size_bytes": 25296,
+      "sha256": "678f26d1493b910383eb37a7bd5fe0a913766a4ee2a0454599362418ba37bebf",
+      "git_blob_sha": "bd8fafccb19a51b362c413b0ae500a2199da65ef"
+    },
+    {
+      "path": "images/appendix097/03-tribulation-v2.webp",
+      "size_bytes": 29314,
+      "sha256": "4c38f2d21140d3cc37784e097c9bf18009f8824f5ade62b058e1d6c0ba8e7699",
+      "git_blob_sha": "c3b911cf1a00cd18a4ce11262a08086402bd8007"
     }
   ],
   "image_popups": [
