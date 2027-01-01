@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "dataset": "appendix",
-  "version": "1.7.47",
+  "version": "1.7.48",
   "repository": "GilSeopHan/aikjvplus-data",
   "branch": "main",
   "base_path": "data/appendix",
   "private_repository": false,
   "status": "archive_schema_app_integration_pending",
-  "appendix_count": 75,
+  "appendix_count": 76,
   "image_count": 43,
   "database": {
     "path": "appendix.db",
-    "size_bytes": 770048,
-    "sha256": "3a00b60deb88eba6675ba0d971d2b3c2240fb16c6afed7638726d927a34d95ef",
-    "git_blob_sha": "f0298c336953c56c64c8ecf66bc1df58c803ef65"
+    "size_bytes": 778240,
+    "sha256": "9270098f7a0b3ed1c3552aec8ffa82724e6aa90d9928551e720dccef969e4860",
+    "git_blob_sha": "ee4b6b71e00b1ae3c799bda15d189da100145508"
   },
   "appendices": [
     {
@@ -466,14 +466,20 @@
       "title": "신약에 나오는 라틴어 단어들",
       "status": "transcribed_review_pending",
       "file": "appendix075.json"
+    },
+    {
+      "id": 76,
+      "title": "밥존스대학(Bob Jones University)과 대배교",
+      "status": "transcribed_review_pending",
+      "file": "appendix076.json"
     }
   ],
   "files": [
     {
       "path": "appendix.db",
-      "size_bytes": 770048,
-      "sha256": "3a00b60deb88eba6675ba0d971d2b3c2240fb16c6afed7638726d927a34d95ef",
-      "git_blob_sha": "f0298c336953c56c64c8ecf66bc1df58c803ef65"
+      "size_bytes": 778240,
+      "sha256": "9270098f7a0b3ed1c3552aec8ffa82724e6aa90d9928551e720dccef969e4860",
+      "git_blob_sha": "ee4b6b71e00b1ae3c799bda15d189da100145508"
     },
     {
       "path": "appendix001.json",
@@ -1188,6 +1194,12 @@
       "size_bytes": 2908,
       "sha256": "1f317043b2077c9ab5647a532fcbdcdb7250eb81c40110cdde395193690ba195",
       "git_blob_sha": "d568c8ae16f6ca256505a3c5e0f8277d4b751e4f"
+    },
+    {
+      "path": "appendix076.json",
+      "size_bytes": 11479,
+      "sha256": "f4782dd7db76e6c74ea556a10b6f3cbb0a0f956a7fe050ee4f66e15077d27d7a",
+      "git_blob_sha": "83daffee361d22eacdfd64aaaf016e1f5992e42f"
     }
   ],
   "image_popups": [
