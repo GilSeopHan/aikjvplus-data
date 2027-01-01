@@ -254,6 +254,17 @@
       "sha256": "d42d32dd0f383d2aaf993e3fff1f058457daa5fa23ab6a95a932200316b926da"
     },
     {
+      "id": "hosea",
+      "bookNo": 28,
+      "bookName": "호세아",
+      "version": "2027.01.02.1",
+      "path": "28_호세아.xlsx",
+      "count": 22,
+      "updatedAt": "2027-01-01T23:29:35.093594Z",
+      "size": 11648,
+      "sha256": "69ed80ee6a50fc3da7c1c90d055c6511ce17d731e6b29d46a8b7c863ff9f681c"
+    },
+    {
       "id": "nahum",
       "bookNo": 34,
       "bookName": "나훔",
