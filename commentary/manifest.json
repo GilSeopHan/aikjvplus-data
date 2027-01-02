@@ -265,6 +265,17 @@
       "sha256": "d42d32dd0f383d2aaf993e3fff1f058457daa5fa23ab6a95a932200316b926da"
     },
     {
+      "id": "ezekiel",
+      "bookNo": 26,
+      "bookName": "에스겔",
+      "version": "2027.01.02.1",
+      "path": "26_에스겔.xlsx",
+      "count": 80,
+      "updatedAt": "2027-01-02",
+      "size": 24404,
+      "sha256": "bbdc5a16182882f756d0667be25274d9acecd678437278a7a87b1511bce57485"
+    },
+    {
       "id": "daniel",
       "bookNo": 27,
       "bookName": "다니엘",
