@@ -268,12 +268,12 @@
       "id": "ezekiel",
       "bookNo": 26,
       "bookName": "에스겔",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "26_에스겔.xlsx",
       "count": 80,
-      "updatedAt": "2027-01-02",
-      "size": 24404,
-      "sha256": "bbdc5a16182882f756d0667be25274d9acecd678437278a7a87b1511bce57485"
+      "updatedAt": "2027-01-02T11:18:56.989465Z",
+      "size": 26337,
+      "sha256": "a20add9736db60fc9a61c532a997612f192e92968bc9e0c14fcd9f9d2a87e4ea"
     },
     {
       "id": "daniel",
