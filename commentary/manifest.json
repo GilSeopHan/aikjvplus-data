@@ -323,12 +323,12 @@
       "id": "micah",
       "bookNo": 33,
       "bookName": "미카",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "33_미카.xlsx",
       "count": 7,
-      "updatedAt": "2027-01-02T09:20:17Z",
-      "size": 6657,
-      "sha256": "762bf9f233de84cb4390b99a57868ffa1a33f89f6654726fc82751c0db80f337"
+      "updatedAt": "2027-01-02T10:30:09.013928Z",
+      "size": 7545,
+      "sha256": "72aeee669b7f251ad22f561e1a290a198a463b8016765e6454b87e9338944c6d"
     },
     {
       "id": "nahum",
