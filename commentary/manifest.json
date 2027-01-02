@@ -276,6 +276,17 @@
       "sha256": "69ed80ee6a50fc3da7c1c90d055c6511ce17d731e6b29d46a8b7c863ff9f681c"
     },
     {
+      "id": "amos",
+      "bookNo": 30,
+      "bookName": "아모스",
+      "version": "2027.01.02.1",
+      "path": "30_아모스.xlsx",
+      "count": 7,
+      "updatedAt": "2027-01-02T08:38:21Z",
+      "size": 6344,
+      "sha256": "91a182b689074fd665f443d9f51dd09d7bd68c8570007db342f61035f9386dab"
+    },
+    {
       "id": "obadiah",
       "bookNo": 31,
       "bookName": "오바댜",
