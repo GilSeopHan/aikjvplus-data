@@ -345,12 +345,12 @@
       "id": "habakkuk",
       "bookNo": 35,
       "bookName": "하박국",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "35_하박국.xlsx",
       "count": 12,
-      "updatedAt": "2027-01-02T09:17:22Z",
-      "size": 7802,
-      "sha256": "1ca8bfa42cde54977a00d3318ffd9d53e785086416938f64a496d73ac175533e"
+      "updatedAt": "2027-01-02T10:32:33.737359Z",
+      "size": 8724,
+      "sha256": "930c6a5775882aae501bf90bfc38804ed2bfc9cf586d48b8e8371818fe77d1f2"
     },
     {
       "id": "zephaniah",
