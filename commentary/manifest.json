@@ -301,12 +301,12 @@
       "id": "obadiah",
       "bookNo": 31,
       "bookName": "오바댜",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "31_오바댜.xlsx",
       "count": 5,
-      "updatedAt": "2027-01-02T08:35:01.135917Z",
-      "size": 5465,
-      "sha256": "def96da78a073080a456a92c61f52d8e926b3720a3429c988ada9562c0d9b5f6"
+      "updatedAt": "2027-01-02T10:38:35.485214Z",
+      "size": 6499,
+      "sha256": "603bf94e1abee28bbc336d388e8ed8fdf8971b79ec082a6e5bf32338b667d6b4"
     },
     {
       "id": "jonah",
