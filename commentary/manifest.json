@@ -312,12 +312,12 @@
       "id": "jonah",
       "bookNo": 32,
       "bookName": "요나",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "32_요나.xlsx",
       "count": 6,
-      "updatedAt": "2027-01-02T09:14:09Z",
-      "size": 5653,
-      "sha256": "6fafdcb4f8fdd2a3f89dcbf54ca0e661900748dc3cf7a0382ac42c34b437f6b4"
+      "updatedAt": "2027-01-02T10:35:42.945524Z",
+      "size": 6894,
+      "sha256": "87d556c4a6ae55f08d04ca1ce1b94fde1ea0c99b318d9f81f63c780978b1cd17"
     },
     {
       "id": "micah",
