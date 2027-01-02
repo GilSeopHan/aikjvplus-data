@@ -243,6 +243,17 @@
       "sha256": "a0b1c89eb58e5c40ab1589be84e2785400164dec994e01f5cb63821d954bca5e"
     },
     {
+      "id": "jeremiah",
+      "bookNo": 24,
+      "bookName": "예레미야",
+      "version": "2027.01.02.1",
+      "path": "24_예레미야.xlsx",
+      "count": 72,
+      "updatedAt": "2027-01-02T00:52:05.534444Z",
+      "size": 21853,
+      "sha256": "a1a3394fc0d2182497394faba897a370e85c661a1c0e0999dc4e2933a3d13664"
+    },
+    {
       "id": "lamentations",
       "bookNo": 25,
       "bookName": "예레미야애가",
