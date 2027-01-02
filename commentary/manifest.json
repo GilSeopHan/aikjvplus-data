@@ -199,6 +199,17 @@
       "sha256": "12c73ea0d2b57950fa3fbb9a3838cc16bba65773354eb08cf81aa11ad2c6c14e"
     },
     {
+      "id": "psalms",
+      "bookNo": 19,
+      "bookName": "시편",
+      "version": "2027.01.02.1",
+      "path": "19_시편.xlsx",
+      "count": 239,
+      "updatedAt": "2027-01-02T13:03:39.131993Z",
+      "size": 60018,
+      "sha256": "63209be29f2211d12a1e9ec5961b3ec12a9e565de22a3c35988e5023a61d52b7"
+    },
+    {
       "id": "proverbs",
       "bookNo": 20,
       "bookName": "잠언",
