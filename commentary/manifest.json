@@ -320,6 +320,17 @@
       "sha256": "6fafdcb4f8fdd2a3f89dcbf54ca0e661900748dc3cf7a0382ac42c34b437f6b4"
     },
     {
+      "id": "micah",
+      "bookNo": 33,
+      "bookName": "미카",
+      "version": "2027.01.02.1",
+      "path": "33_미카.xlsx",
+      "count": 7,
+      "updatedAt": "2027-01-02T09:20:17Z",
+      "size": 6657,
+      "sha256": "762bf9f233de84cb4390b99a57868ffa1a33f89f6654726fc82751c0db80f337"
+    },
+    {
       "id": "nahum",
       "bookNo": 34,
       "bookName": "나훔",
