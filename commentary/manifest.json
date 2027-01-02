@@ -353,6 +353,17 @@
       "sha256": "1ca8bfa42cde54977a00d3318ffd9d53e785086416938f64a496d73ac175533e"
     },
     {
+      "id": "zephaniah",
+      "bookNo": 36,
+      "bookName": "스파냐",
+      "version": "2027.01.02.1",
+      "path": "36_스파냐.xlsx",
+      "count": 4,
+      "updatedAt": "2027-01-02T09:20:41Z",
+      "size": 5515,
+      "sha256": "e42f90805306087d9f1b01ad51ab4ba0ede5cf1703b62ecd0c49a9498f57dbc4"
+    },
+    {
       "id": "malachi",
       "bookNo": 39,
       "bookName": "말라키",
