@@ -265,6 +265,17 @@
       "sha256": "d42d32dd0f383d2aaf993e3fff1f058457daa5fa23ab6a95a932200316b926da"
     },
     {
+      "id": "daniel",
+      "bookNo": 27,
+      "bookName": "다니엘",
+      "version": "2027.01.02.1",
+      "path": "27_다니엘.xlsx",
+      "count": 52,
+      "updatedAt": "2027-01-02T09:19:07Z",
+      "size": 18364,
+      "sha256": "ba1cfe1d2cb9e938885f64c48614146655db05161a2505914c84f2697797ac34"
+    },
+    {
       "id": "hosea",
       "bookNo": 28,
       "bookName": "호세아",
