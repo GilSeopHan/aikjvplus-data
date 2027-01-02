@@ -378,12 +378,12 @@
       "id": "haggai",
       "bookNo": 37,
       "bookName": "학개",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "37_학개.xlsx",
       "count": 3,
-      "updatedAt": "2027-01-02T10:54:37.676Z",
-      "size": 5472,
-      "sha256": "a67ca06e7dd10861a481ae5b839966107ff2f16bf3b370ca553fd73548750f3c"
+      "updatedAt": "2027-01-02T11:02:04.824917Z",
+      "size": 6705,
+      "sha256": "955b4c47ee06a025c05b9e48852b567b66750b8312f0aa976295bc58d3c2157d"
     },
     {
       "id": "zechariah",
