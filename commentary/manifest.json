@@ -301,12 +301,12 @@
       "id": "joel",
       "bookNo": 29,
       "bookName": "요엘",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "29_요엘.xlsx",
       "count": 8,
-      "updatedAt": "2027-01-02T11:21:01Z",
-      "size": 7044,
-      "sha256": "e02109d02f41739d0fe96443449540b06a462309e365a8d83ecf2c96bfa7b39a"
+      "updatedAt": "2027-01-02T11:27:27.727373Z",
+      "size": 8178,
+      "sha256": "8b8440da7b64eeb8354396c6c02f664f821ec3ad683dd9e69ebb5ba32c7376be"
     },
     {
       "id": "amos",
