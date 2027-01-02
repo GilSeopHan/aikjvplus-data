@@ -290,12 +290,12 @@
       "id": "amos",
       "bookNo": 30,
       "bookName": "아모스",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "30_아모스.xlsx",
       "count": 7,
-      "updatedAt": "2027-01-02T08:38:21Z",
-      "size": 6344,
-      "sha256": "91a182b689074fd665f443d9f51dd09d7bd68c8570007db342f61035f9386dab"
+      "updatedAt": "2027-01-02T10:37:30.645882Z",
+      "size": 7382,
+      "sha256": "eafb15169ced574ffb8f7e99314b8c3873ab2b86c76e6a24c548e4a6d257f3ea"
     },
     {
       "id": "obadiah",
