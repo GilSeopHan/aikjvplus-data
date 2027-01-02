@@ -268,12 +268,12 @@
       "id": "daniel",
       "bookNo": 27,
       "bookName": "다니엘",
-      "version": "2027.01.02.1",
+      "version": "2027.01.02.2",
       "path": "27_다니엘.xlsx",
       "count": 52,
-      "updatedAt": "2027-01-02T09:19:07Z",
-      "size": 18364,
-      "sha256": "ba1cfe1d2cb9e938885f64c48614146655db05161a2505914c84f2697797ac34"
+      "updatedAt": "2027-01-02T10:27:26.472225Z",
+      "size": 19846,
+      "sha256": "8393c4e9ffcde1b638bc7702804f507d3cbacc2d3166555ac4546a56c94d7e2b"
     },
     {
       "id": "hosea",
