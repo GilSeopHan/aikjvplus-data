@@ -298,6 +298,17 @@
       "sha256": "def96da78a073080a456a92c61f52d8e926b3720a3429c988ada9562c0d9b5f6"
     },
     {
+      "id": "jonah",
+      "bookNo": 32,
+      "bookName": "요나",
+      "version": "2027.01.02.1",
+      "path": "32_요나.xlsx",
+      "count": 6,
+      "updatedAt": "2027-01-02T09:14:09Z",
+      "size": 5653,
+      "sha256": "6fafdcb4f8fdd2a3f89dcbf54ca0e661900748dc3cf7a0382ac42c34b437f6b4"
+    },
+    {
       "id": "nahum",
       "bookNo": 34,
       "bookName": "나훔",
